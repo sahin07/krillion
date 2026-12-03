@@ -4,7 +4,8 @@ Implementation backlog driven by Google keyword interest (rising + breakout).
 Work top-down by priority. Mark items `[x]` when shipped.
 
 Source snapshot: Search interest + % change / Breakout (rising 1–50 + breakout 1–30 where available).  
-Refresh: **2026-11-19** — rising 1–10 + rising-breakout 1–10; only **new** query strings appended below (already-listed phrases are not duplicated).
+Refresh: **2026-12-03** — related rising 1–10 + rising-breakout 1–10; only **new** query strings appended below (already-listed phrases are not duplicated).  
+Prior refresh: **2026-11-19**.
 
 ---
 
@@ -17,6 +18,63 @@ Refresh: **2026-11-19** — rising 1–10 + rising-breakout 1–10; only **new**
 | P2 | Breakout game names — new modes / landing pages |
 | P3 | Adjacent / discovery / typos / competitor names |
 | SKIP | Likely unrelated or non-product (validate before build) |
+
+---
+
+## Competitor gap — top priorities (2026-11-26)
+
+Source: competitor theme / SEO surface on `krillion.cc` (categories hub + related landings).  
+Build **original** KrillionPro modes (curated banks + unique art) — do not copy their packs or copy.
+
+### Ship next (priority order)
+
+| Pri | Item | Route(s) | Status | Notes |
+|-----|------|----------|--------|-------|
+| **P0** | **Geography Krillion** | `/geography-krillion` | [x] | Live: places rare-answer; alias `/krillion-geography` deferred |
+| **P0** | **Countries Krillion** | `/countries-krillion` | [x] | Live: countries-only; shares Geography chrome |
+| **P0** | **Categories hub** | `/krillion-categories` | [x] | Live: theme pack index; `/games` kept as flat directory |
+| **P1** | **Multiplayer landing + spike** | `/multiplayer` | [ ] | **Deferred** — skip for now; rooms / shared dive; product spec first |
+| **P1** | **1v1 duel** | `/1v1` · `/krillion-1v1` | [ ] | **Deferred** with multiplayer |
+| **P1** | **Space Krillion** | `/space-krillion` | [x] | Live: rockets / galaxies / probes; alias `/krillion-space` deferred |
+| **P1** | **Movies Krillion** | `/movies-krillion` | [x] | Live: film rare-answer; aliases deferred |
+| **P1** | **Food Krillion** | `/food-krillion` | [x] | Live: food & drink rare-answer; aliases deferred |
+| **P1** | **History Krillion** | `/history-krillion` | [x] | Live: empires / battles / figures; aliases deferred |
+| **P1** | **Music Krillion** | `/music-krillion` | [x] | Live: instruments / composers / genres; aliases deferred |
+| **P2** | **Gridiron Krillion** | `/gridiron-krillion` | [x] | Live: American football rare-answer (original brand) |
+| **P2** | **NFL Krillion** | `/nfl-krillion` | [x] | Live: NFL-facing page; shares Gridiron pack; no logos |
+| **P2** | **Soccer Krillion** | `/soccer-krillion` | [x] | Live: soccer / football rare-answer; listed on Sports hub |
+| **P2** | **Basketball pack broaden** | `/basketball-krillion` | [x] | Live: WNBA / college / international beyond NBA |
+| **P2** | **Daily archive landing** | `/krillion-archive` | [x] | Live: daily dates + safe question catalog / detail pages (no spoilers) |
+| **P2** | **How to play page** | `/how-to-play-krillion` | [x] | Live: dedicated how-to + HowTo JSON-LD |
+| **P2** | **Is Krillion AI?** | `/is-krillion-ai` | [x] | Live: trust / FAQ landing |
+| **P2** | **I am one in a krillion** | `/i-am-one-in-a-krillion` | [x] | Live: meme / brand story SEO |
+| **P3** | Brand spellings | `/curryillion` `/footbillion` `/kegillion` | [x] | Live soft SEO landings → play CTAs |
+| **P3** | Adjacent games | Clueffy / Stranded / Eraly / Hopdown / Anthropeum | [x] | Mentioned on `/games-like-krillion` only — not rebuilt |
+| **P3** | Embed guide | `/embed-guide` | [ ] | Later; after multiplayer / traffic need |
+
+### Already covered vs competitor (do not rebuild)
+
+| Competitor topic | Our live route |
+|------------------|----------------|
+| Animals | `/krillion-animal` |
+| Science | `/science-krillion` |
+| Words & language | `/wordplay-krillion` |
+| Medicine | `/medical-krillion` |
+| Farflung / Wonderhop | `/farflung` · `/wonderhop` |
+| Pokemon / Minecraft / NBA / Sports | live |
+| One in a Krillion / Infinite-ish | `/one-in-a-krillion` · `/unlimited-krillion` |
+| Answers / What is Krillion | `/guides/answers-today` · about / home FAQ |
+| Great ape focus | `/great-ape-krillion` |
+
+### Recommended build sequence
+
+1. Geography (+ Countries phase) → Categories hub update — **done**  
+2. Space · Movies · Food · History · Music (theme sprint) — **done**  
+3. Multiplayer landing + 1v1 spike — **deferred / skip for now**  
+4. Gridiron + NFL + Soccer + Basketball — **done**
+5. Archive · How to play · Is Krillion AI · I am one in a krillion — **done**
+6. Adjacent games on `/games-like-krillion` — **done**
+7. Brand spellings / embed only if Search Console justifies
 
 ---
 
@@ -64,15 +122,15 @@ Refresh: **2026-11-19** — rising 1–10 + rising-breakout 1–10; only **new**
 | 36 | `krillion 1v1` | north | +60% | P2 | [ ] | Multiplayer duel mode; `/1v1` under multiplayer spike |
 | 37 | `cosmillion` | Breakout | P2 | [x] | Live: `/cosmillion` Classic Moonshot |
 | 38 | `krillion type games` | north | +180% | P1 | [x] | Covered via `/games-like-krillion` type cards + `/games` hub |
-| 39 | `wonderhop` | Breakout | P2 | [ ] | See Track B — Wonderhop |
+| 39 | `wonderhop` | Breakout | P2 | [x] | Live: `/wonderhop` Magical Rarity Challenge |
 | 40 | `puffer party krillion` | Breakout | P2 | [x] | Live: `/puffer-party-krillion` Don’t Fall party mode |
 | 41 | `size it up` | south | −50% | P3 | [ ] | Adjacent sizing game; discovery mention or SKIP |
 | 42 | `puffer party` | Breakout | P2 | [x] | Covered by `/puffer-party-krillion` |
 | 43 | `sports krillion` | south | −10% | P1 | [x] | Live: `/sports-krillion` sports games listing hub |
-| 44 | `plain` | Breakout | P3 | [ ] | See Track B — Plain |
+| 44 | `plain` | Breakout | P3 | [x] | Live: `/plain-game` simple classic dive |
 | 45 | `nba krillion` | north | +140% | P1 | [x] | Live: `/nba-krillion` (same pack, NBA naming) |
 | 46 | `infinite krillion` | south | −20% | P0 | [x] | Alias redirect deferred; phrase in Unlimited meta (“Infinite Krillion practice”) |
-| 47 | `plain game` | Breakout | P2 | [ ] | See Track B — Plain |
+| 47 | `plain game` | Breakout | P2 | [x] | Live: `/plain-game` |
 | 48 | `krillion answers today` | north | +50% | P1 | [x] | Live: `/guides/answers-today` hints only — no spoilers |
 | 49 | `1 in a krillion` | south | −3% | P0 | [x] | Live: `/1-in-a-krillion` → `/one-in-a-krillion`; copy + FAQ |
 | 50 | `worlde` | south | −10% | P3 | [ ] | Typo of Wordle/Worldle — discovery page only |
@@ -81,11 +139,85 @@ Refresh: **2026-11-19** — rising 1–10 + rising-breakout 1–10; only **new**
 
 | # | Query | Interest | Change | Tier | Status | Planned work |
 |---|-------|----------|--------|------|--------|--------------|
-| A4.1 | `what is krillion` | north | +10% | P0 | [x] | Home guide H2 + FAQ JSON-LD; About section (reworded, not copy-paste) |
+| A4.1 | `what is krillion` | north | +10% | P0 | [x] | Live: `/what-is-a-krillion` long explainer + home/About FAQ (reworded) |
 | A4.2 | `krillion io` | south | −80% | SKIP | [x] | Competitor domain — do not mention or target; ignore |
 | A4.3 | `connections` | north | +60% | P3 | [ ] | NYT Connections–adjacent; optional `/games-like-krillion` mention only (no trademark in title) |
 
 > Already covered in A1–A3 (skipped): `krillion game`, `the krillion`, `unlimited krillion`, `krillion unlimited`, `wordle`, `one in a krillion`, `krillion games`.
+
+### A5 — New from 2026-12-03 Trends (related + rising)
+
+**Related top 10 — coverage**
+
+| # | Query | Change | Tier | Status | Notes |
+|---|-------|--------|------|--------|-------|
+| 1 | `krillion game` | +4% | P0 | [x] | Home + `/games` |
+| 2 | `krillion unlimited` | +6% | P0 | [x] | `/unlimited-krillion` (+ `/unlimited` redirect) |
+| 3 | `unlimited krillion` | −2% | P0 | [x] | Same Unlimited page |
+| 4 | `the krillion` | +4% | P1 | [x] | About / home brand copy; optional `/the-krillion` redirect still deferred |
+| 5 | `one in krillion` | +10% | P0 | [ ] | Soft phrase on `/one-in-a-krillion` + `/i-am-one-in-a-krillion` (missing “a”) |
+| 6 | `wordle` | +8% | P3 | [x] | `/games-like-krillion` only — no TM in title |
+| 7 | `one in a krillion` | −1% | P0 | [x] | `/one-in-a-krillion` + `/i-am-one-in-a-krillion` |
+| 8 | `krillion games` | −1% | P0 | [x] | `/games` hub |
+| 9 | `what is krillion` | +10% | P0 | [x] | `/what-is-a-krillion` |
+| 10 | `krillion io` | −1% | SKIP | [x] | Competitor — ignore |
+
+**Rising breakouts — new product/SEO candidates**
+
+| # | Query | Change | Tier | Status | Planned work |
+|---|-------|--------|------|--------|--------------|
+| R1 | `zorro` / `zorro meaning` / `vend` | Breakout | SKIP | [x] | Likely unrelated viral noise — do not build unless Search Console shows Krillion intent |
+| R2 | `doomscrolling krillion` | +4,600% | P1 | [x] | Live: `/doomscrolling-krillion` full playable + rich SEO (7×45s internet culture) |
+| R3 | `doom scroll krillion` / `doomscroll krillion game` | +4k% / +2.9k% | P1 | [x] | Covered on doomscroll page meta/FAQ |
+| R4 | `doomscrillion` | +700% | P1 | [x] | FAQ + keywords on `/doomscrolling-krillion` |
+| R5 | `unkrillion` | +4,450% | P1 | [x] | Live: `/unkrillion` full playable unusual-answer challenge (7×45s) + rich SEO |
+| R6 | `ocean quahog` | +2,950% | P2 | [ ] | **Full rich SEO guide** (meme/rare-answer ocean culture; no daily spoilers) |
+| R7 | `brawl stars krillion` | +600% | P2 | [x] | Live: `/brawl-stars-krillion` full playable (7×45s) + fan-made Supercell disclaimer |
+
+**Related 11–50 (2026-12-03) — coverage + gaps**
+
+| # | Query | Change | Tier | Status | Notes |
+|---|-------|--------|------|--------|-------|
+| 11–13 | `mineillion` / `mineillion krillion` / `minellion` | +550% / +500% | P1 | [x] | **Skipped** (user) — Minecraft page already covers brand intent |
+| 14–15 | `minecraft krillion` / `krillion minecraft` | +200% / +180% | P0 | [x] | `/minecraft-krillion-game` keywords already |
+| 16 | `ufc krillion` | +180% | P2 | [x] | Live: `/ufc-krillion` full playable MMA rarity (7×45s) + fan-made disclaimer |
+| 17 | `medrare` | +100% | P2 | [ ] | **Full rich SEO page** `/medrare` (independent Medical×rare brand explainer; related to Medical Krillion) |
+| 18 | `cosmillion` | +80% | P0 | [x] | `/cosmillion` live |
+| 19 | `jinxed` | +80% | SKIP/P3 | [ ] | Validate intent — likely unrelated or adjacent; games-like only if Krillion-tied |
+| 20–21 | `poke krillion` / `minecraft krillion game` | +70% | P0 | [x]/[ ] | Minecraft covered; add `poke krillion` phrase on `/pokemon-krillion` |
+| 22 / 24 | `sports krillion` / `krillion sports` | +50% | P0 | [x] | `/sports-krillion` |
+| 23 | `krillion unlimited free` | +50% | P0 | [ ] | Unlimited meta/copy: free / no account |
+| 25 | `fortnite krillion` | +50% | P2 | [ ] | **Full rich SEO page** (fan disclaimer + rarity angle); pack later |
+| 26 | `hunger games krillion` | +50% | P2 | [ ] | **Full rich SEO page** (fan disclaimer + rarity angle); pack later |
+| 27 | `explain the origin and meaning of the krillion phrase and meme` | +50% | P0 | [x] | Covered by `/what-is-a-krillion` + `/i-am-one-in-a-krillion` — reinforce H2 |
+| 28 | `medical krillion` | +40% | P0 | [x] | `/medical-krillion` |
+| 29 | `crowdict` | +40% | P3 | [ ] | Adjacent discovery on `/games-like-krillion` only |
+| 30 / 37 | `reverse krillion` / `krillion backwards` | — / +20% | P0 | [x]/[ ] | `/reverse-krillion` + `/noillirk`; add “backwards” phrase |
+| 31 / 38 | `maptap` / `map tap` | +30% / +20% | P3 | [ ] | Adjacent map daily — games-like mention only |
+| 32 | `curryillion` | +30% | P0 | [x] | `/curryillion` |
+| 33–35 | `nba` / `nfl` / `basketball krillion` | +30–20% | P0 | [x] | Live sports pages |
+| 36 | `game like krillin` | +20% | P1 | [ ] | Typo of Krillion — soft copy on `/games-like-krillion` (“krillin”) |
+| 39 | `krillion free` | +20% | P0 | [ ] | Home / About free messaging tighten |
+| 40 | `frat krillion` | +20% | SKIP/P3 | [ ] | Validate; niche meme — full rich page only if intent clear, else skip |
+| 41 / 43 / 45 / 49 | `krillion questions/answers/today` / `one in a krillion answers today` | +20–10% | P0 | [x]/[ ] | Expand `/guides/answers-today` into richer anti-spoiler SEO (questions today + one-in-a-krillion answers phrasing) |
+| 42 | `far flung` | +10% | P0 | [x] | `/farflung` — ensure “far flung” spacing in meta |
+| 44 / 48 | `krillion but endless` / `krillion endless` | +10% | P0 | [ ] | Expand Unlimited page SEO for endless / free / but-endless phrases |
+| 46 | `what is krillion` | +10% | P0 | [x] | `/what-is-a-krillion` |
+| 47 | `keillion` | +10% | P1 | [ ] | Full rich typo/brand page only if unique angle; else ask before redirect |
+| 50 | `kri` | +10% | SKIP | [x] | Too short / noisy — do not target |
+
+### SEO page bar (2026-12-03 — no thin soft landings)
+
+Every Trends-driven route is an **independent, full SEO-friendly rich page**:
+
+- Unique long-form copy (not a 2-paragraph funnel stub)
+- Clear H1 matching the query intent + supporting H2s
+- FAQ block + FAQ JSON-LD where questions exist
+- Cross-links to related play/guides — related, not “this page is only a redirect”
+- Canonical, meta title/description, sitemap entry, footer/guides wiring
+- Playable pack/screenshots only when the brief is a real game mode; explainer pages still must be content-rich on their own
+
+Do **not** ship thin “soft landing → play elsewhere” stubs for these Trends queries.
 
 ### Track A delivery order
 
@@ -124,12 +256,12 @@ Treat as product + SEO opportunities. Group by **cluster** (one build covers man
 
 | # | Query | Signal | Tier | Status | Planned work |
 |---|-------|--------|------|--------|--------------|
-| 11 | `plain game` | Breakout | P2 | [ ] | Mode **Plain** (simple classic dive) if intent holds; `/plain-game` |
+| 11 | `plain game` | Breakout | P2 | [x] | Live: `/plain-game` simple classic dive |
 | 12 | `dartle` | Breakout | P3 | [ ] | Adjacent daily game; list on `/games-like-krillion` or skip |
 | 13 | `kirllion` | Breakout | P1 | [ ] | Typo of Krillion — soft 404 → home + “Did you mean Krillion?” |
 | 14 | `moonshot` | Breakout | P2 | [x] | Covered by `/cosmillion` Moonshot mode (alias deferred) |
 | 15 | `minecraft krillion game` | Breakout | P0 | [x] | Live: `/minecraft-krillion-game` — tighten title/meta to exact query |
-| 16 | `plane game` | Breakout | P3 | [ ] | Likely typo/misspell of `plain game` — redirect or shared landing |
+| 16 | `plane game` | Breakout | P3 | [x] | `/plane-game` → `/plain-game` |
 | 17 | `krillion backwards game` | Breakout | P1 | [x] | Covered by `/noillirk` + Reverse SEO FAQ |
 | 18 | `opposite of krillion` | Breakout | P1 | [x] | Covered by `/reverse-krillion` + FAQ |
 | 19 | `farflung game` | Breakout | P2 | [x] | Covered by `/farflung` title/keywords |
@@ -148,7 +280,7 @@ Treat as product + SEO opportunities. Group by **cluster** (one build covers man
 | 27 | `perceptle` | Breakout | P3 | [ ] | Adjacent game; `/games-like-krillion` only |
 | 28 | `reverse krillion` | Breakout | P1 | [x] | Live: `/reverse-krillion` |
 | 29 | `spotle` | Breakout | P3 | [ ] | Adjacent; discovery page mention only |
-| 30 | `great ape species` | Breakout | P2 | [ ] | Dedicated mode `/great-ape-krillion` (apes only — not the general animal pack) |
+| 30 | `great ape species` | Breakout | P2 | [x] | Live: `/great-ape-krillion` (apes only — not the general animal pack) |
 
 ### B4 — New from 2026-11-19 rising-breakout 1–10 (not already listed)
 
@@ -171,7 +303,7 @@ Treat as product + SEO opportunities. Group by **cluster** (one build covers man
 | **Puffer Party** | breakout 8–9; rising 40, 42; B4.4 | `/puffer-party-krillion` Don’t Fall party (own mode) | B2 |
 | **Cosmillion / Moonshot** | breakout 6, 14; rising 37 | `/cosmillion` Classic Moonshot (bots); `/moonshot` alias deferred | B3 |
 | **Farflung** | breakout 5, 19; rising 34 | `/farflung` | B4 |
-| **Wonderhop** | breakout 7; rising 39 | `/wonderhop` | B5 |
+| **Wonderhop** | breakout 7; rising 39; fantasy rare-answer; Common Discovery→WonderHop Legend | `/wonderhop` | B5 [x] |
 | **Plain / Plane** | breakout 10–11, 16; rising 44, 47 | `/plain-game` (+ plane alias) | B6 |
 | **Reverse / Noillirk** | rising 14; breakout 17–18, 28; B4.1/5/6 (`krillion noillirk`, opposite variants) | `/reverse-krillion`, `/noillirk` | B7 (P1 — high +500%) |
 | **Pokémon** | rising 12–13 | `/pokemon-krillion` | B8 |
@@ -190,7 +322,17 @@ Treat as product + SEO opportunities. Group by **cluster** (one build covers man
 | **Minecraft** | breakout 15 | already live | done |
 | **Krillion-type / discovery** | rising 9, 38 | `/games-like-krillion` | P1 |
 | **Adjacent only** | dartle, poople, perceptle, spotle, eraly, globle, worldle, worlde, size it up | discovery / SKIP | — |
-| **Multiplayer / 1v1** | rising 18, 36 | `/multiplayer`, `/1v1` | product spike |
+| **Multiplayer / 1v1** | rising 18, 36 | `/multiplayer`, `/1v1` | product spike (P1 — see Competitor gap) |
+| **Geography Krillion** | competitor categories | `/geography-krillion` | **P0 [x]** |
+| **Countries Krillion** | competitor categories | `/countries-krillion` | **P0 [x]** |
+| **Space Krillion** | competitor theme packs | `/space-krillion` | **P1 [x]** |
+| **Movies Krillion** | competitor theme packs | `/movies-krillion` | **P1 [x]** |
+| **Food Krillion** | competitor theme packs | `/food-krillion` | **P1 [x]** |
+| **History Krillion** | competitor theme packs | `/history-krillion` | **P1 [x]** |
+| **Music Krillion** | competitor theme packs | `/music-krillion` | **P1 [x]** |
+| **NFL / Soccer / Basketball+** | competitor sports packs | `/nfl-krillion`, `/soccer-krillion`, `/basketball-krillion` | P2 after NBA hub |
+| **Categories hub** | competitor `/krillion-categories` | `/krillion-categories` | **P0 [x]** |
+| **Archive / How to play / AI FAQ** | competitor SEO pages | `/krillion-archive`, `/how-to-play-krillion`, `/is-krillion-ai` | P2 |
 
 Each new mode should reuse the dive chrome pattern:
 
@@ -253,8 +395,8 @@ Each new mode should reuse the dive chrome pattern:
 - [x] Homepage / games hub copy for `krillion game`, `krillion games` (natural, not duplicated walls of text)
 - [x] FAQ / About: `what is krillion` (A4.1) — once per surface, different wording
 - [x] Unlimited meta + one sentence for `unlimited krillion` / `krillion unlimited`
-- [ ] Page `/games-like-krillion` targeting `games like krillion` + `krillion type games` (page live; Connections mention still open)
-- [ ] Mentions: Connections (A4.3) on games-like
+- [x] Page `/games-like-krillion` targeting `games like krillion` + `krillion type games`
+- [x] Mentions: Connections-style grouping (A4.3) + STRANDED / Hopdown / Clueffy / Eraly / Anthropeum on games-like
 - [ ] Light “vs Wordle” FAQ (no trademark in title tag)
 - [x] Guide: `krillion too clever` (+250%) — `/guides/too-clever`
 - [x] `krillion answers today` / `krillion answers` — `/guides/answers-today` hints only (no spoiler dump)
@@ -295,9 +437,34 @@ Each new mode should reuse the dive chrome pattern:
 - [x] `/puffer-party-krillion` Don’t Fall party mode (covers puffer party cluster)
 - [x] `/cosmillion` Classic + Space Survival + Rare Answer Hunt (bots; real MP later; `/moonshot` alias deferred)
 - [x] `/farflung` cosmic rare-answer exploration (7×45s, rarity meter)
-- [ ] `/wonderhop`
-- [ ] `/plain-game` (+ `plane game` alias if confirmed)
+- [x] `/wonderhop` — WonderHop (floating islands BG; 7×45s; curated fantasy banks)
+- [x] `/plain-game` (+ `/plane-game` redirect)
 - [ ] Multiplayer MVP for `krillion multiplayer` + `krillion 1v1`
+
+### Sprint — competitor gap (TOP PRIORITY)
+
+- [x] **P0** `/geography-krillion` — Geography Krillion (places / maps rare-answer; 7×45s; curated banks)
+- [x] **P0** `/countries-krillion` — Countries-only (7×45s; shares Geography chrome)
+- [x] **P0** Categories hub — `/krillion-categories` (theme index; `/games` remains flat hub)
+- [x] **P1** `/space-krillion` — Space Krillion (7×45s; curated orbital banks)
+- [x] **P1** `/movies-krillion` — Movies Krillion (7×45s; curated cinema banks)
+- [x] **P1** `/food-krillion` — Food Krillion (7×45s; curated kitchen banks)
+- [x] **P1** `/history-krillion` — History Krillion (7×45s; curated chronicle banks)
+- [x] **P1** `/music-krillion` — Music Krillion (7×45s; curated conservatory banks)
+- [ ] **P1** `/multiplayer` landing + rooms spike
+- [ ] **P1** `/1v1` · `/krillion-1v1` duel
+- [x] **P2** `/gridiron-krillion` — Gridiron Krillion (7×45s; American football rare-answer)
+- [x] **P2** `/nfl-krillion` — NFL-facing page (shares Gridiron pack; fan-made disclaimer)
+- [x] **P2** `/soccer-krillion` — Soccer Krillion (7×45s; curated pitch banks; Sports hub)
+- [x] **P2** `/basketball-krillion` — Basketball Krillion (7×45s; WNBA / college / international)
+- [x] **P2** `/krillion-archive` — Daily Dive dates + safe prompt catalog (`/q/[slug]`, no answer spoilers)
+- [x] **P2** `/how-to-play-krillion` — how-to guide + HowTo/FAQ JSON-LD
+- [x] **P2** `/is-krillion-ai` — trust FAQ (curated banks, not chatbot inventing answers)
+- [x] **P2** `/i-am-one-in-a-krillion` — brand / meme SEO landing
+- [x] **P3** Adjacent games mentioned on `/games-like-krillion` (STRANDED, Hopdown, Clueffy, Eraly, Anthropeum, Connections-style)
+- [x] **P3** Brand spellings — `/curryillion` · `/footbillion` · `/kegillion`
+- [ ] **P3** `/embed-guide` — later (traffic / multiplayer)
+- [x] **P2** `/plain-game` — simple classic dive (7×30s); `/plane-game` → `/plain-game`
 
 ---
 

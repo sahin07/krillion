@@ -1,0 +1,118 @@
+{
+  "id": "geography-1",
+  "title": "Geography Krillion · Atlas Expedition",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "geo-1-p1",
+      "prompt": "Name a country that is landlocked",
+      "answers": [
+        { "label": "Switzerland", "aliases": ["switzerland", "swiss confederation"], "points": 10, "tier": "plankton" },
+        { "label": "Austria", "aliases": ["austria"], "points": 10, "tier": "plankton" },
+        { "label": "Bolivia", "aliases": ["bolivia", "plurinational state of bolivia"], "points": 20, "tier": "too_clever" },
+        { "label": "Paraguay", "aliases": ["paraguay"], "points": 20, "tier": "too_clever" },
+        { "label": "Uzbekistan", "aliases": ["uzbekistan"], "points": 40, "tier": "schooler" },
+        { "label": "Mongolia", "aliases": ["mongolia"], "points": 40, "tier": "schooler" },
+        { "label": "Lesotho", "aliases": ["lesotho", "kingdom of lesotho"], "points": 60, "tier": "rare" },
+        { "label": "Andorra", "aliases": ["andorra", "principality of andorra"], "points": 80, "tier": "deep_cut" },
+        { "label": "San Marino", "aliases": ["san marino", "republic of san marino"], "points": 80, "tier": "deep_cut" },
+        { "label": "Liechtenstein", "aliases": ["liechtenstein", "principality of liechtenstein"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "geo-1-p2",
+      "prompt": "Name a capital city that is not the largest city in its country",
+      "answers": [
+        { "label": "Canberra", "aliases": ["canberra"], "points": 10, "tier": "plankton" },
+        { "label": "Ottawa", "aliases": ["ottawa"], "points": 10, "tier": "plankton" },
+        { "label": "Brasília", "aliases": ["brasilia", "brasília"], "points": 20, "tier": "too_clever" },
+        { "label": "Ankara", "aliases": ["ankara"], "points": 20, "tier": "too_clever" },
+        { "label": "Wellington", "aliases": ["wellington"], "points": 40, "tier": "schooler" },
+        { "label": "Pretoria", "aliases": ["pretoria", "tshwane"], "points": 40, "tier": "schooler" },
+        { "label": "Bern", "aliases": ["bern", "berne"], "points": 60, "tier": "rare" },
+        { "label": "Astana", "aliases": ["astana", "nur-sultan", "nursultan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Yaren", "aliases": ["yaren", "yaren district"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Ngerulmud", "aliases": ["ngerulmud"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "geo-1-p3",
+      "prompt": "Name a major river",
+      "answers": [
+        { "label": "Amazon", "aliases": ["amazon", "amazon river", "rio amazonas"], "points": 10, "tier": "plankton" },
+        { "label": "Nile", "aliases": ["nile", "nile river", "the nile"], "points": 10, "tier": "plankton" },
+        { "label": "Yangtze", "aliases": ["yangtze", "yangtze river", "chang jiang", "changjiang"], "points": 20, "tier": "too_clever" },
+        { "label": "Mississippi", "aliases": ["mississippi", "mississippi river"], "points": 20, "tier": "too_clever" },
+        { "label": "Danube", "aliases": ["danube", "danube river", "donau"], "points": 40, "tier": "schooler" },
+        { "label": "Mekong", "aliases": ["mekong", "mekong river"], "points": 40, "tier": "schooler" },
+        { "label": "Lena", "aliases": ["lena", "lena river"], "points": 60, "tier": "rare" },
+        { "label": "Orinoco", "aliases": ["orinoco", "orinoco river"], "points": 80, "tier": "deep_cut" },
+        { "label": "Amur", "aliases": ["amur", "amur river", "heilong jiang"], "points": 80, "tier": "deep_cut" },
+        { "label": "Paraná", "aliases": ["parana", "paraná", "parana river", "paraná river"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "geo-1-p4",
+      "prompt": "Name an island or archipelago",
+      "answers": [
+        { "label": "Greenland", "aliases": ["greenland"], "points": 10, "tier": "plankton" },
+        { "label": "Hawaii", "aliases": ["hawaii", "hawaiian islands", "hawaiian archipelago"], "points": 10, "tier": "plankton" },
+        { "label": "Madagascar", "aliases": ["madagascar"], "points": 20, "tier": "too_clever" },
+        { "label": "Iceland", "aliases": ["iceland"], "points": 20, "tier": "too_clever" },
+        { "label": "Svalbard", "aliases": ["svalbard", "spitsbergen"], "points": 40, "tier": "schooler" },
+        { "label": "Tasmania", "aliases": ["tasmania"], "points": 40, "tier": "schooler" },
+        { "label": "Socotra", "aliases": ["socotra", "soqotra"], "points": 60, "tier": "rare" },
+        { "label": "Kerguelen", "aliases": ["kerguelen", "kerguelen islands", "desolation islands"], "points": 80, "tier": "deep_cut" },
+        { "label": "Jan Mayen", "aliases": ["jan mayen"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Tristan da Cunha", "aliases": ["tristan da cunha", "tristan da cunha islands"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "geo-1-p5",
+      "prompt": "Name a mountain or mountain range",
+      "answers": [
+        { "label": "Everest", "aliases": ["everest", "mount everest", "mt everest", "sagarmatha", "chomolungma"], "points": 10, "tier": "plankton" },
+        { "label": "Alps", "aliases": ["alps", "the alps"], "points": 10, "tier": "plankton" },
+        { "label": "Kilimanjaro", "aliases": ["kilimanjaro", "mount kilimanjaro", "mt kilimanjaro"], "points": 20, "tier": "too_clever" },
+        { "label": "Andes", "aliases": ["andes", "the andes", "andes mountains"], "points": 20, "tier": "too_clever" },
+        { "label": "Denali", "aliases": ["denali", "mount denali", "mount mckinley", "mt mckinley"], "points": 40, "tier": "schooler" },
+        { "label": "Carpathians", "aliases": ["carpathians", "carpathian mountains", "the carpathians"], "points": 60, "tier": "rare" },
+        { "label": "Aconcagua", "aliases": ["aconcagua", "mount aconcagua"], "points": 60, "tier": "rare" },
+        { "label": "Vinson", "aliases": ["vinson", "mount vinson", "vinson massif"], "points": 80, "tier": "deep_cut" },
+        { "label": "Puncak Jaya", "aliases": ["puncak jaya", "carstensz pyramid", "carstensz"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Chimborazo", "aliases": ["chimborazo", "mount chimborazo"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "geo-1-p6",
+      "prompt": "Name a famous landmark or natural wonder",
+      "answers": [
+        { "label": "Grand Canyon", "aliases": ["grand canyon", "the grand canyon"], "points": 10, "tier": "plankton" },
+        { "label": "Eiffel Tower", "aliases": ["eiffel tower", "the eiffel tower", "tour eiffel"], "points": 10, "tier": "plankton" },
+        { "label": "Machu Picchu", "aliases": ["machu picchu", "machupicchu"], "points": 20, "tier": "too_clever" },
+        { "label": "Great Barrier Reef", "aliases": ["great barrier reef", "the great barrier reef", "gbr"], "points": 20, "tier": "too_clever" },
+        { "label": "Petra", "aliases": ["petra"], "points": 40, "tier": "schooler" },
+        { "label": "Angel Falls", "aliases": ["angel falls", "salto angel", "kerepakupai meru"], "points": 60, "tier": "rare" },
+        { "label": "Salar de Uyuni", "aliases": ["salar de uyuni", "uyuni salt flat", "uyuni"], "points": 80, "tier": "deep_cut" },
+        { "label": "Tsingy de Bemaraha", "aliases": ["tsingy de bemaraha", "tsingy", "bemaraha"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Socotra Dragon Blood Forest", "aliases": ["dragon blood forest", "socotra dragon trees"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "geo-1-p7",
+      "prompt": "Name a sea, gulf, or other body of water",
+      "answers": [
+        { "label": "Mediterranean", "aliases": ["mediterranean", "mediterranean sea", "the mediterranean"], "points": 10, "tier": "plankton" },
+        { "label": "Pacific Ocean", "aliases": ["pacific", "pacific ocean", "the pacific"], "points": 10, "tier": "plankton" },
+        { "label": "Caribbean Sea", "aliases": ["caribbean", "caribbean sea", "the caribbean"], "points": 20, "tier": "too_clever" },
+        { "label": "Red Sea", "aliases": ["red sea", "the red sea"], "points": 20, "tier": "too_clever" },
+        { "label": "Bering Sea", "aliases": ["bering sea", "the bering sea"], "points": 40, "tier": "schooler" },
+        { "label": "Caspian Sea", "aliases": ["caspian", "caspian sea", "the caspian"], "points": 40, "tier": "schooler" },
+        { "label": "Sea of Okhotsk", "aliases": ["sea of okhotsk", "okhotsk sea", "okhotsk"], "points": 60, "tier": "rare" },
+        { "label": "Sulu Sea", "aliases": ["sulu sea", "the sulu sea"], "points": 80, "tier": "deep_cut" },
+        { "label": "Weddell Sea", "aliases": ["weddell sea", "the weddell sea"], "points": 80, "tier": "deep_cut" },
+        { "label": "Scotia Sea", "aliases": ["scotia sea", "the scotia sea"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

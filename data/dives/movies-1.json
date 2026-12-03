@@ -1,0 +1,114 @@
+{
+  "id": "movies-1",
+  "title": "Movies Krillion · Projection Night",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "mov-1-p1",
+      "prompt": "Name a famous film director",
+      "answers": [
+        { "label": "Steven Spielberg", "aliases": ["spielberg", "steven spielberg"], "points": 10, "tier": "plankton" },
+        { "label": "Christopher Nolan", "aliases": ["nolan", "christopher nolan"], "points": 10, "tier": "plankton" },
+        { "label": "Martin Scorsese", "aliases": ["scorsese", "martin scorsese"], "points": 20, "tier": "too_clever" },
+        { "label": "Quentin Tarantino", "aliases": ["tarantino", "quentin tarantino"], "points": 20, "tier": "too_clever" },
+        { "label": "Alfred Hitchcock", "aliases": ["hitchcock", "alfred hitchcock"], "points": 40, "tier": "schooler" },
+        { "label": "Akira Kurosawa", "aliases": ["kurosawa", "akira kurosawa"], "points": 60, "tier": "rare" },
+        { "label": "Wong Kar-wai", "aliases": ["wong kar-wai", "wong kar wai", "kar-wai wong"], "points": 80, "tier": "deep_cut" },
+        { "label": "Agnès Varda", "aliases": ["agnes varda", "agnès varda", "varda"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Chantal Akerman", "aliases": ["chantal akerman", "akerman"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mov-1-p2",
+      "prompt": "Name a classic or landmark film",
+      "answers": [
+        { "label": "The Godfather", "aliases": ["godfather", "the godfather"], "points": 10, "tier": "plankton" },
+        { "label": "Star Wars", "aliases": ["star wars", "a new hope", "star wars episode iv"], "points": 10, "tier": "plankton" },
+        { "label": "Casablanca", "aliases": ["casablanca"], "points": 20, "tier": "too_clever" },
+        { "label": "Citizen Kane", "aliases": ["citizen kane"], "points": 20, "tier": "too_clever" },
+        { "label": "Psycho", "aliases": ["psycho"], "points": 40, "tier": "schooler" },
+        { "label": "Seven Samurai", "aliases": ["seven samurai", "7 samurai", "shichinin no samurai"], "points": 60, "tier": "rare" },
+        { "label": "Persona", "aliases": ["persona"], "points": 80, "tier": "deep_cut" },
+        { "label": "The Rules of the Game", "aliases": ["rules of the game", "the rules of the game", "la regle du jeu", "la règle du jeu"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Jeanne Dielman", "aliases": ["jeanne dielman", "jeanne dielman 23 quai du commerce"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mov-1-p3",
+      "prompt": "Name a film genre or style",
+      "answers": [
+        { "label": "Horror", "aliases": ["horror", "horror movie", "horror film"], "points": 10, "tier": "plankton" },
+        { "label": "Comedy", "aliases": ["comedy", "comedies"], "points": 10, "tier": "plankton" },
+        { "label": "Noir", "aliases": ["noir", "film noir"], "points": 20, "tier": "too_clever" },
+        { "label": "Western", "aliases": ["western", "westerns"], "points": 20, "tier": "too_clever" },
+        { "label": "Neo-noir", "aliases": ["neo-noir", "neo noir"], "points": 40, "tier": "schooler" },
+        { "label": "Spaghetti western", "aliases": ["spaghetti western", "italian western"], "points": 60, "tier": "rare" },
+        { "label": "Giallo", "aliases": ["giallo"], "points": 80, "tier": "deep_cut" },
+        { "label": "Mumblecore", "aliases": ["mumblecore"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Cinema verite", "aliases": ["cinema verite", "cinema vérité", "cinéma vérité", "direct cinema"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mov-1-p4",
+      "prompt": "Name a famous actor or actress",
+      "answers": [
+        { "label": "Meryl Streep", "aliases": ["meryl streep", "streep"], "points": 10, "tier": "plankton" },
+        { "label": "Tom Hanks", "aliases": ["tom hanks", "hanks"], "points": 10, "tier": "plankton" },
+        { "label": "Marlon Brando", "aliases": ["marlon brando", "brando"], "points": 20, "tier": "too_clever" },
+        { "label": "Audrey Hepburn", "aliases": ["audrey hepburn"], "points": 20, "tier": "too_clever" },
+        { "label": "Toshiro Mifune", "aliases": ["toshiro mifune", "mifune"], "points": 60, "tier": "rare" },
+        { "label": "Isabelle Huppert", "aliases": ["isabelle huppert", "huppert"], "points": 80, "tier": "deep_cut" },
+        { "label": "Setsuko Hara", "aliases": ["setsuko hara"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Delphine Seyrig", "aliases": ["delphine seyrig", "seyrig"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Cate Blanchett", "aliases": ["cate blanchett", "blanchett"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "mov-1-p5",
+      "prompt": "Name a film award, festival, or studio",
+      "answers": [
+        { "label": "Oscar", "aliases": ["oscar", "oscars", "academy award", "academy awards"], "points": 10, "tier": "plankton" },
+        { "label": "Cannes", "aliases": ["cannes", "cannes film festival"], "points": 20, "tier": "too_clever" },
+        { "label": "Golden Globe", "aliases": ["golden globe", "golden globes"], "points": 20, "tier": "too_clever" },
+        { "label": "Sundance", "aliases": ["sundance", "sundance film festival"], "points": 40, "tier": "schooler" },
+        { "label": "Palme d'Or", "aliases": ["palme d'or", "palme dor", "palme d or"], "points": 40, "tier": "schooler" },
+        { "label": "Berlinale", "aliases": ["berlinale", "berlin film festival", "berlin international film festival"], "points": 60, "tier": "rare" },
+        { "label": "A24", "aliases": ["a24"], "points": 40, "tier": "schooler" },
+        { "label": "Venice Film Festival", "aliases": ["venice", "venice film festival", "mostra"], "points": 60, "tier": "rare" },
+        { "label": "Golden Lion", "aliases": ["golden lion", "leone d'oro"], "points": 80, "tier": "deep_cut" },
+        { "label": "Locarno", "aliases": ["locarno", "locarno film festival"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mov-1-p6",
+      "prompt": "Name a film technique or cinematic term",
+      "answers": [
+        { "label": "Close-up", "aliases": ["close-up", "close up", "closeup"], "points": 10, "tier": "plankton" },
+        { "label": "Montage", "aliases": ["montage"], "points": 20, "tier": "too_clever" },
+        { "label": "Tracking shot", "aliases": ["tracking shot", "tracking", "dolly shot"], "points": 20, "tier": "too_clever" },
+        { "label": "Jump cut", "aliases": ["jump cut", "jumpcut"], "points": 40, "tier": "schooler" },
+        { "label": "Dutch angle", "aliases": ["dutch angle", "dutch tilt", "canted angle"], "points": 40, "tier": "schooler" },
+        { "label": "Match cut", "aliases": ["match cut", "matchcut"], "points": 60, "tier": "rare" },
+        { "label": "Whip pan", "aliases": ["whip pan", "swish pan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Kuleshov effect", "aliases": ["kuleshov", "kuleshov effect"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Plan sequence", "aliases": ["plan sequence", "plan-séquence", "long take sequence"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mov-1-p7",
+      "prompt": "Name something from film sound, score, or cinematography craft",
+      "answers": [
+        { "label": "Soundtrack", "aliases": ["soundtrack", "sound track", "ost"], "points": 10, "tier": "plankton" },
+        { "label": "Score", "aliases": ["score", "film score"], "points": 10, "tier": "plankton" },
+        { "label": "Foley", "aliases": ["foley", "foley artist", "foley sound"], "points": 40, "tier": "schooler" },
+        { "label": "Leitmotif", "aliases": ["leitmotif", "leitmotiv"], "points": 60, "tier": "rare" },
+        { "label": "ADR", "aliases": ["adr", "automated dialogue replacement", "looping"], "points": 60, "tier": "rare" },
+        { "label": "Anamorphic", "aliases": ["anamorphic", "anamorphic lens"], "points": 80, "tier": "deep_cut" },
+        { "label": "Steadicam", "aliases": ["steadicam", "steady cam"], "points": 40, "tier": "schooler" },
+        { "label": "Diegetic sound", "aliases": ["diegetic", "diegetic sound"], "points": 80, "tier": "deep_cut" },
+        { "label": "Room tone", "aliases": ["room tone", "presence"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "L-cut", "aliases": ["l-cut", "l cut", "split edit"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,12 @@ export type RelatedGameLink = {
 
 /** Shared related-game pills for every game page (krillion.cc pattern) */
 export const RELATED_GAMES: RelatedGameLink[] = [
+  { id: 'categories', label: 'Categories', href: '/krillion-categories' },
+  { id: 'archive', label: 'Krillion Archive', href: '/krillion-archive' },
+  { id: 'how-to-play', label: 'How to Play', href: '/how-to-play-krillion' },
+  { id: 'what-is-a-krillion', label: 'What is a Krillion?', href: '/what-is-a-krillion' },
+  { id: 'is-krillion-ai', label: 'Is Krillion AI?', href: '/is-krillion-ai' },
+  { id: 'i-am-one-in-a-krillion', label: 'I am one in a krillion', href: '/i-am-one-in-a-krillion' },
   { id: 'daily', label: 'Daily Dive', href: '/daily-challenge' },
   { id: 'one-in-a-krillion', label: 'One in a Krillion', href: '/one-in-a-krillion' },
   { id: 'unlimited', label: 'Unlimited Krillion', href: '/unlimited-krillion' },
@@ -27,6 +33,23 @@ export const RELATED_GAMES: RelatedGameLink[] = [
   { id: 'science', label: 'Science Krillion', href: '/science-krillion' },
   { id: 'medical', label: 'Medical Krillion', href: '/medical-krillion' },
   { id: 'great-ape', label: 'Great Ape Krillion', href: '/great-ape-krillion' },
+  { id: 'wonderhop', label: 'WonderHop', href: '/wonderhop' },
+  { id: 'geography', label: 'Geography Krillion', href: '/geography-krillion' },
+  { id: 'countries', label: 'Countries Krillion', href: '/countries-krillion' },
+  { id: 'space', label: 'Space Krillion', href: '/space-krillion' },
+  { id: 'movies', label: 'Movies Krillion', href: '/movies-krillion' },
+  { id: 'food', label: 'Food Krillion', href: '/food-krillion' },
+  { id: 'history', label: 'History Krillion', href: '/history-krillion' },
+  { id: 'music', label: 'Music Krillion', href: '/music-krillion' },
+  { id: 'gridiron', label: 'Gridiron Krillion', href: '/gridiron-krillion' },
+  { id: 'nfl', label: 'NFL Krillion', href: '/nfl-krillion' },
+  { id: 'soccer', label: 'Soccer Krillion', href: '/soccer-krillion' },
+  { id: 'basketball', label: 'Basketball Krillion', href: '/basketball-krillion' },
+  { id: 'plain', label: 'Plain Game', href: '/plain-game' },
+  { id: 'doomscroll', label: 'Doomscrolling Krillion', href: '/doomscrolling-krillion' },
+  { id: 'unkrillion', label: 'Unkrillion', href: '/unkrillion' },
+  { id: 'ufc', label: 'UFC Krillion', href: '/ufc-krillion' },
+  { id: 'brawl-stars', label: 'Brawl Stars Krillion', href: '/brawl-stars-krillion' },
   { id: 'leaderboards', label: 'Leaderboards', href: '/leaderboards' },
 ];
 

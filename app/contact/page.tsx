@@ -7,7 +7,8 @@ import { bodyFont, displayFont } from '@/lib/fonts';
 
 export const metadata: Metadata = {
   title: 'Contact | KrillionPro',
-  description: 'Contact the KrillionPro team about games, privacy, or feedback.',
+  description:
+    'Contact KrillionPro about refused answers, bugs, Daily Dive, themed packs, privacy, or site feedback.',
   alternates: { canonical: '/contact' },
 };
 
@@ -24,8 +25,8 @@ export default function ContactPage() {
             Contact KrillionPro
           </h1>
           <p className={`${bodyFont.className} mt-4 text-base leading-relaxed text-slate-300`}>
-            Questions about Daily Dive, Unlimited, Minecraft Krillion, privacy, or the site? Email
-            us — we read every message.
+            Questions about Daily Dive, Unlimited, Archive, themed packs, privacy, or the site?
+            Email us — we read every message.
           </p>
 
           <div className="mt-8 rounded-2xl border border-[#67e8f9]/25 bg-[#07122b]/80 p-6">
@@ -37,27 +38,59 @@ export default function ContactPage() {
               hello@krillionpro.com
             </a>
             <p className={`${bodyFont.className} mt-4 text-sm text-slate-400`}>
-              For privacy requests, include “Privacy” in the subject line. We typically reply within
-              a few business days.
+              For privacy requests, include “Privacy” in the subject line. KrillionPro is a small
+              independent project, so replies can take a few business days.
             </p>
           </div>
 
-          <div className={`${bodyFont.className} mt-8 space-y-2 text-sm text-slate-400`}>
-            <p className="font-semibold text-slate-200">What to write about</p>
-            <ul className="list-disc space-y-1.5 pl-5">
-              <li>A correct answer was refused — include the prompt and what you typed</li>
-              <li>A bug or wrong answer — page, browser, and what happened</li>
+          <div className={`${bodyFont.className} mt-8 space-y-3 text-base leading-relaxed text-slate-300`}>
+            <h2 className={`${displayFont.className} text-xl font-bold text-white`}>What to write about</h2>
+            <ul className="list-disc space-y-2 pl-5 text-slate-400">
+              <li>
+                <span className="text-slate-300">A correct answer was refused</span> — include the
+                mode or page, the prompt, and exactly what you typed. Correct misses help us expand
+                the bank.
+              </li>
+              <li>
+                <span className="text-slate-300">A bug or a wrong accepted answer</span> — page URL,
+                browser, and what happened.
+              </li>
+              <li>
+                <span className="text-slate-300">Daily / Archive questions</span> — today’s dive,
+                practice days, or anti-spoiler concerns on the{' '}
+                <Link href="/krillion-archive" className="text-cyan-300 hover:underline">
+                  Archive
+                </Link>
+                .
+              </li>
+              <li>
+                <span className="text-slate-300">How the game works</span> — start with{' '}
+                <Link href="/how-to-play-krillion" className="text-cyan-300 hover:underline">
+                  How to play Krillion
+                </Link>{' '}
+                or the{' '}
+                <Link href="/#krillion-guide" className="text-cyan-300 hover:underline">
+                  homepage guide
+                </Link>
+                .
+              </li>
               <li>
                 Privacy questions — see the{' '}
                 <Link href="/privacy" className="text-cyan-300 hover:underline">
                   Privacy Policy
                 </Link>
+                , or email us about any data request.
               </li>
               <li>
                 Who we are — see{' '}
                 <Link href="/about" className="text-cyan-300 hover:underline">
                   About KrillionPro
+                </Link>{' '}
+                and the{' '}
+                <Link href="/terms" className="text-cyan-300 hover:underline">
+                  Terms of Use
                 </Link>
+                .
               </li>
             </ul>
           </div>

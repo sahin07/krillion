@@ -22,7 +22,15 @@ const FAQS = [
   },
   {
     q: 'Are there games like Krillion about one subject?',
-    a: 'Minecraft Krillion keeps rarity scoring inside Minecraft-themed prompts. More single-topic packs can use the same format later.',
+    a: 'Yes on KrillionPro — Minecraft Krillion, Animal, Science, Sports packs, and more. Browse Categories or the games hub for themed rarity modes.',
+  },
+  {
+    q: 'What other rare-answer games are similar to Krillion?',
+    a: 'Nearby browser titles with the same “uncommon correct wins” idea include STRANDED, Hopdown, and Clueffy’s rare-answer listing. They are separate sites — we mention them for discovery only.',
+  },
+  {
+    q: 'Are there category-grouping or year-guessing games like Krillion?',
+    a: 'Different win conditions, same short daily slot: the New York Times Connections-style grouping habit, Eraly (guess the year), and Anthropeum (place artifacts in time and space). Pair them after a Daily Dive if you want variety.',
   },
   {
     q: 'What are some daily games like Krillion?',
@@ -150,11 +158,73 @@ const RARE_ANSWER_GAMES: GameRow[] = [
     thumb: '/games-like/daily-trivia.jpg',
   },
   {
+    name: 'One in a Krillion',
+    href: '/one-in-a-krillion',
+    blurb:
+      'Flagship rare hunt — seven signals, streak bonuses, and a final rarity rank when you keep landing deep cuts.',
+    thumb: '/games-like/daily-dive.png',
+  },
+  {
     name: 'Minecraft Krillion',
     href: '/minecraft-krillion-game',
     blurb:
       'Rarity scoring inside Minecraft-flavoured questions — one theme, same “think uncommon” pressure.',
     thumb: '/screenshots/minecraft-prompt.png',
+  },
+];
+
+/** External rare-answer neighbours — mention only; do not rebuild. */
+const ADJACENT_RARE_GAMES: GameRow[] = [
+  {
+    name: 'STRANDED',
+    href: 'https://stranded.run/',
+    blurb:
+      'Six open questions a day; rarer valid answers push a stranded alien farther toward home. Same “uncommon correct wins” pressure, different story skin.',
+    thumb: '/games-like/daily-trivia.jpg',
+    external: true,
+  },
+  {
+    name: 'Hopdown',
+    href: 'https://www.hopdown.io/',
+    blurb:
+      'Open trivia prompts where rarer accepted answers dig a bunny deeper. Daily dig, unlimited, and friend rooms on the original site.',
+    thumb: '/games-like/multiplayer.jpg',
+    external: true,
+  },
+  {
+    name: 'Clueffy games directory',
+    href: 'https://clueffy.site/games/',
+    blurb:
+      'Comparison hub for daily browser games (including rare-answer titles). Useful when you want rule tables and original play links in one place.',
+    thumb: '/games-like/daily-trivia.jpg',
+    external: true,
+  },
+];
+
+const ADJACENT_DAILY_GAMES: GameRow[] = [
+  {
+    name: 'Eraly',
+    href: 'https://eraly.cc/',
+    blurb:
+      'Daily history moments — guess the year. Closer years score more. Different mechanic than rarity, same short shared-daily loop.',
+    thumb: '/games-like/geography.jpg',
+    external: true,
+  },
+  {
+    name: 'Anthropeum',
+    href: 'https://anthropeum.com/',
+    blurb:
+      'Ten museum artifacts a day: pin where and when each was made. Map + era scoring instead of rare-answer banks.',
+    thumb: '/games-like/geography.jpg',
+    external: true,
+  },
+  {
+    name: 'Connections-style grouping',
+    href: 'https://www.nytimes.com/games/connections',
+    blurb:
+      'Group sixteen words into four hidden categories. Not rarity trivia — still a popular daily brain break next to a Krillion dive. (Third-party puzzle; trademarks belong to their owners.)',
+    thumb: '/games-like/word-guessing.jpg',
+    external: true,
   },
 ];
 
@@ -335,12 +405,54 @@ export default function GamesLikeKrillionArticle() {
             <Link href="/minecraft-krillion-game" className="font-semibold text-cyan-300 hover:underline">
               Minecraft Krillion
             </Link>
-            , then browse the rest of the{' '}
+            ,{' '}
+            <Link href="/krillion-animal" className="font-semibold text-cyan-300 hover:underline">
+              Animal
+            </Link>
+            ,{' '}
+            <Link href="/sports-krillion" className="font-semibold text-cyan-300 hover:underline">
+              Sports
+            </Link>
+            , or the full{' '}
             <Link href="/games" className="font-semibold text-cyan-300 hover:underline">
               games hub
             </Link>{' '}
-            as more packs land.
+            /{' '}
+            <Link href="/krillion-categories" className="font-semibold text-cyan-300 hover:underline">
+              categories
+            </Link>
+            .
           </p>
+        </section>
+
+        <section aria-labelledby="adjacent-rare-heading" className="mt-16">
+          <SectionEyebrow>Also rare-answer</SectionEyebrow>
+          <h2
+            id="adjacent-rare-heading"
+            className={`${displayFont.className} mt-2 text-2xl font-bold text-white sm:text-3xl`}
+          >
+            Similar rare-answer games elsewhere
+          </h2>
+          <p className={`${bodyFont.className} mt-4 text-base leading-relaxed text-slate-300`}>
+            These titles chase the same uncommon-correct idea on other sites. We list them for discovery
+            only — play on the maker’s page; we do not rebuild or host their games.
+          </p>
+          <GameList games={ADJACENT_RARE_GAMES} />
+        </section>
+
+        <section aria-labelledby="adjacent-daily-heading" className="mt-16">
+          <SectionEyebrow>Nearby dailies</SectionEyebrow>
+          <h2
+            id="adjacent-daily-heading"
+            className={`${displayFont.className} mt-2 text-2xl font-bold text-white sm:text-3xl`}
+          >
+            Adjacent daily games (different rules)
+          </h2>
+          <p className={`${bodyFont.className} mt-4 text-base leading-relaxed text-slate-300`}>
+            Year guesses, artifact placement, and category grouping fill the same coffee-break slot with
+            different win conditions. Useful after you finish Daily Dive.
+          </p>
+          <GameList games={ADJACENT_DAILY_GAMES} />
         </section>
 
         <section aria-labelledby="daily-trivia-heading" className="mt-16">

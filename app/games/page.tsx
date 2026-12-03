@@ -25,10 +25,52 @@ export const metadata: Metadata = {
 
 const HUB_CARDS = [
   {
+    href: '/krillion-categories',
+    title: 'Krillion Categories',
+    kicker: 'Theme pack index',
+    body: 'Browse packs by subject — places, wildlife, STEM, fantasy, fan themes, and core dives.',
+  },
+  {
     href: '/daily-challenge',
     title: 'Daily Krillion',
     kicker: 'Shared dive',
     body: 'Eight prompts. Twenty seconds each. One shared Daily Dive for everyone — rare answers sink deeper.',
+  },
+  {
+    href: '/krillion-archive',
+    title: 'Krillion Archive',
+    kicker: 'Questions & daily dates',
+    body: 'Browse Daily Dive dates and themed questions. Anti-spoiler — no answer dumps; play to discover rarity.',
+  },
+  {
+    href: '/plain-game',
+    title: 'Plain Game',
+    kicker: 'Simple classic dive',
+    body: 'Seven general prompts, 30 seconds each — uncommon correct answers score more. Minimal chrome on purpose.',
+  },
+  {
+    href: '/doomscrolling-krillion',
+    title: 'Doomscrolling Krillion',
+    kicker: 'Internet culture',
+    body: 'Seven meme, slang, and viral-culture rounds — uncommon valid answers score more. Neon feed aesthetic.',
+  },
+  {
+    href: '/unkrillion',
+    title: 'Unkrillion',
+    kicker: 'Unusual answers',
+    body: 'Seven unexpected questions — type unusual but valid answers. Ordinary to Unkrillion rarity tiers.',
+  },
+  {
+    href: '/ufc-krillion',
+    title: 'UFC Krillion',
+    kicker: 'MMA rarity',
+    body: 'Fan-made MMA rare-answer challenge — styles, techniques, weight classes. Not affiliated with UFC.',
+  },
+  {
+    href: '/brawl-stars-krillion',
+    title: 'Brawl Stars Krillion',
+    kicker: 'Brawler rarity',
+    body: 'Fan-made Brawl Stars rare-answer challenge — brawlers, modes, maps. Not affiliated with Supercell.',
   },
   {
     href: '/one-in-a-krillion',
@@ -127,6 +169,78 @@ const HUB_CARDS = [
     body: 'Gorillas, chimps, orangutans, bonobos — rarer valid species score more. Chase Ape Legend.',
   },
   {
+    href: '/wonderhop',
+    title: 'WonderHop',
+    kicker: 'Magical rarity',
+    body: 'Hop into the unknown — fantasy rare-answer rounds. Chase WonderHop Legend.',
+  },
+  {
+    href: '/geography-krillion',
+    title: 'Geography Krillion',
+    kicker: 'Places & maps',
+    body: 'Countries, capitals, rivers, islands — uncommon places score more. Chase Geography Legend.',
+  },
+  {
+    href: '/countries-krillion',
+    title: 'Countries Krillion',
+    kicker: 'Nations only',
+    body: 'Continent, letter, border, island, microstate — uncommon countries score more. Chase Countries Legend.',
+  },
+  {
+    href: '/space-krillion',
+    title: 'Space Krillion',
+    kicker: 'Orbital rarity',
+    body: 'Planets, probes, moons, rockets, galaxies — uncommon signals score more. Chase Space Legend.',
+  },
+  {
+    href: '/movies-krillion',
+    title: 'Movies Krillion',
+    kicker: 'Cinema rarity',
+    body: 'Directors, films, genres, craft — uncommon cuts score more. Chase Movies Legend.',
+  },
+  {
+    href: '/food-krillion',
+    title: 'Food Krillion',
+    kicker: 'Kitchen rarity',
+    body: 'Dishes, spices, cuisines, techniques — uncommon flavors score more. Chase Food Legend.',
+  },
+  {
+    href: '/history-krillion',
+    title: 'History Krillion',
+    kicker: 'Chronicle rarity',
+    body: 'Empires, battles, figures, eras — uncommon records score more. Chase History Legend.',
+  },
+  {
+    href: '/music-krillion',
+    title: 'Music Krillion',
+    kicker: 'Conservatory rarity',
+    body: 'Instruments, genres, composers, theory — uncommon notes score more. Chase Music Legend.',
+  },
+  {
+    href: '/gridiron-krillion',
+    title: 'Gridiron Krillion',
+    kicker: 'Stadium rarity',
+    body: 'American football teams, players, positions, rules — uncommon plays score more. Chase Gridiron Legend.',
+  },
+  {
+    href: '/nfl-krillion',
+    title: 'NFL Krillion',
+    kicker: 'NFL-facing football',
+    body: 'Fan-made NFL-style rare-answer dive (same pack as Gridiron). Not affiliated with the NFL.',
+  },
+  {
+    href: '/soccer-krillion',
+    title: 'Soccer Krillion',
+    kicker: 'Pitch rarity',
+    body: 'Soccer clubs, players, positions, tactics — uncommon kicks score more. Chase Soccer Legend.',
+  },
+  {
+    href: '/basketball-krillion',
+    title: 'Basketball Krillion',
+    kicker: 'Court rarity',
+    body: 'WNBA, college, international basketball — uncommon shots score more. Beyond NBA-only.',
+  },
+  {
     href: '/leaderboards',
     title: 'Leaderboards',
     kicker: 'Compare depth',
@@ -170,7 +284,11 @@ export default function GamesPage() {
             </h1>
             <p className={`${bodyFont.className} mt-4 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg`}>
               Browse Krillion games in one hub — Daily Krillion, Unlimited Krillion, themed packs, and
-              leaderboards. Same rarity twist: uncommon correct answers sink deeper.
+              leaderboards. Prefer browsing by subject? Open{' '}
+              <Link href="/krillion-categories" className="font-semibold text-cyan-300 hover:underline">
+                Krillion Categories
+              </Link>
+              . Same rarity twist: uncommon correct answers sink deeper.
             </p>
 
             <nav aria-label="Related games" className="mt-8">

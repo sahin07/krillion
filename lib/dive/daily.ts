@@ -45,3 +45,42 @@ export function getDailyPackById(id: string): DivePack | null {
 export function listDailyPacks(): DivePack[] {
   return DAILY_PACKS;
 }
+
+export type DailyArchiveItem = {
+  date: string;
+  diveNumber: number;
+  title: string;
+  packId: string;
+  isToday: boolean;
+};
+
+/** Default window for the public Daily Dive archive (metadata only). */
+export const DAILY_ARCHIVE_DAYS = 45;
+
+/**
+ * Recent Daily Dive archive metadata — date, title, pack id only.
+ * Never includes prompts or answers (anti-spoiler).
+ */
+export function listDailyArchiveItems(
+  days = DAILY_ARCHIVE_DAYS,
+  from = new Date()
+): { today: string; items: DailyArchiveItem[] } {
+  const todayKey = utcDateKey(from);
+  const items: DailyArchiveItem[] = [];
+
+  for (let i = 0; i < days; i++) {
+    const d = new Date(from);
+    d.setUTCDate(d.getUTCDate() - i);
+    const date = utcDateKey(d);
+    const pack = getDailyPackForDate(d);
+    items.push({
+      date,
+      diveNumber: pack.diveNumber,
+      title: pack.title,
+      packId: pack.id,
+      isToday: date === todayKey,
+    });
+  }
+
+  return { today: todayKey, items };
+}

@@ -1,0 +1,118 @@
+{
+  "id": "food-1",
+  "title": "Food Krillion · Kitchen Expedition",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "food-1-p1",
+      "prompt": "Name a popular pasta shape or Italian dish",
+      "answers": [
+        { "label": "Spaghetti", "aliases": ["spaghetti"], "points": 10, "tier": "plankton" },
+        { "label": "Lasagna", "aliases": ["lasagna", "lasagne"], "points": 10, "tier": "plankton" },
+        { "label": "Penne", "aliases": ["penne"], "points": 20, "tier": "too_clever" },
+        { "label": "Risotto", "aliases": ["risotto"], "points": 20, "tier": "too_clever" },
+        { "label": "Orecchiette", "aliases": ["orecchiette"], "points": 40, "tier": "schooler" },
+        { "label": "Cacio e pepe", "aliases": ["cacio e pepe", "cacio pepe"], "points": 40, "tier": "schooler" },
+        { "label": "Trofie", "aliases": ["trofie"], "points": 60, "tier": "rare" },
+        { "label": "Busiate", "aliases": ["busiate"], "points": 80, "tier": "deep_cut" },
+        { "label": "Lorighittas", "aliases": ["lorighittas", "lorighitta"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Su filindeu", "aliases": ["su filindeu", "filindeu"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "food-1-p2",
+      "prompt": "Name a spice, herb, or seasoning",
+      "answers": [
+        { "label": "Salt", "aliases": ["salt", "table salt"], "points": 10, "tier": "plankton" },
+        { "label": "Pepper", "aliases": ["pepper", "black pepper"], "points": 10, "tier": "plankton" },
+        { "label": "Cumin", "aliases": ["cumin"], "points": 20, "tier": "too_clever" },
+        { "label": "Basil", "aliases": ["basil", "sweet basil"], "points": 20, "tier": "too_clever" },
+        { "label": "Cardamom", "aliases": ["cardamom", "cardamon"], "points": 40, "tier": "schooler" },
+        { "label": "Sumac", "aliases": ["sumac"], "points": 60, "tier": "rare" },
+        { "label": "Asafoetida", "aliases": ["asafoetida", "hing", "asafetida"], "points": 80, "tier": "deep_cut" },
+        { "label": "Grains of paradise", "aliases": ["grains of paradise", "aframomum melegueta", "melegueta pepper"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Mastic", "aliases": ["mastic", "mastiha"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "food-1-p3",
+      "prompt": "Name a world cuisine or regional food tradition",
+      "answers": [
+        { "label": "Italian", "aliases": ["italian", "italian cuisine"], "points": 10, "tier": "plankton" },
+        { "label": "Mexican", "aliases": ["mexican", "mexican cuisine"], "points": 10, "tier": "plankton" },
+        { "label": "Japanese", "aliases": ["japanese", "japanese cuisine"], "points": 20, "tier": "too_clever" },
+        { "label": "Thai", "aliases": ["thai", "thai cuisine"], "points": 20, "tier": "too_clever" },
+        { "label": "Ethiopian", "aliases": ["ethiopian", "ethiopian cuisine"], "points": 40, "tier": "schooler" },
+        { "label": "Peruvian", "aliases": ["peruvian", "peruvian cuisine"], "points": 40, "tier": "schooler" },
+        { "label": "Georgian", "aliases": ["georgian", "georgian cuisine"], "points": 60, "tier": "rare" },
+        { "label": "Yemeni", "aliases": ["yemeni", "yemeni cuisine"], "points": 80, "tier": "deep_cut" },
+        { "label": "Uyghur", "aliases": ["uyghur", "uygur", "uyghur cuisine"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Ainu", "aliases": ["ainu", "ainu cuisine"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "food-1-p4",
+      "prompt": "Name a cooking technique or kitchen method",
+      "answers": [
+        { "label": "Grill", "aliases": ["grill", "grilling", "grilled"], "points": 10, "tier": "plankton" },
+        { "label": "Bake", "aliases": ["bake", "baking", "baked"], "points": 10, "tier": "plankton" },
+        { "label": "Sauté", "aliases": ["saute", "sauté", "sauteing", "sautéing"], "points": 20, "tier": "too_clever" },
+        { "label": "Braise", "aliases": ["braise", "braising", "braised"], "points": 20, "tier": "too_clever" },
+        { "label": "Sous vide", "aliases": ["sous vide", "sous-vide"], "points": 40, "tier": "schooler" },
+        { "label": "Confit", "aliases": ["confit"], "points": 40, "tier": "schooler" },
+        { "label": "Temper", "aliases": ["temper", "tempering", "temper chocolate"], "points": 60, "tier": "rare" },
+        { "label": "Deglaze", "aliases": ["deglaze", "deglazing"], "points": 60, "tier": "rare" },
+        { "label": "Chiffonade", "aliases": ["chiffonade"], "points": 80, "tier": "deep_cut" },
+        { "label": "Nappage", "aliases": ["nappage", "napper"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "food-1-p5",
+      "prompt": "Name a cheese, bread, or fermented food",
+      "answers": [
+        { "label": "Cheddar", "aliases": ["cheddar", "cheddar cheese"], "points": 10, "tier": "plankton" },
+        { "label": "Sourdough", "aliases": ["sourdough", "sourdough bread"], "points": 10, "tier": "plankton" },
+        { "label": "Brie", "aliases": ["brie"], "points": 20, "tier": "too_clever" },
+        { "label": "Kimchi", "aliases": ["kimchi"], "points": 20, "tier": "too_clever" },
+        { "label": "Comté", "aliases": ["comte", "comté"], "points": 40, "tier": "schooler" },
+        { "label": "Miso", "aliases": ["miso"], "points": 40, "tier": "schooler" },
+        { "label": "Halloumi", "aliases": ["halloumi", "haloumi"], "points": 40, "tier": "schooler" },
+        { "label": "Natto", "aliases": ["natto"], "points": 60, "tier": "rare" },
+        { "label": "Vacherin", "aliases": ["vacherin", "vacherin mont d'or"], "points": 80, "tier": "deep_cut" },
+        { "label": "Cascaval", "aliases": ["cascaval", "cașcaval", "kashkaval"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "food-1-p6",
+      "prompt": "Name a drink, cocktail, or beverage",
+      "answers": [
+        { "label": "Coffee", "aliases": ["coffee"], "points": 10, "tier": "plankton" },
+        { "label": "Tea", "aliases": ["tea"], "points": 10, "tier": "plankton" },
+        { "label": "Espresso", "aliases": ["espresso"], "points": 20, "tier": "too_clever" },
+        { "label": "Matcha", "aliases": ["matcha", "matcha tea"], "points": 20, "tier": "too_clever" },
+        { "label": "Negroni", "aliases": ["negroni"], "points": 40, "tier": "schooler" },
+        { "label": "Aperol spritz", "aliases": ["aperol spritz", "aperol"], "points": 40, "tier": "schooler" },
+        { "label": "Lassi", "aliases": ["lassi", "mango lassi"], "points": 40, "tier": "schooler" },
+        { "label": "Agua de jamaica", "aliases": ["agua de jamaica", "jamaica", "hibiscus tea"], "points": 60, "tier": "rare" },
+        { "label": "Salep", "aliases": ["salep", "sahlep", "salepi"], "points": 80, "tier": "deep_cut" },
+        { "label": "Boza", "aliases": ["boza"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "food-1-p7",
+      "prompt": "Name a dessert, pastry, or sweet",
+      "answers": [
+        { "label": "Chocolate cake", "aliases": ["chocolate cake", "cake"], "points": 10, "tier": "plankton" },
+        { "label": "Ice cream", "aliases": ["ice cream", "icecream"], "points": 10, "tier": "plankton" },
+        { "label": "Tiramisu", "aliases": ["tiramisu", "tiramisù"], "points": 20, "tier": "too_clever" },
+        { "label": "Baklava", "aliases": ["baklava"], "points": 20, "tier": "too_clever" },
+        { "label": "Pavlova", "aliases": ["pavlova"], "points": 40, "tier": "schooler" },
+        { "label": "Opera cake", "aliases": ["opera cake", "opera"], "points": 60, "tier": "rare" },
+        { "label": "Kulfi", "aliases": ["kulfi"], "points": 60, "tier": "rare" },
+        { "label": "Basbousa", "aliases": ["basbousa", "basboosa", "revani"], "points": 80, "tier": "deep_cut" },
+        { "label": "Knafeh", "aliases": ["knafeh", "kunafeh", "kunafa", "kanafeh"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ma'amoul", "aliases": ["maamoul", "ma'amoul", "mamoul"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

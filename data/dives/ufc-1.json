@@ -1,0 +1,119 @@
+{
+  "id": "ufc-1",
+  "title": "UFC Krillion · Cage Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "ufc-1-p1",
+      "prompt": "Name a martial arts discipline used in MMA",
+      "answers": [
+        { "label": "Brazilian Jiu-Jitsu", "aliases": ["brazilian jiu-jitsu", "bjj", "brazilian jiu jitsu", "jiu-jitsu", "jiujitsu"], "points": 10, "tier": "plankton" },
+        { "label": "Wrestling", "aliases": ["wrestling", "folkstyle", "freestyle wrestling", "greco-roman"], "points": 10, "tier": "plankton" },
+        { "label": "Boxing", "aliases": ["boxing", "pugilism"], "points": 10, "tier": "plankton" },
+        { "label": "Muay Thai", "aliases": ["muay thai", "thai boxing"], "points": 20, "tier": "too_clever" },
+        { "label": "Judo", "aliases": ["judo"], "points": 20, "tier": "too_clever" },
+        { "label": "Karate", "aliases": ["karate"], "points": 40, "tier": "schooler" },
+        { "label": "Sambo", "aliases": ["sambo", "combat sambo"], "points": 60, "tier": "rare" },
+        { "label": "Taekwondo", "aliases": ["taekwondo", "tae kwon do"], "points": 40, "tier": "schooler" },
+        { "label": "Capoeira", "aliases": ["capoeira"], "points": 80, "tier": "deep_cut" },
+        { "label": "Luta Livre", "aliases": ["luta livre", "luta livre esportiva"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ufc-1-p2",
+      "prompt": "Name an MMA weight class",
+      "answers": [
+        { "label": "Lightweight", "aliases": ["lightweight", "light weight"], "points": 10, "tier": "plankton" },
+        { "label": "Welterweight", "aliases": ["welterweight", "welter weight"], "points": 10, "tier": "plankton" },
+        { "label": "Heavyweight", "aliases": ["heavyweight", "heavy weight"], "points": 10, "tier": "plankton" },
+        { "label": "Middleweight", "aliases": ["middleweight", "middle weight"], "points": 20, "tier": "too_clever" },
+        { "label": "Featherweight", "aliases": ["featherweight", "feather weight"], "points": 20, "tier": "too_clever" },
+        { "label": "Bantamweight", "aliases": ["bantamweight", "bantam weight"], "points": 40, "tier": "schooler" },
+        { "label": "Flyweight", "aliases": ["flyweight", "fly weight"], "points": 40, "tier": "schooler" },
+        { "label": "Light Heavyweight", "aliases": ["light heavyweight", "light-heavyweight", "light heavy"], "points": 60, "tier": "rare" },
+        { "label": "Strawweight", "aliases": ["strawweight", "straw weight"], "points": 80, "tier": "deep_cut" },
+        { "label": "Catchweight", "aliases": ["catchweight", "catch weight"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ufc-1-p3",
+      "prompt": "Name an MMA technique or move",
+      "answers": [
+        { "label": "Takedown", "aliases": ["takedown", "take down"], "points": 10, "tier": "plankton" },
+        { "label": "Knockout", "aliases": ["knockout", "ko", "knock out"], "points": 10, "tier": "plankton" },
+        { "label": "Rear-naked choke", "aliases": ["rear-naked choke", "rear naked choke", "rnc"], "points": 20, "tier": "too_clever" },
+        { "label": "Armbar", "aliases": ["armbar", "arm bar"], "points": 20, "tier": "too_clever" },
+        { "label": "Guillotine choke", "aliases": ["guillotine choke", "guillotine"], "points": 40, "tier": "schooler" },
+        { "label": "Triangle choke", "aliases": ["triangle choke", "triangle"], "points": 40, "tier": "schooler" },
+        { "label": "Ground and pound", "aliases": ["ground and pound", "ground-and-pound"], "points": 60, "tier": "rare" },
+        { "label": "Sprawl", "aliases": ["sprawl"], "points": 60, "tier": "rare" },
+        { "label": "Calf slicer", "aliases": ["calf slicer", "calf crusher"], "points": 80, "tier": "deep_cut" },
+        { "label": "Twister", "aliases": ["twister", "twister submission"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ufc-1-p4",
+      "prompt": "Name something you might see inside a fight cage",
+      "answers": [
+        { "label": "The octagon fence", "aliases": ["octagon", "fence", "cage fence", "the cage"], "points": 10, "tier": "plankton" },
+        { "label": "A referee", "aliases": ["referee", "ref"], "points": 10, "tier": "plankton" },
+        { "label": "Corner stools", "aliases": ["stools", "corner stools", "stool"], "points": 40, "tier": "schooler" },
+        { "label": "Canvas mat", "aliases": ["canvas", "mat", "fight mat"], "points": 20, "tier": "too_clever" },
+        { "label": "Corner men", "aliases": ["corner men", "cornermen", "coach", "cutman"], "points": 20, "tier": "too_clever" },
+        { "label": "Gloves", "aliases": ["gloves", "mma gloves", "4-ounce gloves"], "points": 40, "tier": "schooler" },
+        { "label": "Mouthguard", "aliases": ["mouthguard", "mouth piece", "mouthpiece"], "points": 60, "tier": "rare" },
+        { "label": "Vaseline on the face", "aliases": ["vaseline", "petroleum jelly"], "points": 80, "tier": "deep_cut" },
+        { "label": "Cage door padlock", "aliases": ["padlock", "cage lock", "door lock"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Octagon girls placard", "aliases": ["round card", "placard", "round number card"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "ufc-1-p5",
+      "prompt": "Name a way an MMA fight can end",
+      "answers": [
+        { "label": "Knockout", "aliases": ["knockout", "ko"], "points": 10, "tier": "plankton" },
+        { "label": "Submission", "aliases": ["submission", "tap out", "tapout"], "points": 10, "tier": "plankton" },
+        { "label": "Decision", "aliases": ["decision", "judges decision", "unanimous decision"], "points": 20, "tier": "too_clever" },
+        { "label": "TKO", "aliases": ["tko", "technical knockout"], "points": 20, "tier": "too_clever" },
+        { "label": "Doctor stoppage", "aliases": ["doctor stoppage", "medical stoppage"], "points": 40, "tier": "schooler" },
+        { "label": "Corner stoppage", "aliases": ["corner stoppage", "corner throws in the towel"], "points": 60, "tier": "rare" },
+        { "label": "Disqualification", "aliases": ["disqualification", "dq"], "points": 40, "tier": "schooler" },
+        { "label": "No contest", "aliases": ["no contest", "nc"], "points": 80, "tier": "deep_cut" },
+        { "label": "Draw", "aliases": ["draw", "majority draw", "split draw"], "points": 60, "tier": "rare" },
+        { "label": "Technical decision", "aliases": ["technical decision"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ufc-1-p6",
+      "prompt": "Name a role on an MMA fight night card",
+      "answers": [
+        { "label": "Main event fighter", "aliases": ["main event", "headliner", "main event fighter"], "points": 10, "tier": "plankton" },
+        { "label": "Referee", "aliases": ["referee", "ref"], "points": 10, "tier": "plankton" },
+        { "label": "Judge", "aliases": ["judge", "scorekeeper judge"], "points": 20, "tier": "too_clever" },
+        { "label": "Commentator", "aliases": ["commentator", "announcer", "play-by-play"], "points": 20, "tier": "too_clever" },
+        { "label": "Cutman", "aliases": ["cutman", "cut man"], "points": 40, "tier": "schooler" },
+        { "label": "Cornerman", "aliases": ["cornerman", "corner man", "coach"], "points": 40, "tier": "schooler" },
+        { "label": "Inspector", "aliases": ["inspector", "athletic commission inspector"], "points": 80, "tier": "deep_cut" },
+        { "label": "Timekeeper", "aliases": ["timekeeper", "time keeper"], "points": 60, "tier": "rare" },
+        { "label": "Cage-side physician", "aliases": ["physician", "doctor", "ringside doctor", "cage-side doctor"], "points": 60, "tier": "rare" },
+        { "label": "Gloves steward", "aliases": ["gloves steward", "equipment steward"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ufc-1-p7",
+      "prompt": "Name something associated with fight camps or training",
+      "answers": [
+        { "label": "Sparring", "aliases": ["sparring", "spar"], "points": 10, "tier": "plankton" },
+        { "label": "Heavy bag", "aliases": ["heavy bag", "punching bag"], "points": 10, "tier": "plankton" },
+        { "label": "Weight cutting", "aliases": ["weight cutting", "cutting weight", "make weight"], "points": 20, "tier": "too_clever" },
+        { "label": "Pad work", "aliases": ["pad work", "mitts", "focus mitts"], "points": 20, "tier": "too_clever" },
+        { "label": "Wrestling room", "aliases": ["wrestling room", "mats"], "points": 40, "tier": "schooler" },
+        { "label": "Altitude training", "aliases": ["altitude training", "high altitude camp"], "points": 60, "tier": "rare" },
+        { "label": "Sauna for cut", "aliases": ["sauna", "sauna cut"], "points": 40, "tier": "schooler" },
+        { "label": "Film study", "aliases": ["film study", "tape study", "scouting tape"], "points": 60, "tier": "rare" },
+        { "label": "Shadowboxing", "aliases": ["shadowboxing", "shadow boxing"], "points": 80, "tier": "deep_cut" },
+        { "label": "Greco pummel drills", "aliases": ["pummel drills", "greco pummel", "underhook drills"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

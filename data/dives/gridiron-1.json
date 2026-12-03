@@ -1,0 +1,119 @@
+{
+  "id": "gridiron-1",
+  "title": "Gridiron Krillion · Stadium Challenge",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "grd-1-p1",
+      "prompt": "Name an American football position",
+      "answers": [
+        { "label": "Quarterback", "aliases": ["quarterback", "qb"], "points": 10, "tier": "plankton" },
+        { "label": "Running back", "aliases": ["running back", "rb", "halfback", "tailback"], "points": 10, "tier": "plankton" },
+        { "label": "Wide receiver", "aliases": ["wide receiver", "wr", "receiver"], "points": 10, "tier": "plankton" },
+        { "label": "Linebacker", "aliases": ["linebacker", "lb"], "points": 20, "tier": "too_clever" },
+        { "label": "Tight end", "aliases": ["tight end", "te"], "points": 20, "tier": "too_clever" },
+        { "label": "Cornerback", "aliases": ["cornerback", "cb", "corner"], "points": 40, "tier": "schooler" },
+        { "label": "Safety", "aliases": ["safety", "free safety", "strong safety"], "points": 40, "tier": "schooler" },
+        { "label": "Nose tackle", "aliases": ["nose tackle", "nt", "nose guard"], "points": 60, "tier": "rare" },
+        { "label": "Long snapper", "aliases": ["long snapper", "ls"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gunner", "aliases": ["gunner", "coverage gunner"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "grd-1-p2",
+      "prompt": "Name a professional American football team",
+      "answers": [
+        { "label": "Kansas City Chiefs", "aliases": ["chiefs", "kansas city chiefs", "kc chiefs"], "points": 10, "tier": "plankton" },
+        { "label": "Dallas Cowboys", "aliases": ["cowboys", "dallas cowboys"], "points": 10, "tier": "plankton" },
+        { "label": "New England Patriots", "aliases": ["patriots", "new england patriots", "pats"], "points": 20, "tier": "too_clever" },
+        { "label": "Green Bay Packers", "aliases": ["packers", "green bay packers", "green bay"], "points": 20, "tier": "too_clever" },
+        { "label": "Buffalo Bills", "aliases": ["bills", "buffalo bills"], "points": 40, "tier": "schooler" },
+        { "label": "Baltimore Ravens", "aliases": ["ravens", "baltimore ravens"], "points": 40, "tier": "schooler" },
+        { "label": "Jacksonville Jaguars", "aliases": ["jaguars", "jacksonville jaguars", "jags"], "points": 60, "tier": "rare" },
+        { "label": "Las Vegas Raiders", "aliases": ["raiders", "las vegas raiders", "oakland raiders", "la raiders"], "points": 40, "tier": "schooler" },
+        { "label": "Tennessee Titans", "aliases": ["titans", "tennessee titans"], "points": 60, "tier": "rare" },
+        { "label": "Houston Texans", "aliases": ["texans", "houston texans"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "grd-1-p3",
+      "prompt": "Name a famous football quarterback",
+      "answers": [
+        { "label": "Tom Brady", "aliases": ["tom brady", "brady"], "points": 10, "tier": "plankton" },
+        { "label": "Patrick Mahomes", "aliases": ["patrick mahomes", "mahomes"], "points": 10, "tier": "plankton" },
+        { "label": "Joe Montana", "aliases": ["joe montana", "montana"], "points": 20, "tier": "too_clever" },
+        { "label": "Peyton Manning", "aliases": ["peyton manning", "peyton"], "points": 20, "tier": "too_clever" },
+        { "label": "Aaron Rodgers", "aliases": ["aaron rodgers", "rodgers"], "points": 20, "tier": "too_clever" },
+        { "label": "Dan Marino", "aliases": ["dan marino", "marino"], "points": 40, "tier": "schooler" },
+        { "label": "Steve Young", "aliases": ["steve young"], "points": 60, "tier": "rare" },
+        { "label": "Kurt Warner", "aliases": ["kurt warner", "warner"], "points": 60, "tier": "rare" },
+        { "label": "Otto Graham", "aliases": ["otto graham"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sammy Baugh", "aliases": ["sammy baugh", "baugh"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "grd-1-p4",
+      "prompt": "Name a penalty in American football",
+      "answers": [
+        { "label": "Holding", "aliases": ["holding", "offensive holding", "defensive holding"], "points": 10, "tier": "plankton" },
+        { "label": "Offsides", "aliases": ["offsides", "offside", "off sides"], "points": 10, "tier": "plankton" },
+        { "label": "False start", "aliases": ["false start"], "points": 20, "tier": "too_clever" },
+        { "label": "Pass interference", "aliases": ["pass interference", "pi", "defensive pass interference", "offensive pass interference"], "points": 20, "tier": "too_clever" },
+        { "label": "Delay of game", "aliases": ["delay of game"], "points": 40, "tier": "schooler" },
+        { "label": "Encroachment", "aliases": ["encroachment"], "points": 40, "tier": "schooler" },
+        { "label": "Illegal formation", "aliases": ["illegal formation"], "points": 60, "tier": "rare" },
+        { "label": "Ineligible man downfield", "aliases": ["ineligible man downfield", "ineligible receiver downfield"], "points": 80, "tier": "deep_cut" },
+        { "label": "Chop block", "aliases": ["chop block"], "points": 80, "tier": "deep_cut" },
+        { "label": "Illegal touching", "aliases": ["illegal touching"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "grd-1-p5",
+      "prompt": "Name a football stadium",
+      "answers": [
+        { "label": "Lambeau Field", "aliases": ["lambeau", "lambeau field"], "points": 10, "tier": "plankton" },
+        { "label": "AT&T Stadium", "aliases": ["at&t stadium", "att stadium", "cowboy stadium", "jerry world"], "points": 20, "tier": "too_clever" },
+        { "label": "Arrowhead Stadium", "aliases": ["arrowhead", "arrowhead stadium", "geha field at arrowhead"], "points": 20, "tier": "too_clever" },
+        { "label": "Soldier Field", "aliases": ["soldier field"], "points": 40, "tier": "schooler" },
+        { "label": "Hard Rock Stadium", "aliases": ["hard rock stadium", "hard rock"], "points": 40, "tier": "schooler" },
+        { "label": "Lucas Oil Stadium", "aliases": ["lucas oil stadium", "lucas oil"], "points": 60, "tier": "rare" },
+        { "label": "Allegiant Stadium", "aliases": ["allegiant", "allegiant stadium"], "points": 60, "tier": "rare" },
+        { "label": "Paycor Stadium", "aliases": ["paycor stadium", "paycor", "paul brown stadium"], "points": 80, "tier": "deep_cut" },
+        { "label": "Acrisure Stadium", "aliases": ["acrisure stadium", "acrisure", "heinz field"], "points": 80, "tier": "deep_cut" },
+        { "label": "Highmark Stadium", "aliases": ["highmark stadium", "highmark", "new era field", "ralph wilson stadium"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "grd-1-p6",
+      "prompt": "Name a defensive position or role",
+      "answers": [
+        { "label": "Linebacker", "aliases": ["linebacker", "lb", "middle linebacker", "outside linebacker"], "points": 10, "tier": "plankton" },
+        { "label": "Cornerback", "aliases": ["cornerback", "cb", "corner"], "points": 10, "tier": "plankton" },
+        { "label": "Defensive end", "aliases": ["defensive end", "de"], "points": 20, "tier": "too_clever" },
+        { "label": "Safety", "aliases": ["safety", "free safety", "strong safety"], "points": 20, "tier": "too_clever" },
+        { "label": "Defensive tackle", "aliases": ["defensive tackle", "dt"], "points": 40, "tier": "schooler" },
+        { "label": "Edge rusher", "aliases": ["edge rusher", "edge", "edge defender"], "points": 40, "tier": "schooler" },
+        { "label": "Nickelback", "aliases": ["nickelback", "nickel corner", "nickel"], "points": 60, "tier": "rare" },
+        { "label": "Dimeback", "aliases": ["dimeback", "dime corner", "dime"], "points": 80, "tier": "deep_cut" },
+        { "label": "Rover", "aliases": ["rover", "rover linebacker"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Sam linebacker", "aliases": ["sam", "sam linebacker", "strongside linebacker"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "grd-1-p7",
+      "prompt": "Name a Super Bowl or football record achievement",
+      "answers": [
+        { "label": "Super Bowl", "aliases": ["super bowl", "the super bowl"], "points": 10, "tier": "plankton" },
+        { "label": "MVP", "aliases": ["mvp", "most valuable player", "super bowl mvp"], "points": 10, "tier": "plankton" },
+        { "label": "Perfect season", "aliases": ["perfect season", "undefeated season"], "points": 20, "tier": "too_clever" },
+        { "label": "Hail Mary", "aliases": ["hail mary"], "points": 20, "tier": "too_clever" },
+        { "label": "Comeback", "aliases": ["comeback", "largest comeback"], "points": 40, "tier": "schooler" },
+        { "label": "Shutout", "aliases": ["shutout"], "points": 40, "tier": "schooler" },
+        { "label": "Triple crown", "aliases": ["triple crown", "receiving triple crown"], "points": 60, "tier": "rare" },
+        { "label": "Iron Man streak", "aliases": ["iron man", "ironman", "consecutive games streak"], "points": 80, "tier": "deep_cut" },
+        { "label": "Single-season sack record", "aliases": ["sack record", "single-season sack record", "sacks record"], "points": 80, "tier": "deep_cut" },
+        { "label": "Most Super Bowl rings", "aliases": ["most super bowl rings", "most rings", "seven rings"], "points": 60, "tier": "rare" }
+      ]
+    }
+  ]
+}

@@ -122,7 +122,7 @@ export default function KrillionMenuModal({
             </Link>
 
             <Link
-              href="/#how-to-play"
+              href="/how-to-play-krillion"
               onClick={onClose}
               className="flex flex-col items-center justify-center gap-2 rounded-lg border border-sky-400/25 bg-[#0B1C38] px-4 py-5 text-center transition-all duration-150 hover:-translate-y-0.5 hover:border-cyan-400/50 hover:bg-[#102549]"
             >

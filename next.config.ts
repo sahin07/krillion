@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
         destination: '/one-in-a-krillion',
         permanent: true,
       },
+      {
+        source: '/plane-game',
+        destination: '/plain-game',
+        permanent: true,
+      },
     ];
   },
   // Allow access to remote image placeholder.

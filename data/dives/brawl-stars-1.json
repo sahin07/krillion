@@ -1,0 +1,121 @@
+{
+  "id": "brawl-stars-1",
+  "title": "Brawl Stars Krillion · Arena Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "bs-1-p1",
+      "prompt": "Name a Brawl Stars brawler",
+      "answers": [
+        { "label": "Shelly", "aliases": ["shelly"], "points": 10, "tier": "plankton" },
+        { "label": "Colt", "aliases": ["colt"], "points": 10, "tier": "plankton" },
+        { "label": "Nita", "aliases": ["nita"], "points": 10, "tier": "plankton" },
+        { "label": "Jessie", "aliases": ["jessie", "jesse"], "points": 20, "tier": "too_clever" },
+        { "label": "Poco", "aliases": ["poco"], "points": 20, "tier": "too_clever" },
+        { "label": "Spike", "aliases": ["spike"], "points": 40, "tier": "schooler" },
+        { "label": "Leon", "aliases": ["leon"], "points": 40, "tier": "schooler" },
+        { "label": "Crow", "aliases": ["crow"], "points": 60, "tier": "rare" },
+        { "label": "Tara", "aliases": ["tara"], "points": 60, "tier": "rare" },
+        { "label": "Byron", "aliases": ["byron"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ruffs", "aliases": ["ruffs"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ash", "aliases": ["ash"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bs-1-p2",
+      "prompt": "Name a Brawl Stars game mode",
+      "answers": [
+        { "label": "Gem Grab", "aliases": ["gem grab", "gemgrab"], "points": 10, "tier": "plankton" },
+        { "label": "Showdown", "aliases": ["showdown", "solo showdown", "duo showdown"], "points": 10, "tier": "plankton" },
+        { "label": "Brawl Ball", "aliases": ["brawl ball", "brawlball"], "points": 20, "tier": "too_clever" },
+        { "label": "Heist", "aliases": ["heist"], "points": 20, "tier": "too_clever" },
+        { "label": "Bounty", "aliases": ["bounty"], "points": 40, "tier": "schooler" },
+        { "label": "Hot Zone", "aliases": ["hot zone", "hotzone"], "points": 40, "tier": "schooler" },
+        { "label": "Knockout", "aliases": ["knockout", "knock out"], "points": 60, "tier": "rare" },
+        { "label": "Siege", "aliases": ["siege"], "points": 80, "tier": "deep_cut" },
+        { "label": "Wipeout", "aliases": ["wipeout"], "points": 80, "tier": "deep_cut" },
+        { "label": "Payload", "aliases": ["payload"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bs-1-p3",
+      "prompt": "Name something you might find on a Brawl Stars map",
+      "answers": [
+        { "label": "Bushes", "aliases": ["bushes", "bush"], "points": 10, "tier": "plankton" },
+        { "label": "Walls", "aliases": ["walls", "wall", "crates"], "points": 10, "tier": "plankton" },
+        { "label": "Lakes", "aliases": ["lakes", "water", "lake"], "points": 20, "tier": "too_clever" },
+        { "label": "Spawn points", "aliases": ["spawn", "spawn points", "spawn point"], "points": 20, "tier": "too_clever" },
+        { "label": "Jump pads", "aliases": ["jump pads", "jump pad", "launch pad"], "points": 40, "tier": "schooler" },
+        { "label": "Teleporters", "aliases": ["teleporters", "teleporter", "portals"], "points": 60, "tier": "rare" },
+        { "label": "Safe (Heist)", "aliases": ["safe", "heist safe"], "points": 40, "tier": "schooler" },
+        { "label": "Gem mine", "aliases": ["gem mine", "mine"], "points": 60, "tier": "rare" },
+        { "label": "Rope fence", "aliases": ["rope fence", "ropes"], "points": 80, "tier": "deep_cut" },
+        { "label": "Indestructible wall", "aliases": ["indestructible wall", "unbreakable wall"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bs-1-p4",
+      "prompt": "Name a Brawl Stars currency or reward type",
+      "answers": [
+        { "label": "Coins", "aliases": ["coins", "coin", "gold"], "points": 10, "tier": "plankton" },
+        { "label": "Gems", "aliases": ["gems", "gem"], "points": 10, "tier": "plankton" },
+        { "label": "Power Points", "aliases": ["power points", "powerpoint", "power point"], "points": 20, "tier": "too_clever" },
+        { "label": "Trophies", "aliases": ["trophies", "trophy"], "points": 20, "tier": "too_clever" },
+        { "label": "Bling", "aliases": ["bling"], "points": 40, "tier": "schooler" },
+        { "label": "Credits", "aliases": ["credits", "credit"], "points": 40, "tier": "schooler" },
+        { "label": "Chromatic Credits", "aliases": ["chromatic credits", "chromatic credit"], "points": 80, "tier": "deep_cut" },
+        { "label": "Star Points", "aliases": ["star points", "star point"], "points": 60, "tier": "rare" },
+        { "label": "Club Coins", "aliases": ["club coins", "club coin"], "points": 60, "tier": "rare" },
+        { "label": "Fame", "aliases": ["fame"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bs-1-p5",
+      "prompt": "Name a Brawler class or role type",
+      "answers": [
+        { "label": "Damage Dealer", "aliases": ["damage dealer", "damage", "dps"], "points": 10, "tier": "plankton" },
+        { "label": "Tank", "aliases": ["tank"], "points": 10, "tier": "plankton" },
+        { "label": "Support", "aliases": ["support", "healer"], "points": 20, "tier": "too_clever" },
+        { "label": "Assassin", "aliases": ["assassin"], "points": 20, "tier": "too_clever" },
+        { "label": "Controller", "aliases": ["controller", "control"], "points": 40, "tier": "schooler" },
+        { "label": "Sniper", "aliases": ["sniper", "long range"], "points": 40, "tier": "schooler" },
+        { "label": "Thrower", "aliases": ["thrower", "artillery"], "points": 60, "tier": "rare" },
+        { "label": "Hybrid", "aliases": ["hybrid"], "points": 80, "tier": "deep_cut" },
+        { "label": "Marksman", "aliases": ["marksman"], "points": 60, "tier": "rare" },
+        { "label": "Destructible spawner class", "aliases": ["spawner", "summoner"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bs-1-p6",
+      "prompt": "Name a Brawl Stars progression or upgrade feature",
+      "answers": [
+        { "label": "Power Levels", "aliases": ["power levels", "power level", "upgrade"], "points": 10, "tier": "plankton" },
+        { "label": "Gadgets", "aliases": ["gadgets", "gadget"], "points": 10, "tier": "plankton" },
+        { "label": "Star Powers", "aliases": ["star powers", "star power"], "points": 20, "tier": "too_clever" },
+        { "label": "Gears", "aliases": ["gears", "gear"], "points": 20, "tier": "too_clever" },
+        { "label": "Hypercharge", "aliases": ["hypercharge", "hyper charge"], "points": 40, "tier": "schooler" },
+        { "label": "Mastery", "aliases": ["mastery", "brawler mastery"], "points": 40, "tier": "schooler" },
+        { "label": "Club League", "aliases": ["club league"], "points": 60, "tier": "rare" },
+        { "label": "Power League", "aliases": ["power league", "ranked"], "points": 60, "tier": "rare" },
+        { "label": "Brawl Pass", "aliases": ["brawl pass", "season pass"], "points": 80, "tier": "deep_cut" },
+        { "label": "Trophy Road", "aliases": ["trophy road"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bs-1-p7",
+      "prompt": "Name something associated with Brawl Stars events or history",
+      "answers": [
+        { "label": "Season updates", "aliases": ["season", "seasons", "season update"], "points": 10, "tier": "plankton" },
+        { "label": "Brawlidays", "aliases": ["brawlidays", "christmas event"], "points": 20, "tier": "too_clever" },
+        { "label": "Championship", "aliases": ["championship", "esports", "world finals"], "points": 20, "tier": "too_clever" },
+        { "label": "Starr Park", "aliases": ["starr park", "star park"], "points": 40, "tier": "schooler" },
+        { "label": "Brawl Talk", "aliases": ["brawl talk"], "points": 40, "tier": "schooler" },
+        { "label": "Supercell Make", "aliases": ["supercell make", "community skins"], "points": 60, "tier": "rare" },
+        { "label": "Lone Star", "aliases": ["lone star"], "points": 80, "tier": "deep_cut" },
+        { "label": "Beta launch", "aliases": ["beta", "soft launch", "global launch"], "points": 60, "tier": "rare" },
+        { "label": "Chromatic rarity era", "aliases": ["chromatic", "chromatic rarity"], "points": 80, "tier": "deep_cut" },
+        { "label": "Trophy inflation rework", "aliases": ["trophy inflation", "trophy rework", "trophy system rework"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "wonderhop-1",
+  "title": "WonderHop · Magical Rarity Challenge",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "wh-1-p1",
+      "prompt": "Name something you might find in a magical forest",
+      "answers": [
+        { "label": "Fairy", "aliases": ["fairy", "fairies"], "points": 10, "tier": "plankton" },
+        { "label": "Unicorn", "aliases": ["unicorn", "unicorns"], "points": 10, "tier": "plankton" },
+        { "label": "Talking tree", "aliases": ["talking tree", "talking trees", "ent", "ents"], "points": 20, "tier": "too_clever" },
+        { "label": "Will-o'-the-wisp", "aliases": ["will-o'-the-wisp", "will o the wisp", "will-o-the-wisp", "wisp"], "points": 40, "tier": "schooler" },
+        { "label": "Dryad", "aliases": ["dryad", "dryads"], "points": 60, "tier": "rare" },
+        { "label": "Mandrake", "aliases": ["mandrake", "mandrakes"], "points": 60, "tier": "rare" },
+        { "label": "Leshenn", "aliases": ["leshy", "leshenn", "leshen"], "points": 80, "tier": "deep_cut" },
+        { "label": "Alraune", "aliases": ["alraune"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "wh-1-p2",
+      "prompt": "Name a floating world or sky place",
+      "answers": [
+        { "label": "Cloud castle", "aliases": ["cloud castle", "castle in the clouds"], "points": 10, "tier": "plankton" },
+        { "label": "Sky island", "aliases": ["sky island", "sky islands", "floating island"], "points": 10, "tier": "plankton" },
+        { "label": "Airship", "aliases": ["airship", "airships", "flying ship"], "points": 20, "tier": "too_clever" },
+        { "label": "Celestial city", "aliases": ["celestial city", "city in the sky"], "points": 40, "tier": "schooler" },
+        { "label": "Laputa", "aliases": ["laputa"], "points": 60, "tier": "rare" },
+        { "label": "Aether realm", "aliases": ["aether realm", "aetherlands", "aether land"], "points": 80, "tier": "deep_cut" },
+        { "label": "Asphodel sky", "aliases": ["asphodel sky"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "wh-1-p3",
+      "prompt": "Name a magical creature",
+      "answers": [
+        { "label": "Dragon", "aliases": ["dragon", "dragons"], "points": 10, "tier": "plankton" },
+        { "label": "Phoenix", "aliases": ["phoenix", "phenix"], "points": 20, "tier": "too_clever" },
+        { "label": "Griffin", "aliases": ["griffin", "griffon", "gryphon"], "points": 20, "tier": "too_clever" },
+        { "label": "Basilisk", "aliases": ["basilisk"], "points": 40, "tier": "schooler" },
+        { "label": "Hippogriff", "aliases": ["hippogriff", "hippogryph"], "points": 60, "tier": "rare" },
+        { "label": "Quetzalcoatl", "aliases": ["quetzalcoatl"], "points": 80, "tier": "deep_cut" },
+        { "label": "Amphisbaena", "aliases": ["amphisbaena"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "wh-1-p4",
+      "prompt": "Name a hidden treasure or magical object",
+      "answers": [
+        { "label": "Gold", "aliases": ["gold", "treasure chest", "chest of gold"], "points": 10, "tier": "plankton" },
+        { "label": "Magic wand", "aliases": ["magic wand", "wand"], "points": 10, "tier": "plankton" },
+        { "label": "Crystal ball", "aliases": ["crystal ball"], "points": 20, "tier": "too_clever" },
+        { "label": "Enchanted mirror", "aliases": ["enchanted mirror", "magic mirror"], "points": 40, "tier": "schooler" },
+        { "label": "Philosopher's stone", "aliases": ["philosopher's stone", "philosophers stone", "philosopher stone"], "points": 60, "tier": "rare" },
+        { "label": "Aegis", "aliases": ["aegis"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sampo", "aliases": ["sampo"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "wh-1-p5",
+      "prompt": "Name a kind of magical portal or doorway",
+      "answers": [
+        { "label": "Portal", "aliases": ["portal", "magic portal"], "points": 10, "tier": "plankton" },
+        { "label": "Wardrobe", "aliases": ["wardrobe", "magic wardrobe"], "points": 20, "tier": "too_clever" },
+        { "label": "Looking glass", "aliases": ["looking glass", "mirror portal"], "points": 40, "tier": "schooler" },
+        { "label": "Fairy ring", "aliases": ["fairy ring", "fairy circle", "mushroom circle"], "points": 40, "tier": "schooler" },
+        { "label": "Stargate", "aliases": ["stargate"], "points": 60, "tier": "rare" },
+        { "label": "Moon gate", "aliases": ["moon gate", "moongate"], "points": 80, "tier": "deep_cut" },
+        { "label": "Thinning", "aliases": ["thinning", "the thinning"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "wh-1-p6",
+      "prompt": "Name a magical plant or forest discovery",
+      "answers": [
+        { "label": "Mushroom", "aliases": ["mushroom", "magic mushroom", "glowing mushroom"], "points": 10, "tier": "plankton" },
+        { "label": "Rose", "aliases": ["rose", "enchanted rose", "magic rose"], "points": 10, "tier": "plankton" },
+        { "label": "Lotus", "aliases": ["lotus", "magic lotus"], "points": 20, "tier": "too_clever" },
+        { "label": "Moonflower", "aliases": ["moonflower", "moon flower"], "points": 40, "tier": "schooler" },
+        { "label": "Yggdrasil", "aliases": ["yggdrasil", "world tree"], "points": 60, "tier": "rare" },
+        { "label": "Moly", "aliases": ["moly", "moly plant", "herb moly"], "points": 80, "tier": "deep_cut" },
+        { "label": "Silphium", "aliases": ["silphium"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "wh-1-p7",
+      "prompt": "Name a strange dimension or impossible world",
+      "answers": [
+        { "label": "Dreamland", "aliases": ["dreamland", "dream world", "dreamscape"], "points": 10, "tier": "plankton" },
+        { "label": "Underworld", "aliases": ["underworld", "afterlife"], "points": 20, "tier": "too_clever" },
+        { "label": "Mirror world", "aliases": ["mirror world", "mirror realm"], "points": 40, "tier": "schooler" },
+        { "label": "Faerie", "aliases": ["faerie", "faerie realm", "fairyland", "otherworld"], "points": 40, "tier": "schooler" },
+        { "label": "Limbo", "aliases": ["limbo"], "points": 60, "tier": "rare" },
+        { "label": "Astral plane", "aliases": ["astral plane", "astral realm"], "points": 80, "tier": "deep_cut" },
+        { "label": "Tír na nÓg", "aliases": ["tir na nog", "tír na nóg", "tir na nóg"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

@@ -153,6 +153,12 @@ export const FAQ_ITEMS: FaqItem[] = [
       'A Krillion game is rare-answer trivia: prompts have many valid answers, and uncommon correct answers score more. On KrillionPro that score also becomes ocean depth. Play Daily Krillion, Unlimited Krillion, or themed packs like Minecraft Krillion.',
   },
   {
+    id: 'what-is-a-krillion',
+    question: 'What is a krillion?',
+    answer:
+      'A krillion is a made-up huge-number word (like zillion) — not an official math value. On KrillionPro it is also the rare-answer trivia game. Read the full explainer on What is a Krillion?',
+  },
+  {
     id: 'what-is-krillionpro',
     question: 'What is KrillionPro?',
     answer:
@@ -180,7 +186,13 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'what-are-game-packs',
     question: 'What other Krillion games can I play?',
     answer:
-      'Besides Daily Dive, play Unlimited Krillion for extra ocean packs anytime, or open Minecraft Krillion for Minecraft-themed prompts with the same rarity scoring. More themed packs are planned over time.',
+      'Besides Daily Dive, play Unlimited Krillion anytime, browse the Archive for earlier days, or open themed packs (Minecraft, sports, geography, and more) from the categories hub. Same rarity twist across modes.',
+  },
+  {
+    id: 'where-answers-come-from',
+    question: 'Where do Krillion answers come from?',
+    answer:
+      'Each pack uses a curated answer bank with rarity tiers — not a chatbot inventing scores. Spelling aliases are accepted when they match the bank. If a correct answer is refused, contact us with the prompt and what you typed.',
   },
   {
     id: 'do-i-need-an-account',
@@ -192,6 +204,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'is-krillionpro-free',
     question: 'Is the Krillion game free?',
     answer:
-      'Yes. Core Krillion games are free to play in the browser. See Privacy Policy and Terms of Use for how the site operates if advertising is added later.',
+      'Yes. Core Krillion games — Daily Dive, Unlimited, Archive practice, and themed packs — are free to play in the browser with no purchase required.',
+  },
+  {
+    id: 'privacy-and-terms',
+    question: 'Where are Privacy and Terms?',
+    answer:
+      'See the Privacy Policy for what stays in your browser and what answers are sent to score a dive, and the Terms of Use for fair play and content rules. Contact hello@krillionpro.com for support.',
   },
 ];

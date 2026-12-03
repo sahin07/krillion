@@ -20,6 +20,16 @@ export const metadata: Metadata = {
 
 const CARDS = [
   {
+    href: '/how-to-play-krillion',
+    title: 'How to play Krillion',
+    body: 'Dedicated rules guide — steps, rarity tiers, modes, and tips for rarer valid answers.',
+  },
+  {
+    href: '/what-is-a-krillion',
+    title: 'What is a Krillion?',
+    body: 'Long explainer — made-up number meaning, real -illion names, krill pun, and how the game works on KrillionPro.',
+  },
+  {
     href: '/one-in-a-krillion',
     title: 'One in a Krillion (play)',
     body: 'Playable rare-answer dive — seven signals, streak bonuses, final rarity rank.',
@@ -33,6 +43,36 @@ const CARDS = [
     href: '/guides/answers-today',
     title: 'Answers today (hints only)',
     body: 'How today’s Daily Dive works — scoring, clock, fair-play hints. No answer spoilers.',
+  },
+  {
+    href: '/is-krillion-ai',
+    title: 'Is Krillion AI?',
+    body: 'Trust FAQ — curated banks and fair judging, not a chatbot inventing today’s answers.',
+  },
+  {
+    href: '/i-am-one-in-a-krillion',
+    title: 'I am one in a krillion',
+    body: 'Brand story for the rarest tier, the catchphrase, and the playable mode.',
+  },
+  {
+    href: '/curryillion',
+    title: 'Curryillion',
+    body: 'Playful food-flavoured Krillion spelling — soft SEO landing into Daily Dive / Food Krillion.',
+  },
+  {
+    href: '/footbillion',
+    title: 'Footbillion',
+    body: 'Playful sports-flavoured Krillion spelling — soft SEO landing into Gridiron / Soccer / Sports hub.',
+  },
+  {
+    href: '/kegillion',
+    title: 'Kegillion',
+    body: 'Playful drink-flavoured Krillion spelling — soft SEO landing into Daily Dive / Food Krillion.',
+  },
+  {
+    href: '/krillion-archive',
+    title: 'Krillion Archive',
+    body: 'Browse Daily Dive dates and themed questions — no answer dumps.',
   },
 ] as const;
 

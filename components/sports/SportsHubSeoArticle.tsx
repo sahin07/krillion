@@ -8,7 +8,7 @@ const FAQS = [
   },
   {
     q: 'What sports games are on Sports Krillion?',
-    a: 'NBA Krillion and Long Shot Krillion are live now. More sports packs will be listed on this page as they ship.',
+    a: 'NBA Krillion, Basketball Krillion, Long Shot Krillion, Gridiron Krillion, NFL Krillion, and Soccer Krillion are live now. More sports packs will be listed on this page as they ship.',
   },
   {
     q: 'What is NBA Krillion?',

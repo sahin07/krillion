@@ -1,0 +1,119 @@
+{
+  "id": "countries-1",
+  "title": "Countries Krillion · Flag Expedition",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "cty-1-p1",
+      "prompt": "Name a country in Africa",
+      "answers": [
+        { "label": "Nigeria", "aliases": ["nigeria", "federal republic of nigeria"], "points": 10, "tier": "plankton" },
+        { "label": "Egypt", "aliases": ["egypt", "arab republic of egypt"], "points": 10, "tier": "plankton" },
+        { "label": "Kenya", "aliases": ["kenya", "republic of kenya"], "points": 20, "tier": "too_clever" },
+        { "label": "Ethiopia", "aliases": ["ethiopia", "federal democratic republic of ethiopia"], "points": 20, "tier": "too_clever" },
+        { "label": "Botswana", "aliases": ["botswana", "republic of botswana"], "points": 40, "tier": "schooler" },
+        { "label": "Senegal", "aliases": ["senegal", "republic of senegal"], "points": 40, "tier": "schooler" },
+        { "label": "Djibouti", "aliases": ["djibouti", "republic of djibouti"], "points": 60, "tier": "rare" },
+        { "label": "Comoros", "aliases": ["comoros", "union of the comoros", "the comoros"], "points": 80, "tier": "deep_cut" },
+        { "label": "São Tomé and Príncipe", "aliases": ["sao tome and principe", "são tomé and príncipe", "sao tome", "são tomé"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Eswatini", "aliases": ["eswatini", "swaziland", "kingdom of eswatini"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "cty-1-p2",
+      "prompt": "Name a country that starts with the letter S",
+      "answers": [
+        { "label": "Spain", "aliases": ["spain", "kingdom of spain"], "points": 10, "tier": "plankton" },
+        { "label": "Sweden", "aliases": ["sweden", "kingdom of sweden"], "points": 10, "tier": "plankton" },
+        { "label": "Switzerland", "aliases": ["switzerland", "swiss confederation"], "points": 20, "tier": "too_clever" },
+        { "label": "South Korea", "aliases": ["south korea", "korea", "republic of korea", "rok"], "points": 20, "tier": "too_clever" },
+        { "label": "Singapore", "aliases": ["singapore", "republic of singapore"], "points": 40, "tier": "schooler" },
+        { "label": "Slovakia", "aliases": ["slovakia", "slovak republic"], "points": 40, "tier": "schooler" },
+        { "label": "Suriname", "aliases": ["suriname", "republic of suriname"], "points": 60, "tier": "rare" },
+        { "label": "Seychelles", "aliases": ["seychelles", "republic of seychelles"], "points": 80, "tier": "deep_cut" },
+        { "label": "Samoa", "aliases": ["samoa", "independent state of samoa"], "points": 80, "tier": "deep_cut" },
+        { "label": "Saint Kitts and Nevis", "aliases": ["saint kitts and nevis", "st kitts and nevis", "st. kitts and nevis"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "cty-1-p3",
+      "prompt": "Name a country that borders France",
+      "answers": [
+        { "label": "Spain", "aliases": ["spain", "kingdom of spain"], "points": 10, "tier": "plankton" },
+        { "label": "Germany", "aliases": ["germany", "federal republic of germany", "deutschland"], "points": 10, "tier": "plankton" },
+        { "label": "Italy", "aliases": ["italy", "italian republic", "italia"], "points": 20, "tier": "too_clever" },
+        { "label": "Belgium", "aliases": ["belgium", "kingdom of belgium"], "points": 20, "tier": "too_clever" },
+        { "label": "Switzerland", "aliases": ["switzerland", "swiss confederation"], "points": 40, "tier": "schooler" },
+        { "label": "Luxembourg", "aliases": ["luxembourg", "grand duchy of luxembourg"], "points": 40, "tier": "schooler" },
+        { "label": "Andorra", "aliases": ["andorra", "principality of andorra"], "points": 60, "tier": "rare" },
+        { "label": "Monaco", "aliases": ["monaco", "principality of monaco"], "points": 80, "tier": "deep_cut" },
+        { "label": "Brazil", "aliases": ["brazil", "brasil", "federative republic of brazil"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Suriname", "aliases": ["suriname", "republic of suriname"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "cty-1-p4",
+      "prompt": "Name an island country",
+      "answers": [
+        { "label": "Japan", "aliases": ["japan", "nippon", "nihon"], "points": 10, "tier": "plankton" },
+        { "label": "Australia", "aliases": ["australia", "commonwealth of australia"], "points": 10, "tier": "plankton" },
+        { "label": "Iceland", "aliases": ["iceland", "republic of iceland"], "points": 20, "tier": "too_clever" },
+        { "label": "New Zealand", "aliases": ["new zealand", "aotearoa"], "points": 20, "tier": "too_clever" },
+        { "label": "Sri Lanka", "aliases": ["sri lanka", "democratic socialist republic of sri lanka", "ceylon"], "points": 40, "tier": "schooler" },
+        { "label": "Malta", "aliases": ["malta", "republic of malta"], "points": 40, "tier": "schooler" },
+        { "label": "Bahrain", "aliases": ["bahrain", "kingdom of bahrain"], "points": 60, "tier": "rare" },
+        { "label": "Cape Verde", "aliases": ["cape verde", "cabo verde", "republic of cabo verde"], "points": 80, "tier": "deep_cut" },
+        { "label": "Kiribati", "aliases": ["kiribati", "republic of kiribati"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Tuvalu", "aliases": ["tuvalu"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "cty-1-p5",
+      "prompt": "Name a country in South America",
+      "answers": [
+        { "label": "Brazil", "aliases": ["brazil", "brasil", "federative republic of brazil"], "points": 10, "tier": "plankton" },
+        { "label": "Argentina", "aliases": ["argentina", "argentine republic"], "points": 10, "tier": "plankton" },
+        { "label": "Chile", "aliases": ["chile", "republic of chile"], "points": 20, "tier": "too_clever" },
+        { "label": "Peru", "aliases": ["peru", "republic of peru"], "points": 20, "tier": "too_clever" },
+        { "label": "Colombia", "aliases": ["colombia", "republic of colombia"], "points": 40, "tier": "schooler" },
+        { "label": "Uruguay", "aliases": ["uruguay", "oriental republic of uruguay"], "points": 40, "tier": "schooler" },
+        { "label": "Paraguay", "aliases": ["paraguay", "republic of paraguay"], "points": 60, "tier": "rare" },
+        { "label": "Guyana", "aliases": ["guyana", "co-operative republic of guyana"], "points": 80, "tier": "deep_cut" },
+        { "label": "Suriname", "aliases": ["suriname", "republic of suriname"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Bolivia", "aliases": ["bolivia", "plurinational state of bolivia"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "cty-1-p6",
+      "prompt": "Name a country in Asia",
+      "answers": [
+        { "label": "China", "aliases": ["china", "people's republic of china", "prc"], "points": 10, "tier": "plankton" },
+        { "label": "India", "aliases": ["india", "republic of india", "bharat"], "points": 10, "tier": "plankton" },
+        { "label": "Japan", "aliases": ["japan", "nippon", "nihon"], "points": 20, "tier": "too_clever" },
+        { "label": "Thailand", "aliases": ["thailand", "kingdom of thailand", "siam"], "points": 20, "tier": "too_clever" },
+        { "label": "Vietnam", "aliases": ["vietnam", "viet nam", "socialist republic of vietnam"], "points": 40, "tier": "schooler" },
+        { "label": "Kazakhstan", "aliases": ["kazakhstan", "republic of kazakhstan"], "points": 40, "tier": "schooler" },
+        { "label": "Laos", "aliases": ["laos", "lao pdr", "lao people's democratic republic"], "points": 60, "tier": "rare" },
+        { "label": "Bhutan", "aliases": ["bhutan", "kingdom of bhutan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Brunei", "aliases": ["brunei", "brunei darussalam", "nation of brunei"], "points": 80, "tier": "deep_cut" },
+        { "label": "Timor-Leste", "aliases": ["timor-leste", "timor leste", "east timor", "democratic republic of timor-leste"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "cty-1-p7",
+      "prompt": "Name a country that is a microstate",
+      "answers": [
+        { "label": "Vatican City", "aliases": ["vatican", "vatican city", "holy see", "vatican city state"], "points": 10, "tier": "plankton" },
+        { "label": "Monaco", "aliases": ["monaco", "principality of monaco"], "points": 20, "tier": "too_clever" },
+        { "label": "Liechtenstein", "aliases": ["liechtenstein", "principality of liechtenstein"], "points": 40, "tier": "schooler" },
+        { "label": "San Marino", "aliases": ["san marino", "republic of san marino"], "points": 40, "tier": "schooler" },
+        { "label": "Andorra", "aliases": ["andorra", "principality of andorra"], "points": 60, "tier": "rare" },
+        { "label": "Malta", "aliases": ["malta", "republic of malta"], "points": 60, "tier": "rare" },
+        { "label": "Singapore", "aliases": ["singapore", "republic of singapore"], "points": 40, "tier": "schooler" },
+        { "label": "Nauru", "aliases": ["nauru", "republic of nauru"], "points": 80, "tier": "deep_cut" },
+        { "label": "Tuvalu", "aliases": ["tuvalu"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Palau", "aliases": ["palau", "republic of palau"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

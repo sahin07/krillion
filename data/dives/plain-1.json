@@ -1,0 +1,119 @@
+{
+  "id": "plain-1",
+  "title": "Plain Game · Classic Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "pln-1-p1",
+      "prompt": "Name a color",
+      "answers": [
+        { "label": "Blue", "aliases": ["blue"], "points": 10, "tier": "plankton" },
+        { "label": "Red", "aliases": ["red"], "points": 10, "tier": "plankton" },
+        { "label": "Green", "aliases": ["green"], "points": 10, "tier": "plankton" },
+        { "label": "Purple", "aliases": ["purple", "violet"], "points": 20, "tier": "too_clever" },
+        { "label": "Orange", "aliases": ["orange"], "points": 20, "tier": "too_clever" },
+        { "label": "Turquoise", "aliases": ["turquoise", "teal"], "points": 40, "tier": "schooler" },
+        { "label": "Magenta", "aliases": ["magenta", "fuchsia"], "points": 60, "tier": "rare" },
+        { "label": "Chartreuse", "aliases": ["chartreuse"], "points": 80, "tier": "deep_cut" },
+        { "label": "Cerulean", "aliases": ["cerulean"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Vermilion", "aliases": ["vermilion", "vermillion"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "pln-1-p2",
+      "prompt": "Name a fruit",
+      "answers": [
+        { "label": "Apple", "aliases": ["apple"], "points": 10, "tier": "plankton" },
+        { "label": "Banana", "aliases": ["banana"], "points": 10, "tier": "plankton" },
+        { "label": "Orange", "aliases": ["orange"], "points": 10, "tier": "plankton" },
+        { "label": "Mango", "aliases": ["mango"], "points": 20, "tier": "too_clever" },
+        { "label": "Pineapple", "aliases": ["pineapple"], "points": 20, "tier": "too_clever" },
+        { "label": "Papaya", "aliases": ["papaya", "pawpaw"], "points": 40, "tier": "schooler" },
+        { "label": "Lychee", "aliases": ["lychee", "litchi"], "points": 60, "tier": "rare" },
+        { "label": "Durian", "aliases": ["durian"], "points": 60, "tier": "rare" },
+        { "label": "Rambutan", "aliases": ["rambutan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Salak", "aliases": ["salak", "snake fruit", "snakefruit"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pln-1-p3",
+      "prompt": "Name an animal",
+      "answers": [
+        { "label": "Dog", "aliases": ["dog", "puppy"], "points": 10, "tier": "plankton" },
+        { "label": "Cat", "aliases": ["cat", "kitten"], "points": 10, "tier": "plankton" },
+        { "label": "Lion", "aliases": ["lion"], "points": 10, "tier": "plankton" },
+        { "label": "Elephant", "aliases": ["elephant"], "points": 20, "tier": "too_clever" },
+        { "label": "Penguin", "aliases": ["penguin"], "points": 20, "tier": "too_clever" },
+        { "label": "Otter", "aliases": ["otter"], "points": 40, "tier": "schooler" },
+        { "label": "Capybara", "aliases": ["capybara"], "points": 60, "tier": "rare" },
+        { "label": "Axolotl", "aliases": ["axolotl"], "points": 80, "tier": "deep_cut" },
+        { "label": "Quokka", "aliases": ["quokka"], "points": 80, "tier": "deep_cut" },
+        { "label": "Aye-aye", "aliases": ["aye-aye", "aye aye"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pln-1-p4",
+      "prompt": "Name a country",
+      "answers": [
+        { "label": "United States", "aliases": ["united states", "usa", "us", "america"], "points": 10, "tier": "plankton" },
+        { "label": "India", "aliases": ["india"], "points": 10, "tier": "plankton" },
+        { "label": "Japan", "aliases": ["japan"], "points": 20, "tier": "too_clever" },
+        { "label": "Brazil", "aliases": ["brazil"], "points": 20, "tier": "too_clever" },
+        { "label": "Portugal", "aliases": ["portugal"], "points": 40, "tier": "schooler" },
+        { "label": "Finland", "aliases": ["finland"], "points": 40, "tier": "schooler" },
+        { "label": "Uruguay", "aliases": ["uruguay"], "points": 60, "tier": "rare" },
+        { "label": "Bhutan", "aliases": ["bhutan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Liechtenstein", "aliases": ["liechtenstein"], "points": 80, "tier": "deep_cut" },
+        { "label": "São Tomé and Príncipe", "aliases": ["sao tome and principe", "são tomé and príncipe", "sao tome", "são tomé"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pln-1-p5",
+      "prompt": "Name a sport",
+      "answers": [
+        { "label": "Soccer", "aliases": ["soccer", "football", "association football"], "points": 10, "tier": "plankton" },
+        { "label": "Basketball", "aliases": ["basketball"], "points": 10, "tier": "plankton" },
+        { "label": "Tennis", "aliases": ["tennis"], "points": 20, "tier": "too_clever" },
+        { "label": "Cricket", "aliases": ["cricket"], "points": 20, "tier": "too_clever" },
+        { "label": "Volleyball", "aliases": ["volleyball"], "points": 40, "tier": "schooler" },
+        { "label": "Badminton", "aliases": ["badminton"], "points": 40, "tier": "schooler" },
+        { "label": "Fencing", "aliases": ["fencing"], "points": 60, "tier": "rare" },
+        { "label": "Curling", "aliases": ["curling"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sepak takraw", "aliases": ["sepak takraw", "takraw"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Kabaddi", "aliases": ["kabaddi"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "pln-1-p6",
+      "prompt": "Name a musical instrument",
+      "answers": [
+        { "label": "Guitar", "aliases": ["guitar"], "points": 10, "tier": "plankton" },
+        { "label": "Piano", "aliases": ["piano", "keyboard"], "points": 10, "tier": "plankton" },
+        { "label": "Drums", "aliases": ["drums", "drum"], "points": 10, "tier": "plankton" },
+        { "label": "Violin", "aliases": ["violin", "fiddle"], "points": 20, "tier": "too_clever" },
+        { "label": "Flute", "aliases": ["flute"], "points": 20, "tier": "too_clever" },
+        { "label": "Cello", "aliases": ["cello"], "points": 40, "tier": "schooler" },
+        { "label": "Oboe", "aliases": ["oboe"], "points": 60, "tier": "rare" },
+        { "label": "Bassoon", "aliases": ["bassoon"], "points": 80, "tier": "deep_cut" },
+        { "label": "Theremin", "aliases": ["theremin"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Balalaika", "aliases": ["balalaika"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "pln-1-p7",
+      "prompt": "Name something found in a kitchen",
+      "answers": [
+        { "label": "Spoon", "aliases": ["spoon"], "points": 10, "tier": "plankton" },
+        { "label": "Knife", "aliases": ["knife"], "points": 10, "tier": "plankton" },
+        { "label": "Fridge", "aliases": ["fridge", "refrigerator"], "points": 10, "tier": "plankton" },
+        { "label": "Blender", "aliases": ["blender"], "points": 20, "tier": "too_clever" },
+        { "label": "Spatula", "aliases": ["spatula"], "points": 20, "tier": "too_clever" },
+        { "label": "Colander", "aliases": ["colander", "strainer"], "points": 40, "tier": "schooler" },
+        { "label": "Mandoline", "aliases": ["mandoline", "mandolin slicer"], "points": 60, "tier": "rare" },
+        { "label": "Microplane", "aliases": ["microplane", "zester"], "points": 80, "tier": "deep_cut" },
+        { "label": "Bench scraper", "aliases": ["bench scraper", "dough scraper", "pastry scraper"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Chinois", "aliases": ["chinois", "china cap"], "points": 80, "tier": "deep_cut" }
+      ]
+    }
+  ]
+}

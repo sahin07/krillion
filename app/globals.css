@@ -676,6 +676,1378 @@
     0 0 36px rgba(45, 212, 191, 0.28);
 }
 
+/* —— Geography Krillion: cartography loft + teal HUD —— */
+.geo-kenburns {
+  animation: geo-kenburns 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes geo-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate(-1%, 1%);
+  }
+}
+
+.geo-glow {
+  background:
+    radial-gradient(ellipse 42% 34% at 50% 42%, rgba(45, 212, 191, 0.28), transparent 60%),
+    radial-gradient(ellipse 32% 28% at 72% 28%, rgba(20, 184, 166, 0.16), transparent 55%);
+  animation: geo-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes geo-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.geo-particle {
+  animation-name: geo-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes geo-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(12px);
+    opacity: 0;
+  }
+}
+
+.geo-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(45, 212, 191, 0.9),
+    0 0 14px rgba(13, 148, 136, 0.45),
+    0 0 24px rgba(20, 184, 166, 0.22);
+}
+
+.geo-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(153, 246, 228, 0.95),
+    0 0 16px rgba(45, 212, 191, 0.45),
+    0 0 28px rgba(20, 184, 166, 0.28);
+}
+
+.geo-question-card {
+  box-shadow:
+    0 0 0 2px rgba(45, 212, 191, 0.85),
+    0 0 0 4px rgba(13, 148, 136, 0.32),
+    0 0 22px rgba(20, 184, 166, 0.35),
+    inset 0 0 40px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(rgba(10, 22, 32, 0.84), rgba(5, 12, 18, 0.9));
+}
+
+.geo-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(153, 246, 228, 0.9),
+    0 0 16px rgba(45, 212, 191, 0.4),
+    0 0 28px rgba(20, 184, 166, 0.22);
+}
+
+.geo-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(204, 251, 241, 0.45),
+    0 0 22px rgba(45, 212, 191, 0.65),
+    0 0 36px rgba(20, 184, 166, 0.28);
+}
+
+/* —— Space Krillion: deep-space observatory + violet HUD —— */
+.spc-kenburns {
+  animation: spc-kenburns 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes spc-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate(-1%, 1%);
+  }
+}
+
+.spc-glow {
+  background:
+    radial-gradient(ellipse 42% 34% at 50% 42%, rgba(167, 139, 250, 0.28), transparent 60%),
+    radial-gradient(ellipse 32% 28% at 72% 28%, rgba(217, 70, 239, 0.16), transparent 55%);
+  animation: spc-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes spc-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.spc-particle {
+  animation-name: spc-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes spc-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(12px);
+    opacity: 0;
+  }
+}
+
+.spc-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(167, 139, 250, 0.9),
+    0 0 14px rgba(124, 58, 237, 0.45),
+    0 0 24px rgba(217, 70, 239, 0.22);
+}
+
+.spc-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(221, 214, 254, 0.95),
+    0 0 16px rgba(167, 139, 250, 0.45),
+    0 0 28px rgba(217, 70, 239, 0.28);
+}
+
+.spc-question-card {
+  box-shadow:
+    0 0 0 2px rgba(167, 139, 250, 0.85),
+    0 0 0 4px rgba(124, 58, 237, 0.32),
+    0 0 22px rgba(217, 70, 239, 0.35),
+    inset 0 0 40px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(rgba(5, 6, 26, 0.84), rgba(2, 3, 15, 0.9));
+}
+
+.spc-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(221, 214, 254, 0.9),
+    0 0 16px rgba(167, 139, 250, 0.4),
+    0 0 28px rgba(217, 70, 239, 0.22);
+}
+
+.spc-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(237, 233, 254, 0.45),
+    0 0 22px rgba(167, 139, 250, 0.65),
+    0 0 36px rgba(217, 70, 239, 0.28);
+}
+
+/* —— Movies Krillion: projection loft + amber HUD —— */
+.mov-kenburns {
+  animation: mov-kenburns 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes mov-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate(-1%, 1%);
+  }
+}
+
+.mov-glow {
+  background:
+    radial-gradient(ellipse 42% 34% at 50% 42%, rgba(251, 191, 36, 0.28), transparent 60%),
+    radial-gradient(ellipse 32% 28% at 72% 28%, rgba(244, 63, 94, 0.16), transparent 55%);
+  animation: mov-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes mov-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.mov-particle {
+  animation-name: mov-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes mov-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(12px);
+    opacity: 0;
+  }
+}
+
+.mov-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(251, 191, 36, 0.9),
+    0 0 14px rgba(217, 119, 6, 0.45),
+    0 0 24px rgba(244, 63, 94, 0.22);
+}
+
+.mov-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(253, 230, 138, 0.95),
+    0 0 16px rgba(251, 191, 36, 0.45),
+    0 0 28px rgba(244, 63, 94, 0.28);
+}
+
+.mov-question-card {
+  box-shadow:
+    0 0 0 2px rgba(251, 191, 36, 0.85),
+    0 0 0 4px rgba(180, 83, 9, 0.32),
+    0 0 22px rgba(244, 63, 94, 0.35),
+    inset 0 0 40px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(rgba(20, 8, 10, 0.84), rgba(10, 4, 5, 0.9));
+}
+
+.mov-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(253, 230, 138, 0.9),
+    0 0 16px rgba(251, 191, 36, 0.4),
+    0 0 28px rgba(244, 63, 94, 0.22);
+}
+
+.mov-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(254, 243, 199, 0.45),
+    0 0 22px rgba(251, 191, 36, 0.65),
+    0 0 36px rgba(244, 63, 94, 0.28);
+}
+
+/* —— Food Krillion: chef atelier + lime HUD —— */
+.food-kenburns {
+  animation: food-kenburns 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes food-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate(-1%, 1%);
+  }
+}
+
+.food-glow {
+  background:
+    radial-gradient(ellipse 42% 34% at 50% 42%, rgba(163, 230, 53, 0.26), transparent 60%),
+    radial-gradient(ellipse 32% 28% at 72% 28%, rgba(245, 158, 11, 0.16), transparent 55%);
+  animation: food-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes food-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.food-particle {
+  animation-name: food-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes food-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(12px);
+    opacity: 0;
+  }
+}
+
+.food-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(163, 230, 53, 0.9),
+    0 0 14px rgba(101, 163, 13, 0.45),
+    0 0 24px rgba(245, 158, 11, 0.22);
+}
+
+.food-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(217, 249, 157, 0.95),
+    0 0 16px rgba(163, 230, 53, 0.45),
+    0 0 28px rgba(245, 158, 11, 0.28);
+}
+
+.food-question-card {
+  box-shadow:
+    0 0 0 2px rgba(163, 230, 53, 0.85),
+    0 0 0 4px rgba(77, 124, 15, 0.32),
+    0 0 22px rgba(245, 158, 11, 0.35),
+    inset 0 0 40px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(rgba(26, 20, 12, 0.84), rgba(15, 11, 7, 0.9));
+}
+
+.food-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(217, 249, 157, 0.9),
+    0 0 16px rgba(163, 230, 53, 0.4),
+    0 0 28px rgba(245, 158, 11, 0.22);
+}
+
+.food-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(236, 252, 203, 0.45),
+    0 0 22px rgba(163, 230, 53, 0.65),
+    0 0 36px rgba(245, 158, 11, 0.28);
+}
+
+/* —— History Krillion: chronicle archive + amber HUD —— */
+.hist-kenburns {
+  animation: hist-kenburns 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes hist-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate(-1%, 1%);
+  }
+}
+
+.hist-glow {
+  background:
+    radial-gradient(ellipse 42% 34% at 50% 42%, rgba(217, 119, 6, 0.26), transparent 60%),
+    radial-gradient(ellipse 32% 28% at 72% 28%, rgba(180, 83, 9, 0.16), transparent 55%);
+  animation: hist-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes hist-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.hist-particle {
+  animation-name: hist-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes hist-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(12px);
+    opacity: 0;
+  }
+}
+
+.hist-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(251, 191, 36, 0.9),
+    0 0 14px rgba(180, 83, 9, 0.45),
+    0 0 24px rgba(146, 64, 14, 0.22);
+}
+
+.hist-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(253, 230, 138, 0.95),
+    0 0 16px rgba(251, 191, 36, 0.45),
+    0 0 28px rgba(180, 83, 9, 0.28);
+}
+
+.hist-question-card {
+  box-shadow:
+    0 0 0 2px rgba(251, 191, 36, 0.85),
+    0 0 0 4px rgba(146, 64, 14, 0.32),
+    0 0 22px rgba(180, 83, 9, 0.35),
+    inset 0 0 40px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(rgba(26, 18, 12, 0.84), rgba(14, 10, 7, 0.9));
+}
+
+.hist-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(253, 230, 138, 0.9),
+    0 0 16px rgba(251, 191, 36, 0.4),
+    0 0 28px rgba(180, 83, 9, 0.22);
+}
+
+.hist-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(254, 243, 199, 0.45),
+    0 0 22px rgba(251, 191, 36, 0.65),
+    0 0 36px rgba(180, 83, 9, 0.28);
+}
+
+/* —— Music Krillion: conservatory loft + violet HUD —— */
+.mus-kenburns {
+  animation: mus-kenburns 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes mus-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate(-1%, 1%);
+  }
+}
+
+.mus-glow {
+  background:
+    radial-gradient(ellipse 42% 34% at 50% 42%, rgba(167, 139, 250, 0.28), transparent 60%),
+    radial-gradient(ellipse 32% 28% at 72% 28%, rgba(217, 70, 239, 0.16), transparent 55%);
+  animation: mus-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes mus-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.mus-particle {
+  animation-name: mus-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes mus-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(12px);
+    opacity: 0;
+  }
+}
+
+.mus-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(167, 139, 250, 0.9),
+    0 0 14px rgba(124, 58, 237, 0.45),
+    0 0 24px rgba(217, 70, 239, 0.22);
+}
+
+.mus-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(221, 214, 254, 0.95),
+    0 0 16px rgba(167, 139, 250, 0.45),
+    0 0 28px rgba(217, 70, 239, 0.28);
+}
+
+.mus-question-card {
+  box-shadow:
+    0 0 0 2px rgba(167, 139, 250, 0.85),
+    0 0 0 4px rgba(124, 58, 237, 0.32),
+    0 0 22px rgba(217, 70, 239, 0.35),
+    inset 0 0 40px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(rgba(18, 8, 22, 0.84), rgba(8, 4, 12, 0.9));
+}
+
+.mus-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(221, 214, 254, 0.9),
+    0 0 16px rgba(167, 139, 250, 0.4),
+    0 0 28px rgba(217, 70, 239, 0.22);
+}
+
+.mus-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(237, 233, 254, 0.45),
+    0 0 22px rgba(167, 139, 250, 0.65),
+    0 0 36px rgba(217, 70, 239, 0.28);
+}
+
+/* —— Brawl Stars Krillion: sunny arena (no official art) —— */
+.bs-wash {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% -5%, rgba(250, 204, 21, 0.22), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 85% 55%, rgba(56, 189, 248, 0.14), transparent 50%),
+    linear-gradient(180deg, #1a2744 0%, #0a1020 48%, #070b14 100%);
+}
+
+.bs-glow {
+  background: radial-gradient(ellipse 42% 32% at 50% 38%, rgba(167, 139, 250, 0.16), transparent 62%);
+  animation: bs-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes bs-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.bs-arena {
+  box-shadow:
+    inset 0 0 50px rgba(250, 204, 21, 0.08),
+    0 0 40px rgba(56, 189, 248, 0.1);
+  animation: bs-arena-pulse 16s ease-in-out infinite;
+}
+
+@keyframes bs-arena-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+.bs-orb {
+  animation: bs-orb-drift 11s ease-in-out infinite alternate;
+}
+.bs-orb-delay {
+  animation-delay: 0.8s;
+}
+.bs-orb-delay2 {
+  animation-delay: 1.6s;
+}
+
+@keyframes bs-orb-drift {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(14px, -12px);
+  }
+}
+
+.bs-spark-row {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(250, 204, 21, 0.55),
+    rgba(56, 189, 248, 0.45),
+    rgba(167, 139, 250, 0.4),
+    transparent
+  );
+  animation: bs-spark-flicker 5s ease-in-out infinite;
+}
+
+@keyframes bs-spark-flicker {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.bs-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(250, 204, 21, 0.75),
+    0 0 12px rgba(56, 189, 248, 0.28);
+}
+
+.bs-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(253, 224, 71, 0.85),
+    0 0 14px rgba(56, 189, 248, 0.35);
+}
+
+.bs-question-card {
+  box-shadow:
+    0 0 0 1px rgba(250, 204, 21, 0.5),
+    0 0 0 3px rgba(10, 16, 32, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(rgba(18, 32, 56, 0.92), rgba(8, 12, 22, 0.95));
+}
+
+.bs-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(253, 224, 71, 0.7),
+    0 0 14px rgba(56, 189, 248, 0.28);
+}
+
+.bs-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(254, 240, 138, 0.4),
+    0 0 20px rgba(250, 204, 21, 0.4),
+    0 0 32px rgba(56, 189, 248, 0.25);
+}
+
+/* —— UFC Krillion: fight-night cage (no official logos) —— */
+.ufc-wash {
+  background:
+    radial-gradient(ellipse 70% 45% at 50% 0%, rgba(220, 38, 38, 0.22), transparent 55%),
+    radial-gradient(ellipse 40% 35% at 80% 60%, rgba(245, 158, 11, 0.1), transparent 50%),
+    linear-gradient(180deg, #1c0a0a 0%, #0c0606 48%, #060303 100%);
+}
+
+.ufc-glow {
+  background: radial-gradient(ellipse 45% 30% at 50% 40%, rgba(239, 68, 68, 0.16), transparent 60%);
+  animation: ufc-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes ufc-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.ufc-mesh {
+  background-image:
+    linear-gradient(rgba(248, 113, 113, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(248, 113, 113, 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black, transparent 75%);
+}
+
+.ufc-cage-ring {
+  box-shadow:
+    inset 0 0 40px rgba(220, 38, 38, 0.12),
+    0 0 30px rgba(245, 158, 11, 0.08);
+  animation: ufc-ring-pulse 14s ease-in-out infinite;
+}
+
+@keyframes ufc-ring-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.ufc-spot {
+  animation: ufc-spot-drift 12s ease-in-out infinite alternate;
+}
+.ufc-spot-delay {
+  animation-delay: 1.5s;
+}
+
+@keyframes ufc-spot-drift {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(16px, 10px);
+  }
+}
+
+.ufc-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(248, 113, 113, 0.75),
+    0 0 12px rgba(245, 158, 11, 0.25);
+}
+
+.ufc-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(252, 165, 165, 0.85),
+    0 0 14px rgba(239, 68, 68, 0.35);
+}
+
+.ufc-question-card {
+  box-shadow:
+    0 0 0 1px rgba(248, 113, 113, 0.55),
+    0 0 0 3px rgba(12, 6, 6, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(rgba(28, 10, 10, 0.92), rgba(8, 3, 3, 0.95));
+}
+
+.ufc-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(252, 165, 165, 0.7),
+    0 0 14px rgba(245, 158, 11, 0.25);
+}
+
+.ufc-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(254, 202, 202, 0.35),
+    0 0 20px rgba(220, 38, 38, 0.45),
+    0 0 32px rgba(245, 158, 11, 0.2);
+}
+
+/* —— Unkrillion: unexpected lime–amber / tilted shards —— */
+.unk-wash {
+  background:
+    radial-gradient(ellipse 70% 50% at 40% -5%, rgba(163, 230, 53, 0.16), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 85% 55%, rgba(245, 158, 11, 0.12), transparent 50%),
+    linear-gradient(180deg, #102418 0%, #07110c 48%, #040a08 100%);
+}
+
+.unk-glow {
+  background: radial-gradient(ellipse 42% 32% at 50% 38%, rgba(132, 204, 22, 0.16), transparent 62%);
+  animation: unk-glow-pulse 11s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes unk-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.unk-shard {
+  background: linear-gradient(
+    145deg,
+    rgba(163, 230, 53, 0.18),
+    rgba(15, 40, 28, 0.1) 45%,
+    rgba(245, 158, 11, 0.14)
+  );
+  clip-path: polygon(18% 0, 100% 12%, 82% 100%, 0 78%);
+  filter: blur(0.3px);
+  opacity: 0.55;
+}
+
+.unk-shard-a {
+  animation: unk-shard-drift 18s ease-in-out infinite alternate;
+  transform: rotate(-12deg);
+}
+.unk-shard-b {
+  animation: unk-shard-drift 22s ease-in-out infinite alternate-reverse;
+  transform: rotate(18deg);
+}
+.unk-shard-c {
+  animation: unk-shard-drift 26s ease-in-out infinite alternate;
+  transform: rotate(-6deg);
+  opacity: 0.35;
+}
+
+@keyframes unk-shard-drift {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: 12px -18px;
+  }
+}
+
+.unk-spark {
+  box-shadow: 0 0 12px rgba(163, 230, 53, 0.85);
+  animation: unk-spark-pulse 3.4s ease-in-out infinite;
+}
+.unk-spark-delay {
+  animation-delay: 0.7s;
+}
+.unk-spark-delay2 {
+  animation-delay: 1.4s;
+}
+
+@keyframes unk-spark-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.4);
+    opacity: 1;
+  }
+}
+
+.unk-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(163, 230, 53, 0.7),
+    0 0 12px rgba(245, 158, 11, 0.28);
+}
+
+.unk-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(190, 242, 100, 0.85),
+    0 0 14px rgba(45, 212, 191, 0.3);
+}
+
+.unk-question-card {
+  box-shadow:
+    0 0 0 1px rgba(163, 230, 53, 0.55),
+    0 0 0 3px rgba(7, 17, 12, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(rgba(10, 28, 18, 0.92), rgba(5, 12, 9, 0.95));
+}
+
+.unk-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(190, 242, 100, 0.7),
+    0 0 14px rgba(245, 158, 11, 0.25);
+}
+
+.unk-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(253, 230, 138, 0.4),
+    0 0 20px rgba(163, 230, 53, 0.45),
+    0 0 32px rgba(20, 184, 166, 0.22);
+}
+
+/* —— Doomscrolling Krillion: neon feed / glitch HUD —— */
+.doom-wash {
+  background:
+    radial-gradient(ellipse 75% 55% at 50% -5%, rgba(217, 70, 239, 0.22), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 80% 60%, rgba(34, 211, 238, 0.12), transparent 50%),
+    linear-gradient(180deg, #1a0b2e 0%, #0a0614 48%, #05030c 100%);
+}
+
+.doom-glow {
+  background: radial-gradient(ellipse 45% 35% at 50% 35%, rgba(168, 85, 247, 0.2), transparent 62%);
+  animation: doom-glow-pulse 9s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes doom-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.doom-grid {
+  background-image:
+    linear-gradient(rgba(232, 121, 249, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 211, 238, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 85%);
+}
+
+.doom-feed {
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(244, 114, 182, 0.14) 0 12px,
+    rgba(15, 8, 28, 0.35) 12px 28px,
+    rgba(34, 211, 238, 0.1) 28px 40px,
+    rgba(15, 8, 28, 0.5) 40px 56px
+  );
+  filter: blur(0.2px);
+  opacity: 0.55;
+  transform: skewX(-8deg);
+}
+
+.doom-feed-a {
+  animation: doom-feed-scroll 28s linear infinite;
+}
+.doom-feed-b {
+  animation: doom-feed-scroll 36s linear infinite reverse;
+}
+.doom-feed-c {
+  animation: doom-feed-scroll 42s linear infinite;
+  opacity: 0.35;
+}
+
+@keyframes doom-feed-scroll {
+  from {
+    transform: skewX(-8deg) translateY(0);
+  }
+  to {
+    transform: skewX(-8deg) translateY(-18%);
+  }
+}
+
+.doom-notif {
+  box-shadow: 0 0 12px rgba(232, 121, 249, 0.85);
+  animation: doom-notif-pulse 3.2s ease-in-out infinite;
+}
+.doom-notif-delay {
+  animation-delay: 0.8s;
+}
+.doom-notif-delay2 {
+  animation-delay: 1.6s;
+}
+
+@keyframes doom-notif-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 1;
+  }
+}
+
+.doom-glitch {
+  background: linear-gradient(90deg, transparent, rgba(34, 211, 238, 0.55), rgba(232, 121, 249, 0.7), transparent);
+  animation: doom-glitch-flicker 4.5s steps(2, end) infinite;
+}
+.doom-glitch-2 {
+  animation-delay: 1.2s;
+  background: linear-gradient(90deg, transparent, rgba(232, 121, 249, 0.4), rgba(167, 139, 250, 0.55), transparent);
+}
+
+@keyframes doom-glitch-flicker {
+  0%,
+  86%,
+  100% {
+    opacity: 0.15;
+    transform: translateX(0);
+  }
+  88% {
+    opacity: 0.9;
+    transform: translateX(4px);
+  }
+  90% {
+    opacity: 0.4;
+    transform: translateX(-6px);
+  }
+  92% {
+    opacity: 0.85;
+    transform: translateX(2px);
+  }
+}
+
+.doom-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(232, 121, 249, 0.75),
+    0 0 14px rgba(168, 85, 247, 0.35);
+}
+
+.doom-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(244, 114, 182, 0.85),
+    0 0 16px rgba(34, 211, 238, 0.35);
+}
+
+.doom-question-card {
+  box-shadow:
+    0 0 0 1px rgba(232, 121, 249, 0.65),
+    0 0 0 3px rgba(10, 6, 20, 0.55),
+    inset 0 0 40px rgba(88, 28, 135, 0.25);
+  background: linear-gradient(rgba(24, 10, 40, 0.92), rgba(8, 4, 18, 0.95));
+}
+
+.doom-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(244, 114, 182, 0.7),
+    0 0 14px rgba(168, 85, 247, 0.3);
+}
+
+.doom-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(244, 114, 182, 0.45),
+    0 0 22px rgba(167, 139, 250, 0.55),
+    0 0 36px rgba(217, 70, 239, 0.28);
+}
+
+/* —— Plain Game: minimal slate / cyan HUD (intentionally simple) —— */
+.pln-wash {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(148, 163, 184, 0.18), transparent 55%),
+    linear-gradient(180deg, #0f172a 0%, #0b1220 45%, #060a12 100%);
+}
+
+.pln-glow {
+  background: radial-gradient(ellipse 40% 30% at 50% 40%, rgba(34, 211, 238, 0.12), transparent 60%);
+  animation: pln-glow-pulse 12s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes pln-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.pln-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(148, 163, 184, 0.75),
+    0 0 12px rgba(34, 211, 238, 0.25);
+}
+
+.pln-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(165, 243, 252, 0.85),
+    0 0 14px rgba(34, 211, 238, 0.35);
+}
+
+.pln-question-card {
+  box-shadow:
+    0 0 0 1px rgba(148, 163, 184, 0.7),
+    0 0 0 3px rgba(15, 23, 42, 0.5),
+    inset 0 0 36px rgba(0, 0, 0, 0.28);
+  background: linear-gradient(rgba(11, 18, 32, 0.9), rgba(6, 10, 18, 0.94));
+}
+
+.pln-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(165, 243, 252, 0.75),
+    0 0 14px rgba(34, 211, 238, 0.28);
+}
+
+.pln-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(226, 232, 240, 0.4),
+    0 0 18px rgba(34, 211, 238, 0.45);
+}
+
+/* —— Gridiron Krillion: night stadium + gold/green HUD —— */
+.grd-kenburns {
+  animation: grd-kenburns 32s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes grd-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.07) translate(-1%, 1%);
+  }
+}
+
+.grd-glow {
+  background:
+    radial-gradient(ellipse 42% 34% at 50% 42%, rgba(250, 204, 21, 0.26), transparent 60%),
+    radial-gradient(ellipse 32% 28% at 72% 28%, rgba(74, 222, 128, 0.14), transparent 55%);
+  animation: grd-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes grd-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.grd-particle {
+  animation-name: grd-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes grd-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(12px);
+    opacity: 0;
+  }
+}
+
+.grd-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(250, 204, 21, 0.9),
+    0 0 14px rgba(34, 197, 94, 0.4),
+    0 0 24px rgba(37, 99, 235, 0.22);
+}
+
+.grd-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(253, 230, 138, 0.95),
+    0 0 16px rgba(250, 204, 21, 0.45),
+    0 0 28px rgba(74, 222, 128, 0.28);
+}
+
+.grd-question-card {
+  box-shadow:
+    0 0 0 2px rgba(250, 204, 21, 0.85),
+    0 0 0 4px rgba(21, 128, 61, 0.32),
+    0 0 22px rgba(37, 99, 235, 0.3),
+    inset 0 0 40px rgba(0, 0, 0, 0.25);
+  background: linear-gradient(rgba(7, 16, 24, 0.86), rgba(4, 10, 16, 0.92));
+}
+
+.grd-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(253, 230, 138, 0.9),
+    0 0 16px rgba(250, 204, 21, 0.4),
+    0 0 28px rgba(74, 222, 128, 0.22);
+}
+
+.grd-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(254, 249, 195, 0.45),
+    0 0 22px rgba(250, 204, 21, 0.65),
+    0 0 36px rgba(74, 222, 128, 0.28);
+}
+
+/* —— Soccer Krillion: night pitch + emerald / teal HUD —— */
+.soc-kenburns {
+  animation: soc-kenburns 34s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes soc-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate(1%, -0.5%);
+  }
+}
+
+.soc-glow {
+  background:
+    radial-gradient(ellipse 44% 36% at 50% 48%, rgba(52, 211, 153, 0.22), transparent 62%),
+    radial-gradient(ellipse 30% 26% at 68% 26%, rgba(45, 212, 191, 0.16), transparent 55%);
+  animation: soc-glow-pulse 11s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes soc-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+.soc-particle {
+  animation-name: soc-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes soc-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(-10px);
+    opacity: 0;
+  }
+}
+
+.soc-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(110, 231, 183, 0.9),
+    0 0 14px rgba(45, 212, 191, 0.4),
+    0 0 24px rgba(16, 185, 129, 0.22);
+}
+
+.soc-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(167, 243, 208, 0.95),
+    0 0 16px rgba(52, 211, 153, 0.45),
+    0 0 28px rgba(45, 212, 191, 0.28);
+}
+
+.soc-question-card {
+  box-shadow:
+    0 0 0 2px rgba(110, 231, 183, 0.85),
+    0 0 0 4px rgba(6, 95, 70, 0.35),
+    0 0 22px rgba(45, 212, 191, 0.28),
+    inset 0 0 40px rgba(0, 0, 0, 0.28);
+  background: linear-gradient(rgba(6, 20, 15, 0.88), rgba(3, 10, 8, 0.94));
+}
+
+.soc-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(167, 243, 208, 0.9),
+    0 0 16px rgba(52, 211, 153, 0.4),
+    0 0 28px rgba(45, 212, 191, 0.22);
+}
+
+.soc-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(209, 250, 229, 0.45),
+    0 0 22px rgba(52, 211, 153, 0.65),
+    0 0 36px rgba(45, 212, 191, 0.28);
+}
+
+/* —— Basketball Krillion: night arena + orange / navy HUD —— */
+.bbk-kenburns {
+  animation: bbk-kenburns 33s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes bbk-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate(-0.8%, 0.6%);
+  }
+}
+
+.bbk-glow {
+  background:
+    radial-gradient(ellipse 42% 34% at 50% 46%, rgba(251, 146, 60, 0.24), transparent 60%),
+    radial-gradient(ellipse 30% 26% at 70% 24%, rgba(96, 165, 250, 0.14), transparent 55%);
+  animation: bbk-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes bbk-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.52;
+  }
+  50% {
+    opacity: 0.94;
+  }
+}
+
+.bbk-particle {
+  animation-name: bbk-particle-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes bbk-particle-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(10px);
+    opacity: 0;
+  }
+}
+
+.bbk-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(251, 146, 60, 0.9),
+    0 0 14px rgba(249, 115, 22, 0.4),
+    0 0 24px rgba(59, 130, 246, 0.22);
+}
+
+.bbk-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(253, 186, 116, 0.95),
+    0 0 16px rgba(251, 146, 60, 0.45),
+    0 0 28px rgba(96, 165, 250, 0.28);
+}
+
+.bbk-question-card {
+  box-shadow:
+    0 0 0 2px rgba(251, 146, 60, 0.85),
+    0 0 0 4px rgba(154, 52, 18, 0.32),
+    0 0 22px rgba(59, 130, 246, 0.28),
+    inset 0 0 40px rgba(0, 0, 0, 0.28);
+  background: linear-gradient(rgba(10, 12, 20, 0.88), rgba(5, 6, 12, 0.94));
+}
+
+.bbk-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(253, 186, 116, 0.9),
+    0 0 16px rgba(251, 146, 60, 0.4),
+    0 0 28px rgba(96, 165, 250, 0.22);
+}
+
+.bbk-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(254, 215, 170, 0.45),
+    0 0 22px rgba(251, 146, 60, 0.65),
+    0 0 36px rgba(59, 130, 246, 0.28);
+}
+
 /* —— Wordplay Krillion: fantasy wonderland + violet HUD —— */
 .wp-kenburns {
   animation: wp-kenburns 32s ease-in-out infinite alternate;
@@ -766,6 +2138,98 @@
     0 0 0 1px rgba(237, 233, 254, 0.45),
     0 0 22px rgba(139, 92, 246, 0.65),
     0 0 36px rgba(251, 191, 36, 0.25);
+}
+
+/* —— WonderHop: floating islands + amber/violet HUD —— */
+.wh-kenburns {
+  animation: wh-kenburns 34s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes wh-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate(1%, -1%);
+  }
+}
+
+.wh-glow {
+  background:
+    radial-gradient(ellipse 42% 32% at 70% 45%, rgba(168, 85, 247, 0.28), transparent 60%),
+    radial-gradient(ellipse 35% 28% at 25% 30%, rgba(251, 191, 36, 0.18), transparent 55%);
+  animation: wh-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes wh-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.wh-spark {
+  animation-name: wh-spark-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes wh-spark-fall {
+  0% {
+    transform: translateY(0) translateX(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(110vh) translateX(10px);
+    opacity: 0;
+  }
+}
+
+.wh-hud-chip {
+  clip-path: polygon(8% 0, 92% 0, 100% 30%, 100% 70%, 92% 100%, 8% 100%, 0 70%, 0 30%);
+  box-shadow:
+    0 0 0 2px rgba(196, 181, 253, 0.9),
+    0 0 14px rgba(167, 139, 250, 0.45),
+    0 0 24px rgba(251, 191, 36, 0.22);
+}
+
+.wh-meter-frame {
+  clip-path: polygon(12% 0, 88% 0, 100% 10%, 100% 90%, 88% 100%, 12% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(253, 230, 138, 0.95),
+    0 0 16px rgba(168, 85, 247, 0.45),
+    0 0 28px rgba(99, 102, 241, 0.28);
+}
+
+.wh-question-card {
+  box-shadow:
+    0 0 0 2px rgba(196, 181, 253, 0.85),
+    0 0 0 4px rgba(251, 191, 36, 0.28),
+    0 0 22px rgba(139, 92, 246, 0.4),
+    inset 0 0 40px rgba(0, 0, 0, 0.22);
+  background: linear-gradient(rgba(30, 27, 75, 0.82), rgba(15, 23, 42, 0.88));
+}
+
+.wh-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(253, 230, 138, 0.85),
+    0 0 16px rgba(167, 139, 250, 0.4),
+    0 0 28px rgba(251, 191, 36, 0.22);
+}
+
+.wh-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(253, 230, 138, 0.45),
+    0 0 22px rgba(168, 85, 247, 0.55),
+    0 0 36px rgba(251, 191, 36, 0.3);
 }
 
 /* —— Animal Krillion: jungle safari + wood HUD —— */
@@ -1025,12 +2489,62 @@
   .wp-kenburns,
   .wp-glow,
   .wp-spark,
+  .wh-kenburns,
+  .wh-glow,
+  .wh-spark,
   .sci-kenburns,
   .sci-glow,
   .sci-particle,
   .med-kenburns,
   .med-glow,
-  .med-particle {
+  .med-particle,
+  .geo-kenburns,
+  .geo-glow,
+  .geo-particle,
+  .spc-kenburns,
+  .spc-glow,
+  .spc-particle,
+  .mov-kenburns,
+  .mov-glow,
+  .mov-particle,
+  .food-kenburns,
+  .food-glow,
+  .food-particle,
+  .hist-kenburns,
+  .hist-glow,
+  .hist-particle,
+  .mus-kenburns,
+  .mus-glow,
+  .mus-particle,
+  .grd-kenburns,
+  .grd-glow,
+  .grd-particle,
+  .soc-kenburns,
+  .soc-glow,
+  .soc-particle,
+  .bbk-kenburns,
+  .bbk-glow,
+  .bbk-particle,
+  .pln-glow,
+  .doom-glow,
+  .doom-feed-a,
+  .doom-feed-b,
+  .doom-feed-c,
+  .doom-notif,
+  .doom-glitch,
+  .doom-glitch-2,
+  .unk-glow,
+  .unk-shard-a,
+  .unk-shard-b,
+  .unk-shard-c,
+  .unk-spark,
+  .ufc-glow,
+  .ufc-cage-ring,
+  .ufc-spot,
+  .bs-glow,
+  .bs-arena,
+  .bs-orb,
+  .bs-spark-row {
     animation: none !important;
   }
 }

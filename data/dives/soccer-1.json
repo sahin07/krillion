@@ -1,0 +1,119 @@
+{
+  "id": "soccer-1",
+  "title": "Soccer Krillion · Pitch Challenge",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "soc-1-p1",
+      "prompt": "Name a soccer / football position",
+      "answers": [
+        { "label": "Goalkeeper", "aliases": ["goalkeeper", "goalie", "keeper", "gk"], "points": 10, "tier": "plankton" },
+        { "label": "Striker", "aliases": ["striker", "forward", "centre forward", "center forward", "cf"], "points": 10, "tier": "plankton" },
+        { "label": "Midfielder", "aliases": ["midfielder", "midfield", "central midfielder", "cm"], "points": 10, "tier": "plankton" },
+        { "label": "Defender", "aliases": ["defender", "full back", "fullback", "centre back", "center back", "cb"], "points": 20, "tier": "too_clever" },
+        { "label": "Winger", "aliases": ["winger", "left winger", "right winger", "wing"], "points": 20, "tier": "too_clever" },
+        { "label": "Wing-back", "aliases": ["wing-back", "wingback", "wing back", "wb"], "points": 40, "tier": "schooler" },
+        { "label": "Holding midfielder", "aliases": ["holding midfielder", "defensive midfielder", "dm", "cdm", "anchor"], "points": 40, "tier": "schooler" },
+        { "label": "False nine", "aliases": ["false nine", "false 9", "false nine striker"], "points": 60, "tier": "rare" },
+        { "label": "Sweeper", "aliases": ["sweeper", "libero"], "points": 80, "tier": "deep_cut" },
+        { "label": "Trequartista", "aliases": ["trequartista", "number 10", "no 10", "playmaker"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "soc-1-p2",
+      "prompt": "Name a famous football club",
+      "answers": [
+        { "label": "Real Madrid", "aliases": ["real madrid", "madrid", "los blancos"], "points": 10, "tier": "plankton" },
+        { "label": "Manchester United", "aliases": ["manchester united", "man united", "man utd", "united"], "points": 10, "tier": "plankton" },
+        { "label": "Barcelona", "aliases": ["barcelona", "barca", "fc barcelona", "barça"], "points": 10, "tier": "plankton" },
+        { "label": "Liverpool", "aliases": ["liverpool", "liverpool fc", "lfc"], "points": 20, "tier": "too_clever" },
+        { "label": "Bayern Munich", "aliases": ["bayern munich", "bayern", "fc bayern", "bayern munchen", "bayern münchen"], "points": 20, "tier": "too_clever" },
+        { "label": "Ajax", "aliases": ["ajax", "ajax amsterdam", "afc ajax"], "points": 40, "tier": "schooler" },
+        { "label": "Benfica", "aliases": ["benfica", "sl benfica"], "points": 40, "tier": "schooler" },
+        { "label": "Porto", "aliases": ["porto", "fc porto", "futebol clube do porto"], "points": 60, "tier": "rare" },
+        { "label": "Celtic", "aliases": ["celtic", "celtic fc", "glasgow celtic"], "points": 60, "tier": "rare" },
+        { "label": "Red Star Belgrade", "aliases": ["red star belgrade", "crvena zvezda", "red star", "fk crvena zvezda"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "soc-1-p3",
+      "prompt": "Name a legendary footballer",
+      "answers": [
+        { "label": "Lionel Messi", "aliases": ["lionel messi", "messi", "leo messi"], "points": 10, "tier": "plankton" },
+        { "label": "Cristiano Ronaldo", "aliases": ["cristiano ronaldo", "ronaldo", "cr7", "cristiano"], "points": 10, "tier": "plankton" },
+        { "label": "Pelé", "aliases": ["pele", "pelé", "edson arantes"], "points": 20, "tier": "too_clever" },
+        { "label": "Diego Maradona", "aliases": ["diego maradona", "maradona"], "points": 20, "tier": "too_clever" },
+        { "label": "Zinedine Zidane", "aliases": ["zinedine zidane", "zidane", "zizou"], "points": 40, "tier": "schooler" },
+        { "label": "Johan Cruyff", "aliases": ["johan cruyff", "cruyff", "johan cruijff"], "points": 40, "tier": "schooler" },
+        { "label": "George Best", "aliases": ["george best", "best"], "points": 60, "tier": "rare" },
+        { "label": "Garrincha", "aliases": ["garrincha", "manuel francisco dos santos"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ferenc Puskás", "aliases": ["ferenc puskas", "puskas", "ferenc puskás"], "points": 80, "tier": "deep_cut" },
+        { "label": "Lev Yashin", "aliases": ["lev yashin", "yashin", "black spider"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "soc-1-p4",
+      "prompt": "Name a football competition or trophy",
+      "answers": [
+        { "label": "World Cup", "aliases": ["world cup", "fifa world cup", "the world cup"], "points": 10, "tier": "plankton" },
+        { "label": "Champions League", "aliases": ["champions league", "uefa champions league", "ucl", "european cup"], "points": 10, "tier": "plankton" },
+        { "label": "Premier League", "aliases": ["premier league", "epl", "english premier league"], "points": 20, "tier": "too_clever" },
+        { "label": "Copa América", "aliases": ["copa america", "copa américa"], "points": 20, "tier": "too_clever" },
+        { "label": "Europa League", "aliases": ["europa league", "uefa europa league", "uel"], "points": 40, "tier": "schooler" },
+        { "label": "FA Cup", "aliases": ["fa cup", "the fa cup", "football association challenge cup"], "points": 40, "tier": "schooler" },
+        { "label": "Copa Libertadores", "aliases": ["copa libertadores", "libertadores"], "points": 60, "tier": "rare" },
+        { "label": "Club World Cup", "aliases": ["club world cup", "fifa club world cup"], "points": 60, "tier": "rare" },
+        { "label": "Conference League", "aliases": ["conference league", "uefa conference league", "europa conference league"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ballon d'Or", "aliases": ["ballon d'or", "ballon dor", "golden ball"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "soc-1-p5",
+      "prompt": "Name a famous football stadium",
+      "answers": [
+        { "label": "Camp Nou", "aliases": ["camp nou", "nou camp", "spotify camp nou"], "points": 10, "tier": "plankton" },
+        { "label": "Wembley", "aliases": ["wembley", "wembley stadium"], "points": 10, "tier": "plankton" },
+        { "label": "Old Trafford", "aliases": ["old trafford"], "points": 20, "tier": "too_clever" },
+        { "label": "Santiago Bernabéu", "aliases": ["santiago bernabeu", "bernabeu", "santiago bernabéu"], "points": 20, "tier": "too_clever" },
+        { "label": "Anfield", "aliases": ["anfield"], "points": 20, "tier": "too_clever" },
+        { "label": "San Siro", "aliases": ["san siro", "giuseppe meazza"], "points": 40, "tier": "schooler" },
+        { "label": "Allianz Arena", "aliases": ["allianz arena", "allianz"], "points": 40, "tier": "schooler" },
+        { "label": "Maracanã", "aliases": ["maracana", "maracanã", "estadio do maracana"], "points": 60, "tier": "rare" },
+        { "label": "Signal Iduna Park", "aliases": ["signal iduna park", "westfalenstadion", "westfalen"], "points": 80, "tier": "deep_cut" },
+        { "label": "La Bombonera", "aliases": ["la bombonera", "bombonera", "estadio alberto j. armando"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "soc-1-p6",
+      "prompt": "Name a football tactic, formation, or style",
+      "answers": [
+        { "label": "4-4-2", "aliases": ["4-4-2", "442", "four four two"], "points": 10, "tier": "plankton" },
+        { "label": "4-3-3", "aliases": ["4-3-3", "433", "four three three"], "points": 10, "tier": "plankton" },
+        { "label": "Pressing", "aliases": ["pressing", "high press", "gegenpress", "gegenpressing"], "points": 20, "tier": "too_clever" },
+        { "label": "Tiki-taka", "aliases": ["tiki-taka", "tiki taka", "tikitaka"], "points": 20, "tier": "too_clever" },
+        { "label": "3-5-2", "aliases": ["3-5-2", "352", "three five two"], "points": 40, "tier": "schooler" },
+        { "label": "Counter-attack", "aliases": ["counter-attack", "counter attack", "counterattack", "on the break"], "points": 40, "tier": "schooler" },
+        { "label": "Catenaccio", "aliases": ["catenaccio"], "points": 60, "tier": "rare" },
+        { "label": "Total Football", "aliases": ["total football", "totaalvoetbal"], "points": 60, "tier": "rare" },
+        { "label": "Park the bus", "aliases": ["park the bus", "parking the bus"], "points": 80, "tier": "deep_cut" },
+        { "label": "Inverted full-back", "aliases": ["inverted full-back", "inverted fullback", "inverted wing-back"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "soc-1-p7",
+      "prompt": "Name a football rule, foul, or referee call",
+      "answers": [
+        { "label": "Offside", "aliases": ["offside", "offsides"], "points": 10, "tier": "plankton" },
+        { "label": "Penalty", "aliases": ["penalty", "penalty kick", "pk", "spot kick"], "points": 10, "tier": "plankton" },
+        { "label": "Yellow card", "aliases": ["yellow card", "booking", "caution"], "points": 20, "tier": "too_clever" },
+        { "label": "Red card", "aliases": ["red card", "sending off", "dismissal"], "points": 20, "tier": "too_clever" },
+        { "label": "Handball", "aliases": ["handball", "hand ball", "handling"], "points": 20, "tier": "too_clever" },
+        { "label": "VAR", "aliases": ["var", "video assistant referee"], "points": 40, "tier": "schooler" },
+        { "label": "Advantage", "aliases": ["advantage", "play advantage"], "points": 40, "tier": "schooler" },
+        { "label": "Throw-in", "aliases": ["throw-in", "throw in"], "points": 40, "tier": "schooler" },
+        { "label": "Indirect free kick", "aliases": ["indirect free kick", "indirect free-kick"], "points": 80, "tier": "deep_cut" },
+        { "label": "Six-second rule", "aliases": ["six-second rule", "6 second rule", "goalkeeper six seconds"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

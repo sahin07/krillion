@@ -1,0 +1,119 @@
+{
+  "id": "history-1",
+  "title": "History Krillion · Chronicle Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "hist-1-p1",
+      "prompt": "Name a famous empire or kingdom",
+      "answers": [
+        { "label": "Roman Empire", "aliases": ["roman empire", "rome", "roman"], "points": 10, "tier": "plankton" },
+        { "label": "British Empire", "aliases": ["british empire", "britain"], "points": 10, "tier": "plankton" },
+        { "label": "Ottoman Empire", "aliases": ["ottoman empire", "ottoman", "ottomans"], "points": 20, "tier": "too_clever" },
+        { "label": "Mongol Empire", "aliases": ["mongol empire", "mongol", "mongols"], "points": 20, "tier": "too_clever" },
+        { "label": "Byzantine Empire", "aliases": ["byzantine empire", "byzantine", "byzantium", "eastern roman empire"], "points": 40, "tier": "schooler" },
+        { "label": "Mughal Empire", "aliases": ["mughal empire", "mughal", "mogul empire"], "points": 40, "tier": "schooler" },
+        { "label": "Aksum", "aliases": ["aksum", "axum", "kingdom of aksum", "aksumite empire"], "points": 60, "tier": "rare" },
+        { "label": "Khmer Empire", "aliases": ["khmer empire", "khmer", "angkor empire"], "points": 80, "tier": "deep_cut" },
+        { "label": "Srivijaya", "aliases": ["srivijaya", "srivijayan empire"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Kanem-Bornu", "aliases": ["kanem-bornu", "kanem bornu", "bornu empire", "kanem empire"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hist-1-p2",
+      "prompt": "Name a famous historical battle or war",
+      "answers": [
+        { "label": "World War II", "aliases": ["world war ii", "ww2", "wwii", "second world war"], "points": 10, "tier": "plankton" },
+        { "label": "World War I", "aliases": ["world war i", "ww1", "wwi", "first world war"], "points": 10, "tier": "plankton" },
+        { "label": "Battle of Waterloo", "aliases": ["waterloo", "battle of waterloo"], "points": 20, "tier": "too_clever" },
+        { "label": "Battle of Hastings", "aliases": ["hastings", "battle of hastings"], "points": 20, "tier": "too_clever" },
+        { "label": "Battle of Thermopylae", "aliases": ["thermopylae", "battle of thermopylae"], "points": 40, "tier": "schooler" },
+        { "label": "Battle of Stalingrad", "aliases": ["stalingrad", "battle of stalingrad"], "points": 40, "tier": "schooler" },
+        { "label": "Battle of Lepanto", "aliases": ["lepanto", "battle of lepanto"], "points": 60, "tier": "rare" },
+        { "label": "Battle of Ain Jalut", "aliases": ["ain jalut", "battle of ain jalut", "ayn jalut"], "points": 80, "tier": "deep_cut" },
+        { "label": "Battle of Talas", "aliases": ["talas", "battle of talas", "battle of artlakh"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Battle of Diu", "aliases": ["diu", "battle of diu"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hist-1-p3",
+      "prompt": "Name a famous historical figure",
+      "answers": [
+        { "label": "Cleopatra", "aliases": ["cleopatra", "cleopatra vii"], "points": 10, "tier": "plankton" },
+        { "label": "Napoleon", "aliases": ["napoleon", "napoleon bonaparte", "bonaparte"], "points": 10, "tier": "plankton" },
+        { "label": "Alexander the Great", "aliases": ["alexander", "alexander the great", "alexander of macedon"], "points": 20, "tier": "too_clever" },
+        { "label": "Genghis Khan", "aliases": ["genghis khan", "chinggis khan", "temujin"], "points": 20, "tier": "too_clever" },
+        { "label": "Hatshepsut", "aliases": ["hatshepsut"], "points": 40, "tier": "schooler" },
+        { "label": "Ashoka", "aliases": ["ashoka", "ashoka the great", "asoka"], "points": 40, "tier": "schooler" },
+        { "label": "Mansa Musa", "aliases": ["mansa musa", "musa of mali"], "points": 60, "tier": "rare" },
+        { "label": "Zenobia", "aliases": ["zenobia", "queen zenobia"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sejong the Great", "aliases": ["sejong", "sejong the great", "king sejong"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Tomyris", "aliases": ["tomyris", "queen tomyris"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hist-1-p4",
+      "prompt": "Name an ancient civilization or culture",
+      "answers": [
+        { "label": "Egypt", "aliases": ["egypt", "ancient egypt", "egyptian"], "points": 10, "tier": "plankton" },
+        { "label": "Greece", "aliases": ["greece", "ancient greece", "greek"], "points": 10, "tier": "plankton" },
+        { "label": "Maya", "aliases": ["maya", "mayan", "mayan civilization"], "points": 20, "tier": "too_clever" },
+        { "label": "Inca", "aliases": ["inca", "inkas", "inca empire", "incan"], "points": 20, "tier": "too_clever" },
+        { "label": "Sumer", "aliases": ["sumer", "sumerian", "sumerians"], "points": 40, "tier": "schooler" },
+        { "label": "Phoenicia", "aliases": ["phoenicia", "phoenician", "phoenicians"], "points": 40, "tier": "schooler" },
+        { "label": "Nok", "aliases": ["nok", "nok culture"], "points": 60, "tier": "rare" },
+        { "label": "Harappa", "aliases": ["harappa", "harappan", "indus valley", "indus civilization"], "points": 60, "tier": "rare" },
+        { "label": "Olmec", "aliases": ["olmec", "olmecs"], "points": 80, "tier": "deep_cut" },
+        { "label": "Norte Chico", "aliases": ["norte chico", "caral", "caral-supe"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hist-1-p5",
+      "prompt": "Name a historical invention, document, or reform",
+      "answers": [
+        { "label": "Printing press", "aliases": ["printing press", "gutenberg press"], "points": 10, "tier": "plankton" },
+        { "label": "Magna Carta", "aliases": ["magna carta"], "points": 20, "tier": "too_clever" },
+        { "label": "Wheel", "aliases": ["wheel", "the wheel"], "points": 10, "tier": "plankton" },
+        { "label": "Gunpowder", "aliases": ["gunpowder"], "points": 20, "tier": "too_clever" },
+        { "label": "Code of Hammurabi", "aliases": ["hammurabi", "code of hammurabi", "hammurabi's code"], "points": 40, "tier": "schooler" },
+        { "label": "Rosetta Stone", "aliases": ["rosetta stone", "rosetta"], "points": 40, "tier": "schooler" },
+        { "label": "Hangul", "aliases": ["hangul", "korean alphabet"], "points": 60, "tier": "rare" },
+        { "label": "Edict of Milan", "aliases": ["edict of milan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Treaty of Tordesillas", "aliases": ["tordesillas", "treaty of tordesillas"], "points": 80, "tier": "deep_cut" },
+        { "label": "Constitution of Medina", "aliases": ["constitution of medina", "charter of medina"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hist-1-p6",
+      "prompt": "Name a landmark, city, or site important in history",
+      "answers": [
+        { "label": "Rome", "aliases": ["rome", "city of rome"], "points": 10, "tier": "plankton" },
+        { "label": "Athens", "aliases": ["athens"], "points": 10, "tier": "plankton" },
+        { "label": "Constantinople", "aliases": ["constantinople", "byzantium", "istanbul historically"], "points": 20, "tier": "too_clever" },
+        { "label": "Machu Picchu", "aliases": ["machu picchu", "machupicchu"], "points": 20, "tier": "too_clever" },
+        { "label": "Timbuktu", "aliases": ["timbuktu", "tombouctou"], "points": 40, "tier": "schooler" },
+        { "label": "Petra", "aliases": ["petra"], "points": 40, "tier": "schooler" },
+        { "label": "Great Zimbabwe", "aliases": ["great zimbabwe", "zimbabwe ruins"], "points": 60, "tier": "rare" },
+        { "label": "Angkor Wat", "aliases": ["angkor wat", "angkor"], "points": 40, "tier": "schooler" },
+        { "label": "Ctesiphon", "aliases": ["ctesiphon"], "points": 80, "tier": "deep_cut" },
+        { "label": "Mohenjo-daro", "aliases": ["mohenjo-daro", "mohenjo daro", "mohenjodaro"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hist-1-p7",
+      "prompt": "Name a historical era, dynasty, or period",
+      "answers": [
+        { "label": "Renaissance", "aliases": ["renaissance", "the renaissance"], "points": 10, "tier": "plankton" },
+        { "label": "Middle Ages", "aliases": ["middle ages", "medieval", "medieval period", "dark ages"], "points": 10, "tier": "plankton" },
+        { "label": "Industrial Revolution", "aliases": ["industrial revolution"], "points": 20, "tier": "too_clever" },
+        { "label": "Ming Dynasty", "aliases": ["ming", "ming dynasty"], "points": 20, "tier": "too_clever" },
+        { "label": "Heian period", "aliases": ["heian", "heian period"], "points": 40, "tier": "schooler" },
+        { "label": "Gupta Empire", "aliases": ["gupta", "gupta empire", "gupta period"], "points": 40, "tier": "schooler" },
+        { "label": "Abbasid Caliphate", "aliases": ["abbasid", "abbasid caliphate", "abbasids"], "points": 60, "tier": "rare" },
+        { "label": "Joseon Dynasty", "aliases": ["joseon", "joseon dynasty", "choson"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ptolemaic period", "aliases": ["ptolemaic", "ptolemaic period", "ptolemaic egypt"], "points": 80, "tier": "deep_cut" },
+        { "label": "Nara period", "aliases": ["nara", "nara period"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

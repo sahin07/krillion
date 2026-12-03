@@ -7,8 +7,17 @@ type Props = {
   title: string;
   description: string;
   activeId: string;
-  /** ocean / minecraft / cinematic / cosmic / jungle / wordplay / science / medical — pixel H1; tone changes accent color */
-  tone?: 'ocean' | 'minecraft' | 'cinematic' | 'cosmic' | 'jungle' | 'wordplay' | 'science' | 'medical';
+  /** ocean / minecraft / cinematic / cosmic / jungle / wordplay / science / medical / geography — pixel H1; tone changes accent color */
+  tone?:
+    | 'ocean'
+    | 'minecraft'
+    | 'cinematic'
+    | 'cosmic'
+    | 'jungle'
+    | 'wordplay'
+    | 'science'
+    | 'medical'
+    | 'geography';
 };
 
 export default function GamePageIntro({ title, description, activeId, tone = 'ocean' }: Props) {
@@ -27,7 +36,9 @@ export default function GamePageIntro({ title, description, activeId, tone = 'oc
                 ? 'border-cyan-300 bg-cyan-500/20 text-cyan-100'
                 : tone === 'medical'
                   ? 'border-sky-300 bg-sky-500/20 text-sky-100'
-                  : 'border-cyan-400 bg-cyan-500/15 text-cyan-100';
+                  : tone === 'geography'
+                    ? 'border-teal-300 bg-teal-500/20 text-teal-100'
+                    : 'border-cyan-400 bg-cyan-500/15 text-cyan-100';
   const pillIdle =
     tone === 'minecraft'
       ? 'border-white/15 bg-black/30 text-slate-300 hover:border-emerald-400/50 hover:text-white'
@@ -43,7 +54,9 @@ export default function GamePageIntro({ title, description, activeId, tone = 'oc
                 ? 'border-white/15 bg-black/30 text-slate-300 hover:border-cyan-300/50 hover:text-white'
                 : tone === 'medical'
                   ? 'border-white/15 bg-black/30 text-slate-300 hover:border-sky-300/50 hover:text-white'
-                  : 'border-white/15 bg-black/30 text-slate-300 hover:border-cyan-400/50 hover:text-white';
+                  : tone === 'geography'
+                    ? 'border-white/15 bg-black/30 text-slate-300 hover:border-teal-300/50 hover:text-white'
+                    : 'border-white/15 bg-black/30 text-slate-300 hover:border-cyan-400/50 hover:text-white';
 
   const titleShadow =
     tone === 'minecraft'
@@ -60,7 +73,9 @@ export default function GamePageIntro({ title, description, activeId, tone = 'oc
                 ? '[text-shadow:3px_0_0_#0369a1,-2px_0_0_#22d3ee,0_0_28px_rgba(34,211,238,0.4)]'
                 : tone === 'medical'
                   ? '[text-shadow:3px_0_0_#0e7490,-2px_0_0_#38bdf8,0_0_28px_rgba(56,189,248,0.4)]'
-                  : '[text-shadow:4px_0_0_#7c3aed,-3px_0_0_#22d3ee,0_0_28px_rgba(167,139,250,0.35)]';
+                  : tone === 'geography'
+                    ? '[text-shadow:3px_0_0_#0f766e,-2px_0_0_#5eead4,0_0_28px_rgba(45,212,191,0.4)]'
+                    : '[text-shadow:4px_0_0_#7c3aed,-3px_0_0_#22d3ee,0_0_28px_rgba(167,139,250,0.35)]';
 
   // Same pixel hero as Daily Dive / OIK / Cosmillion — tone only changes accent color
   const titleFont = pixelFont.className;

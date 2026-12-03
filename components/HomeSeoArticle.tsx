@@ -113,11 +113,15 @@ const SIMILAR = [
 const FAQS = [
   {
     q: 'What is Krillion?',
-    a: 'Krillion is rare-answer trivia: many answers can be valid, and uncommon correct ones score more. On KrillionPro that score becomes ocean depth — Daily Dive, Unlimited, or themed packs in the browser.',
+    a: 'Krillion is rare-answer trivia: many answers can be valid, and uncommon correct ones score more. On KrillionPro that score becomes ocean depth — Daily Dive, Unlimited, or themed packs in the browser. For the word itself (made-up number vs the game), see What is a Krillion?',
   },
   {
     q: 'What is a Krillion game?',
     a: 'A Krillion game is rare-answer trivia with open prompts. Correct uncommon answers score more. Play Daily Krillion, Unlimited, or themed packs free on KrillionPro.',
+  },
+  {
+    q: 'Is a krillion a real number?',
+    a: 'No. Like zillion or gazillion, it is playful slang for a huge amount — not an official power of ten. Full meaning, real -illion names, and the game name are covered on What is a Krillion?',
   },
   {
     q: 'Can I play Krillion online?',
@@ -158,6 +162,14 @@ const FAQS = [
   {
     q: 'Is Krillion AI?',
     a: 'Judging uses curated answer lists and rarity tiers — not a chatbot inventing scores on the fly.',
+  },
+  {
+    q: 'Where do the answers come from?',
+    a: 'Curated banks per pack, with aliases and rarity tiers. We review refused correct answers by hand when expanding packs — contact us with the prompt and what you typed.',
+  },
+  {
+    q: 'Where are Privacy and Terms?',
+    a: 'Footer links cover Privacy Policy, Terms of Use, Contact, and About. Progress like streaks stays in your browser; answers are sent only to score the dive.',
   },
   {
     q: 'Is it spelled Krillion, Krilion or Kirllion?',
@@ -317,6 +329,31 @@ export default function HomeSeoArticle() {
           </ul>
         </section>
 
+        <section className="mt-14 max-w-3xl" aria-labelledby="answers-heading">
+          <h3 id="answers-heading" className={`${displayFont.className} text-2xl font-bold text-white sm:text-3xl`}>
+            Where the answers come from
+          </h3>
+          <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
+            <p>
+              Judging is not a chatbot inventing scores. Each mode uses a curated answer bank with spelling aliases and
+              rarity tiers written for that pack. When you submit, the game checks your text against that bank and
+              returns a tier — or a miss.
+            </p>
+            <p>
+              Missed a correct answer? Email us with the prompt and what you typed. We review refusals by hand when we
+              expand packs. More on that in{' '}
+              <Link href="/is-krillion-ai" className="font-semibold text-cyan-300 hover:underline">
+                Is Krillion AI?
+              </Link>{' '}
+              and{' '}
+              <Link href="/about" className="font-semibold text-cyan-300 hover:underline">
+                About
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+
         <section className="mt-14" aria-labelledby="rarity-heading">
           <h3 id="rarity-heading" className={`${displayFont.className} text-2xl font-bold text-white sm:text-3xl`}>
             How KrillionPro decides what is rare
@@ -327,9 +364,10 @@ export default function HomeSeoArticle() {
               meter.
             </p>
             <p>
-              On KrillionPro, each prompt ships with a curated answer bank and tier labels. That keeps scoring fair and
-              readable: after a hit you see the accepted label, the tier name, and the points — so you learn what “deep”
-              looks like without a spoiler dump of today’s answers.
+              On KrillionPro, each prompt ships with a curated answer bank and tier labels — not live “how many other
+              players typed this today” percentages. That keeps scoring fair and readable: after a hit you see the
+              accepted label, the tier name, and the points — so you learn what “deep” looks like without a spoiler dump
+              of today’s answers.
             </p>
             <p>
               Two answers can both be valid. The uncommon one is worth more. That is the Krillion twist — measured by

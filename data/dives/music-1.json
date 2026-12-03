@@ -1,0 +1,118 @@
+{
+  "id": "music-1",
+  "title": "Music Krillion · Conservatory Set",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "mus-1-p1",
+      "prompt": "Name a musical instrument",
+      "answers": [
+        { "label": "Piano", "aliases": ["piano", "grand piano"], "points": 10, "tier": "plankton" },
+        { "label": "Guitar", "aliases": ["guitar", "acoustic guitar", "electric guitar"], "points": 10, "tier": "plankton" },
+        { "label": "Violin", "aliases": ["violin", "fiddle"], "points": 20, "tier": "too_clever" },
+        { "label": "Trumpet", "aliases": ["trumpet"], "points": 20, "tier": "too_clever" },
+        { "label": "Oboe", "aliases": ["oboe"], "points": 40, "tier": "schooler" },
+        { "label": "Theremin", "aliases": ["theremin"], "points": 60, "tier": "rare" },
+        { "label": "Balalaika", "aliases": ["balalaika"], "points": 80, "tier": "deep_cut" },
+        { "label": "Nyckelharpa", "aliases": ["nyckelharpa", "key harp"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Crumhorn", "aliases": ["crumhorn", "krummhorn"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mus-1-p2",
+      "prompt": "Name a music genre or style",
+      "answers": [
+        { "label": "Jazz", "aliases": ["jazz"], "points": 10, "tier": "plankton" },
+        { "label": "Rock", "aliases": ["rock", "rock music"], "points": 10, "tier": "plankton" },
+        { "label": "Blues", "aliases": ["blues"], "points": 20, "tier": "too_clever" },
+        { "label": "Classical", "aliases": ["classical", "classical music"], "points": 20, "tier": "too_clever" },
+        { "label": "Bossa nova", "aliases": ["bossa nova", "bossa"], "points": 40, "tier": "schooler" },
+        { "label": "Dub", "aliases": ["dub", "dub music"], "points": 60, "tier": "rare" },
+        { "label": "Highlife", "aliases": ["highlife"], "points": 80, "tier": "deep_cut" },
+        { "label": "Krautrock", "aliases": ["krautrock"], "points": 80, "tier": "deep_cut" },
+        { "label": "Juke", "aliases": ["juke", "footwork", "chicago juke"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Cumbia", "aliases": ["cumbia"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "mus-1-p3",
+      "prompt": "Name a famous composer",
+      "answers": [
+        { "label": "Beethoven", "aliases": ["beethoven", "ludwig van beethoven"], "points": 10, "tier": "plankton" },
+        { "label": "Mozart", "aliases": ["mozart", "wolfgang amadeus mozart"], "points": 10, "tier": "plankton" },
+        { "label": "Bach", "aliases": ["bach", "johann sebastian bach", "js bach"], "points": 20, "tier": "too_clever" },
+        { "label": "Chopin", "aliases": ["chopin", "frederic chopin", "frédéric chopin"], "points": 20, "tier": "too_clever" },
+        { "label": "Debussy", "aliases": ["debussy", "claude debussy"], "points": 40, "tier": "schooler" },
+        { "label": "Hildegard of Bingen", "aliases": ["hildegard", "hildegard of bingen", "hildegard von bingen"], "points": 60, "tier": "rare" },
+        { "label": "Satie", "aliases": ["satie", "erik satie"], "points": 60, "tier": "rare" },
+        { "label": "Messiaen", "aliases": ["messiaen", "olivier messiaen"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gesualdo", "aliases": ["gesualdo", "carlo gesualdo"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Byrd", "aliases": ["byrd", "william byrd"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mus-1-p4",
+      "prompt": "Name a music theory term or form",
+      "answers": [
+        { "label": "Chord", "aliases": ["chord", "chords"], "points": 10, "tier": "plankton" },
+        { "label": "Scale", "aliases": ["scale", "scales"], "points": 10, "tier": "plankton" },
+        { "label": "Tempo", "aliases": ["tempo"], "points": 20, "tier": "too_clever" },
+        { "label": "Harmony", "aliases": ["harmony"], "points": 20, "tier": "too_clever" },
+        { "label": "Cadence", "aliases": ["cadence"], "points": 40, "tier": "schooler" },
+        { "label": "Counterpoint", "aliases": ["counterpoint", "contrapuntal"], "points": 40, "tier": "schooler" },
+        { "label": "Ostinato", "aliases": ["ostinato"], "points": 60, "tier": "rare" },
+        { "label": "Hemiola", "aliases": ["hemiola"], "points": 80, "tier": "deep_cut" },
+        { "label": "Schenkerian analysis", "aliases": ["schenkerian", "schenkerian analysis", "schenker"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Isorhythm", "aliases": ["isorhythm", "isorhythmic"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mus-1-p5",
+      "prompt": "Name a famous singer, band, or performing artist",
+      "answers": [
+        { "label": "The Beatles", "aliases": ["beatles", "the beatles"], "points": 10, "tier": "plankton" },
+        { "label": "Elvis Presley", "aliases": ["elvis", "elvis presley"], "points": 10, "tier": "plankton" },
+        { "label": "Miles Davis", "aliases": ["miles davis", "miles"], "points": 20, "tier": "too_clever" },
+        { "label": "Aretha Franklin", "aliases": ["aretha", "aretha franklin"], "points": 20, "tier": "too_clever" },
+        { "label": "Nina Simone", "aliases": ["nina simone", "simone"], "points": 40, "tier": "schooler" },
+        { "label": "Fela Kuti", "aliases": ["fela", "fela kuti"], "points": 60, "tier": "rare" },
+        { "label": "Ravi Shankar", "aliases": ["ravi shankar", "shankar"], "points": 60, "tier": "rare" },
+        { "label": "Alice Coltrane", "aliases": ["alice coltrane"], "points": 80, "tier": "deep_cut" },
+        { "label": "Youssou N'Dour", "aliases": ["youssou ndour", "youssou n'dour", "ndour"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Nusrat Fateh Ali Khan", "aliases": ["nusrat", "nusrat fateh ali khan", "nfak"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mus-1-p6",
+      "prompt": "Name a song form, dance, or ensemble type",
+      "answers": [
+        { "label": "Symphony", "aliases": ["symphony", "symphonies"], "points": 10, "tier": "plankton" },
+        { "label": "Opera", "aliases": ["opera"], "points": 10, "tier": "plankton" },
+        { "label": "Sonata", "aliases": ["sonata"], "points": 20, "tier": "too_clever" },
+        { "label": "Concerto", "aliases": ["concerto"], "points": 20, "tier": "too_clever" },
+        { "label": "Fugue", "aliases": ["fugue"], "points": 40, "tier": "schooler" },
+        { "label": "String quartet", "aliases": ["string quartet", "quartet"], "points": 40, "tier": "schooler" },
+        { "label": "Galliard", "aliases": ["galliard"], "points": 80, "tier": "deep_cut" },
+        { "label": "Passacaglia", "aliases": ["passacaglia"], "points": 60, "tier": "rare" },
+        { "label": "Motet", "aliases": ["motet"], "points": 60, "tier": "rare" },
+        { "label": "Rondeau", "aliases": ["rondeau", "formes fixes rondeau"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "mus-1-p7",
+      "prompt": "Name something from recording, production, or music tech",
+      "answers": [
+        { "label": "Microphone", "aliases": ["microphone", "mic", "mike"], "points": 10, "tier": "plankton" },
+        { "label": "Vinyl", "aliases": ["vinyl", "record", "lp"], "points": 10, "tier": "plankton" },
+        { "label": "Synthesizer", "aliases": ["synthesizer", "synth", "synthesiser"], "points": 20, "tier": "too_clever" },
+        { "label": "MIDI", "aliases": ["midi"], "points": 20, "tier": "too_clever" },
+        { "label": "Sampler", "aliases": ["sampler", "sampling"], "points": 40, "tier": "schooler" },
+        { "label": "Reverb", "aliases": ["reverb", "reverberation"], "points": 40, "tier": "schooler" },
+        { "label": "Tape delay", "aliases": ["tape delay", "echo"], "points": 60, "tier": "rare" },
+        { "label": "Vocoder", "aliases": ["vocoder"], "points": 60, "tier": "rare" },
+        { "label": "Mellotron", "aliases": ["mellotron"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ondes Martenot", "aliases": ["ondes martenot", "onde martenot", "martenot"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

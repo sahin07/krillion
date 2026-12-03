@@ -5,9 +5,19 @@ import Footer from '@/components/Footer';
 import { bodyFont, pixelFont } from '@/lib/fonts';
 
 const GUIDE_LINKS = [
+  { href: '/how-to-play-krillion', label: 'How to play Krillion' },
+  { href: '/what-is-a-krillion', label: 'What is a Krillion?' },
+  { href: '/unkrillion', label: 'Unkrillion' },
+  { href: '/doomscrolling-krillion', label: 'Doomscrolling Krillion' },
   { href: '/one-in-a-krillion', label: 'One in a Krillion' },
   { href: '/guides/too-clever', label: 'Too Clever tips' },
   { href: '/guides/answers-today', label: 'Answers today (hints)' },
+  { href: '/is-krillion-ai', label: 'Is Krillion AI?' },
+  { href: '/i-am-one-in-a-krillion', label: 'I am one in a krillion' },
+  { href: '/curryillion', label: 'Curryillion' },
+  { href: '/footbillion', label: 'Footbillion' },
+  { href: '/kegillion', label: 'Kegillion' },
+  { href: '/krillion-archive', label: 'Krillion Archive' },
 ] as const;
 
 export default function GuideShell({

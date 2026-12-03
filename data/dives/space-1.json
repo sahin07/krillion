@@ -1,0 +1,120 @@
+{
+  "id": "space-1",
+  "title": "Space Krillion · Orbital Expedition",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "spc-1-p1",
+      "prompt": "Name a planet in our solar system",
+      "answers": [
+        { "label": "Mars", "aliases": ["mars", "the red planet"], "points": 10, "tier": "plankton" },
+        { "label": "Jupiter", "aliases": ["jupiter"], "points": 10, "tier": "plankton" },
+        { "label": "Saturn", "aliases": ["saturn"], "points": 20, "tier": "too_clever" },
+        { "label": "Venus", "aliases": ["venus"], "points": 20, "tier": "too_clever" },
+        { "label": "Neptune", "aliases": ["neptune"], "points": 40, "tier": "schooler" },
+        { "label": "Uranus", "aliases": ["uranus"], "points": 40, "tier": "schooler" },
+        { "label": "Mercury", "aliases": ["mercury"], "points": 40, "tier": "schooler" },
+        { "label": "Earth", "aliases": ["earth", "terra"], "points": 10, "tier": "plankton" },
+        { "label": "Pluto", "aliases": ["pluto"], "points": 60, "tier": "rare" },
+        { "label": "Ceres", "aliases": ["ceres"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "spc-1-p2",
+      "prompt": "Name a spacecraft, probe, or rover",
+      "answers": [
+        { "label": "Voyager", "aliases": ["voyager", "voyager 1", "voyager 2"], "points": 10, "tier": "plankton" },
+        { "label": "Apollo", "aliases": ["apollo", "apollo program", "apollo 11"], "points": 10, "tier": "plankton" },
+        { "label": "Hubble", "aliases": ["hubble", "hubble space telescope", "hst"], "points": 20, "tier": "too_clever" },
+        { "label": "Curiosity", "aliases": ["curiosity", "curiosity rover", "mars science laboratory"], "points": 20, "tier": "too_clever" },
+        { "label": "Cassini", "aliases": ["cassini", "cassini-huygens", "cassini huygens"], "points": 40, "tier": "schooler" },
+        { "label": "New Horizons", "aliases": ["new horizons"], "points": 40, "tier": "schooler" },
+        { "label": "Juno", "aliases": ["juno", "juno spacecraft"], "points": 60, "tier": "rare" },
+        { "label": "Parker Solar Probe", "aliases": ["parker", "parker solar probe", "psp"], "points": 80, "tier": "deep_cut" },
+        { "label": "OSIRIS-REx", "aliases": ["osiris-rex", "osiris rex", "osirisrex"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Hayabusa2", "aliases": ["hayabusa2", "hayabusa 2", "hayabusa"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "spc-1-p3",
+      "prompt": "Name a moon of another planet",
+      "answers": [
+        { "label": "Titan", "aliases": ["titan"], "points": 10, "tier": "plankton" },
+        { "label": "Europa", "aliases": ["europa"], "points": 10, "tier": "plankton" },
+        { "label": "Io", "aliases": ["io"], "points": 20, "tier": "too_clever" },
+        { "label": "Ganymede", "aliases": ["ganymede"], "points": 20, "tier": "too_clever" },
+        { "label": "Callisto", "aliases": ["callisto"], "points": 40, "tier": "schooler" },
+        { "label": "Enceladus", "aliases": ["enceladus"], "points": 40, "tier": "schooler" },
+        { "label": "Triton", "aliases": ["triton"], "points": 60, "tier": "rare" },
+        { "label": "Phobos", "aliases": ["phobos"], "points": 80, "tier": "deep_cut" },
+        { "label": "Deimos", "aliases": ["deimos"], "points": 80, "tier": "deep_cut" },
+        { "label": "Miranda", "aliases": ["miranda"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "spc-1-p4",
+      "prompt": "Name a galaxy, nebula, or deep-space object",
+      "answers": [
+        { "label": "Milky Way", "aliases": ["milky way", "the milky way"], "points": 10, "tier": "plankton" },
+        { "label": "Andromeda", "aliases": ["andromeda", "andromeda galaxy", "m31"], "points": 10, "tier": "plankton" },
+        { "label": "Orion Nebula", "aliases": ["orion nebula", "orion", "m42"], "points": 20, "tier": "too_clever" },
+        { "label": "Black hole", "aliases": ["black hole", "blackhole"], "points": 20, "tier": "too_clever" },
+        { "label": "Crab Nebula", "aliases": ["crab nebula", "m1", "crab"], "points": 40, "tier": "schooler" },
+        { "label": "Whirlpool Galaxy", "aliases": ["whirlpool", "whirlpool galaxy", "m51"], "points": 60, "tier": "rare" },
+        { "label": "Sombrero Galaxy", "aliases": ["sombrero", "sombrero galaxy", "m104"], "points": 80, "tier": "deep_cut" },
+        { "label": "Pillars of Creation", "aliases": ["pillars of creation", "eagle nebula pillars"], "points": 80, "tier": "deep_cut" },
+        { "label": "Cartwheel Galaxy", "aliases": ["cartwheel", "cartwheel galaxy"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Hoag's Object", "aliases": ["hoag's object", "hoags object", "hoag object"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "spc-1-p5",
+      "prompt": "Name a rocket, launch vehicle, or space agency",
+      "answers": [
+        { "label": "NASA", "aliases": ["nasa", "national aeronautics and space administration"], "points": 10, "tier": "plankton" },
+        { "label": "SpaceX", "aliases": ["spacex", "space x"], "points": 10, "tier": "plankton" },
+        { "label": "Falcon 9", "aliases": ["falcon 9", "falcon9"], "points": 20, "tier": "too_clever" },
+        { "label": "Saturn V", "aliases": ["saturn v", "saturn 5", "saturnv"], "points": 20, "tier": "too_clever" },
+        { "label": "ESA", "aliases": ["esa", "european space agency"], "points": 40, "tier": "schooler" },
+        { "label": "Ariane", "aliases": ["ariane", "ariane 5", "ariane 6"], "points": 40, "tier": "schooler" },
+        { "label": "Soyuz", "aliases": ["soyuz"], "points": 40, "tier": "schooler" },
+        { "label": "ISRO", "aliases": ["isro", "indian space research organisation", "indian space research organization"], "points": 60, "tier": "rare" },
+        { "label": "JAXA", "aliases": ["jaxa", "japan aerospace exploration agency"], "points": 80, "tier": "deep_cut" },
+        { "label": "Starship", "aliases": ["starship", "spacex starship", "bfr"], "points": 60, "tier": "rare" },
+        { "label": "Proton", "aliases": ["proton", "proton rocket", "proton-m"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "spc-1-p6",
+      "prompt": "Name a space station, habitat, or crewed mission",
+      "answers": [
+        { "label": "ISS", "aliases": ["iss", "international space station", "the iss"], "points": 10, "tier": "plankton" },
+        { "label": "Apollo 11", "aliases": ["apollo 11", "apollo eleven"], "points": 10, "tier": "plankton" },
+        { "label": "Mir", "aliases": ["mir", "mir space station"], "points": 20, "tier": "too_clever" },
+        { "label": "Skylab", "aliases": ["skylab"], "points": 40, "tier": "schooler" },
+        { "label": "Gemini", "aliases": ["gemini", "project gemini", "gemini program"], "points": 40, "tier": "schooler" },
+        { "label": "Artemis", "aliases": ["artemis", "artemis program", "artemis i", "artemis 1"], "points": 40, "tier": "schooler" },
+        { "label": "Tiangong", "aliases": ["tiangong", "tiangong space station", "css", "china space station"], "points": 60, "tier": "rare" },
+        { "label": "Salyut", "aliases": ["salyut", "salyut 1", "salyut program"], "points": 80, "tier": "deep_cut" },
+        { "label": "STS-1", "aliases": ["sts-1", "sts 1", "columbia first flight"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Shenzhou", "aliases": ["shenzhou", "shenzhou program"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "spc-1-p7",
+      "prompt": "Name a star, constellation, or asteroid",
+      "answers": [
+        { "label": "Polaris", "aliases": ["polaris", "north star", "pole star"], "points": 10, "tier": "plankton" },
+        { "label": "Orion", "aliases": ["orion", "orion constellation"], "points": 10, "tier": "plankton" },
+        { "label": "Sirius", "aliases": ["sirius", "dog star"], "points": 20, "tier": "too_clever" },
+        { "label": "Betelgeuse", "aliases": ["betelgeuse", "betelgeuse star"], "points": 20, "tier": "too_clever" },
+        { "label": "Vega", "aliases": ["vega"], "points": 40, "tier": "schooler" },
+        { "label": "Cassiopeia", "aliases": ["cassiopeia"], "points": 40, "tier": "schooler" },
+        { "label": "Proxima Centauri", "aliases": ["proxima centauri", "proxima"], "points": 60, "tier": "rare" },
+        { "label": "Bennu", "aliases": ["bennu", "101955 bennu"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ryugu", "aliases": ["ryugu", "162173 ryugu"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Vesta", "aliases": ["vesta", "4 vesta"], "points": 80, "tier": "deep_cut" }
+      ]
+    }
+  ]
+}

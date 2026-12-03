@@ -1,0 +1,119 @@
+{
+  "id": "doomscroll-1",
+  "title": "Doomscrolling Krillion · Feed Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "doom-1-p1",
+      "prompt": "Name something people commonly doomscroll about",
+      "answers": [
+        { "label": "Breaking news", "aliases": ["breaking news", "news", "headlines"], "points": 10, "tier": "plankton" },
+        { "label": "Celebrity drama", "aliases": ["celebrity drama", "celeb drama", "celebrity gossip"], "points": 10, "tier": "plankton" },
+        { "label": "Political news", "aliases": ["political news", "politics", "elections"], "points": 10, "tier": "plankton" },
+        { "label": "Sports updates", "aliases": ["sports updates", "sports scores", "live sports"], "points": 20, "tier": "too_clever" },
+        { "label": "Viral videos", "aliases": ["viral videos", "viral clips"], "points": 20, "tier": "too_clever" },
+        { "label": "Internet drama", "aliases": ["internet drama", "online drama", "discourse"], "points": 40, "tier": "schooler" },
+        { "label": "Comment section fights", "aliases": ["comment section fights", "comment wars", "ratio wars"], "points": 60, "tier": "rare" },
+        { "label": "Subreddit rabbit holes", "aliases": ["subreddit rabbit holes", "reddit rabbit hole", "subreddit spiral"], "points": 80, "tier": "deep_cut" },
+        { "label": "Airport delay trackers", "aliases": ["airport delay trackers", "flight delay tracker", "flightaware doomscroll"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Weather radar loops", "aliases": ["weather radar loops", "radar loop", "storm tracker"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "doom-1-p2",
+      "prompt": "Name a meme format or viral joke style",
+      "answers": [
+        { "label": "Image macro", "aliases": ["image macro", "caption meme"], "points": 10, "tier": "plankton" },
+        { "label": "Reaction GIF", "aliases": ["reaction gif", "reaction gifs"], "points": 10, "tier": "plankton" },
+        { "label": "Drake meme", "aliases": ["drake meme", "drake format", "hotline bling meme"], "points": 20, "tier": "too_clever" },
+        { "label": "Distracted boyfriend", "aliases": ["distracted boyfriend", "distracted boyfriend meme"], "points": 20, "tier": "too_clever" },
+        { "label": "Copypasta", "aliases": ["copypasta", "copy pasta"], "points": 40, "tier": "schooler" },
+        { "label": "Deep-fried meme", "aliases": ["deep-fried meme", "deep fried meme", "deepfried"], "points": 60, "tier": "rare" },
+        { "label": "Surreal shitpost", "aliases": ["surreal shitpost", "surreal meme", "absurdist meme"], "points": 60, "tier": "rare" },
+        { "label": "Loss edit", "aliases": ["loss edit", "loss meme", "is this loss"], "points": 80, "tier": "deep_cut" },
+        { "label": "Object labeling meme", "aliases": ["object labeling meme", "label meme", "things labeled meme"], "points": 40, "tier": "schooler" },
+        { "label": "Expanding brain", "aliases": ["expanding brain", "galaxy brain meme", "expanding brain meme"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "doom-1-p3",
+      "prompt": "Name a social media platform or online community habit",
+      "answers": [
+        { "label": "Scrolling TikTok", "aliases": ["scrolling tiktok", "tiktok", "for you page"], "points": 10, "tier": "plankton" },
+        { "label": "Refreshing Instagram", "aliases": ["refreshing instagram", "instagram", "insta"], "points": 10, "tier": "plankton" },
+        { "label": "Twitter / X timeline", "aliases": ["twitter", "x timeline", "twitter timeline", "x feed"], "points": 20, "tier": "too_clever" },
+        { "label": "Reddit front page", "aliases": ["reddit front page", "reddit", "r/all"], "points": 20, "tier": "too_clever" },
+        { "label": "Discord lurking", "aliases": ["discord lurking", "lurking discord", "discord"], "points": 40, "tier": "schooler" },
+        { "label": "Quote-tweet pile-ons", "aliases": ["quote-tweet pile-ons", "quote tweet pile on", "qt pile-on"], "points": 60, "tier": "rare" },
+        { "label": "Story replies only", "aliases": ["story replies only", "close friends story", "close friends"], "points": 60, "tier": "rare" },
+        { "label": "Fandom Discord raids", "aliases": ["fandom discord raids", "discord raid"], "points": 80, "tier": "deep_cut" },
+        { "label": "Private groupchat screenshots", "aliases": ["private groupchat screenshots", "gc screenshots", "group chat screenshots"], "points": 80, "tier": "deep_cut" },
+        { "label": "Alt-account crossposting", "aliases": ["alt-account crossposting", "alt account crosspost", "finsta crosspost"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "doom-1-p4",
+      "prompt": "Name a piece of internet slang",
+      "answers": [
+        { "label": "LOL", "aliases": ["lol", "lmao"], "points": 10, "tier": "plankton" },
+        { "label": "FOMO", "aliases": ["fomo"], "points": 10, "tier": "plankton" },
+        { "label": "Ghosting", "aliases": ["ghosting", "ghosted"], "points": 20, "tier": "too_clever" },
+        { "label": "Ratio", "aliases": ["ratio", "ratioed"], "points": 20, "tier": "too_clever" },
+        { "label": "Based", "aliases": ["based"], "points": 40, "tier": "schooler" },
+        { "label": "Cope", "aliases": ["cope", "copium"], "points": 40, "tier": "schooler" },
+        { "label": "Touch grass", "aliases": ["touch grass", "touch some grass"], "points": 60, "tier": "rare" },
+        { "label": "Main character syndrome", "aliases": ["main character syndrome", "main character energy"], "points": 60, "tier": "rare" },
+        { "label": "Doomscroll", "aliases": ["doomscroll", "doomscrolling", "doom scroll"], "points": 80, "tier": "deep_cut" },
+        { "label": "Chronically online", "aliases": ["chronically online", "terminally online"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "doom-1-p5",
+      "prompt": "Name a viral trend or internet phenomenon",
+      "answers": [
+        { "label": "Dance challenge", "aliases": ["dance challenge", "tiktok dance"], "points": 10, "tier": "plankton" },
+        { "label": "Hashtag campaign", "aliases": ["hashtag campaign", "trending hashtag"], "points": 10, "tier": "plankton" },
+        { "label": "Ice Bucket Challenge", "aliases": ["ice bucket challenge", "als ice bucket challenge"], "points": 20, "tier": "too_clever" },
+        { "label": "Flash mob", "aliases": ["flash mob", "flashmob"], "points": 20, "tier": "too_clever" },
+        { "label": "Mannequin challenge", "aliases": ["mannequin challenge"], "points": 40, "tier": "schooler" },
+        { "label": "Tide Pod Challenge", "aliases": ["tide pod challenge", "tide pod"], "points": 40, "tier": "schooler" },
+        { "label": "Bird Box Challenge", "aliases": ["bird box challenge"], "points": 60, "tier": "rare" },
+        { "label": "Harlem Shake", "aliases": ["harlem shake"], "points": 60, "tier": "rare" },
+        { "label": "Planking", "aliases": ["planking", "plank challenge"], "points": 80, "tier": "deep_cut" },
+        { "label": "Cinnamon Challenge", "aliases": ["cinnamon challenge"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "doom-1-p6",
+      "prompt": "Name something you might find on a late-night scroll",
+      "answers": [
+        { "label": "Conspiracy videos", "aliases": ["conspiracy videos", "conspiracy theories", "conspiracies"], "points": 10, "tier": "plankton" },
+        { "label": "Unboxing clips", "aliases": ["unboxing clips", "unboxing"], "points": 10, "tier": "plankton" },
+        { "label": "True crime threads", "aliases": ["true crime threads", "true crime", "true crime podcasts"], "points": 20, "tier": "too_clever" },
+        { "label": "ASMR", "aliases": ["asmr", "asmr videos"], "points": 20, "tier": "too_clever" },
+        { "label": "Speedrun VODs", "aliases": ["speedrun vods", "speedruns", "speedrun"], "points": 40, "tier": "schooler" },
+        { "label": "Thrift finds", "aliases": ["thrift finds", "thrift haul"], "points": 40, "tier": "schooler" },
+        { "label": "Abandoned mall tours", "aliases": ["abandoned mall tours", "abandoned mall", "dead mall tour"], "points": 60, "tier": "rare" },
+        { "label": "Hotel room reviews", "aliases": ["hotel room reviews", "hotel tour"], "points": 60, "tier": "rare" },
+        { "label": "Vending machine restorations", "aliases": ["vending machine restorations", "vending machine restore"], "points": 80, "tier": "deep_cut" },
+        { "label": "Elevator inspection footage", "aliases": ["elevator inspection footage", "elevator inspection"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "doom-1-p7",
+      "prompt": "Name an internet mystery or digital curiosity",
+      "answers": [
+        { "label": "Unsolved mystery channel", "aliases": ["unsolved mystery channel", "unsolved mysteries youtube"], "points": 10, "tier": "plankton" },
+        { "label": "Creepypasta", "aliases": ["creepypasta", "creepy pasta"], "points": 10, "tier": "plankton" },
+        { "label": "Cicada 3301", "aliases": ["cicada 3301", "cicada"], "points": 40, "tier": "schooler" },
+        { "label": "Webdriver Torso", "aliases": ["webdriver torso"], "points": 80, "tier": "deep_cut" },
+        { "label": "John Titor", "aliases": ["john titor"], "points": 60, "tier": "rare" },
+        { "label": "Broken telephone numbers", "aliases": ["broken telephone numbers", "wrong number forums"], "points": 20, "tier": "too_clever" },
+        { "label": "Abandoned websites", "aliases": ["abandoned websites", "dead websites", "forgotten websites"], "points": 20, "tier": "too_clever" },
+        { "label": "Marble Hornets", "aliases": ["marble hornets"], "points": 40, "tier": "schooler" },
+        { "label": "AACS encryption key drama", "aliases": ["aacs encryption key", "aacs key", "09 f9"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "This Man dream sketch", "aliases": ["this man", "this man dream", "this man sketch"], "points": 80, "tier": "deep_cut" }
+      ]
+    }
+  ]
+}

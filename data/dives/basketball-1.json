@@ -1,0 +1,119 @@
+{
+  "id": "basketball-1",
+  "title": "Basketball Krillion · Court Challenge",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "bbk-1-p1",
+      "prompt": "Name a basketball position",
+      "answers": [
+        { "label": "Point guard", "aliases": ["point guard", "pg", "point"], "points": 10, "tier": "plankton" },
+        { "label": "Shooting guard", "aliases": ["shooting guard", "sg", "two guard"], "points": 10, "tier": "plankton" },
+        { "label": "Center", "aliases": ["center", "centre", "c", "big man"], "points": 10, "tier": "plankton" },
+        { "label": "Power forward", "aliases": ["power forward", "pf", "four"], "points": 20, "tier": "too_clever" },
+        { "label": "Small forward", "aliases": ["small forward", "sf", "three", "wing"], "points": 20, "tier": "too_clever" },
+        { "label": "Sixth man", "aliases": ["sixth man", "6th man", "bench spark"], "points": 40, "tier": "schooler" },
+        { "label": "Stretch four", "aliases": ["stretch four", "stretch 4", "stretch forward"], "points": 60, "tier": "rare" },
+        { "label": "Combo guard", "aliases": ["combo guard", "1-2 guard"], "points": 60, "tier": "rare" },
+        { "label": "Point forward", "aliases": ["point forward"], "points": 80, "tier": "deep_cut" },
+        { "label": "Corner specialist", "aliases": ["corner specialist", "corner three specialist", "3-and-d"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bbk-1-p2",
+      "prompt": "Name a WNBA team or star",
+      "answers": [
+        { "label": "Las Vegas Aces", "aliases": ["aces", "las vegas aces", "vegas aces"], "points": 10, "tier": "plankton" },
+        { "label": "New York Liberty", "aliases": ["liberty", "new york liberty", "ny liberty"], "points": 10, "tier": "plankton" },
+        { "label": "A'ja Wilson", "aliases": ["aja wilson", "a'ja wilson", "aja"], "points": 20, "tier": "too_clever" },
+        { "label": "Breanna Stewart", "aliases": ["breanna stewart", "stewart", "stew"], "points": 20, "tier": "too_clever" },
+        { "label": "Seattle Storm", "aliases": ["storm", "seattle storm"], "points": 40, "tier": "schooler" },
+        { "label": "Diana Taurasi", "aliases": ["diana taurasi", "taurasi", "white mamba"], "points": 40, "tier": "schooler" },
+        { "label": "Connecticut Sun", "aliases": ["sun", "connecticut sun", "ct sun"], "points": 60, "tier": "rare" },
+        { "label": "Candace Parker", "aliases": ["candace parker", "parker"], "points": 60, "tier": "rare" },
+        { "label": "Chicago Sky", "aliases": ["sky", "chicago sky"], "points": 80, "tier": "deep_cut" },
+        { "label": "Napheesa Collier", "aliases": ["napheesa collier", "collier", "pheesa"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bbk-1-p3",
+      "prompt": "Name a college basketball program or March Madness term",
+      "answers": [
+        { "label": "March Madness", "aliases": ["march madness", "the dance", "ncaa tournament"], "points": 10, "tier": "plankton" },
+        { "label": "Duke", "aliases": ["duke", "duke blue devils", "blue devils"], "points": 10, "tier": "plankton" },
+        { "label": "Kentucky", "aliases": ["kentucky", "uk", "wildcats", "kentucky wildcats"], "points": 20, "tier": "too_clever" },
+        { "label": "Final Four", "aliases": ["final four", "final 4"], "points": 20, "tier": "too_clever" },
+        { "label": "UConn", "aliases": ["uconn", "connecticut", "huskies"], "points": 40, "tier": "schooler" },
+        { "label": "Cinderella", "aliases": ["cinderella", "cinderella team", "upset special"], "points": 40, "tier": "schooler" },
+        { "label": "Gonzaga", "aliases": ["gonzaga", "zags", "gonzaga bulldogs"], "points": 60, "tier": "rare" },
+        { "label": "First Four", "aliases": ["first four", "play-in", "play in games"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sweet Sixteen", "aliases": ["sweet sixteen", "sweet 16"], "points": 40, "tier": "schooler" },
+        { "label": "Bracketology", "aliases": ["bracketology", "bubble watch"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bbk-1-p4",
+      "prompt": "Name a legendary basketball player (any league)",
+      "answers": [
+        { "label": "Michael Jordan", "aliases": ["michael jordan", "jordan", "mj", "his airness"], "points": 10, "tier": "plankton" },
+        { "label": "LeBron James", "aliases": ["lebron james", "lebron", "king james"], "points": 10, "tier": "plankton" },
+        { "label": "Kobe Bryant", "aliases": ["kobe bryant", "kobe", "black mamba"], "points": 20, "tier": "too_clever" },
+        { "label": "Magic Johnson", "aliases": ["magic johnson", "magic", "earvin johnson"], "points": 20, "tier": "too_clever" },
+        { "label": "Larry Bird", "aliases": ["larry bird", "bird", "larry legend"], "points": 40, "tier": "schooler" },
+        { "label": "Tim Duncan", "aliases": ["tim duncan", "duncan", "the big fundamental"], "points": 40, "tier": "schooler" },
+        { "label": "Dirk Nowitzki", "aliases": ["dirk nowitzki", "dirk", "nowitzki"], "points": 60, "tier": "rare" },
+        { "label": "Hakeem Olajuwon", "aliases": ["hakeem olajuwon", "olajuwon", "the dream", "akeem"], "points": 60, "tier": "rare" },
+        { "label": "Pistol Pete Maravich", "aliases": ["pistol pete", "pete maravich", "maravich"], "points": 80, "tier": "deep_cut" },
+        { "label": "Dražen Petrović", "aliases": ["drazen petrovic", "dražen petrović", "petrovic"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bbk-1-p5",
+      "prompt": "Name a basketball arena or famous venue",
+      "answers": [
+        { "label": "Madison Square Garden", "aliases": ["madison square garden", "msg", "the garden"], "points": 10, "tier": "plankton" },
+        { "label": "Crypto.com Arena", "aliases": ["crypto.com arena", "crypto arena", "staples center", "staples"], "points": 20, "tier": "too_clever" },
+        { "label": "United Center", "aliases": ["united center", "the uc"], "points": 20, "tier": "too_clever" },
+        { "label": "TD Garden", "aliases": ["td garden", "boston garden"], "points": 40, "tier": "schooler" },
+        { "label": "Chase Center", "aliases": ["chase center"], "points": 40, "tier": "schooler" },
+        { "label": "Rupp Arena", "aliases": ["rupp arena", "rupp"], "points": 60, "tier": "rare" },
+        { "label": "Cameron Indoor Stadium", "aliases": ["cameron indoor", "cameron indoor stadium", "cameron"], "points": 60, "tier": "rare" },
+        { "label": "Barclays Center", "aliases": ["barclays center", "barclays"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gainbridge Fieldhouse", "aliases": ["gainbridge fieldhouse", "bankers life fieldhouse", "conseco fieldhouse"], "points": 80, "tier": "deep_cut" },
+        { "label": "Pauley Pavilion", "aliases": ["pauley pavilion", "pauley"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bbk-1-p6",
+      "prompt": "Name a basketball rule, foul, or violation",
+      "answers": [
+        { "label": "Foul", "aliases": ["foul", "personal foul"], "points": 10, "tier": "plankton" },
+        { "label": "Traveling", "aliases": ["traveling", "travel", "travelling"], "points": 10, "tier": "plankton" },
+        { "label": "Double dribble", "aliases": ["double dribble"], "points": 20, "tier": "too_clever" },
+        { "label": "Shot clock", "aliases": ["shot clock", "24-second clock", "24 second clock"], "points": 20, "tier": "too_clever" },
+        { "label": "Technical foul", "aliases": ["technical foul", "technical", "tech"], "points": 40, "tier": "schooler" },
+        { "label": "Flagrant foul", "aliases": ["flagrant foul", "flagrant"], "points": 40, "tier": "schooler" },
+        { "label": "Goaltending", "aliases": ["goaltending", "goal tending"], "points": 60, "tier": "rare" },
+        { "label": "Clear path foul", "aliases": ["clear path foul", "clear path"], "points": 80, "tier": "deep_cut" },
+        { "label": "Defensive three seconds", "aliases": ["defensive three seconds", "defensive 3 seconds", "illegal defense"], "points": 80, "tier": "deep_cut" },
+        { "label": "Backcourt violation", "aliases": ["backcourt violation", "over and back", "over-and-back"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bbk-1-p7",
+      "prompt": "Name an international basketball competition or league",
+      "answers": [
+        { "label": "Olympics", "aliases": ["olympics", "olympic basketball", "olympic games"], "points": 10, "tier": "plankton" },
+        { "label": "FIBA World Cup", "aliases": ["fiba world cup", "fiba", "world cup"], "points": 20, "tier": "too_clever" },
+        { "label": "EuroLeague", "aliases": ["euroleague", "euro league"], "points": 20, "tier": "too_clever" },
+        { "label": "NCAA", "aliases": ["ncaa", "college basketball", "march madness"], "points": 20, "tier": "too_clever" },
+        { "label": "WNBA", "aliases": ["wnba", "women's nba"], "points": 40, "tier": "schooler" },
+        { "label": "NBA G League", "aliases": ["g league", "g-league", "nba g league", "d-league"], "points": 40, "tier": "schooler" },
+        { "label": "NBL", "aliases": ["nbl", "australian nbl", "national basketball league"], "points": 60, "tier": "rare" },
+        { "label": "CBA", "aliases": ["cba", "chinese basketball association"], "points": 80, "tier": "deep_cut" },
+        { "label": "Liga ACB", "aliases": ["liga acb", "acb", "spanish league"], "points": 80, "tier": "deep_cut" },
+        { "label": "Basketball Champions League", "aliases": ["basketball champions league", "bcl", "fiba champions league"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

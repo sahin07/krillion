@@ -1,0 +1,119 @@
+{
+  "id": "unkrillion-1",
+  "title": "Unkrillion · Unusual Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "unk-1-p1",
+      "prompt": "Name something people rarely take on vacation",
+      "answers": [
+        { "label": "A telescope", "aliases": ["telescope", "a telescope"], "points": 40, "tier": "schooler" },
+        { "label": "A sewing machine", "aliases": ["sewing machine", "a sewing machine"], "points": 60, "tier": "rare" },
+        { "label": "A telescope tripod", "aliases": ["telescope tripod", "tripod for telescope"], "points": 80, "tier": "deep_cut" },
+        { "label": "A musical instrument", "aliases": ["musical instrument", "an instrument", "guitar", "violin", "trumpet"], "points": 20, "tier": "too_clever" },
+        { "label": "A portable microscope", "aliases": ["portable microscope", "microscope"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "A desktop computer", "aliases": ["desktop computer", "desktop pc", "tower pc"], "points": 40, "tier": "schooler" },
+        { "label": "A lawnmower", "aliases": ["lawnmower", "lawn mower"], "points": 60, "tier": "rare" },
+        { "label": "A filing cabinet", "aliases": ["filing cabinet"], "points": 80, "tier": "deep_cut" },
+        { "label": "Clothes", "aliases": ["clothes", "clothing", "outfits"], "points": 10, "tier": "plankton" },
+        { "label": "A suitcase", "aliases": ["suitcase", "luggage"], "points": 10, "tier": "plankton" }
+      ]
+    },
+    {
+      "id": "unk-1-p2",
+      "prompt": "Name an unexpected place to find a library",
+      "answers": [
+        { "label": "A train station", "aliases": ["train station", "railway station"], "points": 20, "tier": "too_clever" },
+        { "label": "A beach", "aliases": ["beach", "the beach"], "points": 40, "tier": "schooler" },
+        { "label": "A prison", "aliases": ["prison", "jail"], "points": 40, "tier": "schooler" },
+        { "label": "A hospital", "aliases": ["hospital"], "points": 20, "tier": "too_clever" },
+        { "label": "An airport", "aliases": ["airport"], "points": 10, "tier": "plankton" },
+        { "label": "A shopping mall", "aliases": ["shopping mall", "mall"], "points": 10, "tier": "plankton" },
+        { "label": "A lighthouse", "aliases": ["lighthouse"], "points": 80, "tier": "deep_cut" },
+        { "label": "A submarine", "aliases": ["submarine", "on a submarine"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "A monastery", "aliases": ["monastery", "abbey"], "points": 60, "tier": "rare" },
+        { "label": "A ferry", "aliases": ["ferry", "on a ferry", "boat"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "unk-1-p3",
+      "prompt": "Name a lesser-known animal",
+      "answers": [
+        { "label": "Capybara", "aliases": ["capybara"], "points": 20, "tier": "too_clever" },
+        { "label": "Axolotl", "aliases": ["axolotl"], "points": 20, "tier": "too_clever" },
+        { "label": "Quokka", "aliases": ["quokka"], "points": 40, "tier": "schooler" },
+        { "label": "Okapi", "aliases": ["okapi"], "points": 40, "tier": "schooler" },
+        { "label": "Dog", "aliases": ["dog", "puppy"], "points": 10, "tier": "plankton" },
+        { "label": "Cat", "aliases": ["cat", "kitten"], "points": 10, "tier": "plankton" },
+        { "label": "Aye-aye", "aliases": ["aye-aye", "aye aye"], "points": 80, "tier": "deep_cut" },
+        { "label": "Pangolin", "aliases": ["pangolin"], "points": 60, "tier": "rare" },
+        { "label": "Kakapo", "aliases": ["kakapo"], "points": 80, "tier": "deep_cut" },
+        { "label": "Solenodon", "aliases": ["solenodon"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unk-1-p4",
+      "prompt": "Name an unusual solution to boredom",
+      "answers": [
+        { "label": "Watch TV", "aliases": ["watch tv", "television", "netflix"], "points": 10, "tier": "plankton" },
+        { "label": "Scroll social media", "aliases": ["scroll social media", "social media", "scroll phone"], "points": 10, "tier": "plankton" },
+        { "label": "Learn a magic trick", "aliases": ["learn a magic trick", "magic trick", "card trick"], "points": 40, "tier": "schooler" },
+        { "label": "Organize a drawer by colour", "aliases": ["organize a drawer by colour", "organize drawer by color", "colour-code a drawer"], "points": 80, "tier": "deep_cut" },
+        { "label": "Walk backwards around the block", "aliases": ["walk backwards around the block", "walk backwards"], "points": 60, "tier": "rare" },
+        { "label": "Read a book", "aliases": ["read a book", "reading"], "points": 20, "tier": "too_clever" },
+        { "label": "Cook something new", "aliases": ["cook something new", "try a new recipe"], "points": 20, "tier": "too_clever" },
+        { "label": "Map every tree on your street", "aliases": ["map every tree on your street", "tree map street"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Write a letter by hand", "aliases": ["write a letter by hand", "handwrite a letter"], "points": 40, "tier": "schooler" },
+        { "label": "Learn Morse code", "aliases": ["learn morse code", "morse code"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "unk-1-p5",
+      "prompt": "Name a forgotten or obscure invention",
+      "answers": [
+        { "label": "The telephone", "aliases": ["telephone", "phone"], "points": 10, "tier": "plankton" },
+        { "label": "The light bulb", "aliases": ["light bulb", "lightbulb"], "points": 10, "tier": "plankton" },
+        { "label": "The fax machine", "aliases": ["fax machine", "fax"], "points": 20, "tier": "too_clever" },
+        { "label": "The Walkman", "aliases": ["walkman", "sony walkman"], "points": 20, "tier": "too_clever" },
+        { "label": "The pneumatic tube", "aliases": ["pneumatic tube", "pneumatic tubes"], "points": 60, "tier": "rare" },
+        { "label": "The telegraph", "aliases": ["telegraph"], "points": 40, "tier": "schooler" },
+        { "label": "The stereoscope", "aliases": ["stereoscope"], "points": 80, "tier": "deep_cut" },
+        { "label": "The magic lantern", "aliases": ["magic lantern"], "points": 80, "tier": "deep_cut" },
+        { "label": "The zoetrope", "aliases": ["zoetrope"], "points": 60, "tier": "rare" },
+        { "label": "The phenakistoscope", "aliases": ["phenakistoscope", "phenakistiscope"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unk-1-p6",
+      "prompt": "Name something you would pack for a journey to the Moon",
+      "answers": [
+        { "label": "Oxygen", "aliases": ["oxygen", "air tank", "o2"], "points": 10, "tier": "plankton" },
+        { "label": "Water", "aliases": ["water"], "points": 10, "tier": "plankton" },
+        { "label": "A spacesuit", "aliases": ["spacesuit", "space suit"], "points": 20, "tier": "too_clever" },
+        { "label": "Food", "aliases": ["food", "space food", "meals"], "points": 20, "tier": "too_clever" },
+        { "label": "A camera", "aliases": ["camera"], "points": 40, "tier": "schooler" },
+        { "label": "Duct tape", "aliases": ["duct tape", "gaffer tape"], "points": 40, "tier": "schooler" },
+        { "label": "A golf ball", "aliases": ["golf ball", "a golf club"], "points": 60, "tier": "rare" },
+        { "label": "Moon boots joke slippers", "aliases": ["moon boots", "slippers"], "points": 80, "tier": "deep_cut" },
+        { "label": "A disposable camera from 1998", "aliases": ["disposable camera", "1998 disposable camera"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Sunscreen", "aliases": ["sunscreen", "sunblock"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "unk-1-p7",
+      "prompt": "Name an unconventional use for a paperclip",
+      "answers": [
+        { "label": "Hold papers together", "aliases": ["hold papers", "clip papers", "fasten papers"], "points": 10, "tier": "plankton" },
+        { "label": "Reset a phone SIM tray", "aliases": ["sim tray", "reset phone", "eject sim", "sim card tool"], "points": 20, "tier": "too_clever" },
+        { "label": "Pick a lock", "aliases": ["pick a lock", "lockpick"], "points": 20, "tier": "too_clever" },
+        { "label": "Zipper pull", "aliases": ["zipper pull", "replace zipper pull"], "points": 40, "tier": "schooler" },
+        { "label": "Bookmark", "aliases": ["bookmark", "mark a page"], "points": 40, "tier": "schooler" },
+        { "label": "Mini sculpture wire", "aliases": ["sculpture", "wire sculpture", "bend into art"], "points": 60, "tier": "rare" },
+        { "label": "Clean headphone jack lint", "aliases": ["clean headphone jack", "headphone jack lint"], "points": 60, "tier": "rare" },
+        { "label": "Emergency cufflink", "aliases": ["cufflink", "emergency cufflink"], "points": 80, "tier": "deep_cut" },
+        { "label": "Tiny sundial gnomon", "aliases": ["sundial", "gnomon", "tiny sundial"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Hang a Christmas ornament", "aliases": ["hang ornament", "christmas ornament hook"], "points": 80, "tier": "deep_cut" }
+      ]
+    }
+  ]
+}
