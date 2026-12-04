@@ -1,0 +1,119 @@
+{
+  "id": "hunger-games-1",
+  "title": "Hunger Games Krillion · Arena Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "hg-1-p1",
+      "prompt": "Name a Hunger Games district or place",
+      "answers": [
+        { "label": "District 12", "aliases": ["district 12", "d12", "twelve"], "points": 10, "tier": "plankton" },
+        { "label": "The Capitol", "aliases": ["capitol", "the capitol"], "points": 10, "tier": "plankton" },
+        { "label": "District 1", "aliases": ["district 1", "d1", "one"], "points": 20, "tier": "too_clever" },
+        { "label": "District 2", "aliases": ["district 2", "d2", "two"], "points": 20, "tier": "too_clever" },
+        { "label": "The Seam", "aliases": ["the seam", "seam"], "points": 40, "tier": "schooler" },
+        { "label": "Victor's Village", "aliases": ["victors village", "victor's village", "victors' village"], "points": 40, "tier": "schooler" },
+        { "label": "District 11", "aliases": ["district 11", "d11", "eleven"], "points": 60, "tier": "rare" },
+        { "label": "District 13", "aliases": ["district 13", "d13", "thirteen"], "points": 60, "tier": "rare" },
+        { "label": "The Hob", "aliases": ["the hob", "hob"], "points": 80, "tier": "deep_cut" },
+        { "label": "Justice Building", "aliases": ["justice building"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hg-1-p2",
+      "prompt": "Name a role or title from the Hunger Games world",
+      "answers": [
+        { "label": "Tribute", "aliases": ["tribute", "tributes"], "points": 10, "tier": "plankton" },
+        { "label": "Victor", "aliases": ["victor", "victors"], "points": 10, "tier": "plankton" },
+        { "label": "Mentor", "aliases": ["mentor", "mentors"], "points": 20, "tier": "too_clever" },
+        { "label": "Career", "aliases": ["career", "careers", "career tribute"], "points": 20, "tier": "too_clever" },
+        { "label": "Escort", "aliases": ["escort", "escorts"], "points": 40, "tier": "schooler" },
+        { "label": "Gamemaker", "aliases": ["gamemaker", "game maker", "gamemakers"], "points": 40, "tier": "schooler" },
+        { "label": "Peacekeeper", "aliases": ["peacekeeper", "peacekeepers"], "points": 60, "tier": "rare" },
+        { "label": "Avox", "aliases": ["avox", "avoxes"], "points": 80, "tier": "deep_cut" },
+        { "label": "Stylist", "aliases": ["stylist", "stylists"], "points": 60, "tier": "rare" },
+        { "label": "Head Gamemaker", "aliases": ["head gamemaker", "head game maker"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hg-1-p3",
+      "prompt": "Name something you might find in a Hunger Games arena",
+      "answers": [
+        { "label": "Cornucopia", "aliases": ["cornucopia", "the cornucopia"], "points": 10, "tier": "plankton" },
+        { "label": "Forest", "aliases": ["forest", "woods", "trees"], "points": 10, "tier": "plankton" },
+        { "label": "Water", "aliases": ["water", "lake", "river"], "points": 20, "tier": "too_clever" },
+        { "label": "Fire", "aliases": ["fire", "wall of fire", "fireballs"], "points": 20, "tier": "too_clever" },
+        { "label": "Tracker jackers", "aliases": ["tracker jackers", "tracker jacker", "muttations"], "points": 40, "tier": "schooler" },
+        { "label": "Force field", "aliases": ["force field", "forcefield", "boundary"], "points": 40, "tier": "schooler" },
+        { "label": "Hovercraft", "aliases": ["hovercraft", "hovercrafts"], "points": 60, "tier": "rare" },
+        { "label": "Supply parachute", "aliases": ["parachute", "supply parachute", "gift", "sponsor gift"], "points": 60, "tier": "rare" },
+        { "label": "Nightlock", "aliases": ["nightlock", "nightlock berries"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gamemaker control room", "aliases": ["control room", "gamemaker room"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hg-1-p4",
+      "prompt": "Name a weapon or tool associated with the Hunger Games",
+      "answers": [
+        { "label": "Bow", "aliases": ["bow", "bow and arrow", "arrows"], "points": 10, "tier": "plankton" },
+        { "label": "Sword", "aliases": ["sword", "swords"], "points": 10, "tier": "plankton" },
+        { "label": "Knife", "aliases": ["knife", "knives", "throwing knives"], "points": 20, "tier": "too_clever" },
+        { "label": "Spear", "aliases": ["spear", "spears"], "points": 20, "tier": "too_clever" },
+        { "label": "Trident", "aliases": ["trident"], "points": 40, "tier": "schooler" },
+        { "label": "Axe", "aliases": ["axe", "axes", "hatchet"], "points": 40, "tier": "schooler" },
+        { "label": "Net", "aliases": ["net", "nets"], "points": 60, "tier": "rare" },
+        { "label": "Wire", "aliases": ["wire", "wires", "trap wire"], "points": 60, "tier": "rare" },
+        { "label": "Maces", "aliases": ["mace", "maces"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sickle", "aliases": ["sickle", "scythe"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hg-1-p5",
+      "prompt": "Name a symbol, phrase, or cultural element from the Hunger Games",
+      "answers": [
+        { "label": "Mockingjay", "aliases": ["mockingjay", "mockingjay pin", "the mockingjay"], "points": 10, "tier": "plankton" },
+        { "label": "The Hunger Games", "aliases": ["hunger games", "the games", "games"], "points": 10, "tier": "plankton" },
+        { "label": "May the odds", "aliases": ["may the odds", "may the odds be ever in your favor"], "points": 20, "tier": "too_clever" },
+        { "label": "Reaping", "aliases": ["reaping", "the reaping"], "points": 20, "tier": "too_clever" },
+        { "label": "Tesserae", "aliases": ["tesserae", "tessera"], "points": 40, "tier": "schooler" },
+        { "label": "Three-finger salute", "aliases": ["three finger salute", "three-finger salute", "salute"], "points": 40, "tier": "schooler" },
+        { "label": "Holo", "aliases": ["holo", "hologram"], "points": 60, "tier": "rare" },
+        { "label": "Panem", "aliases": ["panem"], "points": 60, "tier": "rare" },
+        { "label": "Quarter Quell", "aliases": ["quarter quell", "quell"], "points": 80, "tier": "deep_cut" },
+        { "label": "Dark Days", "aliases": ["dark days", "the dark days"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hg-1-p6",
+      "prompt": "Name something related to tribute training or the Games broadcast",
+      "answers": [
+        { "label": "Training center", "aliases": ["training", "training center", "training centre"], "points": 10, "tier": "plankton" },
+        { "label": "Interview", "aliases": ["interview", "interviews", "caesar interview"], "points": 20, "tier": "too_clever" },
+        { "label": "Score", "aliases": ["score", "training score", "private session"], "points": 20, "tier": "too_clever" },
+        { "label": "Sponsors", "aliases": ["sponsor", "sponsors"], "points": 40, "tier": "schooler" },
+        { "label": "Chariot", "aliases": ["chariot", "chariots", "parade"], "points": 40, "tier": "schooler" },
+        { "label": "Betting", "aliases": ["betting", "bets", "odds"], "points": 60, "tier": "rare" },
+        { "label": "Commentary", "aliases": ["commentary", "commentators", "broadcast"], "points": 60, "tier": "rare" },
+        { "label": "Alliance", "aliases": ["alliance", "alliances"], "points": 80, "tier": "deep_cut" },
+        { "label": "Cannon", "aliases": ["cannon", "cannons", "death cannon"], "points": 80, "tier": "deep_cut" },
+        { "label": "Private session", "aliases": ["private session", "gamemaker session"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "hg-1-p7",
+      "prompt": "Name something from Hunger Games history or media culture",
+      "answers": [
+        { "label": "Books", "aliases": ["book", "books", "novel", "novels"], "points": 10, "tier": "plankton" },
+        { "label": "Movies", "aliases": ["movie", "movies", "film", "films"], "points": 10, "tier": "plankton" },
+        { "label": "Katniss", "aliases": ["katniss", "katniss everdeen"], "points": 20, "tier": "too_clever" },
+        { "label": "Peeta", "aliases": ["peeta", "peeta mellark"], "points": 20, "tier": "too_clever" },
+        { "label": "Catching Fire", "aliases": ["catching fire"], "points": 40, "tier": "schooler" },
+        { "label": "Mockingjay", "aliases": ["mockingjay part", "mockingjay film"], "points": 40, "tier": "schooler" },
+        { "label": "Ballad of songbirds", "aliases": ["ballad", "ballad of songbirds", "songbirds and snakes", "tbosas"], "points": 60, "tier": "rare" },
+        { "label": "74th Games", "aliases": ["74th", "74th hunger games", "seventy fourth"], "points": 60, "tier": "rare" },
+        { "label": "75th Quarter Quell", "aliases": ["75th", "75th hunger games", "seventy fifth"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sunrise on the Reaping", "aliases": ["sunrise on the reaping", "sotr"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

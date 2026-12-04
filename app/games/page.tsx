@@ -73,6 +73,18 @@ const HUB_CARDS = [
     body: 'Fan-made Brawl Stars rare-answer challenge — brawlers, modes, maps. Not affiliated with Supercell.',
   },
   {
+    href: '/fortnite-krillion',
+    title: 'Fortnite Krillion',
+    kicker: 'Island rarity',
+    body: 'Fan-made Fortnite rare-answer challenge — weapons, POIs, modes. Not affiliated with Epic Games.',
+  },
+  {
+    href: '/hunger-games-krillion',
+    title: 'Hunger Games Krillion',
+    kicker: 'Arena rarity',
+    body: 'Fan-made Hunger Games rare-answer challenge — districts, roles, arenas. Not affiliated with the franchise.',
+  },
+  {
     href: '/one-in-a-krillion',
     title: 'One in a Krillion',
     kicker: 'Rare hunt',

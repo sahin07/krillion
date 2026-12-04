@@ -1,0 +1,119 @@
+{
+  "id": "fortnite-1",
+  "title": "Fortnite Krillion · Island Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "fn-1-p1",
+      "prompt": "Name a Fortnite weapon or item type",
+      "answers": [
+        { "label": "Assault rifle", "aliases": ["assault rifle", "ar", "rifle"], "points": 10, "tier": "plankton" },
+        { "label": "Shotgun", "aliases": ["shotgun", "pump", "pump shotgun"], "points": 10, "tier": "plankton" },
+        { "label": "Sniper rifle", "aliases": ["sniper", "sniper rifle", "bolt action"], "points": 20, "tier": "too_clever" },
+        { "label": "SMG", "aliases": ["smg", "submachine gun"], "points": 20, "tier": "too_clever" },
+        { "label": "Rocket launcher", "aliases": ["rocket launcher", "rpg", "rocket"], "points": 40, "tier": "schooler" },
+        { "label": "Pistol", "aliases": ["pistol", "handgun"], "points": 40, "tier": "schooler" },
+        { "label": "Grenade", "aliases": ["grenade", "frag", "frag grenade"], "points": 60, "tier": "rare" },
+        { "label": "Bandages", "aliases": ["bandages", "bandage", "meds"], "points": 60, "tier": "rare" },
+        { "label": "Shield potion", "aliases": ["shield potion", "shield pot", "big pot", "mini shield"], "points": 80, "tier": "deep_cut" },
+        { "label": "Slurp juice", "aliases": ["slurp juice", "slurp"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "fn-1-p2",
+      "prompt": "Name a Fortnite named location or landmark type",
+      "answers": [
+        { "label": "Tilted Towers", "aliases": ["tilted towers", "tilted"], "points": 10, "tier": "plankton" },
+        { "label": "Pleasant Park", "aliases": ["pleasant park", "pleasant"], "points": 20, "tier": "too_clever" },
+        { "label": "Retail Row", "aliases": ["retail row", "retail"], "points": 20, "tier": "too_clever" },
+        { "label": "Loot Lake", "aliases": ["loot lake"], "points": 40, "tier": "schooler" },
+        { "label": "Salty Springs", "aliases": ["salty springs", "salty"], "points": 40, "tier": "schooler" },
+        { "label": "Dusty Depot", "aliases": ["dusty depot", "dusty"], "points": 60, "tier": "rare" },
+        { "label": "Moisty Mire", "aliases": ["moisty mire", "moisty"], "points": 60, "tier": "rare" },
+        { "label": "Flush Factory", "aliases": ["flush factory", "flush"], "points": 80, "tier": "deep_cut" },
+        { "label": "Anarchy Acres", "aliases": ["anarchy acres", "anarchy"], "points": 80, "tier": "deep_cut" },
+        { "label": "Wailing Woods", "aliases": ["wailing woods", "wailing"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "fn-1-p3",
+      "prompt": "Name a Fortnite game mode or playlist idea",
+      "answers": [
+        { "label": "Battle Royale", "aliases": ["battle royale", "br", "solo"], "points": 10, "tier": "plankton" },
+        { "label": "Duos", "aliases": ["duos", "duo"], "points": 10, "tier": "plankton" },
+        { "label": "Squads", "aliases": ["squads", "squad"], "points": 20, "tier": "too_clever" },
+        { "label": "Creative", "aliases": ["creative", "creative mode"], "points": 20, "tier": "too_clever" },
+        { "label": "Team Rumble", "aliases": ["team rumble", "rumble"], "points": 40, "tier": "schooler" },
+        { "label": "Zero Build", "aliases": ["zero build", "no build", "zerobuild"], "points": 40, "tier": "schooler" },
+        { "label": "Arena", "aliases": ["arena", "arena mode"], "points": 60, "tier": "rare" },
+        { "label": "LTM", "aliases": ["ltm", "limited time mode", "limited-time mode"], "points": 60, "tier": "rare" },
+        { "label": "Save the World", "aliases": ["save the world", "stw", "pve"], "points": 80, "tier": "deep_cut" },
+        { "label": "Fortnite Festival", "aliases": ["fortnite festival", "festival", "rhythm mode"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "fn-1-p4",
+      "prompt": "Name a Fortnite mobility or traversal tool",
+      "answers": [
+        { "label": "Build", "aliases": ["build", "building", "walls", "ramps"], "points": 10, "tier": "plankton" },
+        { "label": "Launch pad", "aliases": ["launch pad", "launchpad", "bounce pad"], "points": 20, "tier": "too_clever" },
+        { "label": "Glider", "aliases": ["glider", "glide"], "points": 20, "tier": "too_clever" },
+        { "label": "Vehicles", "aliases": ["vehicle", "vehicles", "car", "cars"], "points": 40, "tier": "schooler" },
+        { "label": "Rift", "aliases": ["rift", "rifts"], "points": 40, "tier": "schooler" },
+        { "label": "Grappler", "aliases": ["grappler", "grapple"], "points": 60, "tier": "rare" },
+        { "label": "Shockwave grenade", "aliases": ["shockwave", "shockwave grenade"], "points": 60, "tier": "rare" },
+        { "label": "Crash Pad", "aliases": ["crash pad", "crashpad"], "points": 80, "tier": "deep_cut" },
+        { "label": "Grind rails", "aliases": ["grind rails", "rails", "grind rail"], "points": 80, "tier": "deep_cut" },
+        { "label": "Balloon", "aliases": ["balloon", "balloons"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "fn-1-p5",
+      "prompt": "Name a Fortnite progression or cosmetics feature",
+      "answers": [
+        { "label": "Battle Pass", "aliases": ["battle pass", "bp"], "points": 10, "tier": "plankton" },
+        { "label": "Skins", "aliases": ["skins", "skin", "outfit", "outfits"], "points": 10, "tier": "plankton" },
+        { "label": "Emotes", "aliases": ["emotes", "emote", "dance"], "points": 20, "tier": "too_clever" },
+        { "label": "V-Bucks", "aliases": ["v-bucks", "vbucks", "v bucks"], "points": 20, "tier": "too_clever" },
+        { "label": "Pickaxe", "aliases": ["pickaxe", "harvesting tool"], "points": 40, "tier": "schooler" },
+        { "label": "Wraps", "aliases": ["wraps", "wrap"], "points": 40, "tier": "schooler" },
+        { "label": "Loading screens", "aliases": ["loading screen", "loading screens"], "points": 60, "tier": "rare" },
+        { "label": "Contrail", "aliases": ["contrail", "contrails", "skydiving trail"], "points": 80, "tier": "deep_cut" },
+        { "label": "Back bling", "aliases": ["back bling", "backbling", "backpack"], "points": 60, "tier": "rare" },
+        { "label": "Spray", "aliases": ["spray", "sprays"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "fn-1-p6",
+      "prompt": "Name something you do in a typical Fortnite match",
+      "answers": [
+        { "label": "Land", "aliases": ["land", "landing", "drop", "hot drop"], "points": 10, "tier": "plankton" },
+        { "label": "Loot", "aliases": ["loot", "looting", "scavenge"], "points": 10, "tier": "plankton" },
+        { "label": "Build", "aliases": ["build", "building", "box"], "points": 20, "tier": "too_clever" },
+        { "label": "Third-party", "aliases": ["third party", "third-party", "thirdparty"], "points": 40, "tier": "schooler" },
+        { "label": "Rotate", "aliases": ["rotate", "rotation", "zone rotate"], "points": 40, "tier": "schooler" },
+        { "label": "Storm surge", "aliases": ["storm surge", "surge"], "points": 60, "tier": "rare" },
+        { "label": "Heal off", "aliases": ["heal off", "heal up", "pop heals"], "points": 60, "tier": "rare" },
+        { "label": "Box fight", "aliases": ["box fight", "boxfight", "box fighting"], "points": 80, "tier": "deep_cut" },
+        { "label": "Piece control", "aliases": ["piece control", "piececontrol"], "points": 80, "tier": "deep_cut" },
+        { "label": "Reload cancel", "aliases": ["reload cancel", "reload canceling"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "fn-1-p7",
+      "prompt": "Name something from Fortnite history or culture",
+      "answers": [
+        { "label": "The storm", "aliases": ["storm", "the storm", "circle", "zone"], "points": 10, "tier": "plankton" },
+        { "label": "The bus", "aliases": ["bus", "battle bus", "the bus"], "points": 10, "tier": "plankton" },
+        { "label": "Seasons", "aliases": ["season", "seasons", "chapter"], "points": 20, "tier": "too_clever" },
+        { "label": "Collaborations", "aliases": ["collab", "collaboration", "crossover"], "points": 20, "tier": "too_clever" },
+        { "label": "The End event", "aliases": ["the end", "end event", "live event"], "points": 40, "tier": "schooler" },
+        { "label": "Marshmello concert", "aliases": ["marshmello", "marshmello concert", "concert"], "points": 60, "tier": "rare" },
+        { "label": "Black hole", "aliases": ["black hole", "chapter 1 end"], "points": 60, "tier": "rare" },
+        { "label": "Default dance", "aliases": ["default dance", "default"], "points": 80, "tier": "deep_cut" },
+        { "label": "No-build debate", "aliases": ["no build debate", "zero build debate", "building debate"], "points": 80, "tier": "deep_cut" },
+        { "label": "World Cup", "aliases": ["world cup", "fortnite world cup"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

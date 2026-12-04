@@ -70,6 +70,16 @@ const CARDS = [
     body: 'Playful drink-flavoured Krillion spelling — soft SEO landing into Daily Dive / Food Krillion.',
   },
   {
+    href: '/fortnite-krillion',
+    title: 'Fortnite Krillion',
+    body: 'Playable seven-round island rarity dive — weapons, POIs, modes. Fan-made; not affiliated with Epic.',
+  },
+  {
+    href: '/hunger-games-krillion',
+    title: 'Hunger Games Krillion',
+    body: 'Playable seven-round arena rarity dive — districts, roles, symbols. Fan-made; not affiliated with the franchise.',
+  },
+  {
     href: '/krillion-archive',
     title: 'Krillion Archive',
     body: 'Browse Daily Dive dates and themed questions — no answer dumps.',

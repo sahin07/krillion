@@ -74,8 +74,6 @@ const FAQS = [
   },
 ] as const;
 
-export const ARCHIVE_FAQ_ITEMS = FAQS;
-
 const MORE_GAMES = [
   { href: '/one-in-a-krillion', label: 'One in a Krillion' },
   { href: '/krillion-animal', label: 'Animal Krillion' },

@@ -17,6 +17,8 @@ const GUIDE_LINKS = [
   { href: '/curryillion', label: 'Curryillion' },
   { href: '/footbillion', label: 'Footbillion' },
   { href: '/kegillion', label: 'Kegillion' },
+  { href: '/fortnite-krillion', label: 'Fortnite Krillion' },
+  { href: '/hunger-games-krillion', label: 'Hunger Games Krillion' },
   { href: '/krillion-archive', label: 'Krillion Archive' },
 ] as const;
 

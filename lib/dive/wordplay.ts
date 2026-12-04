@@ -10,7 +10,7 @@ export type WordplayPack = {
   prompts: WordplayPromptDef[];
 };
 
-const WP_PACKS: WordplayPack[] = [wordplay1 as WordplayPack];
+const WP_PACKS: WordplayPack[] = [wordplay1 as unknown as WordplayPack];
 
 export const WP_PROMPT_COUNT = 7;
 export const WP_PROMPT_SECONDS = 45;

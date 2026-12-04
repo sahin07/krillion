@@ -49,6 +49,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/unkrillion',
     '/ufc-krillion',
     '/brawl-stars-krillion',
+    '/fortnite-krillion',
+    '/hunger-games-krillion',
     '/games',
     '/games-like-krillion',
     '/one-in-a-krillion',

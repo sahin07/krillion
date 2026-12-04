@@ -255,6 +255,20 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'media',
   },
   {
+    id: 'fortnite',
+    title: 'Fortnite Krillion',
+    href: '/fortnite-krillion',
+    blurb: 'Fan-made island rarity — weapons, POIs, modes. Not affiliated with Epic Games.',
+    kind: 'media',
+  },
+  {
+    id: 'hunger-games',
+    title: 'Hunger Games Krillion',
+    href: '/hunger-games-krillion',
+    blurb: 'Fan-made arena rarity — districts, roles, symbols. Not affiliated with the franchise.',
+    kind: 'media',
+  },
+  {
     id: 'unkrillion',
     title: 'Unkrillion',
     href: '/unkrillion',

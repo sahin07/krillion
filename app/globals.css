@@ -1345,6 +1345,240 @@
     0 0 32px rgba(56, 189, 248, 0.25);
 }
 
+/* —— Fortnite Krillion: storm-island wash (no official art) —— */
+.fn-wash {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% -5%, rgba(56, 189, 248, 0.2), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 85% 55%, rgba(99, 102, 241, 0.16), transparent 50%),
+    linear-gradient(180deg, #122038 0%, #07101c 48%, #050b14 100%);
+}
+
+.fn-glow {
+  background: radial-gradient(ellipse 42% 32% at 50% 38%, rgba(139, 92, 246, 0.16), transparent 62%);
+  animation: fn-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes fn-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.fn-storm {
+  box-shadow:
+    inset 0 0 50px rgba(56, 189, 248, 0.08),
+    0 0 40px rgba(99, 102, 241, 0.12);
+  animation: fn-storm-pulse 16s ease-in-out infinite;
+}
+
+@keyframes fn-storm-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+.fn-orb {
+  animation: fn-orb-drift 11s ease-in-out infinite alternate;
+}
+.fn-orb-delay {
+  animation-delay: 0.8s;
+}
+.fn-orb-delay2 {
+  animation-delay: 1.6s;
+}
+
+@keyframes fn-orb-drift {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(14px, -12px);
+  }
+}
+
+.fn-spark-row {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(56, 189, 248, 0.55),
+    rgba(99, 102, 241, 0.45),
+    rgba(167, 139, 250, 0.4),
+    transparent
+  );
+  animation: fn-spark-flicker 5s ease-in-out infinite;
+}
+
+@keyframes fn-spark-flicker {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.fn-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.75),
+    0 0 12px rgba(99, 102, 241, 0.28);
+}
+
+.fn-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(125, 211, 252, 0.85),
+    0 0 14px rgba(99, 102, 241, 0.35);
+}
+
+.fn-question-card {
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.5),
+    0 0 0 3px rgba(7, 16, 28, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(rgba(18, 32, 56, 0.92), rgba(8, 12, 22, 0.95));
+}
+
+.fn-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(125, 211, 252, 0.7),
+    0 0 14px rgba(99, 102, 241, 0.28);
+}
+
+.fn-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(186, 230, 253, 0.4),
+    0 0 20px rgba(56, 189, 248, 0.35),
+    0 0 32px rgba(99, 102, 241, 0.25);
+}
+
+/* —— Hunger Games Krillion: arena embers (no official art) —— */
+.hg-wash {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% -5%, rgba(244, 63, 94, 0.2), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 85% 55%, rgba(245, 158, 11, 0.14), transparent 50%),
+    linear-gradient(180deg, #2a1216 0%, #14080a 48%, #0f0708 100%);
+}
+
+.hg-glow {
+  background: radial-gradient(ellipse 42% 32% at 50% 38%, rgba(251, 113, 133, 0.14), transparent 62%);
+  animation: hg-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes hg-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.hg-arena {
+  box-shadow:
+    inset 0 0 50px rgba(244, 63, 94, 0.08),
+    0 0 40px rgba(245, 158, 11, 0.1);
+  animation: hg-arena-pulse 16s ease-in-out infinite;
+}
+
+@keyframes hg-arena-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+.hg-orb {
+  animation: hg-orb-drift 11s ease-in-out infinite alternate;
+}
+.hg-orb-delay {
+  animation-delay: 0.8s;
+}
+.hg-orb-delay2 {
+  animation-delay: 1.6s;
+}
+
+@keyframes hg-orb-drift {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(14px, -12px);
+  }
+}
+
+.hg-spark-row {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(244, 63, 94, 0.55),
+    rgba(245, 158, 11, 0.45),
+    rgba(251, 113, 133, 0.35),
+    transparent
+  );
+  animation: hg-spark-flicker 5s ease-in-out infinite;
+}
+
+@keyframes hg-spark-flicker {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.hg-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(251, 113, 133, 0.75),
+    0 0 12px rgba(245, 158, 11, 0.28);
+}
+
+.hg-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(253, 164, 175, 0.85),
+    0 0 14px rgba(245, 158, 11, 0.35);
+}
+
+.hg-question-card {
+  box-shadow:
+    0 0 0 1px rgba(244, 63, 94, 0.5),
+    0 0 0 3px rgba(20, 8, 10, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(rgba(42, 18, 22, 0.92), rgba(15, 7, 8, 0.95));
+}
+
+.hg-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(253, 164, 175, 0.7),
+    0 0 14px rgba(245, 158, 11, 0.28);
+}
+
+.hg-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(254, 205, 211, 0.4),
+    0 0 20px rgba(244, 63, 94, 0.35),
+    0 0 32px rgba(245, 158, 11, 0.25);
+}
+
 /* —— UFC Krillion: fight-night cage (no official logos) —— */
 .ufc-wash {
   background:
@@ -2538,6 +2772,14 @@
   .unk-shard-b,
   .unk-shard-c,
   .unk-spark,
+  .fn-glow,
+  .fn-storm,
+  .fn-orb,
+  .fn-spark-row,
+  .hg-glow,
+  .hg-arena,
+  .hg-orb,
+  .hg-spark-row,
   .ufc-glow,
   .ufc-cage-ring,
   .ufc-spot,

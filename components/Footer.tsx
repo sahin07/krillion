@@ -16,6 +16,8 @@ const PLAY_LINKS = [
   { label: 'Unkrillion', href: '/unkrillion' },
   { label: 'UFC Krillion', href: '/ufc-krillion' },
   { label: 'Brawl Stars Krillion', href: '/brawl-stars-krillion' },
+  { label: 'Fortnite Krillion', href: '/fortnite-krillion' },
+  { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
   { label: 'Cosmillion', href: '/cosmillion' },
   { label: 'Categories', href: '/krillion-categories' },
   { label: 'Krillion Games', href: '/games' },
@@ -48,6 +50,8 @@ const VARIANT_LINKS = [
   { label: 'WonderHop', href: '/wonderhop' },
   { label: 'Great Ape Krillion', href: '/great-ape-krillion' },
   { label: 'Stranger Things Krillion', href: '/stranger-things-krillion' },
+  { label: 'Fortnite Krillion', href: '/fortnite-krillion' },
+  { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
   { label: 'Doomscrolling Krillion', href: '/doomscrolling-krillion' },
   { label: 'Unkrillion', href: '/unkrillion' },
 ] as const;
@@ -66,6 +70,8 @@ const EXPLORE_LINKS = [
   { label: 'Curryillion', href: '/curryillion' },
   { label: 'Footbillion', href: '/footbillion' },
   { label: 'Kegillion', href: '/kegillion' },
+  { label: 'Fortnite Krillion', href: '/fortnite-krillion' },
+  { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
   { label: 'FAQ', href: '/#faq' },
 ] as const;
 

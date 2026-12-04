@@ -187,8 +187,8 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | 20–21 | `poke krillion` / `minecraft krillion game` | +70% | P0 | [x]/[ ] | Minecraft covered; add `poke krillion` phrase on `/pokemon-krillion` |
 | 22 / 24 | `sports krillion` / `krillion sports` | +50% | P0 | [x] | `/sports-krillion` |
 | 23 | `krillion unlimited free` | +50% | P0 | [ ] | Unlimited meta/copy: free / no account |
-| 25 | `fortnite krillion` | +50% | P2 | [ ] | **Full rich SEO page** (fan disclaimer + rarity angle); pack later |
-| 26 | `hunger games krillion` | +50% | P2 | [ ] | **Full rich SEO page** (fan disclaimer + rarity angle); pack later |
+| 25 | `fortnite krillion` | +50% | P2 | [x] | Live: `/fortnite-krillion` full playable (7×45s) + rich SEO + Epic fan disclaimer |
+| 26 | `hunger games krillion` | +50% | P2 | [x] | Live: `/hunger-games-krillion` full playable (7×45s) + rich SEO + franchise fan disclaimer |
 | 27 | `explain the origin and meaning of the krillion phrase and meme` | +50% | P0 | [x] | Covered by `/what-is-a-krillion` + `/i-am-one-in-a-krillion` — reinforce H2 |
 | 28 | `medical krillion` | +40% | P0 | [x] | `/medical-krillion` |
 | 29 | `crowdict` | +40% | P3 | [ ] | Adjacent discovery on `/games-like-krillion` only |

@@ -1,5 +1,3 @@
-import type { DivePack } from '@/lib/dive/types';
-
 import animal1 from '@/data/dives/animal-1.json';
 import basketball1 from '@/data/dives/basketball-1.json';
 import classic1 from '@/data/dives/classic-1.json';
@@ -139,35 +137,40 @@ const SOURCES: ArchiveSource[] = [
   { packId: 'wonderhop-1', packTitle: 'WonderHop', playHref: '/wonderhop', category: 'general', recency: 35 },
 ];
 
-const PACK_BY_ID: Record<string, DivePack> = {
-  'animal-1': animal1 as DivePack,
-  'great-ape-1': greatApe1 as DivePack,
-  'sports-unlimited-1': sportsUnlimited1 as DivePack,
-  'long-shot-unlimited-1': longShotUnlimited1 as DivePack,
-  'gridiron-1': gridiron1 as DivePack,
-  'soccer-1': soccer1 as DivePack,
-  'basketball-1': basketball1 as DivePack,
-  'science-1': science1 as DivePack,
-  'medical-1': medical1 as DivePack,
-  'space-1': space1 as DivePack,
-  'geography-1': geography1 as DivePack,
-  'countries-1': countries1 as DivePack,
-  'farflung-1': farflung1 as DivePack,
-  'movies-1': movies1 as DivePack,
-  'music-1': music1 as DivePack,
-  'stranger-things-1': strangerThings1 as DivePack,
-  'minecraft-unlimited-1': minecraftUnlimited1 as DivePack,
-  'pokemon-unlimited-1': pokemonUnlimited1 as DivePack,
-  'classic-1': classic1 as DivePack,
-  'classic-2': classic2 as DivePack,
-  'classic-3': classic3 as DivePack,
-  'classic-4': classic4 as DivePack,
-  'classic-5': classic5 as DivePack,
-  'wordplay-1': wordplay1 as DivePack,
-  'oik-1': oik1 as DivePack,
-  'food-1': food1 as DivePack,
-  'history-1': history1 as DivePack,
-  'wonderhop-1': wonderhop1 as DivePack,
+/** Archive only needs prompt text — wordplay packs use rules, not answer arrays. */
+type CatalogPack = {
+  prompts: { id: string; prompt: string }[];
+};
+
+const PACK_BY_ID: Record<string, CatalogPack> = {
+  'animal-1': animal1,
+  'great-ape-1': greatApe1,
+  'sports-unlimited-1': sportsUnlimited1,
+  'long-shot-unlimited-1': longShotUnlimited1,
+  'gridiron-1': gridiron1,
+  'soccer-1': soccer1,
+  'basketball-1': basketball1,
+  'science-1': science1,
+  'medical-1': medical1,
+  'space-1': space1,
+  'geography-1': geography1,
+  'countries-1': countries1,
+  'farflung-1': farflung1,
+  'movies-1': movies1,
+  'music-1': music1,
+  'stranger-things-1': strangerThings1,
+  'minecraft-unlimited-1': minecraftUnlimited1,
+  'pokemon-unlimited-1': pokemonUnlimited1,
+  'classic-1': classic1,
+  'classic-2': classic2,
+  'classic-3': classic3,
+  'classic-4': classic4,
+  'classic-5': classic5,
+  'wordplay-1': wordplay1,
+  'oik-1': oik1,
+  'food-1': food1,
+  'history-1': history1,
+  'wonderhop-1': wonderhop1,
 };
 
 function categoryLabel(id: ArchiveCategoryId): string {
