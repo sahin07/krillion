@@ -7,71 +7,47 @@ import { SITE_CONFIG } from '@/lib/site-data';
 const PAGE_PATH = '/medrare';
 
 export const metadata: Metadata = {
-  title: 'Medrare – Medical × Rare Answers | KrillionPro Brand Explainer',
+  title: 'Medrare – When Medical Answers Get Weirdly Specific | KrillionPro',
   description:
-    'What is Medrare? The Medical×rare brand angle on KrillionPro: how uncommon clinical vocabulary scores in Medical Krillion, rarity tips, and how Medrare relates to rare-answer play. Free browser trivia.',
+    'Medrare is our nickname for medical rare-answer play on KrillionPro. Why the first textbook term loses points, what “clinical but uncommon” looks like, and where to jump into Medical Krillion.',
   keywords: [
     'medrare',
     'medrare krillion',
     'medrare meaning',
     'medical rare answers',
     'medical krillion',
-    'clinical rarity trivia',
   ],
   alternates: { canonical: PAGE_PATH },
   openGraph: {
     type: 'website',
     url: `${SITE_CONFIG.url}${PAGE_PATH}`,
     siteName: SITE_CONFIG.name,
-    title: 'Medrare – Medical × Rare Answers | KrillionPro',
+    title: 'Medrare – Medical answers that aren’t the first flashcard',
     description:
-      'Medrare is the Medical×rare brand explainer on KrillionPro — uncommon clinical answers, rarity scoring, and the path into Medical Krillion.',
+      'Medrare = medical knowledge with a rarity twist. Play it on Medical Krillion — free, browser, no clinical advice.',
   },
 };
 
 const FAQS = [
   {
-    q: 'What is Medrare?',
-    a: 'Medrare is KrillionPro’s Medical×rare brand label: the idea that uncommon but valid clinical / medical vocabulary scores higher in rare-answer play. The live game for that idea is Medical Krillion.',
+    q: 'What does Medrare mean?',
+    a: 'It’s a KrillionPro nickname: medical knowledge scored for rarity. The live game is Medical Krillion — type a valid clinical answer, and the less obvious (still correct) ones score higher.',
   },
   {
-    q: 'Is Medrare a separate game from Medical Krillion?',
-    a: 'No. Medrare is the brand / search explainer. Medical Krillion is the playable seven-round rare-answer dive with curated clinical banks.',
+    q: 'Is Medrare its own app?',
+    a: 'No. Same site, same rules. Medrare is the nickname; Medical Krillion is the seven-round dive you actually play.',
   },
   {
-    q: 'How does Medrare scoring work?',
-    a: 'Same KrillionPro pattern: many answers can be valid; uncommon curated hits score more. Common textbook first-answers stay mid-tier even when correct.',
+    q: 'Do I need medical school for this?',
+    a: 'Nope. You need a valid answer the bank knows. Invented Latin gets zero. Being a doctor is not a requirement.',
   },
   {
-    q: 'Do I need to be a doctor to play?',
-    a: 'No. Medical Krillion rewards careful valid vocabulary, not a medical license. Wrong or unsafe guesses score zero — rarity never overrides validity.',
+    q: 'Is any of this medical advice?',
+    a: 'Absolutely not. Recreational trivia only — not diagnosis, treatment, or study material for exams.',
   },
   {
-    q: 'Is Medrare affiliated with a medical school or product?',
-    a: 'No. It is an original recreational rare-answer brand on KrillionPro. Not clinical advice.',
-  },
-  {
-    q: 'Where should I play if I searched Medrare?',
-    a: 'Open Medical Krillion for the playable dive, or start with How to play Krillion and Too Clever tips if you are new to rarity scoring.',
-  },
-] as const;
-
-const LANES = [
-  {
-    title: 'Anatomy that isn’t the first bone',
-    body: 'Crowd answers name the famous structures. Quieter but real anatomy often sits deeper when the bank includes it.',
-  },
-  {
-    title: 'Instruments & tools',
-    body: 'The scalpel everyone knows is mid. Less-cited instruments and clinical tools dig rarer when valid.',
-  },
-  {
-    title: 'Pharmacology language',
-    body: 'Class names and quieter drug families can outscore the single most famous brand everyone types first.',
-  },
-  {
-    title: 'Signs, suffixes, systems',
-    body: 'Prefix/suffix thinking and system-level terms reward players who go past the first flashcard.',
+    q: 'I searched Medrare. Where do I click?',
+    a: 'Go straight to Medical Krillion. If you’re new to the scoring idea, skim How to play Krillion first.',
   },
 ] as const;
 
@@ -93,171 +69,100 @@ export default function MedrarePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <GuideShell
-        eyebrow="Medical × Rare"
+        eyebrow="Medical nickname"
         title="Medrare"
-        lead="Medrare is the Medical×rare brand angle on KrillionPro: valid clinical vocabulary where uncommon correct answers score more. This page explains the idea; Medical Krillion is where you play it."
+        lead="Someone mashed “medical” and “rare” into one word. On KrillionPro that nickname points at one real game: Medical Krillion — clinical vocab where the boringly famous answer is rarely the best score."
         parent={{ href: '/guides', label: 'Guides' }}
       >
-        <section className="rounded-2xl border border-teal-400/35 bg-teal-500/10 p-5">
-          <p className={`${pixelFont.className} text-[8px] tracking-wider text-teal-300`}>
-            SHORT ANSWER
-          </p>
-          <p className="mt-2 text-sm sm:text-base">
-            <strong className="text-white">Medrare</strong> = medical knowledge + rare-answer
-            scoring. Not a hospital product. Not clinical advice. A KrillionPro brand word for
-            hunting uncommon <strong className="text-white">valid</strong> medical answers.
-          </p>
-        </section>
+        <p className={`${bodyFont.className} text-base leading-relaxed text-slate-300`}>
+          If you landed here from a search box, you’re not looking for a hospital product. You’re
+          looking for the version of trivia where <em>femur</em> might be right and still mid-tier,
+          while a quieter bone or instrument actually moves the meter.
+        </p>
 
         <section>
           <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
-            What Medrare means on KrillionPro
+            The trap: first-year flashcards
           </h2>
           <p className="mt-3">
-            People searching <em>medrare</em> usually want the medical rare-answer vibe: open
-            prompts, curated banks, and points that reward going past the first flashcard answer.
-            On this site that product is{' '}
-            <Link href="/medical-krillion" className="font-semibold text-cyan-300 hover:underline">
-              Medical Krillion
-            </Link>
-            — a playable dive with rarity tiers, a clock, and themed clinical categories.
+            Medical prompts tempt you toward the word every lecture opens with. That word is often
+            accepted. It just doesn’t sink you. Medrare play is the habit of asking, “What’s still
+            true that nobody types in the first two seconds?”
           </p>
           <p className="mt-3">
-            Medrare is the independent explainer for that search intent. It is content-rich on its
-            own: meaning, rarity lanes, tips, FAQ, and clear play CTAs. It is not a thin redirect
-            stub and it never dumps Daily Dive answers.
+            Examples of the mindset (not today’s answers — we don’t dump those):
           </p>
-        </section>
-
-        <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
-            How Medical×rare scoring works
-          </h2>
-          <p className="mt-3">
-            KrillionPro packs use curated banks — not a live crowd vote on every keystroke. A prompt
-            might accept many correct answers; each accepted hit maps to a tier. Common correct
-            answers keep you shallow. Uncommon valid ones sink deeper. The top band is the One in a
-            Krillion / Legend idea: still correct, almost nobody’s first instinct.
-          </p>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {LANES.map((lane) => (
-              <li
-                key={lane.title}
-                className="rounded-xl border border-white/10 bg-[#07122b]/70 px-4 py-3"
-              >
-                <p className="font-semibold text-teal-200">{lane.title}</p>
-                <p className="mt-1.5 text-sm text-slate-400">{lane.body}</p>
-              </li>
-            ))}
+          <ul className="mt-4 space-y-3">
+            <li className="rounded-xl border border-white/10 bg-[#07122b]/70 px-4 py-3">
+              <p className="font-semibold text-teal-200">Anatomy</p>
+              <p className="mt-1.5 text-sm text-slate-400">
+                Famous structure = safe. Neighboring structure with a longer name = often deeper.
+              </p>
+            </li>
+            <li className="rounded-xl border border-white/10 bg-[#07122b]/70 px-4 py-3">
+              <p className="font-semibold text-teal-200">Tools</p>
+              <p className="mt-1.5 text-sm text-slate-400">
+                Everyone knows the scalpel. The bank may also love the awkward instrument you only
+                saw once in a diagram.
+              </p>
+            </li>
+            <li className="rounded-xl border border-white/10 bg-[#07122b]/70 px-4 py-3">
+              <p className="font-semibold text-teal-200">Drug talk</p>
+              <p className="mt-1.5 text-sm text-slate-400">
+                Brand everyone ads = crowded. Class name or quieter cousin = sometimes the better hit.
+              </p>
+            </li>
           </ul>
         </section>
 
         <section>
           <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
-            Tips for Medrare-style answers
+            What actually scores
           </h2>
-          <ol className="mt-4 list-decimal space-y-3 pl-5">
-            <li>
-              <strong className="text-white">Skip the poster child term.</strong> If every first-year
-              textbook leads with it, pause and ask what else is still valid.
-            </li>
-            <li>
-              <strong className="text-white">Validity first.</strong> Made-up Latin never scores.
-              Rarity without correctness is a miss.
-            </li>
-            <li>
-              <strong className="text-white">Use aliases carefully.</strong> Banks accept common
-              spellings and synonyms — but only when curated.
-            </li>
-            <li>
-              <strong className="text-white">Watch the clock on live dives.</strong> Rare is the goal;
-              empty submits are not.
-            </li>
-            <li>
-              <strong className="text-white">Read Too Clever.</strong> Clever-but-common is the trap
-              that keeps depth flat in every medical prompt.
-            </li>
-          </ol>
+          <p className="mt-3">
+            Medical Krillion uses a curated bank, not a chatbot inventing grades. Wrong is zero.
+            Right-but-common is low. Right-and-unusual climbs. Streaks and rare bonuses show up when
+            you string those deeper hits together. Clock is tight — you still have to commit.
+          </p>
         </section>
 
-        <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>Play Medrare now</h2>
-          <p className="mt-3">
-            The live Medical×rare dive is Medical Krillion. Practice the same rarity muscle on Daily
-            Dive and Unlimited anytime.
+        <section className="rounded-2xl border border-teal-400/30 bg-teal-500/10 p-5">
+          <p className={`${pixelFont.className} text-[8px] tracking-wider text-teal-300`}>
+            PLAY THE REAL MODE
+          </p>
+          <p className="mt-2 text-sm sm:text-base">
+            Medrare isn’t a second product. Hit{' '}
+            <Link href="/medical-krillion" className="font-semibold text-white hover:underline">
+              Medical Krillion
+            </Link>{' '}
+            for seven rounds. Warm up on{' '}
+            <Link href="/science-krillion" className="font-semibold text-cyan-300 hover:underline">
+              Science Krillion
+            </Link>{' '}
+            or the{' '}
+            <Link href="/daily-challenge" className="font-semibold text-cyan-300 hover:underline">
+              Daily Dive
+            </Link>{' '}
+            if you want the same rarity habit without the lab coat theme.
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link
               href="/medical-krillion"
-              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-2xl border-2 border-[#e9d5ff] bg-gradient-to-r from-[#0f766e] via-[#0e7490] to-[#3730a3] px-6 py-2.5 text-sm font-bold text-white`}
+              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-2xl border-2 border-teal-200/60 bg-gradient-to-r from-[#0f766e] via-[#0e7490] to-[#3730a3] px-6 py-2.5 text-sm font-bold text-white`}
             >
-              Play Medical Krillion
+              Open Medical Krillion
             </Link>
             <Link
-              href="/daily-challenge"
-              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-teal-300/50 bg-black/40 px-6 py-2.5 text-sm font-bold text-teal-100`}
-            >
-              Daily Dive
-            </Link>
-            <Link
-              href="/science-krillion"
-              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-cyan-300/40 bg-black/40 px-6 py-2.5 text-sm font-bold text-cyan-100`}
-            >
-              Science Krillion
-            </Link>
-            <Link
-              href="/how-to-play-krillion"
+              href="/guides/too-clever"
               className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-bold text-slate-100`}
             >
-              How to play
+              Too Clever guide
             </Link>
           </div>
         </section>
 
         <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
-            Medrare vs Medical Krillion
-          </h2>
-          <p className="mt-3">
-            <strong className="text-white">Medrare</strong> is the brand / SEO explainer for the
-            Medical×rare idea. <strong className="text-white">Medical Krillion</strong> is the
-            playable mode with screenshots, timer, submit/pass, and curated tiers. Search either
-            phrase and you should land on honest, related pages — not thin duplicate stubs.
-          </p>
-        </section>
-
-        <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>Related guides</h2>
-          <ul className="mt-3 list-disc space-y-2 pl-5">
-            <li>
-              <Link href="/medical-krillion" className="font-semibold text-cyan-300 hover:underline">
-                Medical Krillion
-              </Link>{' '}
-              — playable clinical rarity dive
-            </li>
-            <li>
-              <Link href="/guides/too-clever" className="font-semibold text-cyan-300 hover:underline">
-                Too Clever tips
-              </Link>{' '}
-              — escaping clever-but-common answers
-            </li>
-            <li>
-              <Link href="/science-krillion" className="font-semibold text-cyan-300 hover:underline">
-                Science Krillion
-              </Link>{' '}
-              — STEM rarity sibling
-            </li>
-            <li>
-              <Link href="/what-is-a-krillion" className="font-semibold text-cyan-300 hover:underline">
-                What is a Krillion?
-              </Link>{' '}
-              — meaning of the word and the game
-            </li>
-          </ul>
-        </section>
-
-        <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>FAQ</h2>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>Quick FAQ</h2>
           <div className="mt-4 space-y-3">
             {FAQS.map((item) => (
               <details
@@ -274,8 +179,7 @@ export default function MedrarePage() {
         </section>
 
         <p className={`${bodyFont.className} text-sm text-slate-500`}>
-          Recreational trivia only. Medrare / Medical Krillion is not medical advice, diagnosis, or
-          training material.
+          Trivia only. Nothing on this page is medical advice.
         </p>
       </GuideShell>
     </>

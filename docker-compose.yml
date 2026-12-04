@@ -1,0 +1,16 @@
+services:
+  web:
+    build: .
+    image: krillionpro:latest
+    container_name: krillionpro
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+      # Optional: APP_URL=https://krillionpro.com
+    # Uncomment if you keep secrets in a file on the VPS:
+    # env_file:
+    #   - .env.production

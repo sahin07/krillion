@@ -7,71 +7,43 @@ import { SITE_CONFIG } from '@/lib/site-data';
 const PAGE_PATH = '/ocean-quahog';
 
 export const metadata: Metadata = {
-  title: 'Ocean Quahog – Rare Ocean Culture & Krillion Depth | KrillionPro',
+  title: 'Ocean Quahog – The Clam That Outlives Your Hot Takes | KrillionPro',
   description:
-    'What is an ocean quahog — and why does the phrase fit rare-answer ocean culture on KrillionPro? Longevity, depth, rarity tips, and where to play Daily Dive, Animal Krillion, and Farflung. No daily spoilers.',
+    'Ocean quahogs are real, absurdly long-lived clams. Here’s why the name stuck next to rare-answer ocean vibes on KrillionPro — and which games to play if you want that “deeper than shark” feeling. No daily spoilers.',
   keywords: [
     'ocean quahog',
     'ocean quahog meaning',
     'ocean quahog krillion',
     'quahog clam',
     'rare ocean answers',
-    'deep ocean trivia',
   ],
   alternates: { canonical: PAGE_PATH },
   openGraph: {
     type: 'website',
     url: `${SITE_CONFIG.url}${PAGE_PATH}`,
     siteName: SITE_CONFIG.name,
-    title: 'Ocean Quahog – Rare Ocean Culture & Krillion Depth',
+    title: 'Ocean Quahog – long-lived clam, rare-answer metaphor',
     description:
-      'Ocean quahogs are famously long-lived clams — a perfect metaphor for rare, deep answers in KrillionPro ocean play.',
+      'A real Atlantic clam that can live for centuries — and a handy metaphor for answers that go deeper than “shark.”',
   },
 };
 
 const FAQS = [
   {
     q: 'What is an ocean quahog?',
-    a: 'An ocean quahog is a real Atlantic clam species known for extreme longevity. In meme and rare-answer culture it stands for something that lives deep, lasts forever, and almost nobody names first.',
+    a: 'A real clam from cold Atlantic waters. Some individuals live for centuries, which is why scientists (and meme people) obsess over them.',
   },
   {
-    q: 'What does ocean quahog have to do with Krillion?',
-    a: 'KrillionPro’s rare-answer games reward uncommon but valid picks — the same instinct as naming a deep-ocean longevity icon instead of “shark.” This page explains the culture; playable ocean modes are Daily Dive, Animal Krillion, Farflung, and others.',
+    q: 'Why is it next to Krillion searches?',
+    a: 'Because rare-answer games reward the same instinct: skip the crowd animal, name something specific and still true. Quahog energy.',
   },
   {
-    q: 'Is this a Daily Dive spoiler page?',
-    a: 'No. KrillionPro never publishes today’s answer lists. Ocean Quahog is meaning, metaphor, and rarity tips only.',
+    q: 'Will this page spoil today’s Daily Dive?',
+    a: 'No. We don’t publish answer lists. Ever. This is meaning and vibe only.',
   },
   {
-    q: 'Is Ocean Quahog a separate playable mode?',
-    a: 'Not as its own curated pack yet. This is a full rich SEO guide. Use Animal Krillion, Farflung, Daily Dive, or Unlimited to practice the same rarity muscle.',
-  },
-  {
-    q: 'Why do people search ocean quahog with Krillion?',
-    a: 'The phrase mixes real deep-ocean trivia with the rare-answer joke: the deeper and less obvious the valid answer, the more it feels like a one-in-a-krillion hit.',
-  },
-  {
-    q: 'Where should I play first?',
-    a: 'Daily Dive for the shared set, Animal Krillion for wildlife rarity, or Farflung for cosmic / distant-place rarity. How to play Krillion covers the rules.',
-  },
-] as const;
-
-const DEPTH_LANES = [
-  {
-    title: 'Longevity as rarity',
-    body: 'Ocean quahogs are famous for living centuries. In rare-answer play, that energy means: go past the first fish everyone names.',
-  },
-  {
-    title: 'Depth vs. popularity',
-    body: 'Shallow answers are still valid — they just score less. Deep valid picks sink your meter the way a trench sinks a sub.',
-  },
-  {
-    title: 'Ocean culture, not spoilers',
-    body: 'This page talks metaphor and tips. It will not list today’s Daily Dive answers or dump curated banks.',
-  },
-  {
-    title: 'Related playable water',
-    body: 'Animal Krillion, Farflung, Daily Dive, and Unlimited already run the rarity loop while a dedicated quahog pack stays optional later.',
+    q: 'Is there an Ocean Quahog game button?',
+    a: 'Not a separate pack yet. Play Animal Krillion, Farflung, Daily Dive, or Unlimited for the same “go deeper” scoring.',
   },
 ] as const;
 
@@ -93,150 +65,98 @@ export default function OceanQuahogPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <GuideShell
-        eyebrow="Ocean culture · Rare depth"
+        eyebrow="Clam lore · Depth joke"
         title="Ocean Quahog"
-        lead="Ocean quahogs are real long-lived clams — and a perfect metaphor for rare-answer depth on KrillionPro: valid, uncommon, and almost nobody’s first typed guess."
+        lead="Before it’s a Krillion metaphor, an ocean quahog is just a stubborn Atlantic clam that refuses to die on a human timeline. That’s why the name feels rare."
         parent={{ href: '/guides', label: 'Guides' }}
       >
-        <section className="rounded-2xl border border-cyan-400/35 bg-cyan-500/10 p-5">
+        <section>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            The animal, not the allegory
+          </h2>
+          <p className="mt-3">
+            Ocean quahogs (also called Arctica islandica if you’re feeling formal) live in cold
+            water and can keep going for hundreds of years. Rings in the shell read like tree rings.
+            When people say the name with a grin, they’re usually pointing at that longevity — not
+            asking for chowder recipes.
+          </p>
+          <p className="mt-3">
+            So no: this isn’t a fake Pokémon. It’s a real bivalve with a ridiculous lifespan, and
+            the internet noticed.
+          </p>
+        </section>
+
+        <section className="rounded-2xl border border-cyan-400/30 bg-[#07122b]/80 p-5">
           <p className={`${pixelFont.className} text-[8px] tracking-wider text-cyan-300`}>
-            SHORT ANSWER
+            THE KRILLION ANGLE
           </p>
           <p className="mt-2 text-sm sm:text-base">
-            An <strong className="text-white">ocean quahog</strong> is a deep-living Atlantic clam
-            known for extreme age. On KrillionPro, the phrase maps to rare-answer culture: skip the
-            crowd fish, stay valid, go deeper.
+            On this site, depth is a score. “Shark” might be correct. It might also be what half
+            the lobby typed. Naming something as oddly specific as a century-old clam is the same
+            muscle we train in rare-answer rounds: stay valid, leave the poster animal alone, dig
+            once more.
           </p>
         </section>
 
         <section>
           <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
-            What an ocean quahog is (for real)
+            If you came to play, not to read clam facts
           </h2>
           <p className="mt-3">
-            Outside meme searches, ocean quahogs are bivalves from cold Atlantic waters. They show
-            up in science and nature writing because some individuals live for centuries — a living
-            timeline folded into a shell. That longevity is why the name feels “rare” even before
-            anyone opens a trivia game.
+            We don’t have a dedicated “Ocean Quahog mode” button yet. You don’t need one. These
+            already scratch the itch:
           </p>
-          <p className="mt-3">
-            This page is not a biology textbook and not a Daily Dive answer key. It is the rich SEO
-            guide for people who typed <em>ocean quahog</em> next to Krillion-style rare-answer
-            curiosity.
-          </p>
-        </section>
-
-        <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
-            Why the phrase fits Krillion rarity
-          </h2>
-          <p className="mt-3">
-            KrillionPro games ask open prompts with many valid answers. Common correct picks barely
-            move your depth. Uncommon correct picks sink you. Naming something as specific and
-            deep-ocean as an ocean quahog is the same instinct as chasing a One in a Krillion tier:
-            still true, almost nobody’s reflex.
-          </p>
-          <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-            {DEPTH_LANES.map((lane) => (
-              <li
-                key={lane.title}
-                className="rounded-xl border border-white/10 bg-[#07122b]/70 px-4 py-3"
-              >
-                <p className="font-semibold text-cyan-200">{lane.title}</p>
-                <p className="mt-1.5 text-sm text-slate-400">{lane.body}</p>
-              </li>
-            ))}
+          <ul className="mt-4 list-disc space-y-2 pl-5">
+            <li>
+              <Link href="/krillion-animal" className="font-semibold text-cyan-300 hover:underline">
+                Animal Krillion
+              </Link>{' '}
+              — wildlife rarity, seven rounds
+            </li>
+            <li>
+              <Link href="/farflung" className="font-semibold text-cyan-300 hover:underline">
+                Farflung
+              </Link>{' '}
+              — distant places / weird geography energy
+            </li>
+            <li>
+              <Link href="/daily-challenge" className="font-semibold text-cyan-300 hover:underline">
+                Daily Dive
+              </Link>{' '}
+              — shared set, ocean chrome, no spoilers from us
+            </li>
+            <li>
+              <Link href="/unlimited-krillion" className="font-semibold text-cyan-300 hover:underline">
+                Unlimited
+              </Link>{' '}
+              — free, no account, dive again when you’re hooked
+            </li>
           </ul>
-        </section>
-
-        <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
-            Tips for rarer ocean-style answers
-          </h2>
-          <ol className="mt-4 list-decimal space-y-3 pl-5">
-            <li>
-              <strong className="text-white">Leave the poster animal alone first.</strong> Shark,
-              dolphin, whale — often valid, often mid.
-            </li>
-            <li>
-              <strong className="text-white">Prefer specific over vague.</strong> A named clam,
-              trench, or quiet species beats “fish” when the bank allows it.
-            </li>
-            <li>
-              <strong className="text-white">Stay valid.</strong> Made-up Latin never scores. Rarity
-              without correctness is a miss.
-            </li>
-            <li>
-              <strong className="text-white">Use the clock.</strong> On live dives you still have
-              seconds — dig, then submit.
-            </li>
-            <li>
-              <strong className="text-white">Never hunt spoilers here.</strong> Answers today stays
-              hints-only on KrillionPro.
-            </li>
-          </ol>
-        </section>
-
-        <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
-            Play related ocean & rarity modes
-          </h2>
-          <div className="mt-4 flex flex-wrap gap-3">
-            <Link
-              href="/daily-challenge"
-              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-2xl border-2 border-[#e9d5ff] bg-gradient-to-r from-[#6d28d9] via-[#3730a3] to-[#0e7490] px-6 py-2.5 text-sm font-bold text-white`}
-            >
-              Play Daily Dive
-            </Link>
+          <div className="mt-5 flex flex-wrap gap-3">
             <Link
               href="/krillion-animal"
-              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-lime-300/50 bg-black/40 px-6 py-2.5 text-sm font-bold text-lime-100`}
+              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-2xl border-2 border-lime-300/50 bg-gradient-to-r from-[#3f6212] via-[#0e7490] to-[#3730a3] px-6 py-2.5 text-sm font-bold text-white`}
             >
-              Animal Krillion
+              Play Animal Krillion
             </Link>
             <Link
-              href="/farflung"
-              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-fuchsia-300/40 bg-black/40 px-6 py-2.5 text-sm font-bold text-fuchsia-100`}
+              href="/guides/answers-today"
+              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-bold text-slate-100`}
             >
-              Farflung
-            </Link>
-            <Link
-              href="/unlimited-krillion"
-              className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-cyan-300/40 bg-black/40 px-6 py-2.5 text-sm font-bold text-cyan-100`}
-            >
-              Unlimited (free / endless)
+              Hints only (no spoilers)
             </Link>
           </div>
         </section>
 
         <section>
-          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>Related guides</h2>
-          <ul className="mt-3 list-disc space-y-2 pl-5">
-            <li>
-              <Link href="/what-is-a-krillion" className="font-semibold text-cyan-300 hover:underline">
-                What is a Krillion?
-              </Link>{' '}
-              — made-up number + game meaning (includes the krill pun)
-            </li>
-            <li>
-              <Link href="/guides/too-clever" className="font-semibold text-cyan-300 hover:underline">
-                Too Clever tips
-              </Link>{' '}
-              — why clever-but-common answers stall depth
-            </li>
-            <li>
-              <Link href="/guides/answers-today" className="font-semibold text-cyan-300 hover:underline">
-                Answers today (hints only)
-              </Link>{' '}
-              — anti-spoiler policy
-            </li>
-            <li>
-              <Link href="/how-to-play-krillion" className="font-semibold text-cyan-300 hover:underline">
-                How to play Krillion
-              </Link>{' '}
-              — rules and tiers
-            </li>
-          </ul>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            One practical tip
+          </h2>
+          <p className="mt-3">
+            When a prompt smells oceanic, resist the celebrity megafauna for one extra breath. If
+            the quieter thing is still true, that’s usually where the points hide. And if you’re
+            wrong, you’re wrong — we don’t give style points for fiction.
+          </p>
         </section>
 
         <section>

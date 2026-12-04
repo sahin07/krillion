@@ -82,12 +82,12 @@ const CARDS = [
   {
     href: '/medrare',
     title: 'Medrare',
-    body: 'Medical×rare brand explainer — how uncommon clinical answers score; play via Medical Krillion.',
+    body: 'Nickname for medical rare-answer play — flashcard traps, then jump into Medical Krillion.',
   },
   {
     href: '/ocean-quahog',
     title: 'Ocean Quahog',
-    body: 'Rare ocean-culture explainer — longevity, depth metaphor, play CTAs. No daily spoilers.',
+    body: 'Real long-lived clam + why the name fits “go deeper than shark” play. No spoilers.',
   },
   {
     href: '/krillion-archive',
