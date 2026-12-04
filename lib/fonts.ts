@@ -1,46 +1,47 @@
-import {
-  Outfit,
-  Plus_Jakarta_Sans,
-  JetBrains_Mono,
-  Press_Start_2P,
-  Lilita_One,
-  Nunito,
-} from 'next/font/google';
+import localFont from 'next/font/local';
 
-export const displayFont = Outfit({
-  subsets: ['latin'],
-  weight: ['500', '600', '700'],
+/** Self-hosted fonts — avoids next/font Google fetch failures in Docker builds. */
+
+export const displayFont = localFont({
+  src: '../app/fonts/outfit-latin-wght-normal.woff2',
+  weight: '500 700',
   display: 'swap',
+  variable: '--font-display',
 });
 
-export const bodyFont = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+export const bodyFont = localFont({
+  src: '../app/fonts/plus-jakarta-sans-latin-wght-normal.woff2',
+  weight: '400 700',
   display: 'swap',
+  variable: '--font-body',
 });
 
-export const monoFont = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500'],
+export const monoFont = localFont({
+  src: '../app/fonts/jetbrains-mono-latin-wght-normal.woff2',
+  weight: '400 500',
   display: 'swap',
+  variable: '--font-mono',
 });
 
-export const pixelFont = Press_Start_2P({
-  subsets: ['latin'],
+export const pixelFont = localFont({
+  src: '../app/fonts/press-start-2p-latin-400-normal.woff2',
   weight: '400',
   display: 'swap',
+  variable: '--font-pixel',
 });
 
 /** Minecraft Krillion — thick blocky logo / CTA type */
-export const minecraftDisplayFont = Lilita_One({
-  subsets: ['latin'],
+export const minecraftDisplayFont = localFont({
+  src: '../app/fonts/lilita-one-latin-400-normal.woff2',
   weight: '400',
   display: 'swap',
+  variable: '--font-minecraft-display',
 });
 
 /** Minecraft Krillion — rounded UI body */
-export const minecraftUiFont = Nunito({
-  subsets: ['latin'],
-  weight: ['500', '600', '700', '800'],
+export const minecraftUiFont = localFont({
+  src: '../app/fonts/nunito-latin-wght-normal.woff2',
+  weight: '500 800',
   display: 'swap',
+  variable: '--font-minecraft-ui',
 });
