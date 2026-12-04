@@ -51,6 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/brawl-stars-krillion',
     '/fortnite-krillion',
     '/hunger-games-krillion',
+    '/medrare',
     '/games',
     '/games-like-krillion',
     '/one-in-a-krillion',

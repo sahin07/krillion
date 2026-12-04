@@ -181,7 +181,7 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | 11–13 | `mineillion` / `mineillion krillion` / `minellion` | +550% / +500% | P1 | [x] | **Skipped** (user) — Minecraft page already covers brand intent |
 | 14–15 | `minecraft krillion` / `krillion minecraft` | +200% / +180% | P0 | [x] | `/minecraft-krillion-game` keywords already |
 | 16 | `ufc krillion` | +180% | P2 | [x] | Live: `/ufc-krillion` full playable MMA rarity (7×45s) + fan-made disclaimer |
-| 17 | `medrare` | +100% | P2 | [ ] | **Full rich SEO page** `/medrare` (independent Medical×rare brand explainer; related to Medical Krillion) |
+| 17 | `medrare` | +100% | P2 | [x] | Live: `/medrare` full rich SEO Medical×rare explainer → Medical Krillion play CTA |
 | 18 | `cosmillion` | +80% | P0 | [x] | `/cosmillion` live |
 | 19 | `jinxed` | +80% | SKIP/P3 | [ ] | Validate intent — likely unrelated or adjacent; games-like only if Krillion-tied |
 | 20–21 | `poke krillion` / `minecraft krillion game` | +70% | P0 | [x]/[ ] | Minecraft covered; add `poke krillion` phrase on `/pokemon-krillion` |

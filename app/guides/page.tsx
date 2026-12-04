@@ -80,6 +80,11 @@ const CARDS = [
     body: 'Playable seven-round arena rarity dive — districts, roles, symbols. Fan-made; not affiliated with the franchise.',
   },
   {
+    href: '/medrare',
+    title: 'Medrare',
+    body: 'Medical×rare brand explainer — how uncommon clinical answers score; play via Medical Krillion.',
+  },
+  {
     href: '/krillion-archive',
     title: 'Krillion Archive',
     body: 'Browse Daily Dive dates and themed questions — no answer dumps.',

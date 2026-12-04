@@ -52,6 +52,7 @@ export const RELATED_GAMES: RelatedGameLink[] = [
   { id: 'brawl-stars', label: 'Brawl Stars Krillion', href: '/brawl-stars-krillion' },
   { id: 'fortnite', label: 'Fortnite Krillion', href: '/fortnite-krillion' },
   { id: 'hunger-games', label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
+  { id: 'medrare', label: 'Medrare', href: '/medrare' },
   { id: 'leaderboards', label: 'Leaderboards', href: '/leaderboards' },
 ];
 
