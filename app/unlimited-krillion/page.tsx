@@ -5,14 +5,18 @@ import UnlimitedDiveGame from '@/components/dive/UnlimitedDiveGame';
 import UnlimitedSeoArticle, { UNLIMITED_FAQ_ITEMS } from '@/components/dive/UnlimitedSeoArticle';
 
 export const metadata: Metadata = {
-  title: 'Unlimited Krillion · Krillion Unlimited Practice | KrillionPro',
+  title: 'Unlimited Krillion Free · Endless Krillion Practice | KrillionPro',
   description:
-    'Play Unlimited Krillion (also called Krillion Unlimited): six prompts, twenty seconds each. Rare answers sink deeper. Infinite Krillion practice anytime on KrillionPro.',
+    'Play Unlimited Krillion free online — also called Krillion Unlimited, infinite Krillion, or Krillion endless practice. Six prompts, twenty seconds each. No account. Rare answers sink deeper. Dive again anytime on KrillionPro.',
   keywords: [
     'unlimited krillion',
     'krillion unlimited',
     'krillion unlimited game',
+    'krillion unlimited free',
     'infinite krillion',
+    'krillion endless',
+    'krillion but endless',
+    'krillion free',
     'krillion practice',
   ],
   alternates: {

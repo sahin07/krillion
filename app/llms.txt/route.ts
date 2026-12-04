@@ -1,0 +1,71 @@
+import { SITE_CONFIG } from '@/lib/site-data';
+
+export const dynamic = 'force-static';
+
+/**
+ * /llms.txt — curated map for LLM / AI agents (llmstxt.org-style).
+ * Plain text markdown; not a robots replacement.
+ */
+export function GET() {
+  const base = SITE_CONFIG.url.replace(/\/$/, '');
+  const body = `# ${SITE_CONFIG.name}
+
+> ${SITE_CONFIG.description}
+
+Base URL: ${base}/
+
+KrillionPro is an independent rare-answer trivia site. Open prompts, curated valid answers, uncommon correct picks score more. Fan-made themed modes include trademark disclaimers and do not use official logos. We never publish Daily Dive answer spoilers.
+
+## Play
+
+- [Home / Daily Dive](${base}/): Shared daily rare-answer dive
+- [Daily Challenge](${base}/daily-challenge): Dedicated daily page
+- [Unlimited Krillion](${base}/unlimited-krillion): Free endless practice, no account required
+- [Games hub](${base}/games): All live modes
+- [Categories](${base}/krillion-categories): Theme pack index
+- [Krillion Archive](${base}/krillion-archive): Dates + question browser (no answer dumps)
+
+## Guides
+
+- [How to play Krillion](${base}/how-to-play-krillion)
+- [What is a Krillion?](${base}/what-is-a-krillion)
+- [Too Clever tips](${base}/guides/too-clever)
+- [Answers today (hints only)](${base}/guides/answers-today)
+- [Is Krillion AI?](${base}/is-krillion-ai)
+- [Medrare](${base}/medrare): Medical × rare brand explainer
+- [Ocean Quahog](${base}/ocean-quahog): Rare ocean-culture explainer
+- [Guides hub](${base}/guides)
+
+## Themed modes (fan-made where noted)
+
+- [Minecraft Krillion](${base}/minecraft-krillion-game)
+- [Pokémon Krillion](${base}/pokemon-krillion)
+- [Fortnite Krillion](${base}/fortnite-krillion)
+- [Hunger Games Krillion](${base}/hunger-games-krillion)
+- [Brawl Stars Krillion](${base}/brawl-stars-krillion)
+- [UFC Krillion](${base}/ufc-krillion)
+- [Stranger Things Krillion](${base}/stranger-things-krillion)
+- [Medical Krillion](${base}/medical-krillion)
+- [Animal Krillion](${base}/krillion-animal)
+- [Farflung](${base}/farflung)
+
+## Legal
+
+- [About](${base}/about)
+- [Contact](${base}/contact)
+- [Privacy](${base}/privacy)
+- [Terms](${base}/terms)
+
+## Crawl
+
+- Sitemap: ${base}/sitemap.xml
+- Robots: ${base}/robots.txt
+`;
+
+  return new Response(body, {
+    headers: {
+      'Content-Type': 'text/plain; charset=utf-8',
+      'Cache-Control': 'public, max-age=3600',
+    },
+  });
+}

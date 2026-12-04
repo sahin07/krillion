@@ -85,6 +85,11 @@ const CARDS = [
     body: 'Medical×rare brand explainer — how uncommon clinical answers score; play via Medical Krillion.',
   },
   {
+    href: '/ocean-quahog',
+    title: 'Ocean Quahog',
+    body: 'Rare ocean-culture explainer — longevity, depth metaphor, play CTAs. No daily spoilers.',
+  },
+  {
     href: '/krillion-archive',
     title: 'Krillion Archive',
     body: 'Browse Daily Dive dates and themed questions — no answer dumps.',

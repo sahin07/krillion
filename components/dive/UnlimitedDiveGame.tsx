@@ -208,7 +208,7 @@ export default function UnlimitedDiveGame() {
           tone="ocean"
           activeId="unlimited"
           title="Unlimited Krillion: Name What Nobody Else Names"
-          description="Done with today's Daily Dive? Keep going. Dive after dive — rarer correct answers sink deeper."
+          description="Free endless Krillion practice — no account. Dive after dive; rarer correct answers sink deeper."
         />
 
         <div className="mx-auto w-full max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">

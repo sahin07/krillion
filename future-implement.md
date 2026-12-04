@@ -171,7 +171,7 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | R3 | `doom scroll krillion` / `doomscroll krillion game` | +4k% / +2.9k% | P1 | [x] | Covered on doomscroll page meta/FAQ |
 | R4 | `doomscrillion` | +700% | P1 | [x] | FAQ + keywords on `/doomscrolling-krillion` |
 | R5 | `unkrillion` | +4,450% | P1 | [x] | Live: `/unkrillion` full playable unusual-answer challenge (7×45s) + rich SEO |
-| R6 | `ocean quahog` | +2,950% | P2 | [ ] | **Full rich SEO guide** (meme/rare-answer ocean culture; no daily spoilers) |
+| R6 | `ocean quahog` | +2,950% | P2 | [x] | Live: `/ocean-quahog` full rich SEO ocean-culture guide; no spoilers |
 | R7 | `brawl stars krillion` | +600% | P2 | [x] | Live: `/brawl-stars-krillion` full playable (7×45s) + fan-made Supercell disclaimer |
 
 **Related 11–50 (2026-12-03) — coverage + gaps**
@@ -186,7 +186,7 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | 19 | `jinxed` | +80% | SKIP/P3 | [ ] | Validate intent — likely unrelated or adjacent; games-like only if Krillion-tied |
 | 20–21 | `poke krillion` / `minecraft krillion game` | +70% | P0 | [x]/[ ] | Minecraft covered; add `poke krillion` phrase on `/pokemon-krillion` |
 | 22 / 24 | `sports krillion` / `krillion sports` | +50% | P0 | [x] | `/sports-krillion` |
-| 23 | `krillion unlimited free` | +50% | P0 | [ ] | Unlimited meta/copy: free / no account |
+| 23 | `krillion unlimited free` | +50% | P0 | [x] | Unlimited meta/FAQ: free / no account |
 | 25 | `fortnite krillion` | +50% | P2 | [x] | Live: `/fortnite-krillion` full playable (7×45s) + rich SEO + Epic fan disclaimer |
 | 26 | `hunger games krillion` | +50% | P2 | [x] | Live: `/hunger-games-krillion` full playable (7×45s) + rich SEO + franchise fan disclaimer |
 | 27 | `explain the origin and meaning of the krillion phrase and meme` | +50% | P0 | [x] | Covered by `/what-is-a-krillion` + `/i-am-one-in-a-krillion` — reinforce H2 |
@@ -201,7 +201,7 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | 40 | `frat krillion` | +20% | SKIP/P3 | [ ] | Validate; niche meme — full rich page only if intent clear, else skip |
 | 41 / 43 / 45 / 49 | `krillion questions/answers/today` / `one in a krillion answers today` | +20–10% | P0 | [x]/[ ] | Expand `/guides/answers-today` into richer anti-spoiler SEO (questions today + one-in-a-krillion answers phrasing) |
 | 42 | `far flung` | +10% | P0 | [x] | `/farflung` — ensure “far flung” spacing in meta |
-| 44 / 48 | `krillion but endless` / `krillion endless` | +10% | P0 | [ ] | Expand Unlimited page SEO for endless / free / but-endless phrases |
+| 44 / 48 | `krillion but endless` / `krillion endless` | +10% | P0 | [x] | Unlimited meta/FAQ/article: endless / free / infinite phrases |
 | 46 | `what is krillion` | +10% | P0 | [x] | `/what-is-a-krillion` |
 | 47 | `keillion` | +10% | P1 | [ ] | Full rich typo/brand page only if unique angle; else ask before redirect |
 | 50 | `kri` | +10% | SKIP | [x] | Too short / noisy — do not target |

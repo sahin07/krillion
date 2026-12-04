@@ -52,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/fortnite-krillion',
     '/hunger-games-krillion',
     '/medrare',
+    '/ocean-quahog',
     '/games',
     '/games-like-krillion',
     '/one-in-a-krillion',

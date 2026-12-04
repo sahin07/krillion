@@ -59,7 +59,15 @@ const FAQS = [
   },
   {
     q: 'Is Unlimited free?',
-    a: 'Yes. Unlimited Krillion runs in the browser on KrillionPro with no download required.',
+    a: 'Yes. Unlimited Krillion is free in the browser on KrillionPro — no account, no download, no paywall for the core practice dives.',
+  },
+  {
+    q: 'Is this infinite / endless Krillion?',
+    a: 'Yes. People also search “infinite Krillion,” “Krillion endless,” or “Krillion but endless.” Unlimited is the endless practice mode: finish a six-prompt dive, then play another pack anytime.',
+  },
+  {
+    q: 'Do I need an account for Krillion Unlimited free?',
+    a: 'No. Open /unlimited-krillion and begin. Daily Dive stays the shared competitive set; Unlimited is free endless practice.',
   },
 ] as const;
 
@@ -107,8 +115,9 @@ export default function UnlimitedSeoArticle() {
             How Unlimited Krillion works on KrillionPro
           </h2>
           <p className={`${bodyFont.className} mt-4 text-base leading-relaxed text-slate-300 sm:text-lg`}>
-            Done with today’s shared dive? Keep going. Six prompts. Twenty seconds each. Rare answers
-            sink deeper — dive again anytime.
+            Done with today’s shared dive? Keep going — free, endless, no account. Six prompts.
+            Twenty seconds each. Rare answers sink deeper. This is Krillion Unlimited / infinite
+            Krillion practice: finish a dive, then dive again anytime.
           </p>
         </header>
 
@@ -147,10 +156,10 @@ export default function UnlimitedSeoArticle() {
           </h3>
           <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
             <p>
-              Unlimited is KrillionPro’s endless practice mode. Same rarity twist as the Daily Dive —
-              open prompts, many valid answers, uncommon correct picks worth more — without the
-              once-per-day shared set. If you searched for Krillion Unlimited, you are in the right
-              place: one mode, two common names.
+              Unlimited is KrillionPro’s free endless practice mode — also searched as Krillion
+              Unlimited, infinite Krillion, Krillion endless, or “Krillion but endless.” Same rarity
+              twist as the Daily Dive: open prompts, many valid answers, uncommon correct picks worth
+              more — without the once-per-day shared set. No account required for the core dives.
             </p>
             <p>
               Pick a charted Endless Dive pack, begin descent, and chase depth. When you surface, take
