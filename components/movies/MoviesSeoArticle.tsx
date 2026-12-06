@@ -145,7 +145,7 @@ export default function MoviesSeoArticle() {
             <li>Review your final score and movies rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/movies-prompt.png?v=1"
+            src="/screenshots/movies-prompt.webp?v=1-w"
             alt="Movies Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — film question card, countdown, answer field, Submit / Pass."
           />
@@ -172,7 +172,7 @@ export default function MoviesSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/movies-reveal.png?v=1"
+            src="/screenshots/movies-reveal.webp?v=1-w"
             alt="Movies Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -215,7 +215,7 @@ export default function MoviesSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/movies-miss.png?v=1"
+            src="/screenshots/movies-miss.webp?v=1-w"
             alt="Movies Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -254,7 +254,7 @@ export default function MoviesSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/movies-results.png?v=1"
+            src="/screenshots/movies-results.webp?v=1-w"
             alt="Movies Krillion final results with rank, score, and rundown"
             caption="Final results — movies rank, score, prompt rundown, and Play Again."
           />

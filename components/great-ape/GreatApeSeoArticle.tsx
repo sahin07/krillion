@@ -153,7 +153,7 @@ export default function GreatApeSeoArticle() {
             <li>Complete all seven rounds to reveal your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/great-ape-prompt.png?v=2"
+            src="/screenshots/great-ape-prompt.webp?v=2-w"
             alt="Great Ape Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — round counter, question card, timer, score, rarity meter, Submit / Pass."
           />
@@ -180,7 +180,7 @@ export default function GreatApeSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/great-ape-reveal.png?v=2"
+            src="/screenshots/great-ape-reveal.webp?v=2-w"
             alt="Great Ape Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -222,7 +222,7 @@ export default function GreatApeSeoArticle() {
             <li>Responsive desktop, tablet, and mobile gameplay</li>
           </ul>
           <ArticleShot
-            src="/screenshots/great-ape-miss.png?v=2"
+            src="/screenshots/great-ape-miss.webp?v=2-w"
             alt="Great Ape Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -265,7 +265,7 @@ export default function GreatApeSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/great-ape-results.png?v=2"
+            src="/screenshots/great-ape-results.webp?v=2-w"
             alt="Great Ape Krillion final results with rank, score, and rundown"
             caption="Final results — ape rank, score, prompt rundown, and Play Again."
           />

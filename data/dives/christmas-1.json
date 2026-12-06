@@ -1,0 +1,119 @@
+{
+  "id": "christmas-1",
+  "title": "Christmas Krillion · Holiday Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "xm-1-p1",
+      "prompt": "Name a Christmas food or drink",
+      "answers": [
+        { "label": "Cookies", "aliases": ["cookies", "cookie", "christmas cookies"], "points": 10, "tier": "plankton" },
+        { "label": "Turkey", "aliases": ["turkey", "roast turkey"], "points": 10, "tier": "plankton" },
+        { "label": "Eggnog", "aliases": ["eggnog", "egg nog"], "points": 20, "tier": "too_clever" },
+        { "label": "Ham", "aliases": ["ham", "honey ham", "christmas ham"], "points": 20, "tier": "too_clever" },
+        { "label": "Gingerbread", "aliases": ["gingerbread", "ginger bread", "gingerbread man"], "points": 40, "tier": "schooler" },
+        { "label": "Hot cocoa", "aliases": ["hot cocoa", "hot chocolate", "cocoa"], "points": 40, "tier": "schooler" },
+        { "label": "Fruitcake", "aliases": ["fruitcake", "fruit cake"], "points": 60, "tier": "rare" },
+        { "label": "Mince pie", "aliases": ["mince pie", "mincemeat pie", "mince pies"], "points": 60, "tier": "rare" },
+        { "label": "Wassail", "aliases": ["wassail", "wassailing"], "points": 80, "tier": "deep_cut" },
+        { "label": "Figgy pudding", "aliases": ["figgy pudding", "plum pudding", "christmas pudding"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "xm-1-p2",
+      "prompt": "Name a Christmas decoration or tree thing",
+      "answers": [
+        { "label": "Ornaments", "aliases": ["ornament", "ornaments", "bauble", "baubles"], "points": 10, "tier": "plankton" },
+        { "label": "Lights", "aliases": ["lights", "christmas lights", "string lights"], "points": 10, "tier": "plankton" },
+        { "label": "Tinsel", "aliases": ["tinsel"], "points": 20, "tier": "too_clever" },
+        { "label": "Wreath", "aliases": ["wreath", "door wreath"], "points": 20, "tier": "too_clever" },
+        { "label": "Stockings", "aliases": ["stocking", "stockings"], "points": 40, "tier": "schooler" },
+        { "label": "Tree topper", "aliases": ["tree topper", "star topper", "angel topper"], "points": 40, "tier": "schooler" },
+        { "label": "Garland", "aliases": ["garland", "garlands"], "points": 60, "tier": "rare" },
+        { "label": "Nativity", "aliases": ["nativity", "nativity scene", "creche", "crèche"], "points": 60, "tier": "rare" },
+        { "label": "Advent calendar", "aliases": ["advent calendar", "advent"], "points": 80, "tier": "deep_cut" },
+        { "label": "Yule log", "aliases": ["yule log", "yule"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "xm-1-p3",
+      "prompt": "Name a Christmas song or carol",
+      "answers": [
+        { "label": "Jingle Bells", "aliases": ["jingle bells"], "points": 10, "tier": "plankton" },
+        { "label": "Silent Night", "aliases": ["silent night"], "points": 20, "tier": "too_clever" },
+        { "label": "Deck the Halls", "aliases": ["deck the halls", "deck the hall"], "points": 20, "tier": "too_clever" },
+        { "label": "O Holy Night", "aliases": ["o holy night", "oh holy night"], "points": 40, "tier": "schooler" },
+        { "label": "The First Noel", "aliases": ["the first noel", "first noel", "the first nowell"], "points": 40, "tier": "schooler" },
+        { "label": "Good King Wenceslas", "aliases": ["good king wenceslas", "wenceslas"], "points": 60, "tier": "rare" },
+        { "label": "Carol of the Bells", "aliases": ["carol of the bells"], "points": 60, "tier": "rare" },
+        { "label": "In the Bleak Midwinter", "aliases": ["in the bleak midwinter", "bleak midwinter"], "points": 80, "tier": "deep_cut" },
+        { "label": "Coventry Carol", "aliases": ["coventry carol"], "points": 80, "tier": "deep_cut" },
+        { "label": "Personent Hodie", "aliases": ["personent hodie"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "xm-1-p4",
+      "prompt": "Name a Christmas tradition or custom",
+      "answers": [
+        { "label": "Gift giving", "aliases": ["gifts", "gift giving", "presents", "opening presents"], "points": 10, "tier": "plankton" },
+        { "label": "Tree decorating", "aliases": ["decorating the tree", "tree decorating", "decorate tree"], "points": 10, "tier": "plankton" },
+        { "label": "Caroling", "aliases": ["caroling", "carolling", "singing carols"], "points": 20, "tier": "too_clever" },
+        { "label": "Midnight mass", "aliases": ["midnight mass", "christmas mass", "church service"], "points": 40, "tier": "schooler" },
+        { "label": "Cookie exchange", "aliases": ["cookie exchange", "cookie swap"], "points": 40, "tier": "schooler" },
+        { "label": "Secret Santa", "aliases": ["secret santa", "white elephant", "yankee swap"], "points": 60, "tier": "rare" },
+        { "label": "Advent", "aliases": ["advent", "advent season"], "points": 60, "tier": "rare" },
+        { "label": "Boxing Day", "aliases": ["boxing day"], "points": 80, "tier": "deep_cut" },
+        { "label": "Las Posadas", "aliases": ["las posadas", "posadas"], "points": 80, "tier": "deep_cut" },
+        { "label": "St. Lucia Day", "aliases": ["st lucia", "saint lucia", "lucia day", "st. lucia day"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "xm-1-p5",
+      "prompt": "Name a Christmas figure, animal, or story character type",
+      "answers": [
+        { "label": "Santa", "aliases": ["santa", "santa claus", "father christmas"], "points": 10, "tier": "plankton" },
+        { "label": "Elf", "aliases": ["elf", "elves", "christmas elf"], "points": 10, "tier": "plankton" },
+        { "label": "Reindeer", "aliases": ["reindeer", "rudolph"], "points": 20, "tier": "too_clever" },
+        { "label": "Snowman", "aliases": ["snowman", "frosty"], "points": 20, "tier": "too_clever" },
+        { "label": "Angel", "aliases": ["angel", "angels"], "points": 40, "tier": "schooler" },
+        { "label": "Shepherd", "aliases": ["shepherd", "shepherds"], "points": 40, "tier": "schooler" },
+        { "label": "Krampus", "aliases": ["krampus"], "points": 60, "tier": "rare" },
+        { "label": "Three Wise Men", "aliases": ["three wise men", "magi", "three kings", "wise men"], "points": 60, "tier": "rare" },
+        { "label": "Mrs. Claus", "aliases": ["mrs claus", "mrs. claus", "mother christmas"], "points": 80, "tier": "deep_cut" },
+        { "label": "La Befana", "aliases": ["la befana", "befana"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "xm-1-p6",
+      "prompt": "Name something wintery you associate with the Christmas season",
+      "answers": [
+        { "label": "Snow", "aliases": ["snow", "snowfall", "snowing"], "points": 10, "tier": "plankton" },
+        { "label": "Fireplace", "aliases": ["fireplace", "fire", "hearth"], "points": 20, "tier": "too_clever" },
+        { "label": "Ice skating", "aliases": ["ice skating", "skating", "rink"], "points": 20, "tier": "too_clever" },
+        { "label": "Sleigh", "aliases": ["sleigh", "sleigh ride"], "points": 40, "tier": "schooler" },
+        { "label": "Mittens", "aliases": ["mittens", "gloves"], "points": 40, "tier": "schooler" },
+        { "label": "Icicles", "aliases": ["icicle", "icicles"], "points": 60, "tier": "rare" },
+        { "label": "Nor'easter", "aliases": ["noreaster", "nor'easter", "nor easter"], "points": 60, "tier": "rare" },
+        { "label": "Winter solstice", "aliases": ["winter solstice", "solstice"], "points": 80, "tier": "deep_cut" },
+        { "label": "Polar night", "aliases": ["polar night"], "points": 80, "tier": "deep_cut" },
+        { "label": "Hoarfrost", "aliases": ["hoarfrost", "hoar frost", "rime"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "xm-1-p7",
+      "prompt": "Name a gift-season activity or shopping culture thing",
+      "answers": [
+        { "label": "Wrapping gifts", "aliases": ["wrapping", "gift wrap", "wrapping gifts", "wrapping paper"], "points": 10, "tier": "plankton" },
+        { "label": "Wish list", "aliases": ["wish list", "wishlist", "letter to santa"], "points": 20, "tier": "too_clever" },
+        { "label": "Black Friday", "aliases": ["black friday"], "points": 20, "tier": "too_clever" },
+        { "label": "Mall Santa", "aliases": ["mall santa", "santa photo"], "points": 40, "tier": "schooler" },
+        { "label": "Gift receipt", "aliases": ["gift receipt", "return receipt"], "points": 40, "tier": "schooler" },
+        { "label": "Cyber Monday", "aliases": ["cyber monday"], "points": 60, "tier": "rare" },
+        { "label": "Regifting", "aliases": ["regifting", "re-gifting", "regift"], "points": 60, "tier": "rare" },
+        { "label": "Ugly sweater party", "aliases": ["ugly sweater", "ugly sweater party", "ugly christmas sweater"], "points": 80, "tier": "deep_cut" },
+        { "label": "Office Yankee swap", "aliases": ["yankee swap", "office yankee swap"], "points": 80, "tier": "deep_cut" },
+        { "label": "Twelfth Night gifts", "aliases": ["twelfth night", "twelfth night gifts", "epiphany gifts"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

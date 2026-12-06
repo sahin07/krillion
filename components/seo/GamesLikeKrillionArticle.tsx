@@ -169,7 +169,7 @@ const RARE_ANSWER_GAMES: GameRow[] = [
     href: '/minecraft-krillion-game',
     blurb:
       'Rarity scoring inside Minecraft-flavoured questions — one theme, same “think uncommon” pressure.',
-    thumb: '/screenshots/minecraft-prompt.png',
+    thumb: '/screenshots/minecraft-prompt.webp?v=w1',
   },
 ];
 

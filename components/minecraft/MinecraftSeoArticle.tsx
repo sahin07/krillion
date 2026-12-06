@@ -120,7 +120,7 @@ export default function MinecraftSeoArticle() {
         </header>
 
         <ArticleShot
-          src="/screenshots/minecraft-prompt.png?v=3"
+          src="/screenshots/minecraft-prompt.webp?v=3-w"
           alt="Minecraft Krillion gameplay with hostile mob prompt, timer, answer field, Pass and Dive"
           caption="Live Minecraft dive — prompt, countdown, answer box, Pass, and Dive."
         />
@@ -162,7 +162,7 @@ export default function MinecraftSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/minecraft-reveal.png?v=3"
+          src="/screenshots/minecraft-reveal.webp?v=3-w"
           alt="Minecraft Krillion reveal showing Pale Garden Deep Cut rarity and plus 85 points"
           caption="After a hit — accepted label, Deep Cut rarity, and +85 when a rare Minecraft answer lands."
         />
@@ -195,7 +195,7 @@ export default function MinecraftSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/minecraft-miss.png?v=3"
+          src="/screenshots/minecraft-miss.webp?v=3-w"
           alt="Minecraft Krillion miss reveal with Nothing landed and Next button"
           caption="Miss, pass, or time out for +0 — then Next. The dive still continues."
         />
@@ -275,7 +275,7 @@ export default function MinecraftSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/minecraft-results.png?v=3"
+          src="/screenshots/minecraft-results.webp?v=3-w"
           alt="Minecraft Krillion Dive Complete results with score, depth, and answer rundown"
           caption="Surface screen — Dive Complete with score, depth, and what landed across the seven prompts."
         />

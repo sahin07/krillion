@@ -184,7 +184,7 @@ export default function UnkrillionSeoArticle() {
             <li>Complete all seven rounds and reveal your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/unk-prompt.png?v=1"
+            src="/screenshots/unk-prompt.webp?v=1-w"
             alt="Unkrillion prompt with rarity meter, timer, answer field, Pass and Submit"
             caption="Playable interface — round counter, question card, 45s timer, answer field, Pass / Submit."
           />
@@ -211,7 +211,7 @@ export default function UnkrillionSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/unk-reveal.png?v=1"
+            src="/screenshots/unk-reveal.webp?v=1-w"
             alt="Unkrillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -247,7 +247,7 @@ export default function UnkrillionSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/unk-miss.png?v=1"
+            src="/screenshots/unk-miss.webp?v=1-w"
             alt="Unkrillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -284,7 +284,7 @@ export default function UnkrillionSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/unk-results.png?v=1"
+            src="/screenshots/unk-results.webp?v=1-w"
             alt="Unkrillion final results with rank, score, and rundown"
             caption="Final results — rank, score, prompt rundown, and Play Again."
           />

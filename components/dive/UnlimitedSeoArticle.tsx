@@ -145,7 +145,7 @@ export default function UnlimitedSeoArticle() {
         </nav>
 
         <ArticleShot
-          src="/screenshots/unlimited-prompt.png?v=1"
+          src="/screenshots/unlimited-prompt.webp?v=1-w"
           alt="Unlimited Krillion gameplay with prompt, countdown timer, answer field, Pass and Submit"
           caption="Live Unlimited dive — six prompts, 20-second timer, answer box, Pass, and Submit."
         />
@@ -181,7 +181,7 @@ export default function UnlimitedSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/unlimited-reveal.png?v=1"
+          src="/screenshots/unlimited-reveal.webp?v=1-w"
           alt="Unlimited Krillion reveal showing rarity tier and points after a valid rare answer"
           caption="After you submit — rarity tier, points earned, and depth when an unusual valid answer lands."
         />
@@ -202,7 +202,7 @@ export default function UnlimitedSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/unlimited-miss.png?v=1"
+          src="/screenshots/unlimited-miss.webp?v=1-w"
           alt="Unlimited Krillion miss reveal with Nothing landed, zero points, and Next"
           caption="Miss, pass, or time out for +0 — then Next. The dive keeps going either way."
         />
@@ -227,7 +227,7 @@ export default function UnlimitedSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/unlimited-results.png?v=1"
+          src="/screenshots/unlimited-results.webp?v=1-w"
           alt="Unlimited Krillion results screen with score, depth, and answer rundown"
           caption="Surface screen — total score, final depth, prompt rundown, then Next Dive when you want more."
         />

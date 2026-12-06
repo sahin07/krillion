@@ -269,6 +269,20 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'media',
   },
   {
+    id: 'christmas',
+    title: 'Christmas Krillion',
+    href: '/christmas-krillion',
+    blurb: 'Seasonal holiday rarity — food, carols, traditions, winter customs. Original KrillionPro mode.',
+    kind: 'media',
+  },
+  {
+    id: 'baseball',
+    title: 'Baseball Krillion',
+    href: '/baseball-krillion',
+    blurb: 'Diamond rarity — teams, players, positions, rules, stadiums, history. Not affiliated with MLB.',
+    kind: 'sports',
+  },
+  {
     id: 'unkrillion',
     title: 'Unkrillion',
     href: '/unkrillion',

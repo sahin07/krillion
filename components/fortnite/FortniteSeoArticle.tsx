@@ -91,7 +91,7 @@ export default function FortniteSeoArticle() {
             Mythic Victor — based on how deep those hits went, not how sweaty your build fights are.
           </p>
           <ArticleShot
-            src="/screenshots/fn-prompt.png?v=1"
+            src="/screenshots/fn-prompt.webp?v=1-w"
             alt="Fortnite Krillion prompt with timer and answer field"
             caption="Round counter, question, timer, Pass / Submit — the whole playable surface."
           />
@@ -119,7 +119,7 @@ export default function FortniteSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/fn-reveal.png?v=1"
+            src="/screenshots/fn-reveal.webp?v=1-w"
             alt="Fortnite Krillion reveal with tier and points"
             caption="A landed hit — tier name, points, bonuses if you earned them."
           />
@@ -135,7 +135,7 @@ export default function FortniteSeoArticle() {
             evergreen stuff where possible, so we’re not chasing every weekly patch note.
           </p>
           <ArticleShot
-            src="/screenshots/fn-miss.png?v=1"
+            src="/screenshots/fn-miss.webp?v=1-w"
             alt="Fortnite Krillion miss / pass screen"
             caption="Pass or whiff? Zero for the round. The dive continues."
           />
@@ -151,7 +151,7 @@ export default function FortniteSeoArticle() {
             bank says so. And if you’re blanking, Pass — empty heroics help nobody.
           </p>
           <ArticleShot
-            src="/screenshots/fn-results.png?v=1"
+            src="/screenshots/fn-results.webp?v=1-w"
             alt="Fortnite Krillion results with rank"
             caption="End screen — score, rank, rundown of what landed."
           />

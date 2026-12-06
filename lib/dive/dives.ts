@@ -30,6 +30,8 @@ import { getUfcPackById } from '@/lib/dive/ufc';
 import { getBrawlStarsPackById } from '@/lib/dive/brawl-stars';
 import { getFortnitePackById } from '@/lib/dive/fortnite';
 import { getHungerGamesPackById } from '@/lib/dive/hunger-games';
+import { getChristmasPackById } from '@/lib/dive/christmas';
+import { getBaseballPackById } from '@/lib/dive/baseball';
 
 import classic1 from '@/data/dives/classic-1.json';
 import classic2 from '@/data/dives/classic-2.json';
@@ -128,7 +130,11 @@ export function resolvePackById(id: string): DivePack | null {
   if (brawl) return brawl;
   const fortnite = getFortnitePackById(id);
   if (fortnite) return fortnite;
-  return getHungerGamesPackById(id);
+  const hunger = getHungerGamesPackById(id);
+  if (hunger) return hunger;
+  const christmas = getChristmasPackById(id);
+  if (christmas) return christmas;
+  return getBaseballPackById(id);
 }
 
 export function listDivePacks(): DivePack[] {

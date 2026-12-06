@@ -31,7 +31,7 @@ const SPORTS_GAMES = [
     kicker: 'Basketball',
     body: 'Seven basketball prompts, 25 seconds each. Rare correct answers sink deeper. Daily Challenge + Unlimited.',
     cta: 'Play NBA →',
-    thumb: '/screenshots/sports-prompt.png',
+    thumb: '/screenshots/sports-prompt.webp?v=w1',
     thumbAlt: 'NBA Krillion gameplay prompt with timer and answer field',
   },
   {
@@ -40,7 +40,7 @@ const SPORTS_GAMES = [
     kicker: 'Longer clock',
     body: 'Seven sports prompts, 35 seconds each. Uncommon correct answers are the long shot — they score more.',
     cta: 'Play Long Shot →',
-    thumb: '/screenshots/long-shot-prompt.png',
+    thumb: '/screenshots/long-shot-prompt.webp?v=w1',
     thumbAlt: 'Long Shot Krillion gameplay prompt with longer timer',
   },
   {
@@ -49,7 +49,7 @@ const SPORTS_GAMES = [
     kicker: 'American football',
     body: 'Seven stadium rounds, 45 seconds each. Uncommon football plays score more. Original brand — not NFL.',
     cta: 'Play Gridiron →',
-    thumb: '/screenshots/gridiron-prompt.png',
+    thumb: '/screenshots/gridiron-prompt.webp?v=w1',
     thumbAlt: 'Gridiron Krillion gameplay prompt with timer and answer field',
   },
   {
@@ -58,7 +58,7 @@ const SPORTS_GAMES = [
     kicker: 'NFL-facing',
     body: 'Fan-made NFL-style rare-answer dive (same pack as Gridiron). Not affiliated with the NFL.',
     cta: 'Play NFL →',
-    thumb: '/screenshots/nfl-prompt.png',
+    thumb: '/screenshots/nfl-prompt.webp?v=w1',
     thumbAlt: 'NFL Krillion gameplay prompt with timer and answer field',
   },
   {
@@ -67,7 +67,7 @@ const SPORTS_GAMES = [
     kicker: 'Soccer / football',
     body: 'Seven pitch rounds, 45 seconds each. Clubs, players, tactics — uncommon kicks score more.',
     cta: 'Play Soccer →',
-    thumb: '/screenshots/soccer-prompt.png',
+    thumb: '/screenshots/soccer-prompt.webp?v=w1',
     thumbAlt: 'Soccer Krillion gameplay prompt with timer and answer field',
   },
   {
@@ -76,7 +76,7 @@ const SPORTS_GAMES = [
     kicker: 'Broader basketball',
     body: 'Seven court rounds, 45 seconds each. WNBA, college, international — beyond NBA-only.',
     cta: 'Play Basketball →',
-    thumb: '/screenshots/basketball-prompt.png',
+    thumb: '/screenshots/basketball-prompt.webp?v=w1',
     thumbAlt: 'Basketball Krillion gameplay prompt with timer and answer field',
   },
   {
@@ -85,8 +85,17 @@ const SPORTS_GAMES = [
     kicker: 'MMA',
     body: 'Seven cage rounds, 45 seconds each. Styles, techniques, weight classes. Fan-made — not affiliated with UFC.',
     cta: 'Play UFC Krillion →',
-    thumb: '/screenshots/ufc-prompt.png',
+    thumb: '/screenshots/ufc-prompt.webp?v=w1',
     thumbAlt: 'UFC Krillion gameplay prompt with timer and answer field',
+  },
+  {
+    href: '/baseball-krillion',
+    title: 'Baseball Krillion',
+    kicker: 'Baseball',
+    body: 'Seven diamond rounds, 45 seconds each. Teams, players, positions, rules, stadiums. Not affiliated with MLB.',
+    cta: 'Play Baseball →',
+    thumb: '/screenshots/bb-prompt.webp?v=1',
+    thumbAlt: 'Baseball Krillion gameplay prompt with timer and answer field',
   },
 ] as const;
 

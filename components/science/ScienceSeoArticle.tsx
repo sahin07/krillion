@@ -146,7 +146,7 @@ export default function ScienceSeoArticle() {
             <li>See your final score and science rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/science-prompt.png?v=1"
+            src="/screenshots/science-prompt.webp?v=1-w"
             alt="Science Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — science question card, countdown, answer field, Submit / Pass."
           />
@@ -173,7 +173,7 @@ export default function ScienceSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/science-reveal.png?v=1"
+            src="/screenshots/science-reveal.webp?v=1-w"
             alt="Science Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — discovery tier, points, and bonus breakdown."
           />
@@ -215,7 +215,7 @@ export default function ScienceSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/science-miss.png?v=1"
+            src="/screenshots/science-miss.webp?v=1-w"
             alt="Science Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -255,7 +255,7 @@ export default function ScienceSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/science-results.png?v=1"
+            src="/screenshots/science-results.webp?v=1-w"
             alt="Science Krillion final results with rank, score, and rundown"
             caption="Final results — science rank, score, prompt rundown, and Play Again."
           />

@@ -154,7 +154,7 @@ export default function BasketballSeoArticle() {
             <li>Review your final score and basketball rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/basketball-prompt.png?v=1"
+            src="/screenshots/basketball-prompt.webp?v=1-w"
             alt="Basketball Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — basketball question card, countdown, answer field, Submit / Pass."
           />
@@ -181,7 +181,7 @@ export default function BasketballSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/basketball-reveal.png?v=1"
+            src="/screenshots/basketball-reveal.webp?v=1-w"
             alt="Basketball Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -224,7 +224,7 @@ export default function BasketballSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/basketball-miss.png?v=1"
+            src="/screenshots/basketball-miss.webp?v=1-w"
             alt="Basketball Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -263,7 +263,7 @@ export default function BasketballSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/basketball-results.png?v=1"
+            src="/screenshots/basketball-results.webp?v=1-w"
             alt="Basketball Krillion final results with rank, score, and rundown"
             caption="Final results — basketball rank, score, prompt rundown, and Play Again."
           />

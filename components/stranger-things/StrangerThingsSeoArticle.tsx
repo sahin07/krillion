@@ -138,7 +138,7 @@ export default function StrangerThingsSeoArticle() {
             <li>Complete seven rounds to reveal your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/stranger-things-prompt.png?v=2"
+            src="/screenshots/stranger-things-prompt.webp?v=2-w"
             alt="Stranger Things Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Play the game — question card, countdown, answer field, Submit / Pass, round and score in the HUD."
           />
@@ -165,7 +165,7 @@ export default function StrangerThingsSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/stranger-things-reveal.png?v=2"
+            src="/screenshots/stranger-things-reveal.webp?v=2-w"
             alt="Stranger Things Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown when a rare answer lands."
           />
@@ -206,7 +206,7 @@ export default function StrangerThingsSeoArticle() {
             <li>Replay challenge (Play Again)</li>
           </ul>
           <ArticleShot
-            src="/screenshots/stranger-things-miss.png?v=2"
+            src="/screenshots/stranger-things-miss.webp?v=2-w"
             alt="Stranger Things Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue to the next round."
           />
@@ -245,7 +245,7 @@ export default function StrangerThingsSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/stranger-things-results.png?v=2"
+            src="/screenshots/stranger-things-results.webp?v=2-w"
             alt="Stranger Things Krillion final results with rank, score, and rundown"
             caption="Final results — rarity rank, score, prompt rundown, and Play Again."
           />

@@ -134,7 +134,7 @@ export default function DailySeoArticle() {
         </nav>
 
         <ArticleShot
-          src="/screenshots/daily-prompt.png"
+          src="/screenshots/daily-prompt.webp?v=w1"
           alt="Daily Dive gameplay with prompt, countdown timer, answer field, Pass and Submit"
           caption="Live Daily Dive — question counter, 20-second timer, answer box, Pass, and Submit."
         />
@@ -166,7 +166,7 @@ export default function DailySeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/daily-reveal.png"
+          src="/screenshots/daily-reveal.webp?v=w1"
           alt="Daily Dive reveal showing Deep Cut rarity tier and plus 85 points after a valid answer"
           caption="After you submit — rarity tier, points earned, and depth update when a rare answer lands."
         />
@@ -187,7 +187,7 @@ export default function DailySeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/daily-miss.png"
+          src="/screenshots/daily-miss.webp?v=w1"
           alt="Daily Dive miss reveal with Nothing Landed, zero points, and Next Question"
           caption="Miss, pass, or time out for +0 — then Next Question and the dive keeps going."
         />
@@ -212,7 +212,7 @@ export default function DailySeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/daily-results.png"
+          src="/screenshots/daily-results.webp?v=w1"
           alt="Daily Dive results screen with total score, depth, rarest answer, and Share results"
           caption="Surface screen — total score, final depth, rarest hit, rundown, Share results, and Unlimited."
         />

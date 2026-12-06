@@ -189,7 +189,7 @@ export default function DoomscrollSeoArticle() {
             <li>Complete all seven rounds to reveal your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/doom-prompt.png?v=1"
+            src="/screenshots/doom-prompt.webp?v=1-w"
             alt="Doomscrolling Krillion prompt with rarity meter, timer, answer field, Pass and Submit"
             caption="Playable interface — round counter, question card, 45s timer, answer field, Pass / Submit."
           />
@@ -216,7 +216,7 @@ export default function DoomscrollSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/doom-reveal.png?v=1"
+            src="/screenshots/doom-reveal.webp?v=1-w"
             alt="Doomscrolling Krillion reveal showing rarity tier and points"
             caption="Reveal after a rare hit — scroll tier, points, and bonus breakdown."
           />
@@ -252,7 +252,7 @@ export default function DoomscrollSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/doom-miss.png?v=1"
+            src="/screenshots/doom-miss.webp?v=1-w"
             alt="Doomscrolling Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue the feed."
           />
@@ -289,7 +289,7 @@ export default function DoomscrollSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/doom-results.png?v=1"
+            src="/screenshots/doom-results.webp?v=1-w"
             alt="Doomscrolling Krillion final results with rank, score, and rundown"
             caption="Final results — rank, score, prompt rundown, and Play Again."
           />

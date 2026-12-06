@@ -193,7 +193,7 @@ export default function BrawlStarsSeoArticle() {
             <li>Complete all seven rounds to reveal your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/bs-prompt.png?v=1"
+            src="/screenshots/bs-prompt.webp?v=1-w"
             alt="Brawl Stars Krillion prompt with rarity meter, timer, answer field, Pass and Submit"
             caption="Playable interface — round counter, question card, 45s timer, answer field, Pass / Submit."
           />
@@ -219,7 +219,7 @@ export default function BrawlStarsSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/bs-reveal.png?v=1"
+            src="/screenshots/bs-reveal.webp?v=1-w"
             alt="Brawl Stars Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -255,7 +255,7 @@ export default function BrawlStarsSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/bs-miss.png?v=1"
+            src="/screenshots/bs-miss.webp?v=1-w"
             alt="Brawl Stars Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -292,7 +292,7 @@ export default function BrawlStarsSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/bs-results.png?v=1"
+            src="/screenshots/bs-results.webp?v=1-w"
             alt="Brawl Stars Krillion final results with rank, score, and rundown"
             caption="Final results — rank, score, prompt rundown, and Play Again."
           />

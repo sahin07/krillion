@@ -146,7 +146,7 @@ export default function HistorySeoArticle() {
             <li>Review your final score and history rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/history-prompt.png?v=1"
+            src="/screenshots/history-prompt.webp?v=1-w"
             alt="History Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — history question card, countdown, answer field, Submit / Pass."
           />
@@ -173,7 +173,7 @@ export default function HistorySeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/history-reveal.png?v=1"
+            src="/screenshots/history-reveal.webp?v=1-w"
             alt="History Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -216,7 +216,7 @@ export default function HistorySeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/history-miss.png?v=1"
+            src="/screenshots/history-miss.webp?v=1-w"
             alt="History Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -255,7 +255,7 @@ export default function HistorySeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/history-results.png?v=1"
+            src="/screenshots/history-results.webp?v=1-w"
             alt="History Krillion final results with rank, score, and rundown"
             caption="Final results — history rank, score, prompt rundown, and Play Again."
           />

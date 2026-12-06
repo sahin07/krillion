@@ -147,7 +147,7 @@ export default function AnimalSeoArticle() {
             <li>Complete all seven rounds to discover your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/krillion-animal-prompt.png?v=7"
+            src="/screenshots/krillion-animal-prompt.webp?v=7-w"
             alt="Animal Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable game interface — question card, countdown, answer field, Submit / Pass, round and score."
           />
@@ -174,7 +174,7 @@ export default function AnimalSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/krillion-animal-reveal.png?v=7"
+            src="/screenshots/krillion-animal-reveal.webp?v=7-w"
             alt="Animal Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown when a rare animal lands."
           />
@@ -215,7 +215,7 @@ export default function AnimalSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/krillion-animal-miss.png?v=7"
+            src="/screenshots/krillion-animal-miss.webp?v=7-w"
             alt="Animal Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue to the next round."
           />
@@ -255,7 +255,7 @@ export default function AnimalSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/krillion-animal-results.png?v=7"
+            src="/screenshots/krillion-animal-results.webp?v=7-w"
             alt="Animal Krillion final results with rank, score, and rundown"
             caption="Final results — wildlife rank, score, prompt rundown, and Play Again."
           />

@@ -92,7 +92,7 @@ export default function HungerGamesSeoArticle() {
             whether you “main” a favorite tribute.
           </p>
           <ArticleShot
-            src="/screenshots/hg-prompt.png?v=1"
+            src="/screenshots/hg-prompt.webp?v=1-w"
             alt="Hunger Games Krillion prompt UI"
             caption="Timer, prompt, answer box, Pass / Submit — that’s the whole cockpit."
           />
@@ -119,7 +119,7 @@ export default function HungerGamesSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/hg-reveal.png?v=1"
+            src="/screenshots/hg-reveal.webp?v=1-w"
             alt="Hunger Games Krillion reveal"
             caption="When something lands — tier, points, any bonus crumbs."
           />
@@ -135,7 +135,7 @@ export default function HungerGamesSeoArticle() {
             name the thing sitting two shelves over.
           </p>
           <ArticleShot
-            src="/screenshots/hg-miss.png?v=1"
+            src="/screenshots/hg-miss.webp?v=1-w"
             alt="Hunger Games Krillion miss screen"
             caption="Missed or passed. Zero for the round. Next prompt still waiting."
           />
@@ -151,7 +151,7 @@ export default function HungerGamesSeoArticle() {
             miss.
           </p>
           <ArticleShot
-            src="/screenshots/hg-results.png?v=1"
+            src="/screenshots/hg-results.webp?v=1-w"
             alt="Hunger Games Krillion results"
             caption="Final board — score, rank, what each round did."
           />

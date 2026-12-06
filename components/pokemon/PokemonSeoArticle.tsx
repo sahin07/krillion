@@ -78,7 +78,7 @@ export default function PokemonSeoArticle() {
             <li>Review the catch at the end, then dive again or switch modes.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/pokemon-prompt.png?v=1"
+            src="/screenshots/pokemon-prompt.webp?v=1-w"
             alt="Pokémon Krillion prompt screen with timer and answer field"
             caption="Prompt phase — question, timer, answer field, Pass and Dive."
           />
@@ -102,12 +102,12 @@ export default function PokemonSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/pokemon-reveal.png?v=1"
+            src="/screenshots/pokemon-reveal.webp?v=1-w"
             alt="Pokémon Krillion reveal with tier and points"
             caption="Reveal — a rare hit shows tier, points, and depth."
           />
           <ArticleShot
-            src="/screenshots/pokemon-miss.png?v=1"
+            src="/screenshots/pokemon-miss.webp?v=1-w"
             alt="Pokémon Krillion miss screen"
             caption="Miss — nothing landed; +0 and continue."
           />
@@ -135,7 +135,7 @@ export default function PokemonSeoArticle() {
             </li>
           </ul>
           <ArticleShot
-            src="/screenshots/pokemon-results.png?v=1"
+            src="/screenshots/pokemon-results.webp?v=1-w"
             alt="Pokémon Krillion dive complete results"
             caption="Results — dive complete with depth, score, and rundown."
           />

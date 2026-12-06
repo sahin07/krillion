@@ -26,6 +26,17 @@ Prior refresh: **2026-11-19**.
 Source: competitor theme / SEO surface on `krillion.cc` (categories hub + related landings).  
 Build **original** KrillionPro modes (curated banks + unique art) — do not copy their packs or copy.
 
+### Seasonal / Trends extras (2026-12-06)
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P0** | Opposite of Krillion SEO | `/opposite-of-krillion` | [x] | New URL only — links to Reverse / Noillirk; no existing URL changes |
+| **P0** | Christmas Krillion | `/christmas-krillion` | [x] | Playable 7×45s holiday bank + SEO + screenshots |
+| **P1** | Baseball Krillion | `/baseball-krillion` | [x] | Playable 7×45s diamond bank + ballpark atmosphere + SEO |
+| **P1** | Answers hub expand | `/guides/answers-today` (+ optional `/krillion-answers`) | [ ] | Hints only — no spoilers |
+| **P1** | Unlimited free/endless SEO | `/unlimited-krillion` | [ ] | Meta/FAQ polish only |
+| **P2** | mineillion / pokekrillion | soft landings | [ ] | New URLs only |
+| **P2** | Krillion variants hub | TBD | [ ] | Guide listing themed modes |
+
 ### Ship next (priority order)
 
 | Pri | Item | Route(s) | Status | Notes |
@@ -192,7 +203,7 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | 27 | `explain the origin and meaning of the krillion phrase and meme` | +50% | P0 | [x] | Covered by `/what-is-a-krillion` + `/i-am-one-in-a-krillion` — reinforce H2 |
 | 28 | `medical krillion` | +40% | P0 | [x] | `/medical-krillion` |
 | 29 | `crowdict` | +40% | P3 | [ ] | Adjacent discovery on `/games-like-krillion` only |
-| 30 / 37 | `reverse krillion` / `krillion backwards` | — / +20% | P0 | [x]/[ ] | `/reverse-krillion` + `/noillirk`; add “backwards” phrase |
+| 30 / 37 | `reverse krillion` / `krillion backwards` | — / +20% | P0 | [x] | `/reverse-krillion` + `/noillirk` + SEO `/opposite-of-krillion` |
 | 31 / 38 | `maptap` / `map tap` | +30% / +20% | P3 | [ ] | Adjacent map daily — games-like mention only |
 | 32 | `curryillion` | +30% | P0 | [x] | `/curryillion` |
 | 33–35 | `nba` / `nfl` / `basketball krillion` | +30–20% | P0 | [x] | Live sports pages |
@@ -263,7 +274,7 @@ Treat as product + SEO opportunities. Group by **cluster** (one build covers man
 | 15 | `minecraft krillion game` | Breakout | P0 | [x] | Live: `/minecraft-krillion-game` — tighten title/meta to exact query |
 | 16 | `plane game` | Breakout | P3 | [x] | `/plane-game` → `/plain-game` |
 | 17 | `krillion backwards game` | Breakout | P1 | [x] | Covered by `/noillirk` + Reverse SEO FAQ |
-| 18 | `opposite of krillion` | Breakout | P1 | [x] | Covered by `/reverse-krillion` + FAQ |
+| 18 | `opposite of krillion` | Breakout | P1 | [x] | `/opposite-of-krillion` + `/reverse-krillion` + FAQ |
 | 19 | `farflung game` | Breakout | P2 | [x] | Covered by `/farflung` title/keywords |
 | 20 | `stranger things characters` | Breakout | P2 | [x] | Live: `/stranger-things-krillion` Upside Down challenge (fan-made) |
 
@@ -290,7 +301,7 @@ Treat as product + SEO opportunities. Group by **cluster** (one build covers man
 | B4.2 | `krillion answers` | Breakout | P1 | [x] | Covered by `/guides/answers-today` (hints only) — broaden keywords beyond “today” |
 | B4.3 | `krillion sports` | Breakout | P1 | [x] | Live: `/sports-krillion` — dual phrasing with `sports krillion` in hub meta |
 | B4.4 | `krillion puffer party` | Breakout | P2 | [x] | Live: `/puffer-party-krillion` |
-| B4.5 | `krillion opposite` | Breakout | P1 | [x] | Covered by Reverse / Noillirk — FAQ “Krillion opposite” phrasing |
+| B4.5 | `krillion opposite` | Breakout | P1 | [x] | Live SEO `/opposite-of-krillion` → Reverse / Noillirk |
 | B4.6 | `opposite krillion` | Breakout | P1 | [x] | Same as B4.5 / `opposite of krillion` |
 
 > Already covered in Track A / B1–B3 (skipped): `noillirk`, `sports krillion`, `puffer party krillion`, `puffer party`.

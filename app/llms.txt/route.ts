@@ -34,7 +34,10 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Is Krillion AI?](${base}/is-krillion-ai)
 - [Medrare](${base}/medrare): Medical × rare brand explainer
 - [Ocean Quahog](${base}/ocean-quahog): Rare ocean-culture explainer
+- [Opposite of Krillion](${base}/opposite-of-krillion): Reverse / Noillirk scoring flip explainer
 - [Guides hub](${base}/guides)
+- [Reverse Krillion](${base}/reverse-krillion): Playable opposite mode
+- [Noillirk](${base}/noillirk): Krillion backwards playable brand
 
 ## Themed modes (fan-made where noted)
 
@@ -42,6 +45,8 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Pokémon Krillion](${base}/pokemon-krillion)
 - [Fortnite Krillion](${base}/fortnite-krillion)
 - [Hunger Games Krillion](${base}/hunger-games-krillion)
+- [Christmas Krillion](${base}/christmas-krillion)
+- [Baseball Krillion](${base}/baseball-krillion)
 - [Brawl Stars Krillion](${base}/brawl-stars-krillion)
 - [UFC Krillion](${base}/ufc-krillion)
 - [Stranger Things Krillion](${base}/stranger-things-krillion)

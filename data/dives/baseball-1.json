@@ -1,0 +1,119 @@
+{
+  "id": "baseball-1",
+  "title": "Baseball Krillion · Diamond Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "bb-1-p1",
+      "prompt": "Name a Major League Baseball team",
+      "answers": [
+        { "label": "Yankees", "aliases": ["yankees", "new york yankees", "ny yankees"], "points": 10, "tier": "plankton" },
+        { "label": "Dodgers", "aliases": ["dodgers", "los angeles dodgers", "la dodgers"], "points": 10, "tier": "plankton" },
+        { "label": "Red Sox", "aliases": ["red sox", "boston red sox", "boston"], "points": 20, "tier": "too_clever" },
+        { "label": "Cubs", "aliases": ["cubs", "chicago cubs"], "points": 20, "tier": "too_clever" },
+        { "label": "Mets", "aliases": ["mets", "new york mets", "ny mets"], "points": 40, "tier": "schooler" },
+        { "label": "Giants", "aliases": ["giants", "san francisco giants", "sf giants"], "points": 40, "tier": "schooler" },
+        { "label": "White Sox", "aliases": ["white sox", "chicago white sox"], "points": 60, "tier": "rare" },
+        { "label": "Rays", "aliases": ["rays", "tampa bay rays", "devil rays"], "points": 60, "tier": "rare" },
+        { "label": "Guardians", "aliases": ["guardians", "cleveland guardians", "cleveland"], "points": 80, "tier": "deep_cut" },
+        { "label": "Marlins", "aliases": ["marlins", "miami marlins", "florida marlins"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bb-1-p2",
+      "prompt": "Name a baseball position or field role",
+      "answers": [
+        { "label": "Pitcher", "aliases": ["pitcher", "starting pitcher", "sp", "ace"], "points": 10, "tier": "plankton" },
+        { "label": "Catcher", "aliases": ["catcher", "backstop", "c"], "points": 10, "tier": "plankton" },
+        { "label": "Shortstop", "aliases": ["shortstop", "ss", "short stop"], "points": 20, "tier": "too_clever" },
+        { "label": "Outfielder", "aliases": ["outfielder", "outfield", "of"], "points": 20, "tier": "too_clever" },
+        { "label": "First baseman", "aliases": ["first baseman", "first base", "1b", "first baseman"], "points": 40, "tier": "schooler" },
+        { "label": "Third baseman", "aliases": ["third baseman", "third base", "3b", "hot corner"], "points": 40, "tier": "schooler" },
+        { "label": "Second baseman", "aliases": ["second baseman", "second base", "2b"], "points": 60, "tier": "rare" },
+        { "label": "Closer", "aliases": ["closer", "relief pitcher", "reliever", "rp"], "points": 60, "tier": "rare" },
+        { "label": "Designated hitter", "aliases": ["designated hitter", "dh", "designated-hitter"], "points": 80, "tier": "deep_cut" },
+        { "label": "Utility player", "aliases": ["utility", "utility player", "super utility"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bb-1-p3",
+      "prompt": "Name a baseball rule term or play type",
+      "answers": [
+        { "label": "Home run", "aliases": ["home run", "homer", "homerun", "hr"], "points": 10, "tier": "plankton" },
+        { "label": "Strikeout", "aliases": ["strikeout", "strike out", "k", "whiff"], "points": 10, "tier": "plankton" },
+        { "label": "Walk", "aliases": ["walk", "base on balls", "bb"], "points": 20, "tier": "too_clever" },
+        { "label": "Double play", "aliases": ["double play", "dp", "twin killing"], "points": 20, "tier": "too_clever" },
+        { "label": "Stolen base", "aliases": ["stolen base", "steal", "sb"], "points": 40, "tier": "schooler" },
+        { "label": "Sacrifice bunt", "aliases": ["sacrifice bunt", "sac bunt", "bunt"], "points": 40, "tier": "schooler" },
+        { "label": "Infield fly", "aliases": ["infield fly", "infield fly rule"], "points": 60, "tier": "rare" },
+        { "label": "Balk", "aliases": ["balk", "balking"], "points": 60, "tier": "rare" },
+        { "label": "Catcher's interference", "aliases": ["catchers interference", "catcher's interference", "catcher interference"], "points": 80, "tier": "deep_cut" },
+        { "label": "Uncaught third strike", "aliases": ["uncaught third strike", "dropped third strike", "uncaught 3rd strike"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bb-1-p4",
+      "prompt": "Name a famous baseball stadium or ballpark",
+      "answers": [
+        { "label": "Yankee Stadium", "aliases": ["yankee stadium", "new yankee stadium"], "points": 10, "tier": "plankton" },
+        { "label": "Fenway Park", "aliases": ["fenway", "fenway park"], "points": 10, "tier": "plankton" },
+        { "label": "Wrigley Field", "aliases": ["wrigley", "wrigley field"], "points": 20, "tier": "too_clever" },
+        { "label": "Dodger Stadium", "aliases": ["dodger stadium", "chavez ravine"], "points": 20, "tier": "too_clever" },
+        { "label": "Oracle Park", "aliases": ["oracle park", "att park", "pac bell park"], "points": 40, "tier": "schooler" },
+        { "label": "Camden Yards", "aliases": ["camden yards", "oriole park at camden yards", "oriole park"], "points": 40, "tier": "schooler" },
+        { "label": "PNC Park", "aliases": ["pnc park"], "points": 60, "tier": "rare" },
+        { "label": "Petco Park", "aliases": ["petco park", "petco"], "points": 60, "tier": "rare" },
+        { "label": "Kauffman Stadium", "aliases": ["kauffman stadium", "kauffman", "the k"], "points": 80, "tier": "deep_cut" },
+        { "label": "LoanDepot Park", "aliases": ["loandepot park", "loan depot park", "marlins park"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bb-1-p5",
+      "prompt": "Name a piece of baseball equipment or gear",
+      "answers": [
+        { "label": "Bat", "aliases": ["bat", "baseball bat", "wood bat"], "points": 10, "tier": "plankton" },
+        { "label": "Glove", "aliases": ["glove", "mitt", "baseball glove", "fielder's glove"], "points": 10, "tier": "plankton" },
+        { "label": "Baseball", "aliases": ["baseball", "ball", "hardball"], "points": 20, "tier": "too_clever" },
+        { "label": "Helmet", "aliases": ["helmet", "batting helmet"], "points": 20, "tier": "too_clever" },
+        { "label": "Cleats", "aliases": ["cleats", "spikes", "baseball cleats"], "points": 40, "tier": "schooler" },
+        { "label": "Catcher's mitt", "aliases": ["catchers mitt", "catcher's mitt", "catcher mitt"], "points": 40, "tier": "schooler" },
+        { "label": "Pine tar", "aliases": ["pine tar", "rosin", "rosin bag"], "points": 60, "tier": "rare" },
+        { "label": "Batting gloves", "aliases": ["batting gloves", "batting glove"], "points": 60, "tier": "rare" },
+        { "label": "Shin guards", "aliases": ["shin guards", "shin guard", "catcher shin guards"], "points": 80, "tier": "deep_cut" },
+        { "label": "Fungoes", "aliases": ["fungo", "fungoes", "fungo bat"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bb-1-p6",
+      "prompt": "Name a baseball championship, award, or record concept",
+      "answers": [
+        { "label": "World Series", "aliases": ["world series", "the series", "fall classic"], "points": 10, "tier": "plankton" },
+        { "label": "MVP", "aliases": ["mvp", "most valuable player", "league mvp"], "points": 20, "tier": "too_clever" },
+        { "label": "Cy Young", "aliases": ["cy young", "cy young award"], "points": 20, "tier": "too_clever" },
+        { "label": "Gold Glove", "aliases": ["gold glove", "gold glove award"], "points": 40, "tier": "schooler" },
+        { "label": "Silver Slugger", "aliases": ["silver slugger", "silver slugger award"], "points": 40, "tier": "schooler" },
+        { "label": "No-hitter", "aliases": ["no-hitter", "no hitter", "no-hit game"], "points": 60, "tier": "rare" },
+        { "label": "Perfect game", "aliases": ["perfect game"], "points": 60, "tier": "rare" },
+        { "label": "Triple Crown", "aliases": ["triple crown", "batting triple crown"], "points": 80, "tier": "deep_cut" },
+        { "label": "Rookie of the Year", "aliases": ["rookie of the year", "roy", "jackie robinson award"], "points": 80, "tier": "deep_cut" },
+        { "label": "Commissioner's Trophy", "aliases": ["commissioners trophy", "commissioner's trophy", "world series trophy"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bb-1-p7",
+      "prompt": "Name a baseball legend or famous player",
+      "answers": [
+        { "label": "Babe Ruth", "aliases": ["babe ruth", "ruth", "the babe", "sultan of swat"], "points": 10, "tier": "plankton" },
+        { "label": "Jackie Robinson", "aliases": ["jackie robinson", "robinson"], "points": 10, "tier": "plankton" },
+        { "label": "Hank Aaron", "aliases": ["hank aaron", "aaron", "hammerin hank"], "points": 20, "tier": "too_clever" },
+        { "label": "Willie Mays", "aliases": ["willie mays", "mays", "say hey kid"], "points": 20, "tier": "too_clever" },
+        { "label": "Ted Williams", "aliases": ["ted williams", "williams", "the splinter"], "points": 40, "tier": "schooler" },
+        { "label": "Sandy Koufax", "aliases": ["sandy koufax", "koufax"], "points": 40, "tier": "schooler" },
+        { "label": "Roberto Clemente", "aliases": ["roberto clemente", "clemente"], "points": 60, "tier": "rare" },
+        { "label": "Satchel Paige", "aliases": ["satchel paige", "paige"], "points": 60, "tier": "rare" },
+        { "label": "Ozzie Smith", "aliases": ["ozzie smith", "the wizard"], "points": 80, "tier": "deep_cut" },
+        { "label": "Cool Papa Bell", "aliases": ["cool papa bell", "james bell"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

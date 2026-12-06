@@ -150,7 +150,7 @@ export default function CountriesSeoArticle() {
             <li>Review your final score and countries rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/countries-prompt.png?v=1"
+            src="/screenshots/countries-prompt.webp?v=1-w"
             alt="Countries Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — country question card, countdown, answer field, Submit / Pass."
           />
@@ -177,7 +177,7 @@ export default function CountriesSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/countries-reveal.png?v=1"
+            src="/screenshots/countries-reveal.webp?v=1-w"
             alt="Countries Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -220,7 +220,7 @@ export default function CountriesSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/countries-miss.png?v=1"
+            src="/screenshots/countries-miss.webp?v=1-w"
             alt="Countries Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -259,7 +259,7 @@ export default function CountriesSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/countries-results.png?v=1"
+            src="/screenshots/countries-results.webp?v=1-w"
             alt="Countries Krillion final results with rank, score, and rundown"
             caption="Final results — countries rank, score, prompt rundown, and Play Again."
           />

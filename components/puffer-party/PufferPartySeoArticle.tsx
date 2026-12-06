@@ -69,7 +69,7 @@ export default function PufferPartySeoArticle() {
             swimming advance. It is built for quick, social energy — not rare-answer scoring.
           </p>
           <ArticleShot
-            src="/screenshots/puffer-party-prompt.png?v=1"
+            src="/screenshots/puffer-party-prompt.webp?v=1-w"
             alt="Puffer Party Krillion gameplay HUD with Don’t Fall timer and Jump"
             caption="Gameplay HUD — round, Don’t Fall, timer, players left, Jump."
           />
@@ -102,7 +102,7 @@ export default function PufferPartySeoArticle() {
             <li>Survive the round to keep swimming into the next one.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/puffer-party-reveal.png?v=1"
+            src="/screenshots/puffer-party-reveal.webp?v=1-w"
             alt="Puffer Party arena mid-round with hex tiles and puffers"
             caption="Round clear — survivors keep swimming; Next round continues the party."
           />
@@ -146,7 +146,7 @@ export default function PufferPartySeoArticle() {
             </table>
           </div>
           <ArticleShot
-            src="/screenshots/puffer-party-miss.png?v=1"
+            src="/screenshots/puffer-party-miss.webp?v=1-w"
             alt="Puffer Party Jump control while tiles drop mid-round"
             caption="Mid-round Jump — leave danger tiles or you splash out."
           />
@@ -162,7 +162,7 @@ export default function PufferPartySeoArticle() {
             thinking pace of Daily Dive and Unlimited.
           </p>
           <ArticleShot
-            src="/screenshots/puffer-party-results.png?v=1"
+            src="/screenshots/puffer-party-results.webp?v=1-w"
             alt="Puffer Party results after surviving or falling"
             caption="Results — survive the party or splash out, then play again."
           />

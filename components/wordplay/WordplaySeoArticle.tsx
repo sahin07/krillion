@@ -142,7 +142,7 @@ export default function WordplaySeoArticle() {
             <li>Complete all seven rounds to reveal your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/wordplay-prompt.png?v=2"
+            src="/screenshots/wordplay-prompt.webp?v=2-w"
             alt="Wordplay Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — challenge card, countdown, answer field, Submit / Pass, round and score."
           />
@@ -169,7 +169,7 @@ export default function WordplaySeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/wordplay-reveal.png?v=2"
+            src="/screenshots/wordplay-reveal.webp?v=2-w"
             alt="Wordplay Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown when a rare word lands."
           />
@@ -211,7 +211,7 @@ export default function WordplaySeoArticle() {
             <li>Final score and rank · Replay</li>
           </ul>
           <ArticleShot
-            src="/screenshots/wordplay-miss.png?v=2"
+            src="/screenshots/wordplay-miss.webp?v=2-w"
             alt="Wordplay Krillion miss screen with zero points"
             caption="Pass or timeout — +0, streak reset, then continue. Invalid words stay on the prompt."
           />
@@ -250,7 +250,7 @@ export default function WordplaySeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/wordplay-results.png?v=2"
+            src="/screenshots/wordplay-results.webp?v=2-w"
             alt="Wordplay Krillion final results with rank, score, and rundown"
             caption="Final results — wordplay rank, score, prompt rundown, and Play Again."
           />

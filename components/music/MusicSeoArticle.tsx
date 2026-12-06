@@ -146,7 +146,7 @@ export default function MusicSeoArticle() {
             <li>Review your final score and music rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/music-prompt.png?v=1"
+            src="/screenshots/music-prompt.webp?v=1-w"
             alt="Music Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — music question card, countdown, answer field, Submit / Pass."
           />
@@ -173,7 +173,7 @@ export default function MusicSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/music-reveal.png?v=1"
+            src="/screenshots/music-reveal.webp?v=1-w"
             alt="Music Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -216,7 +216,7 @@ export default function MusicSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/music-miss.png?v=1"
+            src="/screenshots/music-miss.webp?v=1-w"
             alt="Music Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -255,7 +255,7 @@ export default function MusicSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/music-results.png?v=1"
+            src="/screenshots/music-results.webp?v=1-w"
             alt="Music Krillion final results with rank, score, and rundown"
             caption="Final results — music rank, score, prompt rundown, and Play Again."
           />

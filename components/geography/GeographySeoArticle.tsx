@@ -146,7 +146,7 @@ export default function GeographySeoArticle() {
             <li>Review your final score and geography rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/geography-prompt.png?v=1"
+            src="/screenshots/geography-prompt.webp?v=1-w"
             alt="Geography Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — place question card, countdown, answer field, Submit / Pass."
           />
@@ -173,7 +173,7 @@ export default function GeographySeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/geography-reveal.png?v=1"
+            src="/screenshots/geography-reveal.webp?v=1-w"
             alt="Geography Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -216,7 +216,7 @@ export default function GeographySeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/geography-miss.png?v=1"
+            src="/screenshots/geography-miss.webp?v=1-w"
             alt="Geography Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -255,7 +255,7 @@ export default function GeographySeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/geography-results.png?v=1"
+            src="/screenshots/geography-results.webp?v=1-w"
             alt="Geography Krillion final results with rank, score, and rundown"
             caption="Final results — geography rank, score, prompt rundown, and Play Again."
           />

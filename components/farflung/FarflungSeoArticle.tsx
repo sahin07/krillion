@@ -138,7 +138,7 @@ export default function FarflungSeoArticle() {
             <li>Complete all seven rounds and discover your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/farflung-prompt.png?v=1"
+            src="/screenshots/farflung-prompt.webp?v=1-w"
             alt="Farflung prompt with rarity meter, timer, answer field, and Submit"
             caption="Play Farflung — question card, countdown, answer field, Submit / Pass, round and score in the HUD."
           />
@@ -165,7 +165,7 @@ export default function FarflungSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/farflung-reveal.png?v=1"
+            src="/screenshots/farflung-reveal.webp?v=1-w"
             alt="Farflung reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown when a rare discovery lands."
           />
@@ -205,7 +205,7 @@ export default function FarflungSeoArticle() {
             <li>Replay functionality (Play Again)</li>
           </ul>
           <ArticleShot
-            src="/screenshots/farflung-miss.png?v=1"
+            src="/screenshots/farflung-miss.webp?v=1-w"
             alt="Farflung miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue to the next round."
           />
@@ -244,7 +244,7 @@ export default function FarflungSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/farflung-results.png?v=1"
+            src="/screenshots/farflung-results.webp?v=1-w"
             alt="Farflung final results with rank, score, and rundown"
             caption="Final results — exploration rank, score, prompt rundown, and Play Again."
           />

@@ -192,7 +192,7 @@ export default function UfcSeoArticle() {
             <li>Complete all rounds to reveal your final fighter rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/ufc-prompt.png?v=1"
+            src="/screenshots/ufc-prompt.webp?v=1-w"
             alt="UFC Krillion prompt with rarity meter, timer, answer field, Pass and Submit"
             caption="Playable interface — round counter, MMA question, 45s timer, answer field, Pass / Submit."
           />
@@ -215,7 +215,7 @@ export default function UfcSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/ufc-reveal.png?v=1"
+            src="/screenshots/ufc-reveal.webp?v=1-w"
             alt="UFC Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -251,7 +251,7 @@ export default function UfcSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/ufc-miss.png?v=1"
+            src="/screenshots/ufc-miss.webp?v=1-w"
             alt="UFC Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -288,7 +288,7 @@ export default function UfcSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/ufc-results.png?v=1"
+            src="/screenshots/ufc-results.webp?v=1-w"
             alt="UFC Krillion final results with rank, score, and rundown"
             caption="Final results — rank, score, prompt rundown, and Play Again."
           />

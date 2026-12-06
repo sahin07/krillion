@@ -112,7 +112,7 @@ export default function ReverseSeoArticle() {
             <li>Review The Crowd at the end — altitude and points from consensus hits.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/reverse-prompt.png?v=1"
+            src="/screenshots/reverse-prompt.webp?v=1-w"
             alt="Noillirk Reverse Krillion prompt screen with timer and answer field"
             caption="Prompt phase — type the crowd answer before the clock runs out."
           />
@@ -141,12 +141,12 @@ export default function ReverseSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/reverse-reveal.png?v=1"
+            src="/screenshots/reverse-reveal.webp?v=1-w"
             alt="Noillirk reveal showing Crowd Hit tier and points"
             caption="Reveal — a Crowd Hit lands high points and lifts altitude."
           />
           <ArticleShot
-            src="/screenshots/reverse-miss.png?v=1"
+            src="/screenshots/reverse-miss.webp?v=1-w"
             alt="Noillirk miss screen when nothing lands"
             caption="Miss — no consensus this round; +0 and continue."
           />
@@ -174,7 +174,7 @@ export default function ReverseSeoArticle() {
             </li>
           </ul>
           <ArticleShot
-            src="/screenshots/reverse-results.png?v=1"
+            src="/screenshots/reverse-results.webp?v=1-w"
             alt="Noillirk ascent complete results with altitude and rundown"
             caption="Results — ascent complete with altitude, points, and prompt rundown."
           />

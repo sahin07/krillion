@@ -90,6 +90,21 @@ const CARDS = [
     body: 'Real long-lived clam + why the name fits “go deeper than shark” play. No spoilers.',
   },
   {
+    href: '/opposite-of-krillion',
+    title: 'Opposite of Krillion',
+    body: 'Krillion opposite / backwards explained — Reverse & Noillirk where common answers win.',
+  },
+  {
+    href: '/christmas-krillion',
+    title: 'Christmas Krillion',
+    body: 'Playable holiday rare-answer dive — food, carols, traditions, winter customs.',
+  },
+  {
+    href: '/baseball-krillion',
+    title: 'Baseball Krillion',
+    body: 'Playable diamond rare-answer dive — teams, players, positions, rules, stadiums.',
+  },
+  {
     href: '/krillion-archive',
     title: 'Krillion Archive',
     body: 'Browse Daily Dive dates and themed questions — no answer dumps.',

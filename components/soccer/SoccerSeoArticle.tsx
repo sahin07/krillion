@@ -150,7 +150,7 @@ export default function SoccerSeoArticle() {
             <li>Review your final score and soccer rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/soccer-prompt.png?v=1"
+            src="/screenshots/soccer-prompt.webp?v=1-w"
             alt="Soccer Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — football question card, countdown, answer field, Submit / Pass."
           />
@@ -177,7 +177,7 @@ export default function SoccerSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/soccer-reveal.png?v=1"
+            src="/screenshots/soccer-reveal.webp?v=1-w"
             alt="Soccer Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -220,7 +220,7 @@ export default function SoccerSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/soccer-miss.png?v=1"
+            src="/screenshots/soccer-miss.webp?v=1-w"
             alt="Soccer Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -259,7 +259,7 @@ export default function SoccerSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/soccer-results.png?v=1"
+            src="/screenshots/soccer-results.webp?v=1-w"
             alt="Soccer Krillion final results with rank, score, and rundown"
             caption="Final results — soccer rank, score, prompt rundown, and Play Again."
           />

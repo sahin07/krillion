@@ -146,7 +146,7 @@ export default function SpaceSeoArticle() {
             <li>Review your final score and space rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/space-prompt.png?v=1"
+            src="/screenshots/space-prompt.webp?v=1-w"
             alt="Space Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — space question card, countdown, answer field, Submit / Pass."
           />
@@ -173,7 +173,7 @@ export default function SpaceSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/space-reveal.png?v=1"
+            src="/screenshots/space-reveal.webp?v=1-w"
             alt="Space Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -216,7 +216,7 @@ export default function SpaceSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/space-miss.png?v=1"
+            src="/screenshots/space-miss.webp?v=1-w"
             alt="Space Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -255,7 +255,7 @@ export default function SpaceSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/space-results.png?v=1"
+            src="/screenshots/space-results.webp?v=1-w"
             alt="Space Krillion final results with rank, score, and rundown"
             caption="Final results — space rank, score, prompt rundown, and Play Again."
           />

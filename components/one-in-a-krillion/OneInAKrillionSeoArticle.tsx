@@ -134,7 +134,7 @@ export default function OneInAKrillionSeoArticle() {
             <li>Earn points from rarity tier, plus rare-answer and streak bonuses when they apply.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/daily-prompt.png?v=oik2"
+            src="/screenshots/daily-prompt.webp?v=oik2-w"
             alt="One in a Krillion prompt with timer, answer field, Pass and Dive"
             caption="Play the game — question, countdown, answer field, Pass / Dive, round and score in the HUD."
           />
@@ -163,7 +163,7 @@ export default function OneInAKrillionSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/daily-reveal.png?v=oik2"
+            src="/screenshots/daily-reveal.webp?v=oik2-w"
             alt="Rare answer reveal with tier and points"
             caption="Reveal — tier label, total points, and bonus breakdown when a rare hit lands."
           />
@@ -186,7 +186,7 @@ export default function OneInAKrillionSeoArticle() {
             <li>Final results show depth, points, rundown, and rarity rank.</li>
           </ul>
           <ArticleShot
-            src="/screenshots/daily-miss.png?v=oik2"
+            src="/screenshots/daily-miss.webp?v=oik2-w"
             alt="Miss screen with zero points"
             caption="Miss or timeout — +0, streak reset, then Descend to the next signal."
           />
@@ -250,7 +250,7 @@ export default function OneInAKrillionSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/daily-results.png?v=oik2"
+            src="/screenshots/daily-results.webp?v=oik2-w"
             alt="Dive complete with score, depth, and Play Again"
             caption="Final results — rarity rank, depth, score, prompt rundown, Play Again."
           />

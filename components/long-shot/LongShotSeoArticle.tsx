@@ -82,7 +82,7 @@ export default function LongShotSeoArticle() {
             <li>Review the catch, then dive again or browse more sports games.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/long-shot-prompt.png?v=1"
+            src="/screenshots/long-shot-prompt.webp?v=1-w"
             alt="Long Shot Krillion prompt with timer and answer field"
             caption="Prompt phase — longer timer, answer field, Pass and Dive."
           />
@@ -107,12 +107,12 @@ export default function LongShotSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/long-shot-reveal.png?v=1"
+            src="/screenshots/long-shot-reveal.webp?v=1-w"
             alt="Long Shot Krillion rare reveal with tier and points"
             caption="Reveal — a rare long shot shows tier, points, and depth."
           />
           <ArticleShot
-            src="/screenshots/long-shot-miss.png?v=1"
+            src="/screenshots/long-shot-miss.webp?v=1-w"
             alt="Long Shot Krillion miss screen"
             caption="Miss — nothing landed; +0 and continue."
           />
@@ -144,7 +144,7 @@ export default function LongShotSeoArticle() {
             </li>
           </ul>
           <ArticleShot
-            src="/screenshots/long-shot-results.png?v=1"
+            src="/screenshots/long-shot-results.webp?v=1-w"
             alt="Long Shot Krillion dive complete results"
             caption="Results — dive complete with depth, score, and rundown."
           />

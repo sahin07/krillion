@@ -230,7 +230,7 @@ export default function HomeSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/daily-prompt.png"
+          src="/screenshots/daily-prompt.webp?v=w1"
           alt="Daily Dive gameplay with prompt, countdown timer, answer field, Pass and Submit"
           caption="In-game Daily Dive — open prompt, ticking timer, answer box, Pass, and Submit."
         />
@@ -261,7 +261,7 @@ export default function HomeSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/daily-reveal.png"
+          src="/screenshots/daily-reveal.webp?v=w1"
           alt="Daily Dive reveal showing Deep Cut rarity and plus 85 points after a rare valid answer"
           caption="Reveal after a hit — rarity tier, points, and depth when an unusual valid answer lands."
         />
@@ -291,7 +291,7 @@ export default function HomeSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/daily-miss.png"
+          src="/screenshots/daily-miss.webp?v=w1"
           alt="Daily Dive miss reveal with Nothing Landed, zero points, and Next Question"
           caption="Miss or time out for +0 — then Next Question. The dive continues either way."
         />
@@ -377,7 +377,7 @@ export default function HomeSeoArticle() {
         </section>
 
         <ArticleShot
-          src="/screenshots/daily-results.png"
+          src="/screenshots/daily-results.webp?v=w1"
           alt="Daily Dive results with total score, final depth, rarest answer, Share results and Play Unlimited"
           caption="End-of-dive results — score, depth, rarest catch, Share results, then Unlimited if you want more."
         />

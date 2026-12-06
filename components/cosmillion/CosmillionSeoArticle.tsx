@@ -81,7 +81,7 @@ export default function CosmillionSeoArticle() {
             <li>Earn points from rare correct picks, streaks, crystals (Hunt), or stay alive (Survival).</li>
           </ol>
           <ArticleShot
-            src="/screenshots/cosmillion-prompt.png?v=2"
+            src="/screenshots/cosmillion-prompt.webp?v=2-w"
             alt="Cosmillion Moonshot prompt with multi-fit answer grid and timer"
             caption="Play Cosmillion online — timer, multi-fit grid, mute sound and music in the HUD."
           />
@@ -103,7 +103,7 @@ export default function CosmillionSeoArticle() {
             fits is what makes Cosmillion feel different from a standard online trivia quiz.
           </p>
           <ArticleShot
-            src="/screenshots/cosmillion-reveal.png?v=2"
+            src="/screenshots/cosmillion-reveal.webp?v=2-w"
             alt="Cosmillion reveal showing correct options and pick percentages"
             caption="Reveal — correct fits, pick %, and rarity bands after the crew locks."
           />
@@ -152,7 +152,7 @@ export default function CosmillionSeoArticle() {
             </div>
           </div>
           <ArticleShot
-            src="/screenshots/cosmillion-miss.png?v=2"
+            src="/screenshots/cosmillion-miss.webp?v=2-w"
             alt="Cosmillion round with low score after wrong or thin picks"
             caption="Survival / miss beat — wrong chips or skipped fits cost the round."
           />
@@ -238,7 +238,7 @@ export default function CosmillionSeoArticle() {
             </li>
           </ul>
           <ArticleShot
-            src="/screenshots/cosmillion-results.png?v=2"
+            src="/screenshots/cosmillion-results.webp?v=2-w"
             alt="Cosmillion results with score and crew leaderboard"
             caption="Results — placement, score, rare streak, and Play again."
           />

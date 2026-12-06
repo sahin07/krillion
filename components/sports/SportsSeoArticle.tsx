@@ -82,7 +82,7 @@ export default function SportsSeoArticle() {
             <li>Review the catch at the end, then dive again or browse more sports games.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/sports-prompt.png?v=1"
+            src="/screenshots/sports-prompt.webp?v=1-w"
             alt="NBA Krillion prompt screen with timer and answer field"
             caption="Prompt phase — question, timer, answer field, Pass and Dive."
           />
@@ -107,12 +107,12 @@ export default function SportsSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/sports-reveal.png?v=1"
+            src="/screenshots/sports-reveal.webp?v=1-w"
             alt="NBA Krillion reveal with tier and points"
             caption="Reveal — a rare hit shows tier, points, and depth."
           />
           <ArticleShot
-            src="/screenshots/sports-miss.png?v=1"
+            src="/screenshots/sports-miss.webp?v=1-w"
             alt="NBA Krillion miss screen"
             caption="Miss — nothing landed; +0 and continue."
           />
@@ -144,7 +144,7 @@ export default function SportsSeoArticle() {
             </li>
           </ul>
           <ArticleShot
-            src="/screenshots/sports-results.png?v=1"
+            src="/screenshots/sports-results.webp?v=1-w"
             alt="NBA Krillion dive complete results"
             caption="Results — dive complete with depth, score, and rundown."
           />

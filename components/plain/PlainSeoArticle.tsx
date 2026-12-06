@@ -108,7 +108,7 @@ export default function PlainSeoArticle() {
             <li>Finish all seven rounds for your rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/plain-prompt.png?v=1"
+            src="/screenshots/plain-prompt.webp?v=1-w"
             alt="Plain Game prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — question card, countdown, answer field, Submit / Pass."
           />
@@ -131,7 +131,7 @@ export default function PlainSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/plain-reveal.png?v=1"
+            src="/screenshots/plain-reveal.webp?v=1-w"
             alt="Plain Game reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -149,7 +149,7 @@ export default function PlainSeoArticle() {
             <li>Minimal UI — plain on purpose</li>
           </ul>
           <ArticleShot
-            src="/screenshots/plain-miss.png?v=1"
+            src="/screenshots/plain-miss.webp?v=1-w"
             alt="Plain Game miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -175,7 +175,7 @@ export default function PlainSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/plain-results.png?v=1"
+            src="/screenshots/plain-results.webp?v=1-w"
             alt="Plain Game final results with rank, score, and rundown"
             caption="Final results — rank, score, prompt rundown, and Play Again."
           />

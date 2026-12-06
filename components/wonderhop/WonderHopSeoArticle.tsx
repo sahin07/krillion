@@ -149,7 +149,7 @@ export default function WonderHopSeoArticle() {
             <li>Discover your final WonderHop rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/wonderhop-prompt.png?v=1"
+            src="/screenshots/wonderhop-prompt.webp?v=1-w"
             alt="WonderHop prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — round islands, question card, timer, score, rarity meter."
           />
@@ -176,7 +176,7 @@ export default function WonderHopSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/wonderhop-reveal.png?v=1"
+            src="/screenshots/wonderhop-reveal.webp?v=1-w"
             alt="WonderHop reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -219,7 +219,7 @@ export default function WonderHopSeoArticle() {
             <li>Responsive mobile and desktop interface</li>
           </ul>
           <ArticleShot
-            src="/screenshots/wonderhop-miss.png?v=1"
+            src="/screenshots/wonderhop-miss.webp?v=1-w"
             alt="WonderHop miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then hop to the next island."
           />
@@ -262,7 +262,7 @@ export default function WonderHopSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/wonderhop-results.png?v=1"
+            src="/screenshots/wonderhop-results.webp?v=1-w"
             alt="WonderHop final results with rank, score, and rundown"
             caption="Final results — WonderHop rank, score, prompt rundown, and Play Again."
           />

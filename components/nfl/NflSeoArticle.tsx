@@ -117,7 +117,7 @@ export default function NflSeoArticle() {
             <li>Finish seven rounds for your final rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/nfl-prompt.png?v=1"
+            src="/screenshots/nfl-prompt.webp?v=1-w"
             alt="NFL Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — football question, countdown, answer field, Submit / Pass."
           />
@@ -140,7 +140,7 @@ export default function NflSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/nfl-reveal.png?v=1"
+            src="/screenshots/nfl-reveal.webp?v=1-w"
             alt="NFL Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -157,7 +157,7 @@ export default function NflSeoArticle() {
             <li>Shared stadium chrome with Gridiron Krillion</li>
           </ul>
           <ArticleShot
-            src="/screenshots/nfl-miss.png?v=1"
+            src="/screenshots/nfl-miss.webp?v=1-w"
             alt="NFL Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -183,7 +183,7 @@ export default function NflSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/nfl-results.png?v=1"
+            src="/screenshots/nfl-results.webp?v=1-w"
             alt="NFL Krillion final results with rank, score, and rundown"
             caption="Final results — rank, score, prompt rundown, and Play Again."
           />

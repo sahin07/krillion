@@ -85,6 +85,18 @@ const HUB_CARDS = [
     body: 'Fan-made Hunger Games rare-answer challenge — districts, roles, arenas. Not affiliated with the franchise.',
   },
   {
+    href: '/christmas-krillion',
+    title: 'Christmas Krillion',
+    kicker: 'Holiday rarity',
+    body: 'Seasonal rare-answer dive — food, carols, traditions, winter customs. Original KrillionPro mode.',
+  },
+  {
+    href: '/baseball-krillion',
+    title: 'Baseball Krillion',
+    kicker: 'Diamond rarity',
+    body: 'Baseball rare-answer challenge — teams, players, positions, rules, stadiums. Not affiliated with MLB.',
+  },
+  {
     href: '/one-in-a-krillion',
     title: 'One in a Krillion',
     kicker: 'Rare hunt',

@@ -154,7 +154,7 @@ export default function MedicalSeoArticle() {
             <li>Review your final score and medical rank.</li>
           </ol>
           <ArticleShot
-            src="/screenshots/medical-prompt.png?v=1"
+            src="/screenshots/medical-prompt.webp?v=1-w"
             alt="Medical Krillion prompt with rarity meter, timer, answer field, and Submit"
             caption="Playable interface — medical question card, countdown, answer field, Submit / Pass."
           />
@@ -181,7 +181,7 @@ export default function MedicalSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/medical-reveal.png?v=1"
+            src="/screenshots/medical-reveal.webp?v=1-w"
             alt="Medical Krillion reveal showing rarity tier and points"
             caption="Reveal after a hit — rarity tier, points, and bonus breakdown."
           />
@@ -224,7 +224,7 @@ export default function MedicalSeoArticle() {
             <li>Replay functionality</li>
           </ul>
           <ArticleShot
-            src="/screenshots/medical-miss.png?v=1"
+            src="/screenshots/medical-miss.webp?v=1-w"
             alt="Medical Krillion miss screen with zero points"
             caption="Miss, pass, or timeout — +0, streak reset, then continue."
           />
@@ -264,7 +264,7 @@ export default function MedicalSeoArticle() {
             ))}
           </ul>
           <ArticleShot
-            src="/screenshots/medical-results.png?v=1"
+            src="/screenshots/medical-results.webp?v=1-w"
             alt="Medical Krillion final results with rank, score, and rundown"
             caption="Final results — medical rank, score, prompt rundown, and Play Again."
           />

@@ -72,8 +72,11 @@ const EXPLORE_LINKS = [
   { label: 'Kegillion', href: '/kegillion' },
   { label: 'Fortnite Krillion', href: '/fortnite-krillion' },
   { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
+  { label: 'Christmas Krillion', href: '/christmas-krillion' },
+  { label: 'Baseball Krillion', href: '/baseball-krillion' },
   { label: 'Medrare', href: '/medrare' },
   { label: 'Ocean Quahog', href: '/ocean-quahog' },
+  { label: 'Opposite of Krillion', href: '/opposite-of-krillion' },
   { label: 'FAQ', href: '/#faq' },
 ] as const;
 
