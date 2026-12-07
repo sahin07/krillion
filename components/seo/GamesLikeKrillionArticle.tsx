@@ -6,7 +6,11 @@ import { bodyFont, displayFont, pixelFont } from '@/lib/fonts';
 const FAQS = [
   {
     q: 'What are the best games like Krillion?',
-    a: 'Strong picks keep sessions short and answers open. On KrillionPro, that is Daily Dive and Unlimited. Nearby habits worth trying: Give or Take, Triviyeah, Wordle, Semantle, Globle, Worldle, and Warmer.',
+    a: 'Strong picks keep sessions short and answers open. On KrillionPro, that is Daily Dive and Unlimited. Nearby habits worth trying: Give or Take, Triviyeah, Wordle, Semantle, Globle, Worldle, and Warmer. Searches for “game like krillin” usually mean the same list — Krillion with a typo.',
+  },
+  {
+    q: 'Did you mean games like Krillion (not krillin)?',
+    a: 'Yes. “Krillin” in that search is almost always a misspelling of Krillion. Start with Daily Dive or Unlimited on KrillionPro, then browse this page for similar short daily habits.',
   },
   {
     q: 'Are there Krillion alternatives with no daily limit?',

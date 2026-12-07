@@ -32,10 +32,10 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | **P0** | Opposite of Krillion SEO | `/opposite-of-krillion` | [x] | New URL only — links to Reverse / Noillirk; no existing URL changes |
 | **P0** | Christmas Krillion | `/christmas-krillion` | [x] | Playable 7×45s holiday bank + SEO + screenshots |
 | **P1** | Baseball Krillion | `/baseball-krillion` | [x] | Playable 7×45s diamond bank + ballpark atmosphere + SEO |
-| **P1** | Answers hub expand | `/guides/answers-today` (+ optional `/krillion-answers`) | [ ] | Hints only — no spoilers |
-| **P1** | Unlimited free/endless SEO | `/unlimited-krillion` | [ ] | Meta/FAQ polish only |
-| **P2** | mineillion / pokekrillion | soft landings | [ ] | New URLs only |
-| **P2** | Krillion variants hub | TBD | [ ] | Guide listing themed modes |
+| **P1** | Answers hub expand | `/guides/answers-today` + `/krillion-answers` | [x] | Hints only — no spoilers; richer FAQ / phrase coverage |
+| **P1** | Unlimited free/endless SEO | `/unlimited-krillion` | [x] | Meta/OG/FAQ + free/endless/infinite phrase polish |
+| **P2** | mineillion / pokekrillion | `/mineillion` · `/pokekrillion` | [x] | Rich nickname explainers (not thin stubs) → MC / Pokémon play |
+| **P2** | Krillion variants hub | `/krillion-variants` | [x] | Guide: core + nicknames + themed packs (distinct from games-like) |
 
 ### Ship next (priority order)
 
@@ -126,7 +126,7 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | # | Query | Interest | Change | Tier | Status | Planned work |
 |---|-------|----------|--------|------|--------|--------------|
 | 31 | `krillion too clever` | north | +250% | P1 | [x] | Live: `/guides/too-clever` scoring tips + FAQ |
-| 32 | `krillon game` | north | +30% | P1 | [ ] | Typo of Krillion — soft redirect `/krillon` → home |
+| 32 | `krillon game` | north | +30% | P1 | [x] | Typo redirects: `/krillon`, `/krillon-game` → home |
 | 33 | `globle` | south | −40% | P3 | [ ] | Adjacent geography daily; list on `/games-like-krillion` only |
 | 34 | `farflung` | Breakout | P2 | [x] | Live: `/farflung` cosmic rare-answer exploration |
 | 35 | `worldle` | south | −30% | P3 | [ ] | Adjacent; discovery page mention (with Wordle/Globle) |
@@ -166,7 +166,7 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | 2 | `krillion unlimited` | +6% | P0 | [x] | `/unlimited-krillion` (+ `/unlimited` redirect) |
 | 3 | `unlimited krillion` | −2% | P0 | [x] | Same Unlimited page |
 | 4 | `the krillion` | +4% | P1 | [x] | About / home brand copy; optional `/the-krillion` redirect still deferred |
-| 5 | `one in krillion` | +10% | P0 | [ ] | Soft phrase on `/one-in-a-krillion` + `/i-am-one-in-a-krillion` (missing “a”) |
+| 5 | `one in krillion` | +10% | P0 | [x] | Soft phrase on `/one-in-a-krillion` + `/i-am-one-in-a-krillion` (missing “a”) |
 | 6 | `wordle` | +8% | P3 | [x] | `/games-like-krillion` only — no TM in title |
 | 7 | `one in a krillion` | −1% | P0 | [x] | `/one-in-a-krillion` + `/i-am-one-in-a-krillion` |
 | 8 | `krillion games` | −1% | P0 | [x] | `/games` hub |
@@ -189,7 +189,7 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 
 | # | Query | Change | Tier | Status | Notes |
 |---|-------|--------|------|--------|-------|
-| 11–13 | `mineillion` / `mineillion krillion` / `minellion` | +550% / +500% | P1 | [x] | **Skipped** (user) — Minecraft page already covers brand intent |
+| 11–13 | `mineillion` / `mineillion krillion` / `minellion` | +550% / +500% | P1 | [x] | Rich `/mineillion` nickname explainer → Minecraft Krillion |
 | 14–15 | `minecraft krillion` / `krillion minecraft` | +200% / +180% | P0 | [x] | `/minecraft-krillion-game` keywords already |
 | 16 | `ufc krillion` | +180% | P2 | [x] | Live: `/ufc-krillion` full playable MMA rarity (7×45s) + fan-made disclaimer |
 | 17 | `medrare` | +100% | P2 | [x] | Live: `/medrare` full rich SEO Medical×rare explainer → Medical Krillion play CTA |
@@ -207,14 +207,14 @@ Build **original** KrillionPro modes (curated banks + unique art) — do not cop
 | 31 / 38 | `maptap` / `map tap` | +30% / +20% | P3 | [ ] | Adjacent map daily — games-like mention only |
 | 32 | `curryillion` | +30% | P0 | [x] | `/curryillion` |
 | 33–35 | `nba` / `nfl` / `basketball krillion` | +30–20% | P0 | [x] | Live sports pages |
-| 36 | `game like krillin` | +20% | P1 | [ ] | Typo of Krillion — soft copy on `/games-like-krillion` (“krillin”) |
-| 39 | `krillion free` | +20% | P0 | [ ] | Home / About free messaging tighten |
+| 36 | `game like krillin` | +20% | P1 | [x] | Soft copy + keywords on `/games-like-krillion` (“krillin”) |
+| 39 | `krillion free` | +20% | P0 | [x] | Home / About / site meta free messaging tighten |
 | 40 | `frat krillion` | +20% | SKIP/P3 | [ ] | Validate; niche meme — full rich page only if intent clear, else skip |
-| 41 / 43 / 45 / 49 | `krillion questions/answers/today` / `one in a krillion answers today` | +20–10% | P0 | [x]/[ ] | Expand `/guides/answers-today` into richer anti-spoiler SEO (questions today + one-in-a-krillion answers phrasing) |
+| 41 / 43 / 45 / 49 | `krillion questions/answers/today` / `one in a krillion answers today` | +20–10% | P0 | [x] | Expanded `/guides/answers-today` + new `/krillion-answers` hub (no spoilers) |
 | 42 | `far flung` | +10% | P0 | [x] | `/farflung` — ensure “far flung” spacing in meta |
 | 44 / 48 | `krillion but endless` / `krillion endless` | +10% | P0 | [x] | Unlimited meta/FAQ/article: endless / free / infinite phrases |
 | 46 | `what is krillion` | +10% | P0 | [x] | `/what-is-a-krillion` |
-| 47 | `keillion` | +10% | P1 | [ ] | Full rich typo/brand page only if unique angle; else ask before redirect |
+| 47 | `keillion` | +10% | P1 | [x] | Permanent redirect `/keillion` → home |
 | 50 | `kri` | +10% | SKIP | [x] | Too short / noisy — do not target |
 
 ### SEO page bar (2026-12-03 — no thin soft landings)
@@ -269,7 +269,7 @@ Treat as product + SEO opportunities. Group by **cluster** (one build covers man
 |---|-------|--------|------|--------|--------------|
 | 11 | `plain game` | Breakout | P2 | [x] | Live: `/plain-game` simple classic dive |
 | 12 | `dartle` | Breakout | P3 | [ ] | Adjacent daily game; list on `/games-like-krillion` or skip |
-| 13 | `kirllion` | Breakout | P1 | [ ] | Typo of Krillion — soft 404 → home + “Did you mean Krillion?” |
+| 13 | `kirllion` | Breakout | P1 | [x] | Permanent redirect `/kirllion` → home |
 | 14 | `moonshot` | Breakout | P2 | [x] | Covered by `/cosmillion` Moonshot mode (alias deferred) |
 | 15 | `minecraft krillion game` | Breakout | P0 | [x] | Live: `/minecraft-krillion-game` — tighten title/meta to exact query |
 | 16 | `plane game` | Breakout | P3 | [x] | `/plane-game` → `/plain-game` |
@@ -285,7 +285,7 @@ Treat as product + SEO opportunities. Group by **cluster** (one build covers man
 | 21 | `long shot hoops game` | Breakout | P2 | [x] | Covered: sports/hoops prompts + FAQ on `/long-shot-krillion` |
 | 22 | `long shot hoops` | Breakout | P2 | [x] | Same as 21 |
 | 23 | `krillion.io` | Breakout | SKIP | [x] | Competitor site — do not mention, link, or SEO-target |
-| 24 | `keillion` | Breakout | P1 | [ ] | Typo → home (“Did you mean Krillion?”) |
+| 24 | `keillion` | Breakout | P1 | [x] | Permanent redirect `/keillion` → home |
 | 25 | `longshot game` | Breakout | P2 | [x] | Keyword on `/long-shot-krillion` (redirect deferred in dev) |
 | 26 | `eraly` | Breakout | P3 | [ ] | Validate intent; likely unrelated / typo — SKIP until GSC confirms |
 | 27 | `perceptle` | Breakout | P3 | [ ] | Adjacent game; `/games-like-krillion` only |
@@ -361,10 +361,10 @@ Each new mode should reuse the dive chrome pattern:
 | Item | Status | Notes |
 |------|--------|-------|
 | Keyword → route map in CMS/config | [ ] | Single source for redirects + nav |
-| Typo redirects (`kirllion`, `keillion`, `krillon`) | [ ] | Soft landing → home |
+| Typo redirects (`kirllion`, `keillion`, `krillon`) | [x] | Permanent → home via `next.config.ts` |
 | Related games includes new modes | [ ] | Update `lib/game-pages.ts` per ship |
 | Sitemap + `robots` for new routes | [ ] | Every new landing |
-| Canonical + redirects for aliases | [ ] | Avoid duplicate content |
+| Canonical + redirects for aliases | [x] | Unlimited / the-krillion / longshot aliases in `next.config.ts` |
 | Fan-content legal disclaimers | [ ] | Pokémon / ST / Minecraft / NBA templates |
 | Anti-spoiler policy for “answers today” | [x] | `/guides/answers-today` — hints only, never answer lists |
 | Search Console monitoring sheet | [ ] | Rising 1–50 + breakout 1–30 monthly |
@@ -388,16 +388,16 @@ Each new mode should reuse the dive chrome pattern:
 
 ### Sprint — cheap wins (typos, aliases, live SEO)
 
-- [ ] Redirect `/krillion-unlimited` → `/unlimited-krillion`
-- [ ] Redirect `/infinite-krillion` → `/unlimited-krillion`
+- [x] Redirect `/krillion-unlimited` → `/unlimited-krillion`
+- [x] Redirect `/infinite-krillion` → `/unlimited-krillion`
 - [x] Dedicated `/one-in-a-krillion` landing (not thin redirect) — brand + top-tier guide
 - [x] Redirect `/1-in-a-krillion` → `/one-in-a-krillion`
-- [ ] Redirect `/the-krillion` → `/`
-- [ ] Redirect `/the-krillion-game` → `/`
-- [ ] Redirect `/longshot` / `/long-shot` → `/long-shot-krillion` (when asked)
-- [ ] Soft redirects: `/kirllion`, `/keillion`, `/krillon` → home
+- [x] Redirect `/the-krillion` → `/`
+- [x] Redirect `/the-krillion-game` → `/`
+- [x] Redirect `/longshot` / `/long-shot` → `/long-shot-krillion`
+- [x] Soft redirects: `/kirllion`, `/keillion`, `/krillon`, `/krillon-game` → home
 - [ ] Tighten Minecraft title/meta for `minecraft krillion game`
-- [ ] Unlimited copy for `krillion unlimited game` / `infinite krillion`
+- [x] Unlimited copy for `krillion unlimited game` / `infinite krillion` / free / endless
 - [ ] Daily copy for `daily krillion`
 - [x] Do not mention competitor `krillion.io` / `krillion io` (SKIP)
 

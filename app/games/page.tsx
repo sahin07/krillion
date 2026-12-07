@@ -105,8 +105,8 @@ const HUB_CARDS = [
   {
     href: '/unlimited-krillion',
     title: 'Unlimited Krillion',
-    kicker: 'Practice anytime',
-    body: 'Six prompts per dive. Pick a charted pack and dive again — krillion unlimited game practice with no daily wait.',
+    kicker: 'Free endless practice',
+    body: 'Krillion unlimited free — endless / infinite practice. Six prompts per dive, no account, no daily wait.',
   },
   {
     href: '/reverse-krillion',

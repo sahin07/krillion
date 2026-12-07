@@ -129,7 +129,7 @@ const FAQS = [
   },
   {
     q: 'Is the Krillion game free?',
-    a: 'Yes. Daily Dive, Unlimited, themed packs, and party modes run in the browser with no purchase required to play.',
+    a: 'Yes. Krillion free means Daily Dive, Unlimited, themed packs, and party modes run in the browser with no purchase and no account required for the core games.',
   },
   {
     q: 'How do you play / control Krillion?',

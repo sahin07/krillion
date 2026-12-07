@@ -56,6 +56,9 @@ export const RELATED_GAMES: RelatedGameLink[] = [
   { id: 'baseball', label: 'Baseball Krillion', href: '/baseball-krillion' },
   { id: 'opposite-of-krillion', label: 'Opposite of Krillion', href: '/opposite-of-krillion' },
   { id: 'medrare', label: 'Medrare', href: '/medrare' },
+  { id: 'mineillion', label: 'Mineillion', href: '/mineillion' },
+  { id: 'pokekrillion', label: 'Pokekrillion', href: '/pokekrillion' },
+  { id: 'krillion-variants', label: 'Krillion variants', href: '/krillion-variants' },
   { id: 'ocean-quahog', label: 'Ocean Quahog', href: '/ocean-quahog' },
   { id: 'leaderboards', label: 'Leaderboards', href: '/leaderboards' },
 ];

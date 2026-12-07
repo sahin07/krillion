@@ -12,6 +12,8 @@ const GUIDE_LINKS = [
   { href: '/one-in-a-krillion', label: 'One in a Krillion' },
   { href: '/guides/too-clever', label: 'Too Clever tips' },
   { href: '/guides/answers-today', label: 'Answers today (hints)' },
+  { href: '/krillion-answers', label: 'Krillion answers hub' },
+  { href: '/krillion-variants', label: 'Krillion variants' },
   { href: '/is-krillion-ai', label: 'Is Krillion AI?' },
   { href: '/i-am-one-in-a-krillion', label: 'I am one in a krillion' },
   { href: '/curryillion', label: 'Curryillion' },
@@ -20,6 +22,8 @@ const GUIDE_LINKS = [
   { href: '/fortnite-krillion', label: 'Fortnite Krillion' },
   { href: '/hunger-games-krillion', label: 'Hunger Games Krillion' },
   { href: '/medrare', label: 'Medrare' },
+  { href: '/mineillion', label: 'Mineillion' },
+  { href: '/pokekrillion', label: 'Pokekrillion' },
   { href: '/ocean-quahog', label: 'Ocean Quahog' },
   { href: '/krillion-archive', label: 'Krillion Archive' },
 ] as const;

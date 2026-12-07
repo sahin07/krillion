@@ -3,11 +3,15 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import UnlimitedDiveGame from '@/components/dive/UnlimitedDiveGame';
 import UnlimitedSeoArticle, { UNLIMITED_FAQ_ITEMS } from '@/components/dive/UnlimitedSeoArticle';
+import { SITE_CONFIG } from '@/lib/site-data';
+
+const PAGE_PATH = '/unlimited-krillion';
+const PAGE_URL = `${SITE_CONFIG.url}${PAGE_PATH}`;
 
 export const metadata: Metadata = {
-  title: 'Unlimited Krillion Free · Endless Krillion Practice | KrillionPro',
+  title: 'Unlimited Krillion Free · Endless & Infinite Practice Game | KrillionPro',
   description:
-    'Play Unlimited Krillion free online — also called Krillion Unlimited, infinite Krillion, or Krillion endless practice. Six prompts, twenty seconds each. No account. Rare answers sink deeper. Dive again anytime on KrillionPro.',
+    'Play Unlimited Krillion free — the Krillion unlimited game for endless / infinite practice. Six prompts, 20 seconds each, no account, no daily wait. Also searched as infinite Krillion, Krillion endless, and “Krillion but endless.” Rare answers sink deeper on KrillionPro.',
   keywords: [
     'unlimited krillion',
     'krillion unlimited',
@@ -16,11 +20,29 @@ export const metadata: Metadata = {
     'infinite krillion',
     'krillion endless',
     'krillion but endless',
+    'endless krillion',
     'krillion free',
     'krillion practice',
+    'free krillion game',
+    'krillion unlimited online',
   ],
   alternates: {
-    canonical: '/unlimited-krillion',
+    canonical: PAGE_PATH,
+  },
+  openGraph: {
+    type: 'website',
+    url: PAGE_URL,
+    siteName: SITE_CONFIG.name,
+    title: 'Unlimited Krillion — free endless practice',
+    description:
+      'Krillion unlimited free online: endless / infinite practice dives, no account. Six prompts · rare answers dig deeper.',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Unlimited Krillion free · endless practice',
+    description:
+      'Infinite Krillion / Krillion endless practice — free in the browser, no account required.',
   },
 };
 

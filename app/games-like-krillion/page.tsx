@@ -18,6 +18,8 @@ export const metadata: Metadata = {
     'games similar to Krillion',
     'Krillion alternatives',
     'games like Krillion online',
+    'game like krillin',
+    'games like krillin',
     'krillion type games',
     'rare answer games',
     'daily guessing games',

@@ -9,10 +9,11 @@ const PAGE_PATH = '/i-am-one-in-a-krillion';
 export const metadata: Metadata = {
   title: 'I Am One in a Krillion – Brand Story & Rare-Answer Meme | KrillionPro',
   description:
-    'I am one in a krillion — the rarest tier, the brand punchline, and the playable One in a Krillion dive on KrillionPro. What the phrase means and how to chase it.',
+    'I am one in a krillion (also searched as one in krillion) — the rarest tier, the brand punchline, and the playable One in a Krillion dive on KrillionPro. What the phrase means and how to chase it.',
   keywords: [
     'I am one in a krillion',
     'one in a krillion',
+    'one in krillion',
     'one in a krillion meaning',
     'Krillion meme',
     'rarest Krillion answer',
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: 'What does “I am one in a krillion” mean?',
-    a: 'It is the brand punchline for the rarest kind of hit — a valid answer almost nobody else would type first. On KrillionPro it also names the top rarity tier and a playable mode.',
+    a: 'It is the brand punchline for the rarest kind of hit — a valid answer almost nobody else would type first. On KrillionPro it also names the top rarity tier and a playable mode. “One in krillion” without the “a” is the same idea.',
   },
   {
     q: 'Is One in a Krillion a tier or a game?',
@@ -71,7 +72,7 @@ export default function IAmOneInAKrillionPage() {
       <GuideShell
         eyebrow="Brand · Meme"
         title="I am one in a krillion"
-        lead="The phrase is the rarest flex in rare-answer play — a correct hit so uncommon it feels like you alone found it. Here is what it means on KrillionPro."
+        lead="The phrase is the rarest flex in rare-answer play — a correct hit so uncommon it feels like you alone found it. Searches for “one in krillion” (missing the “a”) mean the same line. Here is what it means on KrillionPro."
         parent={null}
       >
         <section className="rounded-2xl border border-fuchsia-400/35 bg-fuchsia-500/10 p-5">

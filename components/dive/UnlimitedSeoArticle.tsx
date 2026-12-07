@@ -36,18 +36,45 @@ const TIERS = [
   { name: 'One in a Krillion', pts: 100, example: 'Correct, and almost nobody else would type it first.' },
 ] as const;
 
+const TIPS = [
+  {
+    title: 'Skip the mall-default',
+    body: 'First thought is usually crowded water. Pause half a second and aim one notch more specific.',
+  },
+  {
+    title: 'Practice packs before Daily',
+    body: 'Use Unlimited as free endless warm-up so tomorrow’s shared board gets your rare brain, not your rusty one.',
+  },
+  {
+    title: 'Pass beats panic typing',
+    body: 'A forced guess that misses still costs the clock. Pass for +0 and keep depth from earlier hits.',
+  },
+  {
+    title: 'Rarity > speed theater',
+    body: 'Finishing early with a plankton answer digs less than a slower deep cut. Infinite practice is for learning that tradeoff.',
+  },
+] as const;
+
 const FAQS = [
   {
     q: 'What is Unlimited Krillion?',
-    a: 'Unlimited Krillion (also called Krillion Unlimited) is KrillionPro’s practice mode: six open prompts, twenty seconds each, with the same rarity scoring as Daily Dive. Dive again anytime.',
+    a: 'Unlimited Krillion (also called Krillion Unlimited or the Krillion unlimited game) is KrillionPro’s free practice mode: six open prompts, twenty seconds each, with the same rarity scoring as Daily Dive. Dive again anytime.',
+  },
+  {
+    q: 'Is Unlimited Krillion free?',
+    a: 'Yes. Krillion Unlimited free means browser play on KrillionPro with no account, no download, and no paywall for the core practice dives.',
+  },
+  {
+    q: 'Is this infinite Krillion / endless Krillion?',
+    a: 'Yes. People also search “infinite Krillion,” “Krillion endless,” “endless Krillion,” or “Krillion but endless.” Unlimited is that endless practice loop: finish a six-prompt dive, then play another pack anytime.',
   },
   {
     q: 'How is Unlimited different from Daily Challenge?',
-    a: 'Daily = one shared eight-prompt set per UTC day for comparable scores. Unlimited = pick charted packs and replay for practice whenever you want.',
+    a: 'Daily = one shared eight-prompt set per UTC day for comparable scores. Unlimited = pick charted packs and replay for free endless practice whenever you want. Practice scores do not replace today’s Daily board.',
   },
   {
-    q: 'How many questions is Unlimited?',
-    a: 'Six prompts per dive, twenty seconds each. Rarer valid answers score more and push your depth.',
+    q: 'How many questions is the Krillion unlimited game?',
+    a: 'Six prompts per dive, twenty seconds each. Rarer valid answers score more and push your depth. After you surface, start another pack immediately.',
   },
   {
     q: 'Does Unlimited count for my daily streak?',
@@ -58,16 +85,12 @@ const FAQS = [
     a: 'Yes. The lobby lets you pick among charted Endless Dive packs, then Begin Descent.',
   },
   {
-    q: 'Is Unlimited free?',
-    a: 'Yes. Unlimited Krillion is free in the browser on KrillionPro — no account, no download, no paywall for the core practice dives.',
-  },
-  {
-    q: 'Is this infinite / endless Krillion?',
-    a: 'Yes. People also search “infinite Krillion,” “Krillion endless,” or “Krillion but endless.” Unlimited is the endless practice mode: finish a six-prompt dive, then play another pack anytime.',
-  },
-  {
     q: 'Do I need an account for Krillion Unlimited free?',
-    a: 'No. Open /unlimited-krillion and begin. Daily Dive stays the shared competitive set; Unlimited is free endless practice.',
+    a: 'No. Open /unlimited-krillion and begin. Daily Dive stays the shared competitive set; Unlimited is free endless / infinite practice.',
+  },
+  {
+    q: 'Is Unlimited the same as One in a Krillion?',
+    a: 'No. One in a Krillion is a short rare-hunt mode with its own clock and rank. Unlimited is the free endless multi-pack practice loop.',
   },
 ] as const;
 
@@ -78,14 +101,24 @@ const RELATED_CARDS = [
     body: 'The shared ocean challenge of the day. Eight prompts. Compare depth with friends.',
   },
   {
+    href: '/one-in-a-krillion',
+    title: 'One in a Krillion',
+    body: 'Short rare-hunt mode — the brand punchline as a playable run.',
+  },
+  {
     href: '/minecraft-krillion-game',
     title: 'Minecraft Krillion',
     body: 'Same rarity twist with Minecraft-themed prompts. Fan-made.',
   },
   {
-    href: '/',
-    title: 'KrillionPro home',
-    body: 'How to play, tiers, and the full player guide.',
+    href: '/christmas-krillion',
+    title: 'Christmas Krillion',
+    body: 'Seasonal festive bank when you want themed practice beyond Endless packs.',
+  },
+  {
+    href: '/guides/answers-today',
+    title: 'Answers today (hints)',
+    body: 'Fair-play hints for Daily — never spoiler dumps.',
   },
   {
     href: '/games',
@@ -106,18 +139,19 @@ export default function UnlimitedSeoArticle() {
       <div className="mx-auto w-full max-w-6xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
         <header className="max-w-3xl">
           <p className={`${pixelFont.className} text-[8px] uppercase tracking-[0.16em] text-cyan-300 sm:text-[9px]`}>
-            Unlimited Krillion · Player guide
+            Unlimited Krillion · Free endless practice
           </p>
           <h2
             id="unlimited-seo-heading"
             className={`${displayFont.className} mt-3 text-balance text-3xl font-bold tracking-tight text-white sm:text-4xl`}
           >
-            How Unlimited Krillion works on KrillionPro
+            Unlimited Krillion — free, endless, infinite practice
           </h2>
           <p className={`${bodyFont.className} mt-4 text-base leading-relaxed text-slate-300 sm:text-lg`}>
-            Done with today’s shared dive? Keep going — free, endless, no account. Six prompts.
-            Twenty seconds each. Rare answers sink deeper. This is Krillion Unlimited / infinite
-            Krillion practice: finish a dive, then dive again anytime.
+            Done with today’s shared dive? Keep going. This is the Krillion unlimited game: free
+            endless / infinite practice, no account, no daily wait. Six prompts. Twenty seconds each.
+            Rare answers sink deeper. Finish a dive, then dive again anytime — also searched as
+            infinite Krillion, Krillion endless, or “Krillion but endless.”
           </p>
         </header>
 
@@ -157,9 +191,10 @@ export default function UnlimitedSeoArticle() {
           <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
             <p>
               Unlimited is KrillionPro’s free endless practice mode — also searched as Krillion
-              Unlimited, infinite Krillion, Krillion endless, or “Krillion but endless.” Same rarity
-              twist as the Daily Dive: open prompts, many valid answers, uncommon correct picks worth
-              more — without the once-per-day shared set. No account required for the core dives.
+              Unlimited, the Krillion unlimited game, infinite Krillion, Krillion endless, endless
+              Krillion, or “Krillion but endless.” Same rarity twist as the Daily Dive: open prompts,
+              many valid answers, uncommon correct picks worth more — without the once-per-day shared
+              set. No account required for the core dives.
             </p>
             <p>
               Pick a charted Endless Dive pack, begin descent, and chase depth. When you surface, take
@@ -174,6 +209,39 @@ export default function UnlimitedSeoArticle() {
               . Want a themed bank? Try{' '}
               <Link href="/minecraft-krillion-game" className="font-semibold text-cyan-300 hover:underline">
                 Minecraft Krillion
+              </Link>
+              ,{' '}
+              <Link href="/christmas-krillion" className="font-semibold text-cyan-300 hover:underline">
+                Christmas Krillion
+              </Link>
+              , or{' '}
+              <Link href="/baseball-krillion" className="font-semibold text-cyan-300 hover:underline">
+                Baseball Krillion
+              </Link>
+              .
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-12 max-w-3xl" aria-labelledby="free-endless-heading">
+          <h3 id="free-endless-heading" className={`${displayFont.className} text-2xl font-bold text-white sm:text-3xl`}>
+            Free, endless, infinite — what’s the catch?
+          </h3>
+          <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
+            <p>
+              There isn’t one for core play. Krillion Unlimited free means you open the page and dive.
+              “Endless” and “infinite” describe the loop: packs keep coming after you surface. It is
+              not a separate game with different scoring math — it is practice volume for the same
+              rarity craft Daily uses.
+            </p>
+            <p>
+              Looking for today’s competitive set instead? That lives on{' '}
+              <Link href="/daily-challenge" className="font-semibold text-cyan-300 hover:underline">
+                Daily Challenge
+              </Link>
+              . Looking for answer dumps? We do not publish those — see{' '}
+              <Link href="/guides/answers-today" className="font-semibold text-cyan-300 hover:underline">
+                Answers today (hints only)
               </Link>
               .
             </p>
@@ -231,6 +299,20 @@ export default function UnlimitedSeoArticle() {
           alt="Unlimited Krillion results screen with score, depth, and answer rundown"
           caption="Surface screen — total score, final depth, prompt rundown, then Next Dive when you want more."
         />
+
+        <section className="mt-14" aria-labelledby="unlimited-tips-heading">
+          <h3 id="unlimited-tips-heading" className={`${displayFont.className} text-2xl font-bold text-white sm:text-3xl`}>
+            Tips for free endless practice
+          </h3>
+          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+            {TIPS.map((tip) => (
+              <li key={tip.title} className="rounded-2xl border border-white/10 bg-[#07122b]/70 p-5">
+                <h4 className={`${displayFont.className} text-lg font-bold text-white`}>{tip.title}</h4>
+                <p className={`${bodyFont.className} mt-2 text-sm leading-relaxed text-slate-300`}>{tip.body}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
 
         <section className="mt-14" aria-labelledby="unlimited-related-heading">
           <h3 id="unlimited-related-heading" className={`${displayFont.className} text-2xl font-bold text-white sm:text-3xl`}>

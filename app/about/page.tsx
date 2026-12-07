@@ -6,9 +6,17 @@ import LegalPageNav from '@/components/LegalPageNav';
 import { bodyFont, displayFont } from '@/lib/fonts';
 
 export const metadata: Metadata = {
-  title: 'About The Krillion Game | KrillionPro',
+  title: 'About The Krillion Game Free | KrillionPro',
   description:
-    'What is Krillion? About KrillionPro — free rare-answer trivia in the browser. Curated banks, Daily Dive, Unlimited, Archive, and themed packs. Independent site at krillionpro.com.',
+    'What is Krillion? About KrillionPro — Krillion free rare-answer trivia in the browser, no account required. Curated banks, Daily Dive, Unlimited, Archive, and themed packs. Independent site at krillionpro.com.',
+  keywords: [
+    'krillion free',
+    'free krillion game',
+    'about krillion',
+    'what is krillion',
+    'the krillion game',
+    'krillionpro',
+  ],
   alternates: { canonical: '/about' },
 };
 
@@ -35,10 +43,10 @@ export default function AboutPage() {
             <section>
               <h2 className={`${displayFont.className} text-xl font-bold text-white`}>What this is</h2>
               <p className="mt-3">
-                KrillionPro is a free browser games site. Each dive deals open prompts — for example
-                “Name a bird” — with a short timer. Any valid answer can count, but rarer correct
-                picks score more and add ocean depth. There is no download and no account required
-                for the core games.
+                KrillionPro is a free browser games site — Krillion free means you open the page and
+                dive. Each prompt is open (for example “Name a bird”) with a short timer. Any valid
+                answer can count, but rarer correct picks score more and add ocean depth. No
+                download and no account required for the core games.
               </p>
               <p className="mt-3">
                 Start with{' '}

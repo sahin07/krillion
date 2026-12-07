@@ -365,7 +365,11 @@ export default function MinecraftSeoArticle() {
             More dives on KrillionPro
           </h3>
           <p className={`${minecraftUiFont.className} mt-4 max-w-3xl text-base leading-relaxed text-slate-300`}>
-            Prefer the shared ocean challenge? Play{' '}
+            Searched for{' '}
+            <Link href="/mineillion" className="font-semibold text-emerald-300 hover:underline">
+              Mineillion
+            </Link>
+            ? That’s the nickname page for this mode. Prefer the shared ocean challenge? Play{' '}
             <Link href="/daily-challenge" className="font-semibold text-emerald-300 hover:underline">
               Daily Dive
             </Link>

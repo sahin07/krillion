@@ -13,9 +13,10 @@ const PAGE_URL = `${SITE_CONFIG.url}${PAGE_PATH}`;
 export const metadata: Metadata = {
   title: 'One in a Krillion – Play the Rare Answer Game Online | KrillionPro',
   description:
-    'Play One in a Krillion, a rare-answer challenge where unusual answers earn bigger rewards. Test your creativity, beat seven rounds, and discover your rarity rank.',
+    'Play One in a Krillion (also searched as one in krillion) — a rare-answer challenge where unusual answers earn bigger rewards. Seven rounds, streak bonuses, and a final rarity rank. Free on KrillionPro.',
   keywords: [
     'one in a krillion',
+    'one in krillion',
     'one in a krillion game',
     'play one in a krillion',
     '1 in a krillion',

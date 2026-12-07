@@ -147,6 +147,12 @@ export default function PokemonSeoArticle() {
           </h3>
           <ul className={`${bodyFont.className} mt-4 space-y-2 text-base text-slate-300`}>
             <li>
+              <Link href="/pokekrillion" className="font-semibold text-yellow-300 hover:underline">
+                Pokekrillion
+              </Link>{' '}
+              — nickname explainer for this mode
+            </li>
+            <li>
               <Link href="/minecraft-krillion-game" className="font-semibold text-yellow-300 hover:underline">
                 Minecraft Krillion
               </Link>{' '}

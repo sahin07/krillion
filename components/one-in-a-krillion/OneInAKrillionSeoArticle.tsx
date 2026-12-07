@@ -42,7 +42,11 @@ const TIPS = [
 const FAQS = [
   {
     q: 'What is One in a Krillion?',
-    a: 'One in a Krillion is a playable rare-answer challenge on KrillionPro. You answer seven open prompts; unusual accepted answers score more. Streak and rare-answer bonuses deepen the dive, and a final rarity rank sums up the run.',
+    a: 'One in a Krillion (also searched as “one in krillion”) is a playable rare-answer challenge on KrillionPro. You answer seven open prompts; unusual accepted answers score more. Streak and rare-answer bonuses deepen the dive, and a final rarity rank sums up the run.',
+  },
+  {
+    q: 'Is “one in krillion” the same as One in a Krillion?',
+    a: 'Yes. “One in krillion” is the same phrase with the “a” dropped. It still points to this playable mode and the top rarity tier on KrillionPro.',
   },
   {
     q: 'How do you play One in a Krillion?',
@@ -95,7 +99,9 @@ export default function OneInAKrillionSeoArticle() {
         <p className={`${bodyFont.className} mt-4 text-base leading-relaxed text-slate-300`}>
           The player above is the full game. This guide explains{' '}
           <strong className="text-white">this mode only</strong> — seven rounds, rarity scoring, streak
-          bonuses, and your final rarity rank — not a generic overview of every Krillion game.
+          bonuses, and your final rarity rank — not a generic overview of every Krillion game. People
+          also search <strong className="text-white">one in krillion</strong> (missing the “a”); that
+          still means this mode and the top rarity band.
         </p>
         <p className="mt-5">
           <a

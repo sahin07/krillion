@@ -20,7 +20,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 
 - [Home / Daily Dive](${base}/): Shared daily rare-answer dive
 - [Daily Challenge](${base}/daily-challenge): Dedicated daily page
-- [Unlimited Krillion](${base}/unlimited-krillion): Free endless practice, no account required
+- [Unlimited Krillion](${base}/unlimited-krillion): Free endless / infinite practice (Krillion unlimited game), no account required
 - [Games hub](${base}/games): All live modes
 - [Categories](${base}/krillion-categories): Theme pack index
 - [Krillion Archive](${base}/krillion-archive): Dates + question browser (no answer dumps)
@@ -31,8 +31,12 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [What is a Krillion?](${base}/what-is-a-krillion)
 - [Too Clever tips](${base}/guides/too-clever)
 - [Answers today (hints only)](${base}/guides/answers-today)
+- [Krillion answers hub](${base}/krillion-answers): Anti-spoiler hub — never answer dumps
+- [Krillion variants](${base}/krillion-variants): Themed modes + nickname family tree
 - [Is Krillion AI?](${base}/is-krillion-ai)
 - [Medrare](${base}/medrare): Medical × rare brand explainer
+- [Mineillion](${base}/mineillion): Minecraft × rare nickname → Minecraft Krillion
+- [Pokekrillion](${base}/pokekrillion): Pokémon × rare nickname → Pokémon Krillion
 - [Ocean Quahog](${base}/ocean-quahog): Rare ocean-culture explainer
 - [Opposite of Krillion](${base}/opposite-of-krillion): Reverse / Noillirk scoring flip explainer
 - [Guides hub](${base}/guides)

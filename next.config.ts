@@ -20,6 +20,60 @@ const nextConfig: NextConfig = {
         destination: '/plain-game',
         permanent: true,
       },
+      // Unlimited aliases
+      {
+        source: '/krillion-unlimited',
+        destination: '/unlimited-krillion',
+        permanent: true,
+      },
+      {
+        source: '/infinite-krillion',
+        destination: '/unlimited-krillion',
+        permanent: true,
+      },
+      // Brand / home aliases
+      {
+        source: '/the-krillion',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/the-krillion-game',
+        destination: '/',
+        permanent: true,
+      },
+      // Common typos → home
+      {
+        source: '/krillon',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/krillon-game',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/kirllion',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/keillion',
+        destination: '/',
+        permanent: true,
+      },
+      // Long Shot aliases
+      {
+        source: '/longshot',
+        destination: '/long-shot-krillion',
+        permanent: true,
+      },
+      {
+        source: '/long-shot',
+        destination: '/long-shot-krillion',
+        permanent: true,
+      },
     ];
   },
   // Allow access to remote image placeholder.

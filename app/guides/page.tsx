@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     'one in a krillion',
     'krillion too clever',
     'krillion answers today',
+    'krillion answers',
     'krillion scoring tips',
   ],
   alternates: { canonical: '/guides' },
@@ -43,6 +44,16 @@ const CARDS = [
     href: '/guides/answers-today',
     title: 'Answers today (hints only)',
     body: 'How today’s Daily Dive works — scoring, clock, fair-play hints. No answer spoilers.',
+  },
+  {
+    href: '/krillion-answers',
+    title: 'Krillion answers hub',
+    body: 'Catch-all anti-spoiler hub for “krillion answers” searches — links to hints, play, archive.',
+  },
+  {
+    href: '/krillion-variants',
+    title: 'Krillion variants',
+    body: 'Family tree of themed modes and -illion nicknames — Mineillion, Pokekrillion, Cosmillion, and more.',
   },
   {
     href: '/is-krillion-ai',
@@ -83,6 +94,16 @@ const CARDS = [
     href: '/medrare',
     title: 'Medrare',
     body: 'Nickname for medical rare-answer play — flashcard traps, then jump into Medical Krillion.',
+  },
+  {
+    href: '/mineillion',
+    title: 'Mineillion',
+    body: 'Nickname for Minecraft rare-answer play — wiki-default traps, then jump into Minecraft Krillion.',
+  },
+  {
+    href: '/pokekrillion',
+    title: 'Pokekrillion',
+    body: 'Nickname for Pokémon rare-answer play — starter-dex traps, then jump into Pokémon Krillion.',
   },
   {
     href: '/ocean-quahog',

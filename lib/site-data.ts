@@ -34,9 +34,9 @@ export const SITE_CONFIG = {
   name: 'KrillionPro',
   brandKeyword: 'Krillion',
   url: 'https://krillionpro.com',
-  title: 'Krillion Game | Play The Krillion Game Free Online | KrillionPro',
+  title: 'Krillion Game Free | Play The Krillion Game Online | KrillionPro',
   description:
-    'Play the Krillion game free in your browser. Rare-answer trivia where one in a krillion hits sink deeper. Daily Krillion, Unlimited practice, and themed Krillion games on KrillionPro.',
+    'Play Krillion free online — rare-answer trivia in your browser, no account required. One in a krillion hits sink deeper. Daily Krillion, Unlimited practice, and themed Krillion games on KrillionPro.',
 };
 
 export const NAV_ITEMS: NavItem[] = [
@@ -204,7 +204,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'is-krillionpro-free',
     question: 'Is the Krillion game free?',
     answer:
-      'Yes. Core Krillion games — Daily Dive, Unlimited, Archive practice, and themed packs — are free to play in the browser with no purchase required.',
+      'Yes. Krillion free means Daily Dive, Unlimited, Archive practice, and themed packs play in the browser with no purchase and no account required for the core games.',
   },
   {
     id: 'privacy-and-terms',

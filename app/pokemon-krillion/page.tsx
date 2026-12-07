@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     'pokemon krillion',
     'pokémon krillion',
     'krillion pokemon',
+    'pokekrillion',
     'pokemon krillion game',
     'pokemon trivia game',
   ],
