@@ -1,7 +1,10 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import './globals.css';
 import { bodyFont } from '@/lib/fonts';
 import { SITE_CONFIG } from '@/lib/site-data';
+
+const GTM_ID = 'GTM-MWMDJCMB';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
@@ -83,6 +86,23 @@ export default function RootLayout({
         suppressHydrationWarning
         className={`${bodyFont.className} min-h-screen bg-[#040816] text-slate-100 antialiased selection:bg-cyan-400/25 selection:text-cyan-100`}
       >
+        <Script id="gtm-datalayer" strategy="beforeInteractive">
+          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());`}
+        </Script>
+        <Script
+          id="gtm-script"
+          strategy="afterInteractive"
+          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
+        />
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: 'none', visibility: 'hidden' }}
+            title="Google Tag Manager"
+          />
+        </noscript>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
