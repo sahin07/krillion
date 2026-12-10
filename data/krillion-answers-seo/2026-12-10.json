@@ -1,0 +1,858 @@
+{
+  "date": "2026-12-10",
+  "diveNumber": 148,
+  "updatedAt": "2026-12-10T05:00:00.000Z",
+  "totals": {
+    "answersIndexed": 96,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d148-p1",
+      "prompt": "Name a fizzy drink",
+      "slug": "name-a-fizzy-drink",
+      "acceptedCount": 21,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Coca-Cola",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Selters",
+        "note": "Its spa town of Selters gave English the word seltzer."
+      },
+      "deepCutBackup": {
+        "label": "-196"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid the plankton trap Coca-Cola for 10 points. Think about a classic German spa town name starting with S."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "This fizzy drink is a 7-letter word starting with S and ending in S."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Starts with S and ends with S, referencing the spa town that gave English the word seltzer."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Selters",
+              "note": "Its spa town of Selters gave English the word seltzer."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 8,
+          "answers": [
+            {
+              "label": "-196"
+            },
+            {
+              "label": "100Plus"
+            },
+            {
+              "label": "Almdudler"
+            },
+            {
+              "label": "Club-Mate"
+            },
+            {
+              "label": "Chinotto"
+            },
+            {
+              "label": "Dandelion and burdock"
+            },
+            {
+              "label": "Irn-Bru"
+            },
+            {
+              "label": "Moxie"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 6,
+          "answers": [
+            {
+              "label": "A&W Cream Soda"
+            },
+            {
+              "label": "A&W Root Beer"
+            },
+            {
+              "label": "Cheerwine"
+            },
+            {
+              "label": "Jarritos"
+            },
+            {
+              "label": "Poppi"
+            },
+            {
+              "label": "Vernors"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 6,
+          "answers": [
+            {
+              "label": "7 Up"
+            },
+            {
+              "label": "Ginger ale"
+            },
+            {
+              "label": "Root beer"
+            },
+            {
+              "label": "Tonic water"
+            },
+            {
+              "label": "Mountain Dew"
+            },
+            {
+              "label": "Dr Pepper"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 5,
+          "answers": [
+            {
+              "label": "Coca-Cola"
+            },
+            {
+              "label": "Pepsi"
+            },
+            {
+              "label": "Sprite"
+            },
+            {
+              "label": "Fanta"
+            },
+            {
+              "label": "Soda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d148-p2",
+      "prompt": "Name a city that ends in O",
+      "slug": "name-a-city-that-ends-in-o",
+      "acceptedCount": 18,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Chicago",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Tuxedo",
+        "note": "Tuxedo jackets are named for Tuxedo Park, inside this New York town."
+      },
+      "deepCutBackup": {
+        "label": "Sapporo"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip the plankton trap Chicago for 10 points. Focus on a town in New York starting with T."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "This city and town name is 6 letters long, starting with T and ending in O."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Starts with T and ends with O, famous for giving its name to a classic jacket style."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Tuxedo",
+              "note": "Tuxedo jackets are named for Tuxedo Park, inside this New York town."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 5,
+          "answers": [
+            {
+              "label": "Sapporo"
+            },
+            {
+              "label": "Quito"
+            },
+            {
+              "label": "Oslo"
+            },
+            {
+              "label": "Palermo"
+            },
+            {
+              "label": "Valparaíso"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Toronto"
+            },
+            {
+              "label": "Mexico"
+            },
+            {
+              "label": "Cairo"
+            },
+            {
+              "label": "Tokyo"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 4,
+          "answers": [
+            {
+              "label": "San Francisco"
+            },
+            {
+              "label": "Sacramento"
+            },
+            {
+              "label": "Orlando"
+            },
+            {
+              "label": "Fresno"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Chicago"
+            },
+            {
+              "label": "Toronto"
+            },
+            {
+              "label": "Tokyo"
+            },
+            {
+              "label": "Oslo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d148-p3",
+      "prompt": "Name an electronic device you wear",
+      "slug": "name-an-electronic-device-you-wear",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Earbuds",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Tongue vision device",
+        "note": "BrainPort sends camera images to blind users as pulses on the tongue."
+      },
+      "deepCutBackup": {
+        "label": "360 camera"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Watch out for the plankton trap Earbuds worth 10 points. Consider an unusual wearable device starting with T."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "A multi-word electronic device starting with T that interacts with the user's mouth."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Three words starting with T, V, and D, sending camera images as pulses to the user."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Tongue vision device",
+              "note": "BrainPort sends camera images to blind users as pulses on the tongue."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            {
+              "label": "360 camera"
+            },
+            {
+              "label": "CGM sensor"
+            },
+            {
+              "label": "Hearing loop receiver"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Smart ring"
+            },
+            {
+              "label": "Fitness tracker"
+            },
+            {
+              "label": "VR headset"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Smartwatch"
+            },
+            {
+              "label": "AirPods"
+            },
+            {
+              "label": "Hearing aids"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Earbuds"
+            },
+            {
+              "label": "Watch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d148-p4",
+      "prompt": "Name an East Asian food or drink",
+      "slug": "name-an-east-asian-food-or-drink",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Dumplings",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Nu'er hong",
+        "note": "Sealed away at a daughter's birth, it was opened at her wedding."
+      },
+      "deepCutBackup": {
+        "label": "Makgeolli"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid the plankton trap Dumplings for 10 points. Look for a traditional beverage starting with N."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "This East Asian item uses an apostrophe in its name and starts with N."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Starts with N and ends with g, traditionally sealed away at a daughter's birth."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Nu'er hong",
+              "note": "Sealed away at a daughter's birth, it was opened at her wedding."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Makgeolli"
+            },
+            {
+              "label": "Yuba"
+            },
+            {
+              "label": "Tangyuan"
+            },
+            {
+              "label": "Doenjang"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Bibimbap"
+            },
+            {
+              "label": "Ramen"
+            },
+            {
+              "label": "Matcha"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Sushi"
+            },
+            {
+              "label": "Kimchi"
+            },
+            {
+              "label": "Tea"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Dumplings"
+            },
+            {
+              "label": "Rice"
+            },
+            {
+              "label": "Noodles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d148-p5",
+      "prompt": "Name something you rub or wipe your body with to get clean",
+      "slug": "name-something-you-rub-or-wipe-your-body-with-to-get-clean",
+      "acceptedCount": 11,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Shampoo",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Otjize",
+        "note": "Otjize is butterfat mixed with red ochre, worn by Himba women."
+      },
+      "deepCutBackup": {
+        "label": "Adhesive remover wipe"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Don't fall for the plankton trap Shampoo at 10 points. Think of a unique body coating starting with O."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "This cleaning or rubbing substance is a 6-letter word starting with O and ending in E."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Starts with O and ends with E, made of butterfat mixed with red ochre."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Otjize",
+              "note": "Otjize is butterfat mixed with red ochre, worn by Himba women."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Adhesive remover wipe"
+            },
+            {
+              "label": "Loofah"
+            },
+            {
+              "label": "Konjac sponge"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Exfoliating glove"
+            },
+            {
+              "label": "Body scrub"
+            },
+            {
+              "label": "Washcloth"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Soap"
+            },
+            {
+              "label": "Towel"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Shampoo"
+            },
+            {
+              "label": "Soap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d148-p6",
+      "prompt": "Name a field of science",
+      "slug": "name-a-field-of-science",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Biology",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Garbology",
+        "note": "Landfill digs turned up legible 50-year-old newspapers and 40-year-old hot dogs."
+      },
+      "deepCutBackup": {
+        "label": "Speleology"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid the plankton trap Biology for 10 points. Seek a more unusual scientific field starting with G."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "A 9-letter science field starting with G that involves digging through modern waste."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Starts with G and ends with Y, studying things found in landfills."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Garbology",
+              "note": "Landfill digs turned up legible 50-year-old newspapers and 40-year-old hot dogs."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Speleology"
+            },
+            {
+              "label": "Limnology"
+            },
+            {
+              "label": "Mycology"
+            },
+            {
+              "label": "Dendrochronology"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Astronomy"
+            },
+            {
+              "label": "Geology"
+            },
+            {
+              "label": "Ecology"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Chemistry"
+            },
+            {
+              "label": "Physics"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Biology"
+            },
+            {
+              "label": "Science"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d148-p7",
+      "prompt": "Name a game you can play without any equipment",
+      "slug": "name-a-game-you-can-play-without-any-equipment",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Charades",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Prisoner's base",
+        "note": "A 1351 proclamation banned it at the Palace of Westminster during Parliament."
+      },
+      "deepCutBackup": {
+        "label": "Red rover"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip the plankton trap Charades for 10 points. Consider an older playground pastime starting with P."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "A two-word game starting with P that was banned by Parliament in 1351."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Starts with P and ends with e, known historically as Prisoner's base."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Prisoner's base",
+              "note": "A 1351 proclamation banned it at the Palace of Westminster during Parliament."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Red rover"
+            },
+            {
+              "label": "Marco Polo"
+            },
+            {
+              "label": "Twenty questions"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Hide and seek"
+            },
+            {
+              "label": "Tag"
+            },
+            {
+              "label": "I spy"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Simon Says"
+            },
+            {
+              "label": "Truth or dare"
+            },
+            {
+              "label": "Rock paper scissors"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Charades"
+            },
+            {
+              "label": "Tag"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Answers Today stats for Dive #148 on December 10, 2026?",
+      "answer": "Dive #148 features 96 answers indexed across 7 prompts, with 7 gems, 5 tiers in play, and One in a Krillion waiting to be found."
+    },
+    {
+      "question": "How many gems are hidden in the December 10, 2026 search pack?",
+      "answer": "There are exactly 7 rare gems tucked away across the 7 prompts in today's KrillionPro Answers search challenge."
+    },
+    {
+      "question": "What prompt has the highest accepted answer count in Dive #148?",
+      "answer": "Prompt 1 ('Name a fizzy drink') features the highest count with 21 accepted answers."
+    },
+    {
+      "question": "How do rarity tiers work in KrillionPro Answers Today?",
+      "answer": "Answers are grouped into rarity tiers ranging from common plankton items worth fewer points up to rare gems that grant massive point values in your search for One in a Krillion."
+    },
+    {
+      "question": "What is the gem for the city ending in O prompt on December 10, 2026?",
+      "answer": "The gem is Tuxedo, noting that tuxedo jackets are named for Tuxedo Park inside that New York town."
+    },
+    {
+      "question": "Can I use deep cut backups if I miss the main gem?",
+      "answer": "Yes, each prompt includes sample deep cuts and backup options alongside the primary gem to help you maximize your score during your daily search session."
+    }
+  ]
+}

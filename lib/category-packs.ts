@@ -59,6 +59,13 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'core',
   },
   {
+    id: 'variant-daily',
+    title: 'Variant Daily Game',
+    href: '/variant-daily-game',
+    blurb: 'One new question every day — one attempt, rarity points, streaks.',
+    kind: 'core',
+  },
+  {
     id: 'one-in-a-krillion',
     title: 'One in a Krillion',
     href: '/one-in-a-krillion',
@@ -210,6 +217,13 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     title: 'Deltarune Krillion',
     href: '/deltarune-krillion',
     blurb: 'Dark World RPG rarity — characters, locations, items, lore. Fan-made; not affiliated.',
+    kind: 'media',
+  },
+  {
+    id: 'marvel',
+    title: 'Marvel Krillion',
+    href: '/variant-marvel-krillion',
+    blurb: 'variant marvel krillion — heroes, villains, powers, teams, multiverse. Fan-made; not affiliated.',
     kind: 'media',
   },
   {

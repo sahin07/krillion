@@ -310,6 +310,14 @@ export default function DeltaruneSeoArticle() {
               </Link>
             </li>
             <li>
+              <Link
+                href="/variant-marvel-krillion"
+                className="font-semibold text-fuchsia-300 hover:underline"
+              >
+                Marvel Krillion
+              </Link>
+            </li>
+            <li>
               <Link href="/wonderhop" className="font-semibold text-fuchsia-300 hover:underline">
                 WonderHop
               </Link>

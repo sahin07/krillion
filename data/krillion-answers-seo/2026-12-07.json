@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-07",
+  "diveNumber": 145,
+  "updatedAt": "2026-12-07T05:00:00.000Z",
+  "totals": {
+    "answersIndexed": 84,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d145-p1",
+      "prompt": "Name something that comes in pairs",
+      "slug": "name-something-that-comes-in-pairs",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Shoes", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Ruth-Aaron pairs",
+        "note": "Consecutive integers whose prime factors sum to the same value."
+      },
+      "deepCutBackup": { "label": "Twins" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “R”. Avoid “Shoes” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · baseball-named consecutive integers."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Ruth-···· pairs — Babe + Hammerin’ Hank."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Ruth-Aaron pairs",
+              "note": "Consecutive integers whose prime factors sum to the same value."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Bookends" },
+            { "label": "Chopsticks" },
+            { "label": "Cufflinks" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Earrings" },
+            { "label": "Gloves" },
+            { "label": "Skis" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Socks" },
+            { "label": "Eyes" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Shoes" },
+            { "label": "Hands" },
+            { "label": "Feet" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d145-p2",
+      "prompt": "Name a TV show that has a movie based on it",
+      "slug": "name-a-tv-show-that-has-a-movie-based-on-it",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Friends", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "The Quatermass Experiment",
+        "note": "1953 BBC sci-fi serial later filmed as The Quatermass Xperiment."
+      },
+      "deepCutBackup": { "label": "100% Lucha" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “T”. Avoid thin reflex picks."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · early BBC rocket-horror serial."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "The Q········ Experiment."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "The Quatermass Experiment",
+              "note": "1953 BBC sci-fi serial later filmed as The Quatermass Xperiment."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Firefly" },
+            { "label": "Veronica Mars" },
+            { "label": "Serenity" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "The Simpsons" },
+            { "label": "South Park" },
+            { "label": "Sex and the City" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Star Trek" },
+            { "label": "Doctor Who" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Friends" },
+            { "label": "The Office" },
+            { "label": "SpongeBob" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d145-p3",
+      "prompt": "Name a city in China or Russia (towns count too)",
+      "slug": "name-a-city-in-china-or-russia-towns-count-too",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Moscow", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Dubna",
+        "note": "Science city on the Volga known for nuclear research."
+      },
+      "deepCutBackup": { "label": "Harbin" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “D”. Avoid “Moscow” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Russian science town."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "D···a — Volga nuclear-research city."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Dubna",
+              "note": "Science city on the Volga known for nuclear research."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Harbin" },
+            { "label": "Novosibirsk" },
+            { "label": "Xiamen" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Chengdu" },
+            { "label": "St. Petersburg" },
+            { "label": "Guangzhou" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Beijing" },
+            { "label": "Shanghai" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Moscow" },
+            { "label": "Hong Kong" },
+            { "label": "Vladivostok" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d145-p4",
+      "prompt": "Name a procedure you can get at the dentist",
+      "slug": "name-a-procedure-you-can-get-at-the-dentist",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Cleaning", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Waterloo teeth",
+        "note": "Historic dentures made from teeth collected after the Battle of Waterloo."
+      },
+      "deepCutBackup": { "label": "Apicoectomy" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “W”. Avoid “Cleaning” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · battlefield denture nickname."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "W······· teeth — 1815 sourcing lore."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Waterloo teeth",
+              "note": "Historic dentures made from teeth collected after the Battle of Waterloo."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Apicoectomy" },
+            { "label": "Crown lengthening" },
+            { "label": "Root canal" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Implant" },
+            { "label": "Whitening" },
+            { "label": "Bridge" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Filling" },
+            { "label": "Extraction" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Cleaning" },
+            { "label": "X-ray" },
+            { "label": "Checkup" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d145-p5",
+      "prompt": "Name a brand of headphones or earbuds",
+      "slug": "name-a-brand-of-headphones-or-earbuds",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Apple", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Baldwin",
+        "note": "Piano maker whose name also appears on niche headphone lines."
+      },
+      "deepCutBackup": { "label": "100Ampere" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “B”. Avoid “Apple” / AirPods reflex."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · also famous for pianos."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "B······ — grand-piano surname."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Baldwin",
+              "note": "Piano maker whose name also appears on niche headphone lines."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Grado" },
+            { "label": "Audeze" },
+            { "label": "Sennheiser" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Bose" },
+            { "label": "Beats" },
+            { "label": "Sony" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "JBL" },
+            { "label": "Skullcandy" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Apple" },
+            { "label": "AirPods" },
+            { "label": "Samsung" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d145-p6",
+      "prompt": "Name an area of law a lawyer can specialize in",
+      "slug": "name-an-area-of-law-a-lawyer-can-specialize-in",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Criminal law", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Heart balm torts",
+        "note": "Old civil actions for alienation of affection and breach of promise."
+      },
+      "deepCutBackup": { "label": "Admiralty" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “H”. Avoid “Criminal law” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · romantic civil-action niche."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Heart ···· torts."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Heart balm torts",
+              "note": "Old civil actions for alienation of affection and breach of promise."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Admiralty" },
+            { "label": "Antitrust" },
+            { "label": "Entertainment law" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Patent law" },
+            { "label": "Tax law" },
+            { "label": "Immigration" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Family law" },
+            { "label": "Corporate law" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Criminal law" },
+            { "label": "Personal injury" },
+            { "label": "Divorce" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d145-p7",
+      "prompt": "Name an app with at least 100,000 ratings on the App Store (in any country)",
+      "slug": "name-an-app-with-at-least-100-000-ratings-on-the-app-store-in-any-country",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Instagram", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Wooden Fish",
+        "note": "Meditation counter app styled after a Buddhist wooden fish."
+      },
+      "deepCutBackup": { "label": "100 Mystery Buttons" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “W”. Avoid “Instagram” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Buddhist percussion meditation app."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Wooden ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Wooden Fish",
+              "note": "Meditation counter app styled after a Buddhist wooden fish."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "100 Mystery Buttons" },
+            { "label": "Duolingo" },
+            { "label": "Strava" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Spotify" },
+            { "label": "TikTok" },
+            { "label": "WhatsApp" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "YouTube" },
+            { "label": "Netflix" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Instagram" },
+            { "label": "Facebook" },
+            { "label": "Twitter" }
+          ]
+        }
+      ]
+    }
+  ]
+}

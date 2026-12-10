@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-09",
+  "diveNumber": 147,
+  "updatedAt": "2026-12-09T05:00:00.000Z",
+  "totals": {
+    "answersIndexed": 84,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d147-p1",
+      "prompt": "Name a winter sport",
+      "slug": "name-a-winter-sport",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Skiing", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Yukigassen",
+        "note": "Japanese organized snowball-fighting sport with flags and foam shields."
+      },
+      "deepCutBackup": { "label": "Skijoring" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “Y”. Avoid “Skiing” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Japanese snowball team sport."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Yuki · gassen — snow battle."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Yukigassen",
+              "note": "Japanese organized snowball-fighting sport with flags and foam shields."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Skijoring" },
+            { "label": "Bandy" },
+            { "label": "Skeleton" },
+            { "label": "Luge" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Curling" },
+            { "label": "Biathlon" },
+            { "label": "Snowboarding" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Ice hockey" },
+            { "label": "Figure skating" },
+            { "label": "Sledding" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Skiing" },
+            { "label": "Skating" },
+            { "label": "Hockey" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d147-p2",
+      "prompt": "Name a type of pasta",
+      "slug": "name-a-type-of-pasta",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Spaghetti", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Malloreddus",
+        "note": "Sardinian saffron gnocchetti — little striped shells."
+      },
+      "deepCutBackup": { "label": "Trofie" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “M”. Avoid “Spaghetti” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Sardinian pasta shape."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Also called gnocchetti sardi."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Malloreddus",
+              "note": "Sardinian saffron gnocchetti — little striped shells."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Trofie" },
+            { "label": "Orecchiette" },
+            { "label": "Cavatelli" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Farfalle" },
+            { "label": "Rigatoni" },
+            { "label": "Penne" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Macaroni" },
+            { "label": "Fettuccine" },
+            { "label": "Lasagna" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [{ "label": "Spaghetti" }, { "label": "Noodles" }]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d147-p3",
+      "prompt": "Name a desert animal",
+      "slug": "name-a-desert-animal",
+      "acceptedCount": 11,
+      "gemCount": 1,
+      "commonTrap": { "label": "Camel", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Addax",
+        "note": "A spiral-horned antelope that can go years without drinking free water."
+      },
+      "deepCutBackup": { "label": "Fennec fox" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “A”. Avoid “Camel” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Saharan antelope."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "White coat · corkscrew horns."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Addax",
+              "note": "A spiral-horned antelope that can go years without drinking free water."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Fennec fox" },
+            { "label": "Jerboa" },
+            { "label": "Dromedary" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Scorpion" },
+            { "label": "Rattlesnake" },
+            { "label": "Coyote" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [{ "label": "Lizard" }, { "label": "Snake" }]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [{ "label": "Camel" }, { "label": "Cactus" }]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d147-p4",
+      "prompt": "Name a famous bridge",
+      "slug": "name-a-famous-bridge",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Golden Gate", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Khaju Bridge",
+        "note": "Isfahan’s 17th-century bridge doubles as a dam and tea-house promenade."
+      },
+      "deepCutBackup": { "label": "Ponte Vecchio" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “K”. Avoid “Golden Gate” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Iranian historic bridge."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Isfahan · Shah Abbas era."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Khaju Bridge",
+              "note": "Isfahan’s 17th-century bridge doubles as a dam and tea-house promenade."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Ponte Vecchio" },
+            { "label": "Charles Bridge" },
+            { "label": "Tower Bridge" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Brooklyn Bridge" },
+            { "label": "London Bridge" },
+            { "label": "Sydney Harbour Bridge" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [{ "label": "Golden Gate Bridge" }, { "label": "Drawbridge" }]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Golden Gate" },
+            { "label": "Bridge" },
+            { "label": "London" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d147-p5",
+      "prompt": "Name a kitchen tool",
+      "slug": "name-a-kitchen-tool",
+      "acceptedCount": 11,
+      "gemCount": 1,
+      "commonTrap": { "label": "Knife", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Mezzaluna",
+        "note": "Half-moon blade rocked to mince herbs without bruising them."
+      },
+      "deepCutBackup": { "label": "Mandoline" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “M”. Avoid “Knife” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · curved rocking blade."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Italian · half moon."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Mezzaluna",
+              "note": "Half-moon blade rocked to mince herbs without bruising them."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Mandoline" },
+            { "label": "Microplane" },
+            { "label": "Spider strainer" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Whisk" },
+            { "label": "Peeler" },
+            { "label": "Tongs" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [{ "label": "Spatula" }, { "label": "Spoon" }]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [{ "label": "Knife" }, { "label": "Fork" }]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d147-p6",
+      "prompt": "Name a constellation",
+      "slug": "name-a-constellation",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Orion", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Caelum",
+        "note": "The Chisel — a faint southern constellation introduced in the 1750s."
+      },
+      "deepCutBackup": { "label": "Corvus" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “C”. Avoid “Orion” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · the Chisel."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Latin for chisel · southern sky."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Caelum",
+              "note": "The Chisel — a faint southern constellation introduced in the 1750s."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Corvus" },
+            { "label": "Lyra" },
+            { "label": "Cassiopeia" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Ursa Major" },
+            { "label": "Scorpius" },
+            { "label": "Leo" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [{ "label": "Big Dipper" }, { "label": "Southern Cross" }]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Orion" },
+            { "label": "Stars" },
+            { "label": "Dipper" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d147-p7",
+      "prompt": "Name a board game",
+      "slug": "name-a-board-game",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Monopoly", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Senet",
+        "note": "Ancient Egyptian race game found in Tutankhamun’s tomb."
+      },
+      "deepCutBackup": { "label": "Go" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “S”. Avoid “Monopoly” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Egyptian tomb race game."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Passed through the afterlife."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Senet",
+              "note": "Ancient Egyptian race game found in Tutankhamun’s tomb."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Go" },
+            { "label": "Catan" },
+            { "label": "Carcassonne" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Scrabble" },
+            { "label": "Chess" },
+            { "label": "Risk" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Checkers" },
+            { "label": "Clue" },
+            { "label": "Uno" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [{ "label": "Monopoly" }, { "label": "Cards" }]
+        }
+      ]
+    }
+  ]
+}

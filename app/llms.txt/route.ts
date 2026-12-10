@@ -20,6 +20,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 
 - [Home / Daily Dive](${base}/): Shared daily rare-answer dive
 - [Daily Challenge](${base}/daily-challenge): Dedicated daily page
+- [Variant Daily Game](${base}/variant-daily-game): One-question daily rarity challenge (UTC reset, one attempt, streaks)
 - [Unlimited Krillion](${base}/unlimited-krillion): Free endless / infinite practice (Krillion unlimited game), no account required
 - [Games hub](${base}/games): All live modes
 - [Categories](${base}/krillion-categories): Theme pack index
@@ -57,6 +58,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [UFC Krillion](${base}/ufc-krillion)
 - [Stranger Things Krillion](${base}/stranger-things-krillion)
 - [Deltarune Krillion](${base}/deltarune-krillion): Dark World RPG rarity challenge (fan-made; not affiliated)
+- [Marvel Krillion](${base}/variant-marvel-krillion): variant marvel krillion superhero rarity (fan-made; not affiliated)
 - [Medical Krillion](${base}/medical-krillion)
 - [Animal Krillion](${base}/krillion-animal)
 - [Farflung](${base}/farflung)

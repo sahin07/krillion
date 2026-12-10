@@ -163,6 +163,18 @@ const HUB_CARDS = [
     body: 'Seven RPG rounds — characters, Dark Worlds, items, enemies, mysteries. Unofficial fan-made.',
   },
   {
+    href: '/variant-marvel-krillion',
+    title: 'Marvel Krillion',
+    kicker: 'variant marvel krillion',
+    body: 'Seven superhero rounds — heroes, villains, powers, teams, multiverse. Unofficial fan-made.',
+  },
+  {
+    href: '/variant-daily-game',
+    title: 'Variant Daily Game',
+    kicker: 'One question daily',
+    body: 'Fresh daily rarity challenge — one attempt, UTC reset, streaks, and shareable results.',
+  },
+  {
     href: '/farflung',
     title: 'Farflung',
     kicker: 'Cosmic exploration',

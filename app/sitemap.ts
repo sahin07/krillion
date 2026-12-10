@@ -1,11 +1,23 @@
 import type { MetadataRoute } from 'next';
 import { listArchiveQuestions } from '@/lib/archive/catalog';
+import {
+  listAnswersDates,
+  loadAnswersDay,
+} from '@/lib/krillion-answers-seo/catalog';
+import {
+  answersArchivePath,
+  answersDayPath,
+  answersPromptPath,
+  answersTodayPath,
+  answersYesterdayPath,
+} from '@/lib/krillion-answers-seo/urls';
 import { SITE_CONFIG } from '@/lib/site-data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     '',
     '/daily-challenge',
+    '/variant-daily-game',
     '/unlimited-krillion',
     '/minecraft-krillion-game',
     '/reverse-krillion',
@@ -18,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/cosmillion',
     '/stranger-things-krillion',
     '/deltarune-krillion',
+    '/variant-marvel-krillion',
     '/farflung',
     '/krillion-animal',
     '/wordplay-krillion',
@@ -68,6 +81,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/guides/too-clever',
     '/guides/answers-today',
     '/krillion-answers',
+    answersTodayPath(),
+    answersArchivePath(),
+    answersYesterdayPath(),
     '/krillion-variants',
     '/leaderboards',
     '/privacy',
@@ -92,5 +108,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...base, ...questionEntries];
+  const answersDates = listAnswersDates();
+  const answersDayEntries = answersDates.map((date) => ({
+    url: `${SITE_CONFIG.url}${answersDayPath(date)}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.85,
+  }));
+
+  const answersPromptEntries = answersDates.flatMap((date) => {
+    const day = loadAnswersDay(date);
+    if (!day) return [];
+    return day.prompts.map((prompt) => ({
+      url: `${SITE_CONFIG.url}${answersPromptPath(date, prompt.slug)}`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
+    }));
+  });
+
+  return [...base, ...questionEntries, ...answersDayEntries, ...answersPromptEntries];
 }

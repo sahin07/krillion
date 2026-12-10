@@ -5,6 +5,7 @@ import { PixelSquidLogo } from '@/components/PixelOceanArt';
 /** Core play + hub entry points (competitor “Play Krillion” column) */
 const PLAY_LINKS = [
   { label: 'Daily Dive', href: '/daily-challenge' },
+  { label: 'Variant Daily Game', href: '/variant-daily-game' },
   { label: 'Unlimited Krillion', href: '/unlimited-krillion' },
   { label: 'Krillion Archive', href: '/krillion-archive' },
   { label: 'One in a Krillion', href: '/one-in-a-krillion' },
@@ -53,6 +54,7 @@ const VARIANT_LINKS = [
   { label: 'Great Ape Krillion', href: '/great-ape-krillion' },
   { label: 'Stranger Things Krillion', href: '/stranger-things-krillion' },
   { label: 'Deltarune Krillion', href: '/deltarune-krillion' },
+  { label: 'Marvel Krillion', href: '/variant-marvel-krillion' },
   { label: 'Fortnite Krillion', href: '/fortnite-krillion' },
   { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
   { label: 'Doomscrolling Krillion', href: '/doomscrolling-krillion' },

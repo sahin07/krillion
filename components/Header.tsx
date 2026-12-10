@@ -28,6 +28,7 @@ import {
 } from 'lucide-react';
 import { bodyFont, pixelFont } from '@/lib/fonts';
 import { PixelSquidLogo } from '@/components/PixelOceanArt';
+import AnswersProductNav from '@/components/krillion-answers-seo/AnswersProductNav';
 import { cn } from '@/lib/utils';
 
 type MegaGame = {
@@ -264,16 +265,18 @@ export default function Header() {
     <header className="relative z-50 border-b border-slate-200/80 bg-white text-slate-800">
       <div
         ref={rootRef}
-        className="relative mx-auto flex h-11 w-full max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8"
+        className="relative mx-auto flex h-11 w-full max-w-6xl items-center gap-2 px-4 sm:gap-3 sm:px-6 lg:px-8"
       >
         <Link
           href="/"
-          className={`${bodyFont.className} inline-flex min-w-0 items-center gap-2 text-base font-semibold text-slate-800 transition-colors hover:text-slate-950`}
+          className={`${bodyFont.className} inline-flex shrink-0 items-center gap-2 text-base font-semibold text-slate-800 transition-colors hover:text-slate-950`}
           onClick={() => setOpen(false)}
         >
           <PixelSquidLogo className="w-6 shrink-0 sm:w-7" />
           <span className="truncate">KrillionPro</span>
         </Link>
+
+        <AnswersProductNav />
 
         <button
           type="button"
@@ -282,7 +285,7 @@ export default function Header() {
           aria-label="Krillion Games menu"
           aria-haspopup="true"
           onClick={() => setOpen((v) => !v)}
-          className={`${pixelFont.className} inline-flex shrink-0 items-center gap-1.5 border border-slate-300 bg-slate-50 px-3 py-1.5 text-[8px] text-slate-700 transition-colors hover:border-slate-400 hover:bg-white sm:text-[9px]`}
+          className={`${pixelFont.className} ml-auto inline-flex shrink-0 items-center gap-1.5 border border-slate-300 bg-slate-50 px-3 py-1.5 text-[8px] text-slate-700 transition-colors hover:border-slate-400 hover:bg-white sm:text-[9px]`}
         >
           Krillion Games {open ? '−' : '+'}
         </button>

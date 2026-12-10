@@ -1,0 +1,351 @@
+{
+  "title": "Variant Daily Game",
+  "prompts": [
+    {
+      "id": "vdg-p1",
+      "category": "Everyday Objects",
+      "prompt": "Name something people rarely take on vacation",
+      "answers": [
+        { "label": "Pillow", "aliases": ["pillow", "pillows"], "points": 10, "tier": "plankton" },
+        { "label": "Toothbrush", "aliases": ["toothbrush", "tooth brush"], "points": 10, "tier": "plankton" },
+        { "label": "Laptop", "aliases": ["laptop", "computer"], "points": 20, "tier": "too_clever" },
+        { "label": "Umbrella", "aliases": ["umbrella"], "points": 20, "tier": "too_clever" },
+        { "label": "Telescope", "aliases": ["telescope"], "points": 40, "tier": "schooler" },
+        { "label": "Sewing machine", "aliases": ["sewing machine"], "points": 60, "tier": "rare" },
+        { "label": "Aquarium", "aliases": ["aquarium", "fish tank"], "points": 80, "tier": "deep_cut" },
+        { "label": "Anvil", "aliases": ["anvil"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Printer", "aliases": ["printer"], "points": 40, "tier": "schooler" },
+        { "label": "Microwave", "aliases": ["microwave"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "vdg-p2",
+      "category": "Places & Travel",
+      "prompt": "Name a place you would not typically visit on a weekend trip",
+      "answers": [
+        { "label": "The Moon", "aliases": ["moon", "the moon"], "points": 10, "tier": "plankton" },
+        { "label": "Antarctica", "aliases": ["antarctica"], "points": 20, "tier": "too_clever" },
+        { "label": "Mars", "aliases": ["mars"], "points": 20, "tier": "too_clever" },
+        { "label": "Chernobyl", "aliases": ["chernobyl"], "points": 40, "tier": "schooler" },
+        { "label": "Mariana Trench", "aliases": ["mariana trench", "marianas trench"], "points": 60, "tier": "rare" },
+        { "label": "North Sentinel Island", "aliases": ["north sentinel island", "sentinel island"], "points": 80, "tier": "deep_cut" },
+        { "label": "Vostok Station", "aliases": ["vostok station", "vostok"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Active volcano crater", "aliases": ["volcano crater", "volcano", "crater"], "points": 40, "tier": "schooler" },
+        { "label": "International Space Station", "aliases": ["iss", "space station", "international space station"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p3",
+      "category": "Animals & Nature",
+      "prompt": "Name an animal people rarely keep as a pet",
+      "answers": [
+        { "label": "Lion", "aliases": ["lion"], "points": 10, "tier": "plankton" },
+        { "label": "Elephant", "aliases": ["elephant"], "points": 10, "tier": "plankton" },
+        { "label": "Shark", "aliases": ["shark"], "points": 20, "tier": "too_clever" },
+        { "label": "Crocodile", "aliases": ["crocodile", "alligator", "croc"], "points": 20, "tier": "too_clever" },
+        { "label": "Octopus", "aliases": ["octopus"], "points": 40, "tier": "schooler" },
+        { "label": "Capuchin monkey", "aliases": ["capuchin", "capuchin monkey", "monkey"], "points": 60, "tier": "rare" },
+        { "label": "Axolotl (wild-caught)", "aliases": ["wild axolotl", "axolotl wild"], "points": 80, "tier": "deep_cut" },
+        { "label": "Quokka", "aliases": ["quokka"], "points": 80, "tier": "deep_cut" },
+        { "label": "Okapi", "aliases": ["okapi"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Penguin", "aliases": ["penguin"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p4",
+      "category": "Food & Culture",
+      "prompt": "Name a food people rarely eat for breakfast",
+      "answers": [
+        { "label": "Pizza", "aliases": ["pizza"], "points": 10, "tier": "plankton" },
+        { "label": "Steak", "aliases": ["steak"], "points": 20, "tier": "too_clever" },
+        { "label": "Sushi", "aliases": ["sushi"], "points": 20, "tier": "too_clever" },
+        { "label": "Lasagna", "aliases": ["lasagna", "lasagne"], "points": 40, "tier": "schooler" },
+        { "label": "Popcorn", "aliases": ["popcorn"], "points": 40, "tier": "schooler" },
+        { "label": "Kimchi stew", "aliases": ["kimchi stew", "kimchi jjigae"], "points": 60, "tier": "rare" },
+        { "label": "Haggis", "aliases": ["haggis"], "points": 80, "tier": "deep_cut" },
+        { "label": "Durian", "aliases": ["durian"], "points": 80, "tier": "deep_cut" },
+        { "label": "Natto", "aliases": ["natto"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Ice cream", "aliases": ["ice cream", "icecream"], "points": 20, "tier": "too_clever" }
+      ]
+    },
+    {
+      "id": "vdg-p5",
+      "category": "Science & Discovery",
+      "prompt": "Name something scientists study that most people never think about",
+      "answers": [
+        { "label": "Black holes", "aliases": ["black hole", "black holes"], "points": 10, "tier": "plankton" },
+        { "label": "DNA", "aliases": ["dna", "genetics"], "points": 10, "tier": "plankton" },
+        { "label": "Ants", "aliases": ["ants", "ant behavior"], "points": 20, "tier": "too_clever" },
+        { "label": "Moss", "aliases": ["moss", "bryophytes"], "points": 40, "tier": "schooler" },
+        { "label": "Dust mites", "aliases": ["dust mites", "dust mite"], "points": 40, "tier": "schooler" },
+        { "label": "Neutrinos", "aliases": ["neutrino", "neutrinos"], "points": 60, "tier": "rare" },
+        { "label": "Tardigrades", "aliases": ["tardigrade", "tardigrades", "water bears"], "points": 60, "tier": "rare" },
+        { "label": "Soil microbes", "aliases": ["soil microbes", "soil bacteria"], "points": 80, "tier": "deep_cut" },
+        { "label": "Lichen chemistry", "aliases": ["lichen", "lichen chemistry"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Cloud formation", "aliases": ["clouds", "cloud formation"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p6",
+      "category": "Random & Creative",
+      "prompt": "Name something you would not want to find under your bed",
+      "answers": [
+        { "label": "Spider", "aliases": ["spider", "spiders"], "points": 10, "tier": "plankton" },
+        { "label": "Snake", "aliases": ["snake"], "points": 10, "tier": "plankton" },
+        { "label": "Monster", "aliases": ["monster"], "points": 20, "tier": "too_clever" },
+        { "label": "Lost sock", "aliases": ["sock", "lost sock", "socks"], "points": 20, "tier": "too_clever" },
+        { "label": "Active beehive", "aliases": ["beehive", "hive", "bees"], "points": 40, "tier": "schooler" },
+        { "label": "Open blender", "aliases": ["blender", "open blender"], "points": 60, "tier": "rare" },
+        { "label": "A black hole", "aliases": ["black hole"], "points": 40, "tier": "schooler" },
+        { "label": "Unpaid tax notice", "aliases": ["tax notice", "taxes", "bill"], "points": 80, "tier": "deep_cut" },
+        { "label": "A ticking metronome", "aliases": ["metronome", "ticking metronome"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Mold", "aliases": ["mold", "mould"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p7",
+      "category": "Everyday Objects",
+      "prompt": "Name something you might find in a junk drawer",
+      "answers": [
+        { "label": "Batteries", "aliases": ["battery", "batteries"], "points": 10, "tier": "plankton" },
+        { "label": "Rubber bands", "aliases": ["rubber band", "rubber bands"], "points": 10, "tier": "plankton" },
+        { "label": "Keys", "aliases": ["key", "keys", "spare keys"], "points": 20, "tier": "too_clever" },
+        { "label": "Takeout menus", "aliases": ["menu", "menus", "takeout menu"], "points": 40, "tier": "schooler" },
+        { "label": "Expired coupons", "aliases": ["coupons", "expired coupons"], "points": 40, "tier": "schooler" },
+        { "label": "Mystery USB stick", "aliases": ["usb", "usb stick", "flash drive"], "points": 60, "tier": "rare" },
+        { "label": "Single mismatched earring", "aliases": ["earring", "mismatched earring"], "points": 80, "tier": "deep_cut" },
+        { "label": "Instruction manual for a toaster you no longer own", "aliases": ["manual", "instruction manual", "toaster manual"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Tape", "aliases": ["tape", "scotch tape", "duct tape"], "points": 20, "tier": "too_clever" }
+      ]
+    },
+    {
+      "id": "vdg-p8",
+      "category": "Places & Travel",
+      "prompt": "Name a landmark people recognize but rarely visit in person",
+      "answers": [
+        { "label": "Mount Everest", "aliases": ["everest", "mount everest"], "points": 10, "tier": "plankton" },
+        { "label": "Great Wall of China", "aliases": ["great wall", "great wall of china"], "points": 10, "tier": "plankton" },
+        { "label": "Machu Picchu", "aliases": ["machu picchu"], "points": 20, "tier": "too_clever" },
+        { "label": "Pyramids of Giza", "aliases": ["pyramids", "giza", "pyramids of giza"], "points": 20, "tier": "too_clever" },
+        { "label": "Easter Island", "aliases": ["easter island", "rapa nui"], "points": 40, "tier": "schooler" },
+        { "label": "Socotra", "aliases": ["socotra"], "points": 80, "tier": "deep_cut" },
+        { "label": "Svalbard Global Seed Vault", "aliases": ["seed vault", "svalbard seed vault", "doomsday vault"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Petra", "aliases": ["petra"], "points": 40, "tier": "schooler" },
+        { "label": "Angkor Wat", "aliases": ["angkor wat", "angkor"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p9",
+      "category": "Animals & Nature",
+      "prompt": "Name a plant people rarely grow at home",
+      "answers": [
+        { "label": "Oak tree", "aliases": ["oak", "oak tree"], "points": 10, "tier": "plankton" },
+        { "label": "Bamboo forest", "aliases": ["bamboo", "bamboo forest"], "points": 20, "tier": "too_clever" },
+        { "label": "Venus flytrap (advanced care)", "aliases": ["venus flytrap", "flytrap"], "points": 40, "tier": "schooler" },
+        { "label": "Coffee plant plantation-scale", "aliases": ["coffee plantation", "coffee trees"], "points": 60, "tier": "rare" },
+        { "label": "Sequoia", "aliases": ["sequoia", "redwood"], "points": 40, "tier": "schooler" },
+        { "label": "Pitcher plant bog", "aliases": ["pitcher plant", "pitcher plants"], "points": 80, "tier": "deep_cut" },
+        { "label": "Welwitschia", "aliases": ["welwitschia"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Banana tree grove", "aliases": ["banana tree", "banana trees"], "points": 40, "tier": "schooler" },
+        { "label": "Cactus (giant saguaro)", "aliases": ["saguaro", "giant cactus"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "vdg-p10",
+      "category": "Food & Culture",
+      "prompt": "Name a kitchen tool people rarely use every day",
+      "answers": [
+        { "label": "Turkey baster", "aliases": ["baster", "turkey baster"], "points": 20, "tier": "too_clever" },
+        { "label": "Mandoline slicer", "aliases": ["mandoline", "mandoline slicer"], "points": 40, "tier": "schooler" },
+        { "label": "Pasta maker", "aliases": ["pasta maker", "pasta machine"], "points": 40, "tier": "schooler" },
+        { "label": "Fondue set", "aliases": ["fondue", "fondue set"], "points": 60, "tier": "rare" },
+        { "label": "Snail tongs", "aliases": ["snail tongs", "escargot tongs"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Ice cream maker", "aliases": ["ice cream maker"], "points": 40, "tier": "schooler" },
+        { "label": "Mortar and pestle", "aliases": ["mortar", "pestle", "mortar and pestle"], "points": 20, "tier": "too_clever" },
+        { "label": "Blowtorch", "aliases": ["blowtorch", "kitchen torch", "creme brulee torch"], "points": 60, "tier": "rare" },
+        { "label": "Spiralizer", "aliases": ["spiralizer"], "points": 60, "tier": "rare" },
+        { "label": "Toaster", "aliases": ["toaster"], "points": 10, "tier": "plankton" }
+      ]
+    },
+    {
+      "id": "vdg-p11",
+      "category": "Science & Discovery",
+      "prompt": "Name a unit of measurement most people never use",
+      "answers": [
+        { "label": "Light-year", "aliases": ["light year", "light-year", "lightyear"], "points": 10, "tier": "plankton" },
+        { "label": "Parsec", "aliases": ["parsec"], "points": 40, "tier": "schooler" },
+        { "label": "Fathom", "aliases": ["fathom"], "points": 40, "tier": "schooler" },
+        { "label": "Knot", "aliases": ["knot", "knots"], "points": 20, "tier": "too_clever" },
+        { "label": "Barn (particle physics)", "aliases": ["barn", "barn unit"], "points": 80, "tier": "deep_cut" },
+        { "label": "Smoot", "aliases": ["smoot"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Candela", "aliases": ["candela"], "points": 60, "tier": "rare" },
+        { "label": "Sievert", "aliases": ["sievert"], "points": 60, "tier": "rare" },
+        { "label": "Horsepower", "aliases": ["horsepower", "hp"], "points": 20, "tier": "too_clever" },
+        { "label": "Meter", "aliases": ["meter", "metre"], "points": 10, "tier": "plankton" }
+      ]
+    },
+    {
+      "id": "vdg-p12",
+      "category": "Random & Creative",
+      "prompt": "Name a job that sounds made up but is real",
+      "answers": [
+        { "label": "Professional gamer", "aliases": ["pro gamer", "esports player", "professional gamer"], "points": 10, "tier": "plankton" },
+        { "label": "Food critic", "aliases": ["food critic", "restaurant critic"], "points": 20, "tier": "too_clever" },
+        { "label": "Voice actor", "aliases": ["voice actor", "voice actress"], "points": 20, "tier": "too_clever" },
+        { "label": "Ice road trucker", "aliases": ["ice road trucker"], "points": 40, "tier": "schooler" },
+        { "label": "Pet food taster", "aliases": ["pet food taster"], "points": 60, "tier": "rare" },
+        { "label": "Golf ball diver", "aliases": ["golf ball diver"], "points": 80, "tier": "deep_cut" },
+        { "label": "Snake milker", "aliases": ["snake milker", "venom extractor"], "points": 80, "tier": "deep_cut" },
+        { "label": "Professional mourner", "aliases": ["professional mourner", "mourner"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Stunt double", "aliases": ["stunt double", "stunt person"], "points": 20, "tier": "too_clever" }
+      ]
+    },
+    {
+      "id": "vdg-p13",
+      "category": "Everyday Objects",
+      "prompt": "Name something that is always in a hotel room",
+      "answers": [
+        { "label": "Bed", "aliases": ["bed"], "points": 10, "tier": "plankton" },
+        { "label": "TV", "aliases": ["tv", "television"], "points": 10, "tier": "plankton" },
+        { "label": "Towels", "aliases": ["towel", "towels"], "points": 20, "tier": "too_clever" },
+        { "label": "Mini fridge", "aliases": ["mini fridge", "minibar", "mini-bar"], "points": 40, "tier": "schooler" },
+        { "label": "Ironing board", "aliases": ["iron", "ironing board"], "points": 40, "tier": "schooler" },
+        { "label": "Bible / holy book drawer copy", "aliases": ["bible", "gideon bible"], "points": 60, "tier": "rare" },
+        { "label": "Luggage rack", "aliases": ["luggage rack"], "points": 80, "tier": "deep_cut" },
+        { "label": "Blackout curtain liner", "aliases": ["blackout curtains", "blackout liner"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Hair dryer", "aliases": ["hair dryer", "hairdryer"], "points": 20, "tier": "too_clever" }
+      ]
+    },
+    {
+      "id": "vdg-p14",
+      "category": "Places & Travel",
+      "prompt": "Name a type of road or path people rarely walk for fun",
+      "answers": [
+        { "label": "Highway", "aliases": ["highway", "freeway", "motorway"], "points": 10, "tier": "plankton" },
+        { "label": "Runway", "aliases": ["runway", "airport runway"], "points": 20, "tier": "too_clever" },
+        { "label": "Train track", "aliases": ["train track", "railroad track", "railway"], "points": 20, "tier": "too_clever" },
+        { "label": "Catwalk (industrial)", "aliases": ["catwalk", "industrial catwalk"], "points": 60, "tier": "rare" },
+        { "label": "Culvert", "aliases": ["culvert"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ice road", "aliases": ["ice road", "winter road"], "points": 60, "tier": "rare" },
+        { "label": "Mantle plume research trench", "aliases": ["research trench"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Alley", "aliases": ["alley", "alleyway"], "points": 40, "tier": "schooler" },
+        { "label": "Desert highway shoulder", "aliases": ["desert highway", "highway shoulder"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p15",
+      "category": "Animals & Nature",
+      "prompt": "Name a sound you might hear in a forest at night",
+      "answers": [
+        { "label": "Owl", "aliases": ["owl", "owls", "hooting"], "points": 10, "tier": "plankton" },
+        { "label": "Crickets", "aliases": ["cricket", "crickets"], "points": 10, "tier": "plankton" },
+        { "label": "Wind", "aliases": ["wind", "rustling"], "points": 20, "tier": "too_clever" },
+        { "label": "Frogs", "aliases": ["frog", "frogs", "toad"], "points": 20, "tier": "too_clever" },
+        { "label": "Coyote", "aliases": ["coyote", "howl"], "points": 40, "tier": "schooler" },
+        { "label": "Barred owl call", "aliases": ["barred owl", "who cooks for you"], "points": 60, "tier": "rare" },
+        { "label": "Flying squirrel landing", "aliases": ["flying squirrel"], "points": 80, "tier": "deep_cut" },
+        { "label": "Whip-poor-will", "aliases": ["whippoorwill", "whip-poor-will"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Leaves", "aliases": ["leaves", "falling leaves"], "points": 20, "tier": "too_clever" }
+      ]
+    },
+    {
+      "id": "vdg-p16",
+      "category": "Food & Culture",
+      "prompt": "Name a fruit people recognize but rarely eat whole raw",
+      "answers": [
+        { "label": "Coconut", "aliases": ["coconut"], "points": 10, "tier": "plankton" },
+        { "label": "Pineapple", "aliases": ["pineapple"], "points": 20, "tier": "too_clever" },
+        { "label": "Pomegranate", "aliases": ["pomegranate"], "points": 20, "tier": "too_clever" },
+        { "label": "Jackfruit", "aliases": ["jackfruit"], "points": 40, "tier": "schooler" },
+        { "label": "Durian", "aliases": ["durian"], "points": 40, "tier": "schooler" },
+        { "label": "Breadfruit", "aliases": ["breadfruit"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ackee", "aliases": ["ackee"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Quince", "aliases": ["quince"], "points": 80, "tier": "deep_cut" },
+        { "label": "Passion fruit", "aliases": ["passion fruit", "passionfruit"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p17",
+      "category": "Science & Discovery",
+      "prompt": "Name something that orbits Earth",
+      "answers": [
+        { "label": "The Moon", "aliases": ["moon", "the moon"], "points": 10, "tier": "plankton" },
+        { "label": "Satellites", "aliases": ["satellite", "satellites"], "points": 10, "tier": "plankton" },
+        { "label": "ISS", "aliases": ["iss", "space station", "international space station"], "points": 20, "tier": "too_clever" },
+        { "label": "Space junk", "aliases": ["space junk", "debris", "orbital debris"], "points": 40, "tier": "schooler" },
+        { "label": "Hubble Space Telescope", "aliases": ["hubble", "hubble telescope"], "points": 40, "tier": "schooler" },
+        { "label": "GPS constellation sats", "aliases": ["gps satellites", "gps"], "points": 60, "tier": "rare" },
+        { "label": "CubeSats", "aliases": ["cubesat", "cubesats"], "points": 80, "tier": "deep_cut" },
+        { "label": "STARLINK shells", "aliases": ["starlink"], "points": 40, "tier": "schooler" },
+        { "label": "Geostationary weather sat", "aliases": ["weather satellite", "goes satellite"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "vdg-p18",
+      "category": "Random & Creative",
+      "prompt": "Name something you might invent if stuck on a desert island",
+      "answers": [
+        { "label": "Shelter", "aliases": ["shelter", "hut", "tent"], "points": 10, "tier": "plankton" },
+        { "label": "Raft", "aliases": ["raft", "boat"], "points": 10, "tier": "plankton" },
+        { "label": "Fishing spear", "aliases": ["spear", "fishing spear"], "points": 20, "tier": "too_clever" },
+        { "label": "Solar still", "aliases": ["solar still", "water still"], "points": 40, "tier": "schooler" },
+        { "label": "Smoke signal system", "aliases": ["smoke signal", "smoke signals"], "points": 40, "tier": "schooler" },
+        { "label": "Coconut calendar", "aliases": ["coconut calendar"], "points": 80, "tier": "deep_cut" },
+        { "label": "Leaf semaphore code", "aliases": ["semaphore", "leaf semaphore"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Fire starter", "aliases": ["fire", "fire starter"], "points": 20, "tier": "too_clever" },
+        { "label": "Rain catcher", "aliases": ["rain catcher", "water collector"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p19",
+      "category": "Everyday Objects",
+      "prompt": "Name something people collect that is not money or stamps",
+      "answers": [
+        { "label": "Coins", "aliases": ["coin", "coins"], "points": 10, "tier": "plankton" },
+        { "label": "Cards", "aliases": ["cards", "trading cards", "sports cards"], "points": 10, "tier": "plankton" },
+        { "label": "Rocks", "aliases": ["rocks", "stones", "minerals"], "points": 20, "tier": "too_clever" },
+        { "label": "Vinyl records", "aliases": ["vinyl", "records", "vinyl records"], "points": 20, "tier": "too_clever" },
+        { "label": "Keychains", "aliases": ["keychain", "keychains"], "points": 40, "tier": "schooler" },
+        { "label": "Bottle caps", "aliases": ["bottle caps", "bottle cap"], "points": 40, "tier": "schooler" },
+        { "label": "Vintage maps", "aliases": ["maps", "vintage maps"], "points": 60, "tier": "rare" },
+        { "label": "Transit tokens", "aliases": ["transit tokens", "subway tokens"], "points": 80, "tier": "deep_cut" },
+        { "label": "Hotel keycards", "aliases": ["hotel keycards", "keycards"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Sneakers", "aliases": ["sneakers", "shoes"], "points": 20, "tier": "too_clever" }
+      ]
+    },
+    {
+      "id": "vdg-p20",
+      "category": "Places & Travel",
+      "prompt": "Name a room you rarely find in a typical house",
+      "answers": [
+        { "label": "Ballroom", "aliases": ["ballroom"], "points": 20, "tier": "too_clever" },
+        { "label": "Observatory", "aliases": ["observatory", "telescope room"], "points": 40, "tier": "schooler" },
+        { "label": "Panic room", "aliases": ["panic room", "safe room"], "points": 40, "tier": "schooler" },
+        { "label": "Wine cellar", "aliases": ["wine cellar", "cellar"], "points": 20, "tier": "too_clever" },
+        { "label": "Home theater", "aliases": ["home theater", "cinema room"], "points": 20, "tier": "too_clever" },
+        { "label": "Indoor climbing wall room", "aliases": ["climbing wall", "climbing room"], "points": 80, "tier": "deep_cut" },
+        { "label": "Fainting room", "aliases": ["fainting room"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Sauna", "aliases": ["sauna"], "points": 40, "tier": "schooler" },
+        { "label": "Library", "aliases": ["library", "home library"], "points": 10, "tier": "plankton" },
+        { "label": "Greenhouse", "aliases": ["greenhouse", "conservatory"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "vdg-p21",
+      "category": "Science & Discovery",
+      "prompt": "Name a weather event people prepare for but rarely experience personally",
+      "answers": [
+        { "label": "Tornado", "aliases": ["tornado", "twister"], "points": 10, "tier": "plankton" },
+        { "label": "Hurricane", "aliases": ["hurricane", "typhoon", "cyclone"], "points": 10, "tier": "plankton" },
+        { "label": "Earthquake", "aliases": ["earthquake", "quake"], "points": 20, "tier": "too_clever" },
+        { "label": "Blizzard", "aliases": ["blizzard"], "points": 20, "tier": "too_clever" },
+        { "label": "Tsunami", "aliases": ["tsunami"], "points": 20, "tier": "too_clever" },
+        { "label": "Derecho", "aliases": ["derecho"], "points": 60, "tier": "rare" },
+        { "label": "Haboob", "aliases": ["haboob", "dust storm"], "points": 80, "tier": "deep_cut" },
+        { "label": "Thundersnow", "aliases": ["thundersnow"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sprite lightning", "aliases": ["sprite", "sprites", "sprite lightning"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Flood", "aliases": ["flood", "flash flood"], "points": 20, "tier": "too_clever" }
+      ]
+    }
+  ]
+}

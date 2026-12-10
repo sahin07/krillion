@@ -35,6 +35,8 @@ import { getHungerGamesPackById } from '@/lib/dive/hunger-games';
 import { getChristmasPackById } from '@/lib/dive/christmas';
 import { getBaseballPackById } from '@/lib/dive/baseball';
 import { getDeltarunePackById } from '@/lib/dive/deltarune';
+import { getMarvelPackById } from '@/lib/dive/marvel';
+import { getVariantDailyPackById } from '@/lib/dive/variant-daily';
 
 import classic1 from '@/data/dives/classic-1.json';
 import classic2 from '@/data/dives/classic-2.json';
@@ -143,7 +145,11 @@ export function resolvePackById(id: string): DivePack | null {
   if (christmas) return christmas;
   const baseball = getBaseballPackById(id);
   if (baseball) return baseball;
-  return getDeltarunePackById(id);
+  const deltarune = getDeltarunePackById(id);
+  if (deltarune) return deltarune;
+  const marvel = getMarvelPackById(id);
+  if (marvel) return marvel;
+  return getVariantDailyPackById(id);
 }
 
 export function listDivePacks(): DivePack[] {

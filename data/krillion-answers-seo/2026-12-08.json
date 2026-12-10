@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-08",
+  "diveNumber": 146,
+  "updatedAt": "2026-12-08T05:00:00.000Z",
+  "totals": {
+    "answersIndexed": 91,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d146-p1",
+      "prompt": "Name a type of pepper",
+      "slug": "name-a-type-of-pepper",
+      "acceptedCount": 16,
+      "gemCount": 1,
+      "commonTrap": { "label": "Dr Pepper", "points": 15, "tier": "too_clever" },
+      "gem": {
+        "label": "Española Improved",
+        "note": "Astronauts grew and ate it aboard the International Space Station."
+      },
+      "deepCutBackup": { "label": "007 Pot" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "1 answer earns the full 100-point One in a Krillion bonus. A featured 100-point pick starts with “E”. Avoid reflex Too Clever picks like “Dr Pepper” (15 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · 16 letters/digits: E······· ········"
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Word-edge pattern: E······a I······d. (Think deeper than 30–60 pt picks like “7 Pot”.)"
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Española Improved",
+              "note": "Astronauts grew and ate it aboard the International Space Station."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 5,
+          "answers": [
+            { "label": "007 Pot" },
+            { "label": "7 Pot Brain Strain" },
+            { "label": "7 Pot Douglah" },
+            { "label": "Bhut Jolokia" },
+            { "label": "Trinidad Moruga Scorpion" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "7 Pot" },
+            { "label": "Ghost pepper" },
+            { "label": "Habanero" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Serrano" },
+            { "label": "Cayenne" },
+            { "label": "Poblano" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Jalapeño" },
+            { "label": "Bell pepper" },
+            { "label": "Black pepper" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d146-p2",
+      "prompt": "Name a pro sports team that has won its league championship since 2000",
+      "slug": "name-a-pro-sports-team-that-has-won-its-league-championship-since-2000",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Boston Celtics", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Brawn GP",
+        "note": "Won both Formula One titles in 2009, its only season."
+      },
+      "deepCutBackup": { "label": "1. FC Magdeburg" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "1 answer earns the full 100-point One in a Krillion bonus. A featured 100-point pick starts with “B”. Avoid reflex Plankton picks like “Boston Celtics” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · 7 letters/digits: B···· ··"
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Word-edge pattern: B···n G·. (Think deeper than 30–60 pt picks like “Ajax”.)"
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Brawn GP",
+              "note": "Won both Formula One titles in 2009, its only season."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "1. FC Magdeburg" },
+            { "label": "1. FC Nürnberg" },
+            { "label": "100 Thieves" },
+            { "label": "Ajax" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Leicester City" },
+            { "label": "Golden State Warriors" },
+            { "label": "Tampa Bay Lightning" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Los Angeles Lakers" },
+            { "label": "New England Patriots" },
+            { "label": "Manchester City" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Boston Celtics" },
+            { "label": "New York Yankees" },
+            { "label": "Real Madrid" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d146-p3",
+      "prompt": "Name a TV channel for kids",
+      "slug": "name-a-tv-channel-for-kids",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Cartoon Network", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "La Chaîne du Père Noël",
+        "note": "Aired only from late November to early January each year."
+      },
+      "deepCutBackup": { "label": "4Kids" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "1 answer earns the full 100-point One in a Krillion bonus. A featured 100-point pick starts with “L”. Avoid reflex Plankton picks like “Cartoon Network” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "5 words · 18 letters/digits: L· ······ ·· ···· ····"
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Word-edge pattern: L· C····e d· P··· N···. (Think deeper than 30–60 pt picks like “4Kids”.)"
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "La Chaîne du Père Noël",
+              "note": "Aired only from late November to early January each year."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "4Kids" },
+            { "label": "3ABN Kids Network" },
+            { "label": "9Go!" },
+            { "label": "PBS Kids" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Disney XD" },
+            { "label": "Boomerang" },
+            { "label": "Nick Jr." }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Disney Channel" },
+            { "label": "Nickelodeon" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Cartoon Network" },
+            { "label": "Disney Junior" },
+            { "label": "CBBC" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d146-p4",
+      "prompt": "Name a chemical element whose name ends in N, R, or E",
+      "slug": "name-a-chemical-element-whose-name-ends-in-n-r-or-e",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Oxygen", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Tennessine",
+        "note": "Synthetic halogen named for Tennessee; ends in -ine like other halogens."
+      },
+      "deepCutBackup": { "label": "Oganesson" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “T”. Avoid “Oxygen” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · synthetic halogen ending in -ine."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "T·······e — named for a U.S. state."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Tennessine",
+              "note": "Synthetic halogen named for Tennessee; ends in -ine like other halogens."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Oganesson" },
+            { "label": "Livermorium" },
+            { "label": "Moscovium" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Iodine" },
+            { "label": "Tungsten" },
+            { "label": "Argon" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Nitrogen" },
+            { "label": "Chlorine" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Oxygen" },
+            { "label": "Hydrogen" },
+            { "label": "Copper" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d146-p5",
+      "prompt": "Name a game you can play with a standard deck of cards",
+      "slug": "name-a-game-you-can-play-with-a-standard-deck-of-cards",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Poker", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Eleusis",
+        "note": "Inductive card game where players invent secret rules for others to discover."
+      },
+      "deepCutBackup": { "label": "Canasta" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “E”. Avoid “Poker” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · rule-invention card game."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "E·····s — named after Greek mysteries."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Eleusis",
+              "note": "Inductive card game where players invent secret rules for others to discover."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Canasta" },
+            { "label": "Cribbage" },
+            { "label": "Euchre" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Bridge" },
+            { "label": "Rummy" },
+            { "label": "Spades" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Blackjack" },
+            { "label": "Hearts" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Poker" },
+            { "label": "Go Fish" },
+            { "label": "War" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d146-p6",
+      "prompt": "Name a programming language or a fictional language",
+      "slug": "name-a-programming-language-or-a-fictional-language",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Python", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Ptydepe",
+        "note": "Artificial language from Václav Havel’s play The Memorandum."
+      },
+      "deepCutBackup": { "label": "Klingon" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “P”. Avoid “Python” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Havel play’s office language."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "P·····e — Czech theatrical constructed tongue."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Ptydepe",
+              "note": "Artificial language from Václav Havel’s play The Memorandum."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Klingon" },
+            { "label": "Quenya" },
+            { "label": "Haskell" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Esperanto" },
+            { "label": "Rust" },
+            { "label": "Swift" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Java" },
+            { "label": "JavaScript" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Python" },
+            { "label": "English" },
+            { "label": "C++" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d146-p7",
+      "prompt": "Name a country with a coastline on the Mediterranean Sea or the Caribbean Sea",
+      "slug": "name-a-country-with-a-coastline-on-the-mediterranean-sea-or-the-caribbean-sea",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Italy", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Netherlands",
+        "note": "Its highest peak, Mount Scenery, stands on Caribbean Saba."
+      },
+      "deepCutBackup": { "label": "Montenegro" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Featured 100-pt starts with “N”. Avoid “Italy” (10 pts)."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · European country with Caribbean islands."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "N·········s — think BES islands, not just the North Sea."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Netherlands",
+              "note": "Its highest peak, Mount Scenery, stands on Caribbean Saba."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Montenegro" },
+            { "label": "Saint Kitts and Nevis" },
+            { "label": "Dominica" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Croatia" },
+            { "label": "Jamaica" },
+            { "label": "Tunisia" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Spain" },
+            { "label": "Greece" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Italy" },
+            { "label": "France" },
+            { "label": "Cuba" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -9,10 +9,12 @@ const PAGE_PATH = '/krillion-variants';
 export const metadata: Metadata = {
   title: 'Krillion Variants – Themed Modes & Nicknames | KrillionPro',
   description:
-    'Krillion variants on KrillionPro: Daily Dive, Unlimited, Reverse/Noillirk, themed packs (Minecraft, Pokémon, Christmas, Baseball…), and nickname pages like Mineillion, Pokekrillion, Cosmillion, and Medrare. Play free in the browser.',
+    'Krillion variants on KrillionPro: Daily Dive, Unlimited, Reverse/Noillirk, themed packs (Minecraft, Pokémon, Marvel, Christmas, Baseball…), and nickname pages like Mineillion, Pokekrillion, Cosmillion, and Medrare. Play free in the browser.',
   keywords: [
     'krillion variants',
     'krillion variant games',
+    'variant daily game',
+    'variant marvel krillion',
     'krillion themed modes',
     'mineillion',
     'pokekrillion',
@@ -153,6 +155,21 @@ const THEMED: VariantCard[] = [
     href: '/hunger-games-krillion',
     title: 'Hunger Games Krillion',
     body: 'Arena rarity — districts, roles, symbols. Fan-made.',
+  },
+  {
+    href: '/deltarune-krillion',
+    title: 'Deltarune Krillion',
+    body: 'Dark World RPG rarity — characters, locations, lore. Fan-made.',
+  },
+  {
+    href: '/variant-marvel-krillion',
+    title: 'Marvel Krillion',
+    body: 'variant marvel krillion — heroes, villains, powers, multiverse. Fan-made.',
+  },
+  {
+    href: '/variant-daily-game',
+    title: 'Variant Daily Game',
+    body: 'One new rare-answer question every day — one attempt, streaks, UTC reset.',
   },
   {
     href: '/ufc-krillion',
