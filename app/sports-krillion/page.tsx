@@ -10,13 +10,15 @@ import { SITE_CONFIG } from '@/lib/site-data';
 export const metadata: Metadata = {
   title: 'Sports Krillion Games | NBA & Sports Trivia Packs | KrillionPro',
   description:
-    'Sports Krillion on KrillionPro is the sports games listing: browse NBA, Soccer, Gridiron, NFL, and other sports rare-answer trivia packs. Fan-made — not affiliated with any league.',
+    'Sports Krillion on KrillionPro is the sports games listing: browse NBA, Soccer, Premier League, Champions League, Gridiron, NFL, and other sports rare-answer trivia packs. Fan-made — not affiliated with any league.',
   keywords: [
     'sports krillion',
     'krillion sports',
     'sports krillion games',
     'nba krillion',
     'soccer krillion',
+    'premier league krillion',
+    'champions league krillion',
     'basketball krillion',
     'sports trivia games',
   ],
@@ -69,6 +71,24 @@ const SPORTS_GAMES = [
     cta: 'Play Soccer →',
     thumb: '/screenshots/soccer-prompt.webp?v=w1',
     thumbAlt: 'Soccer Krillion gameplay prompt with timer and answer field',
+  },
+  {
+    href: '/premier-league-krillion',
+    title: 'Premier League Krillion',
+    kicker: 'Football rarity',
+    body: 'Original seven-round PL-flavoured rarity challenge — clubs, players, stadiums, managers, records, history. Fan-made; not affiliated.',
+    cta: 'Play Premier League →',
+    thumb: '/screenshots/pl-prompt.webp?v=1',
+    thumbAlt: 'Premier League Krillion gameplay prompt with timer and answer field',
+  },
+  {
+    href: '/champions-league-krillion',
+    title: 'Champions League Krillion',
+    kicker: 'European rarity',
+    body: 'Original seven-round UCL / European Cup rarity — winners, finals, legends, managers, formats, history. Fan-made; not affiliated.',
+    cta: 'Play Champions League →',
+    thumb: '/screenshots/ucl-prompt.webp?v=1',
+    thumbAlt: 'Champions League Krillion gameplay prompt with timer and answer field',
   },
   {
     href: '/basketball-krillion',

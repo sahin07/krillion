@@ -56,6 +56,8 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const enableGtm = process.env.NODE_ENV === 'production';
+
   const organizationJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
@@ -86,23 +88,27 @@ export default function RootLayout({
         suppressHydrationWarning
         className={`${bodyFont.className} min-h-screen bg-[#040816] text-slate-100 antialiased selection:bg-cyan-400/25 selection:text-cyan-100`}
       >
-        <Script id="gtm-datalayer" strategy="beforeInteractive">
-          {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());`}
-        </Script>
-        <Script
-          id="gtm-script"
-          strategy="afterInteractive"
-          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
-        />
-        <noscript>
-          <iframe
-            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
-            height="0"
-            width="0"
-            style={{ display: 'none', visibility: 'hidden' }}
-            title="Google Tag Manager"
-          />
-        </noscript>
+        {enableGtm ? (
+          <>
+            <Script id="gtm-datalayer" strategy="beforeInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());`}
+            </Script>
+            <Script
+              id="gtm-script"
+              strategy="afterInteractive"
+              src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
+            />
+            <noscript>
+              <iframe
+                src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+                height="0"
+                width="0"
+                style={{ display: 'none', visibility: 'hidden' }}
+                title="Google Tag Manager"
+              />
+            </noscript>
+          </>
+        ) : null}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

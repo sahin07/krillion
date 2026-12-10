@@ -22,6 +22,8 @@ import { getHistoryPackById } from '@/lib/dive/history';
 import { getMusicPackById } from '@/lib/dive/music';
 import { getGridironPackById } from '@/lib/dive/gridiron';
 import { getSoccerPackById } from '@/lib/dive/soccer';
+import { getPremierLeaguePackById } from '@/lib/dive/premier-league';
+import { getChampionsLeaguePackById } from '@/lib/dive/champions-league';
 import { getBasketballPackById } from '@/lib/dive/basketball';
 import { getPlainPackById } from '@/lib/dive/plain';
 import { getDoomscrollPackById } from '@/lib/dive/doomscroll';
@@ -32,6 +34,7 @@ import { getFortnitePackById } from '@/lib/dive/fortnite';
 import { getHungerGamesPackById } from '@/lib/dive/hunger-games';
 import { getChristmasPackById } from '@/lib/dive/christmas';
 import { getBaseballPackById } from '@/lib/dive/baseball';
+import { getDeltarunePackById } from '@/lib/dive/deltarune';
 
 import classic1 from '@/data/dives/classic-1.json';
 import classic2 from '@/data/dives/classic-2.json';
@@ -116,6 +119,10 @@ export function resolvePackById(id: string): DivePack | null {
   if (gridiron) return gridiron;
   const soccer = getSoccerPackById(id);
   if (soccer) return soccer;
+  const premierLeague = getPremierLeaguePackById(id);
+  if (premierLeague) return premierLeague;
+  const championsLeague = getChampionsLeaguePackById(id);
+  if (championsLeague) return championsLeague;
   const basketball = getBasketballPackById(id);
   if (basketball) return basketball;
   const plain = getPlainPackById(id);
@@ -134,7 +141,9 @@ export function resolvePackById(id: string): DivePack | null {
   if (hunger) return hunger;
   const christmas = getChristmasPackById(id);
   if (christmas) return christmas;
-  return getBaseballPackById(id);
+  const baseball = getBaseballPackById(id);
+  if (baseball) return baseball;
+  return getDeltarunePackById(id);
 }
 
 export function listDivePacks(): DivePack[] {

@@ -1,0 +1,146 @@
+{
+  "id": "champions-league-1",
+  "title": "Champions League Krillion · European Rarity Challenge",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "ucl-1-p1",
+      "prompt": "Name a club that has won the Champions League or European Cup",
+      "answers": [
+        { "label": "Real Madrid", "aliases": ["real madrid", "madrid", "los blancos"], "points": 10, "tier": "plankton" },
+        { "label": "AC Milan", "aliases": ["ac milan", "milan", "rossoneri"], "points": 10, "tier": "plankton" },
+        { "label": "Liverpool", "aliases": ["liverpool", "liverpool fc", "lfc"], "points": 10, "tier": "plankton" },
+        { "label": "Bayern Munich", "aliases": ["bayern munich", "bayern", "fc bayern", "bayern münchen", "bayern munchen"], "points": 20, "tier": "too_clever" },
+        { "label": "Barcelona", "aliases": ["barcelona", "barca", "fc barcelona", "barça"], "points": 20, "tier": "too_clever" },
+        { "label": "Manchester United", "aliases": ["manchester united", "man united", "man utd"], "points": 20, "tier": "too_clever" },
+        { "label": "Ajax", "aliases": ["ajax", "ajax amsterdam", "afc ajax"], "points": 40, "tier": "schooler" },
+        { "label": "Inter Milan", "aliases": ["inter milan", "inter", "internazionale", "fc internazionale"], "points": 40, "tier": "schooler" },
+        { "label": "Juventus", "aliases": ["juventus", "juve", "the old lady"], "points": 40, "tier": "schooler" },
+        { "label": "Chelsea", "aliases": ["chelsea", "chelsea fc"], "points": 40, "tier": "schooler" },
+        { "label": "Porto", "aliases": ["porto", "fc porto"], "points": 60, "tier": "rare" },
+        { "label": "Borussia Dortmund", "aliases": ["borussia dortmund", "dortmund", "bvb"], "points": 60, "tier": "rare" },
+        { "label": "Benfica", "aliases": ["benfica", "sl benfica"], "points": 60, "tier": "rare" },
+        { "label": "Nottingham Forest", "aliases": ["nottingham forest", "forest", "notts forest"], "points": 80, "tier": "deep_cut" },
+        { "label": "Steaua Bucharest", "aliases": ["steaua bucharest", "steaua", "fcsb", "csa steaua"], "points": 80, "tier": "deep_cut" },
+        { "label": "Red Star Belgrade", "aliases": ["red star belgrade", "crvena zvezda", "red star"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Aston Villa", "aliases": ["aston villa", "villa"], "points": 80, "tier": "deep_cut" },
+        { "label": "Celtic", "aliases": ["celtic", "celtic fc", "glasgow celtic"], "points": 60, "tier": "rare" },
+        { "label": "Hamburger SV", "aliases": ["hamburger sv", "hamburg", "hsv"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ucl-1-p2",
+      "prompt": "Name a famous Champions League or European Cup final venue",
+      "answers": [
+        { "label": "Wembley", "aliases": ["wembley", "wembley stadium"], "points": 10, "tier": "plankton" },
+        { "label": "Santiago Bernabéu", "aliases": ["santiago bernabeu", "bernabeu", "santiago bernabéu"], "points": 20, "tier": "too_clever" },
+        { "label": "San Siro", "aliases": ["san siro", "giuseppe meazza"], "points": 20, "tier": "too_clever" },
+        { "label": "Allianz Arena", "aliases": ["allianz arena", "allianz"], "points": 40, "tier": "schooler" },
+        { "label": "Stade de France", "aliases": ["stade de france"], "points": 40, "tier": "schooler" },
+        { "label": "Olympiastadion Berlin", "aliases": ["olympiastadion", "olympiastadion berlin", "berlin olympic stadium"], "points": 40, "tier": "schooler" },
+        { "label": "Atatürk Olympic Stadium", "aliases": ["ataturk", "atatürk", "ataturk olympic stadium", "istanbul olympic stadium"], "points": 60, "tier": "rare" },
+        { "label": "Luzhniki Stadium", "aliases": ["luzhniki", "luzhniki stadium"], "points": 60, "tier": "rare" },
+        { "label": "Cardiff Millennium Stadium", "aliases": ["millennium stadium", "principality stadium", "cardiff"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ernst-Happel-Stadion", "aliases": ["ernst happel", "ernst-happel-stadion", "vienna", "praterstadion"], "points": 80, "tier": "deep_cut" },
+        { "label": "Heysel Stadium", "aliases": ["heysel", "heysel stadium", "king baudouin"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "De Kuip", "aliases": ["de kuip", "feyenoord stadium"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ucl-1-p3",
+      "prompt": "Name a Champions League or European Cup legend",
+      "answers": [
+        { "label": "Cristiano Ronaldo", "aliases": ["cristiano ronaldo", "ronaldo", "cr7", "cristiano"], "points": 10, "tier": "plankton" },
+        { "label": "Lionel Messi", "aliases": ["lionel messi", "messi", "leo messi"], "points": 10, "tier": "plankton" },
+        { "label": "Zinedine Zidane", "aliases": ["zinedine zidane", "zidane", "zizou"], "points": 20, "tier": "too_clever" },
+        { "label": "Raúl", "aliases": ["raul", "raúl", "raul gonzalez", "raúl gonzález"], "points": 40, "tier": "schooler" },
+        { "label": "Paolo Maldini", "aliases": ["paolo maldini", "maldini"], "points": 40, "tier": "schooler" },
+        { "label": "Francesco Totti", "aliases": ["francesco totti", "totti"], "points": 40, "tier": "schooler" },
+        { "label": "Andrés Iniesta", "aliases": ["andres iniesta", "iniesta", "andrés iniesta"], "points": 40, "tier": "schooler" },
+        { "label": "Steven Gerrard", "aliases": ["steven gerrard", "gerrard"], "points": 40, "tier": "schooler" },
+        { "label": "Clarence Seedorf", "aliases": ["clarence seedorf", "seedorf"], "points": 60, "tier": "rare" },
+        { "label": "Pavel Nedvěd", "aliases": ["pavel nedved", "nedved", "pavel nedvěd"], "points": 60, "tier": "rare" },
+        { "label": "Eusébio", "aliases": ["eusebio", "eusébio"], "points": 60, "tier": "rare" },
+        { "label": "Gerd Müller", "aliases": ["gerd muller", "muller", "gerd müller", "der bomber"], "points": 80, "tier": "deep_cut" },
+        { "label": "Alfredo Di Stéfano", "aliases": ["alfredo di stefano", "di stefano", "alfredo di stéfano"], "points": 80, "tier": "deep_cut" },
+        { "label": "Francisco Gento", "aliases": ["francisco gento", "gento", "paco gento"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Raymond Kopa", "aliases": ["raymond kopa", "kopa"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ucl-1-p4",
+      "prompt": "Name a Champions League or European Cup winning manager",
+      "answers": [
+        { "label": "Carlo Ancelotti", "aliases": ["carlo ancelotti", "ancelotti"], "points": 10, "tier": "plankton" },
+        { "label": "Pep Guardiola", "aliases": ["pep guardiola", "guardiola", "pep"], "points": 10, "tier": "plankton" },
+        { "label": "Sir Alex Ferguson", "aliases": ["alex ferguson", "sir alex ferguson", "ferguson"], "points": 20, "tier": "too_clever" },
+        { "label": "José Mourinho", "aliases": ["jose mourinho", "mourinho", "josé mourinho"], "points": 20, "tier": "too_clever" },
+        { "label": "Zinedine Zidane", "aliases": ["zinedine zidane", "zidane", "zizou"], "points": 20, "tier": "too_clever" },
+        { "label": "Jürgen Klopp", "aliases": ["jurgen klopp", "klopp", "jürgen klopp"], "points": 40, "tier": "schooler" },
+        { "label": "Arrigo Sacchi", "aliases": ["arrigo sacchi", "sacchi"], "points": 40, "tier": "schooler" },
+        { "label": "Bob Paisley", "aliases": ["bob paisley", "paisley"], "points": 60, "tier": "rare" },
+        { "label": "Brian Clough", "aliases": ["brian clough", "clough"], "points": 60, "tier": "rare" },
+        { "label": "Helenio Herrera", "aliases": ["helenio herrera", "herrera"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ernst Happel", "aliases": ["ernst happel", "happel"], "points": 80, "tier": "deep_cut" },
+        { "label": "Béla Guttmann", "aliases": ["bela guttmann", "guttmann", "béla guttmann"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Stefan Kovacs", "aliases": ["stefan kovacs", "kovacs"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ucl-1-p5",
+      "prompt": "Name a Champions League format, stage, or competition term",
+      "answers": [
+        { "label": "Group stage", "aliases": ["group stage", "groups"], "points": 10, "tier": "plankton" },
+        { "label": "Final", "aliases": ["final", "the final", "ucl final"], "points": 10, "tier": "plankton" },
+        { "label": "Semi-final", "aliases": ["semi-final", "semifinal", "semi final", "semis"], "points": 20, "tier": "too_clever" },
+        { "label": "Quarter-final", "aliases": ["quarter-final", "quarterfinal", "quarter final", "last eight"], "points": 20, "tier": "too_clever" },
+        { "label": "Round of 16", "aliases": ["round of 16", "last 16", "knockout round"], "points": 20, "tier": "too_clever" },
+        { "label": "Away goals rule", "aliases": ["away goals", "away goals rule"], "points": 40, "tier": "schooler" },
+        { "label": "Two-legged tie", "aliases": ["two-legged", "two legged tie", "home and away"], "points": 40, "tier": "schooler" },
+        { "label": "League phase", "aliases": ["league phase", "swiss system", "league stage"], "points": 40, "tier": "schooler" },
+        { "label": "Play-off round", "aliases": ["play-off", "playoff", "play-offs", "qualifying play-off"], "points": 60, "tier": "rare" },
+        { "label": "Seeded draw", "aliases": ["seeded", "seeded draw", "seeding"], "points": 60, "tier": "rare" },
+        { "label": "European Cup", "aliases": ["european cup", "coupe des clubs champions"], "points": 40, "tier": "schooler" },
+        { "label": "Anthem", "aliases": ["anthem", "champions league anthem", "uefa anthem"], "points": 80, "tier": "deep_cut" },
+        { "label": "Coefficient ranking", "aliases": ["coefficient", "uefa coefficient", "club coefficient"], "points": 80, "tier": "deep_cut" },
+        { "label": "Preliminary round", "aliases": ["preliminary round", "prelims", "first qualifying round"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ucl-1-p6",
+      "prompt": "Name a Champions League record, award, or achievement",
+      "answers": [
+        { "label": "Top scorer", "aliases": ["top scorer", "golden boot", "ucl top scorer"], "points": 10, "tier": "plankton" },
+        { "label": "Hat-trick", "aliases": ["hat-trick", "hat trick"], "points": 20, "tier": "too_clever" },
+        { "label": "Treble", "aliases": ["treble", "continental treble"], "points": 20, "tier": "too_clever" },
+        { "label": "Most titles", "aliases": ["most titles", "most champions league titles", "record winners"], "points": 40, "tier": "schooler" },
+        { "label": "Clean sheet", "aliases": ["clean sheet", "shutout"], "points": 40, "tier": "schooler" },
+        { "label": "Player of the Match", "aliases": ["player of the match", "man of the match", "motm"], "points": 40, "tier": "schooler" },
+        { "label": "Youngest finalist", "aliases": ["youngest finalist", "youngest in a final"], "points": 60, "tier": "rare" },
+        { "label": "Fastest Champions League goal", "aliases": ["fastest goal", "fastest champions league goal"], "points": 60, "tier": "rare" },
+        { "label": "Most assists in a season", "aliases": ["most assists", "assist record"], "points": 80, "tier": "deep_cut" },
+        { "label": "Unbeaten European Cup run", "aliases": ["unbeaten run", "unbeaten european cup"], "points": 80, "tier": "deep_cut" },
+        { "label": "Most appearances in finals", "aliases": ["most finals", "most final appearances"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Only winner of all three European trophies with one club", "aliases": ["all three european trophies", "uefa treble with one club"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "ucl-1-p7",
+      "prompt": "Name something from Champions League or European Cup history",
+      "answers": [
+        { "label": "Istanbul 2005", "aliases": ["istanbul", "2005 final", "miracle of istanbul", "liverpool 2005"], "points": 20, "tier": "too_clever" },
+        { "label": "Barcelona 2009 treble", "aliases": ["barcelona 2009", "2009 treble", "barca treble"], "points": 40, "tier": "schooler" },
+        { "label": "Manchester United 1999", "aliases": ["1999 final", "united 1999", "solskjaer 1999", "camp nou 1999"], "points": 40, "tier": "schooler" },
+        { "label": "La Décima", "aliases": ["la decima", "la décima", "real madrid tenth"], "points": 40, "tier": "schooler" },
+        { "label": "First Champions League final 1993", "aliases": ["1993 final", "first champions league", "marseille 1993"], "points": 60, "tier": "rare" },
+        { "label": "European Cup renamed era", "aliases": ["1992 rebrand", "european cup rebrand", "renamed champions league"], "points": 60, "tier": "rare" },
+        { "label": "Nottingham Forest back-to-back", "aliases": ["forest back to back", "nottingham forest two in a row", "clough european cups"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ajax Total Football era", "aliases": ["ajax 1970s", "total football ajax", "ajax three in a row"], "points": 80, "tier": "deep_cut" },
+        { "label": "Real Madrid five in a row", "aliases": ["five in a row", "real madrid 1950s", "di stefano era"], "points": 60, "tier": "rare" },
+        { "label": "Porto 2004 under Mourinho", "aliases": ["porto 2004", "mourinho porto", "porto champions league"], "points": 80, "tier": "deep_cut" },
+        { "label": "Steaua vs Barcelona 1986", "aliases": ["steaua 1986", "1986 final", "ducadam"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Celtic Lisbon Lions", "aliases": ["lisbon lions", "celtic 1967", "1967 european cup"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

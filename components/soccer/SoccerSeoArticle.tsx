@@ -298,6 +298,24 @@ export default function SoccerSeoArticle() {
               {' — '}sports games hub
             </li>
             <li>
+              <Link
+                href="/premier-league-krillion"
+                className="font-semibold text-emerald-300 hover:underline"
+              >
+                Premier League Krillion
+              </Link>
+              {' — '}PL-flavoured rarity pack
+            </li>
+            <li>
+              <Link
+                href="/champions-league-krillion"
+                className="font-semibold text-emerald-300 hover:underline"
+              >
+                Champions League Krillion
+              </Link>
+              {' — '}European Cup / UCL rarity pack
+            </li>
+            <li>
               <Link href="/gridiron-krillion" className="font-semibold text-emerald-300 hover:underline">
                 Gridiron Krillion
               </Link>

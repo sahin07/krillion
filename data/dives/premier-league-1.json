@@ -1,0 +1,154 @@
+{
+  "id": "premier-league-1",
+  "title": "Premier League Krillion · Football Rarity Challenge",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "pl-1-p1",
+      "prompt": "Name a football club that has played in the Premier League",
+      "answers": [
+        { "label": "Manchester United", "aliases": ["manchester united", "man united", "man utd", "united"], "points": 10, "tier": "plankton" },
+        { "label": "Arsenal", "aliases": ["arsenal", "arsenal fc", "the gunners"], "points": 10, "tier": "plankton" },
+        { "label": "Chelsea", "aliases": ["chelsea", "chelsea fc", "the blues"], "points": 10, "tier": "plankton" },
+        { "label": "Liverpool", "aliases": ["liverpool", "liverpool fc", "lfc"], "points": 10, "tier": "plankton" },
+        { "label": "Tottenham Hotspur", "aliases": ["tottenham", "tottenham hotspur", "spurs", "tottenham hotspur fc"], "points": 20, "tier": "too_clever" },
+        { "label": "Manchester City", "aliases": ["manchester city", "man city", "city"], "points": 20, "tier": "too_clever" },
+        { "label": "Everton", "aliases": ["everton", "everton fc", "the toffees"], "points": 40, "tier": "schooler" },
+        { "label": "Aston Villa", "aliases": ["aston villa", "villa", "avfc"], "points": 40, "tier": "schooler" },
+        { "label": "Leicester City", "aliases": ["leicester", "leicester city", "the foxes"], "points": 40, "tier": "schooler" },
+        { "label": "West Ham United", "aliases": ["west ham", "west ham united", "the hammers"], "points": 40, "tier": "schooler" },
+        { "label": "Crystal Palace", "aliases": ["crystal palace", "palace"], "points": 60, "tier": "rare" },
+        { "label": "Brighton & Hove Albion", "aliases": ["brighton", "brighton and hove albion", "brighton & hove albion", "the seagulls"], "points": 60, "tier": "rare" },
+        { "label": "Norwich City", "aliases": ["norwich", "norwich city", "the canaries"], "points": 60, "tier": "rare" },
+        { "label": "Burnley", "aliases": ["burnley", "burnley fc", "the clarets"], "points": 60, "tier": "rare" },
+        { "label": "Wimbledon", "aliases": ["wimbledon", "afc wimbledon", "the dons", "crazy gang"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ipswich Town", "aliases": ["ipswich", "ipswich town", "the tractor boys"], "points": 80, "tier": "deep_cut" },
+        { "label": "Oldham Athletic", "aliases": ["oldham", "oldham athletic"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Swindon Town", "aliases": ["swindon", "swindon town"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Bradford City", "aliases": ["bradford", "bradford city"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pl-1-p2",
+      "prompt": "Name a Premier League stadium or famous English club ground",
+      "answers": [
+        { "label": "Old Trafford", "aliases": ["old trafford"], "points": 10, "tier": "plankton" },
+        { "label": "Anfield", "aliases": ["anfield"], "points": 10, "tier": "plankton" },
+        { "label": "Emirates Stadium", "aliases": ["emirates", "emirates stadium", "the emirates"], "points": 20, "tier": "too_clever" },
+        { "label": "Stamford Bridge", "aliases": ["stamford bridge"], "points": 20, "tier": "too_clever" },
+        { "label": "Tottenham Hotspur Stadium", "aliases": ["tottenham hotspur stadium", "tottenham stadium", "new white hart lane"], "points": 40, "tier": "schooler" },
+        { "label": "Etihad Stadium", "aliases": ["etihad", "etihad stadium", "city of manchester stadium"], "points": 40, "tier": "schooler" },
+        { "label": "Goodison Park", "aliases": ["goodison", "goodison park"], "points": 60, "tier": "rare" },
+        { "label": "Villa Park", "aliases": ["villa park"], "points": 60, "tier": "rare" },
+        { "label": "St James' Park", "aliases": ["st james park", "st james' park", "st. james' park", "st james's park"], "points": 60, "tier": "rare" },
+        { "label": "Selhurst Park", "aliases": ["selhurst", "selhurst park"], "points": 80, "tier": "deep_cut" },
+        { "label": "Turf Moor", "aliases": ["turf moor"], "points": 80, "tier": "deep_cut" },
+        { "label": "The Dell", "aliases": ["the dell", "dell"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Highbury", "aliases": ["highbury", "arsenal stadium highbury"], "points": 80, "tier": "deep_cut" },
+        { "label": "Maine Road", "aliases": ["maine road"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pl-1-p3",
+      "prompt": "Name a Premier League player or English top-flight legend",
+      "answers": [
+        { "label": "Harry Kane", "aliases": ["harry kane", "kane"], "points": 10, "tier": "plankton" },
+        { "label": "Mohamed Salah", "aliases": ["mohamed salah", "mo salah", "salah"], "points": 10, "tier": "plankton" },
+        { "label": "Alan Shearer", "aliases": ["alan shearer", "shearer"], "points": 20, "tier": "too_clever" },
+        { "label": "Thierry Henry", "aliases": ["thierry henry", "henry"], "points": 20, "tier": "too_clever" },
+        { "label": "Frank Lampard", "aliases": ["frank lampard", "lampard"], "points": 40, "tier": "schooler" },
+        { "label": "Steven Gerrard", "aliases": ["steven gerrard", "gerrard", "stevie g"], "points": 40, "tier": "schooler" },
+        { "label": "Eric Cantona", "aliases": ["eric cantona", "cantona"], "points": 40, "tier": "schooler" },
+        { "label": "Sergio Agüero", "aliases": ["sergio aguero", "aguero", "sergio agüero", "kun aguero"], "points": 40, "tier": "schooler" },
+        { "label": "Matt Le Tissier", "aliases": ["matt le tissier", "le tissier", "le god"], "points": 60, "tier": "rare" },
+        { "label": "Gareth Barry", "aliases": ["gareth barry", "barry"], "points": 60, "tier": "rare" },
+        { "label": "Ryan Giggs", "aliases": ["ryan giggs", "giggs"], "points": 40, "tier": "schooler" },
+        { "label": "Jimmy Floyd Hasselbaink", "aliases": ["jimmy floyd hasselbaink", "hasselbaink"], "points": 80, "tier": "deep_cut" },
+        { "label": "Juninho Paulista", "aliases": ["juninho", "juninho paulista"], "points": 80, "tier": "deep_cut" },
+        { "label": "Benito Carbone", "aliases": ["benito carbone", "carbone"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Georgi Kinkladze", "aliases": ["georgi kinkladze", "kinkladze"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pl-1-p4",
+      "prompt": "Name a Premier League manager or famous English top-flight coach",
+      "answers": [
+        { "label": "Pep Guardiola", "aliases": ["pep guardiola", "guardiola", "pep"], "points": 10, "tier": "plankton" },
+        { "label": "Jürgen Klopp", "aliases": ["jurgen klopp", "klopp", "jürgen klopp"], "points": 10, "tier": "plankton" },
+        { "label": "Sir Alex Ferguson", "aliases": ["alex ferguson", "sir alex ferguson", "ferguson", "saf"], "points": 20, "tier": "too_clever" },
+        { "label": "Arsène Wenger", "aliases": ["arsene wenger", "wenger", "arsène wenger"], "points": 20, "tier": "too_clever" },
+        { "label": "Jose Mourinho", "aliases": ["jose mourinho", "mourinho", "josé mourinho", "the special one"], "points": 20, "tier": "too_clever" },
+        { "label": "Carlo Ancelotti", "aliases": ["carlo ancelotti", "ancelotti"], "points": 40, "tier": "schooler" },
+        { "label": "Antonio Conte", "aliases": ["antonio conte", "conte"], "points": 40, "tier": "schooler" },
+        { "label": "Harry Redknapp", "aliases": ["harry redknapp", "redknapp"], "points": 40, "tier": "schooler" },
+        { "label": "Claudio Ranieri", "aliases": ["claudio ranieri", "ranieri"], "points": 60, "tier": "rare" },
+        { "label": "Mauricio Pochettino", "aliases": ["mauricio pochettino", "pochettino"], "points": 60, "tier": "rare" },
+        { "label": "Sam Allardyce", "aliases": ["sam allardyce", "allardyce", "big sam"], "points": 60, "tier": "rare" },
+        { "label": "Kevin Keegan", "aliases": ["kevin keegan", "keegan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gérard Houllier", "aliases": ["gerard houllier", "houllier", "gérard houllier"], "points": 80, "tier": "deep_cut" },
+        { "label": "Joe Royle", "aliases": ["joe royle", "royle"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Howard Wilkinson", "aliases": ["howard wilkinson", "wilkinson"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pl-1-p5",
+      "prompt": "Name a football position, formation, rule, or pitch term",
+      "answers": [
+        { "label": "Goalkeeper", "aliases": ["goalkeeper", "goalie", "keeper", "gk"], "points": 10, "tier": "plankton" },
+        { "label": "Striker", "aliases": ["striker", "forward", "centre forward", "center forward"], "points": 10, "tier": "plankton" },
+        { "label": "Offside", "aliases": ["offside", "offsides"], "points": 10, "tier": "plankton" },
+        { "label": "Penalty", "aliases": ["penalty", "penalty kick", "spot kick"], "points": 10, "tier": "plankton" },
+        { "label": "4-4-2", "aliases": ["4-4-2", "442", "four four two"], "points": 20, "tier": "too_clever" },
+        { "label": "4-3-3", "aliases": ["4-3-3", "433", "four three three"], "points": 20, "tier": "too_clever" },
+        { "label": "Yellow card", "aliases": ["yellow card", "booking", "caution"], "points": 20, "tier": "too_clever" },
+        { "label": "VAR", "aliases": ["var", "video assistant referee"], "points": 40, "tier": "schooler" },
+        { "label": "Wing-back", "aliases": ["wing-back", "wingback", "wing back"], "points": 40, "tier": "schooler" },
+        { "label": "False nine", "aliases": ["false nine", "false 9"], "points": 60, "tier": "rare" },
+        { "label": "Holding midfielder", "aliases": ["holding midfielder", "defensive midfielder", "cdm", "dm"], "points": 60, "tier": "rare" },
+        { "label": "Indirect free kick", "aliases": ["indirect free kick", "indirect free-kick"], "points": 80, "tier": "deep_cut" },
+        { "label": "Sweeper", "aliases": ["sweeper", "libero"], "points": 80, "tier": "deep_cut" },
+        { "label": "Six-second rule", "aliases": ["six-second rule", "6 second rule", "goalkeeper six seconds"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pl-1-p6",
+      "prompt": "Name a Premier League record, award, or achievement",
+      "answers": [
+        { "label": "Golden Boot", "aliases": ["golden boot", "premier league golden boot", "top scorer"], "points": 10, "tier": "plankton" },
+        { "label": "Premier League title", "aliases": ["premier league title", "league title", "champions", "the title"], "points": 10, "tier": "plankton" },
+        { "label": "Golden Glove", "aliases": ["golden glove", "premier league golden glove"], "points": 20, "tier": "too_clever" },
+        { "label": "Player of the Season", "aliases": ["player of the season", "premier league player of the season", "pfa player of the year"], "points": 20, "tier": "too_clever" },
+        { "label": "Hat-trick", "aliases": ["hat-trick", "hat trick", "hattrick"], "points": 20, "tier": "too_clever" },
+        { "label": "Clean sheet", "aliases": ["clean sheet", "shutout"], "points": 40, "tier": "schooler" },
+        { "label": "Unbeaten season", "aliases": ["unbeaten season", "invincibles", "the invincibles"], "points": 40, "tier": "schooler" },
+        { "label": "100-point season", "aliases": ["100 points", "100-point season", "hundred points"], "points": 60, "tier": "rare" },
+        { "label": "Most assists in a season", "aliases": ["most assists", "assist record", "most assists in a season"], "points": 60, "tier": "rare" },
+        { "label": "Young Player of the Season", "aliases": ["young player of the season", "young player of the year", "pfa young player"], "points": 60, "tier": "rare" },
+        { "label": "Manager of the Season", "aliases": ["manager of the season", "premier league manager of the season"], "points": 80, "tier": "deep_cut" },
+        { "label": "Highest points tally", "aliases": ["highest points", "points record", "highest points tally"], "points": 80, "tier": "deep_cut" },
+        { "label": "Most Premier League appearances", "aliases": ["most appearances", "appearance record", "most premier league appearances"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Fastest Premier League hat-trick", "aliases": ["fastest hat-trick", "fastest premier league hat-trick"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "pl-1-p7",
+      "prompt": "Name something from Premier League history — a season, moment, or milestone",
+      "answers": [
+        { "label": "1992–93 inaugural season", "aliases": ["1992", "1992-93", "1992/93", "inaugural season", "first premier league season"], "points": 20, "tier": "too_clever" },
+        { "label": "Invincibles", "aliases": ["invincibles", "arsenal invincibles", "unbeaten arsenal"], "points": 20, "tier": "too_clever" },
+        { "label": "Agüeroooo", "aliases": ["aguerooo", "agüeroooo", "aguero title", "sergio aguero 2012", "93:20"], "points": 40, "tier": "schooler" },
+        { "label": "Leicester 2015–16 title", "aliases": ["leicester title", "leicester 2016", "2015-16 leicester", "foxes title", "leicester 2015/16"], "points": 40, "tier": "schooler" },
+        { "label": "Promotion", "aliases": ["promotion", "promoted", "championship winners"], "points": 40, "tier": "schooler" },
+        { "label": "Relegation", "aliases": ["relegation", "relegated", "the drop"], "points": 40, "tier": "schooler" },
+        { "label": "Blackburn 1994–95 title", "aliases": ["blackburn title", "blackburn 1995", "1994-95 blackburn"], "points": 60, "tier": "rare" },
+        { "label": "Manchester City 100 points", "aliases": ["city 100 points", "manchester city 100 points", "2017-18 100 points"], "points": 60, "tier": "rare" },
+        { "label": "Liverpool 2019–20 title", "aliases": ["liverpool title 2020", "2019-20 liverpool", "liverpool 30-year wait"], "points": 60, "tier": "rare" },
+        { "label": "Bournemouth debut season", "aliases": ["bournemouth promotion", "bournemouth debut", "afc bournemouth premier league"], "points": 80, "tier": "deep_cut" },
+        { "label": "Three points for a win introduced era", "aliases": ["three points for a win", "3 points for a win"], "points": 80, "tier": "deep_cut" },
+        { "label": "Last day survival", "aliases": ["last day survival", "great escape", "survival on the last day"], "points": 80, "tier": "deep_cut" },
+        { "label": "Swindon's only Premier League season", "aliases": ["swindon only season", "swindon 1993", "swindon town premier league"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Coventry's 34-year top-flight stay ending", "aliases": ["coventry relegation", "coventry 2001", "sky blues relegation"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

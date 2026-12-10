@@ -206,6 +206,13 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'media',
   },
   {
+    id: 'deltarune',
+    title: 'Deltarune Krillion',
+    href: '/deltarune-krillion',
+    blurb: 'Dark World RPG rarity — characters, locations, items, lore. Fan-made; not affiliated.',
+    kind: 'media',
+  },
+  {
     id: 'sports',
     title: 'Sports Krillion',
     href: '/sports-krillion',
@@ -231,6 +238,20 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     title: 'Soccer Krillion',
     href: '/soccer-krillion',
     blurb: 'Soccer / football rare-answer — clubs, players, positions, tactics, stadiums.',
+    kind: 'sports',
+  },
+  {
+    id: 'premier-league',
+    title: 'Premier League Krillion',
+    href: '/premier-league-krillion',
+    blurb: 'Original PL-flavoured football rarity — clubs, players, managers, records, history. Fan-made.',
+    kind: 'sports',
+  },
+  {
+    id: 'champions-league',
+    title: 'Champions League Krillion',
+    href: '/champions-league-krillion',
+    blurb: 'Original European rarity — winners, finals, legends, managers, formats, history. Fan-made.',
     kind: 'sports',
   },
   {

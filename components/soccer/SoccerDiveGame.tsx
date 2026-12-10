@@ -76,9 +76,18 @@ function RarityMeter({ tier }: { tier: TierId | null }) {
   );
 }
 
+type SoccerChrome = {
+  playId?: string;
+  activeId?: string;
+  title?: string;
+  description?: string;
+};
+
 type Props = {
   /** Server-hydrated pack — skips client loading gate */
   initialPack: PublicDivePack;
+  /** League-facing landings can override lobby chrome (same pack). */
+  chrome?: SoccerChrome;
 };
 
 function emptyRunFromPack(pack: PublicDivePack): DiveRun {
@@ -90,7 +99,13 @@ function emptyRunFromPack(pack: PublicDivePack): DiveRun {
   });
 }
 
-export default function SoccerDiveGame({ initialPack }: Props) {
+export default function SoccerDiveGame({ initialPack, chrome }: Props) {
+  const playId = chrome?.playId ?? 'soc-play';
+  const activeId = chrome?.activeId ?? 'soccer';
+  const introTitle = chrome?.title ?? 'Play Soccer Krillion';
+  const introDescription =
+    chrome?.description ??
+    'Think like a football expert. Find the answers nobody else thinks of. Seven pitch rounds — uncommon correct answers score higher.';
   const [publicPack, setPublicPack] = useState<PublicDivePack>(initialPack);
   const [loadError, setLoadError] = useState<string | null>(null);
 
@@ -349,15 +364,15 @@ export default function SoccerDiveGame({ initialPack }: Props) {
   }
 
   return (
-    <div id="soc-play" className="relative isolate min-h-[100svh] scroll-mt-20 bg-[#06140f] text-white">
+    <div id={playId} className="relative isolate min-h-[100svh] scroll-mt-20 bg-[#06140f] text-white">
       <SoccerAtmosphere variant="page" priority />
 
       <div className="relative z-10">
         <GamePageIntro
           tone="minecraft"
-          activeId="soccer"
-          title="Play Soccer Krillion"
-          description="Think like a football expert. Find the answers nobody else thinks of. Seven pitch rounds — uncommon correct answers score higher."
+          activeId={activeId}
+          title={introTitle}
+          description={introDescription}
         />
 
         <div className="mx-auto w-full max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">

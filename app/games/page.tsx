@@ -157,6 +157,12 @@ const HUB_CARDS = [
     body: 'Seven mysterious rounds, rarity meter, survival ranks. Fan-made — not affiliated with Netflix.',
   },
   {
+    href: '/deltarune-krillion',
+    title: 'Deltarune Krillion',
+    kicker: 'Dark World RPG rarity',
+    body: 'Seven RPG rounds — characters, Dark Worlds, items, enemies, mysteries. Unofficial fan-made.',
+  },
+  {
     href: '/farflung',
     title: 'Farflung',
     kicker: 'Cosmic exploration',
@@ -257,6 +263,18 @@ const HUB_CARDS = [
     title: 'Soccer Krillion',
     kicker: 'Pitch rarity',
     body: 'Soccer clubs, players, positions, tactics — uncommon kicks score more. Chase Soccer Legend.',
+  },
+  {
+    href: '/premier-league-krillion',
+    title: 'Premier League Krillion',
+    kicker: 'Football rarity',
+    body: 'Seven-round football rarity challenge — clubs, players, stadiums, managers, records, PL history. Fan-made.',
+  },
+  {
+    href: '/champions-league-krillion',
+    title: 'Champions League Krillion',
+    kicker: 'European rarity',
+    body: 'Seven-round European football rarity — winners, finals, legends, managers, formats, UCL history. Fan-made.',
   },
   {
     href: '/basketball-krillion',
