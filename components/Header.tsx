@@ -269,11 +269,12 @@ export default function Header() {
       >
         <Link
           href="/"
+          aria-label="KrillionPro home"
           className={`${bodyFont.className} inline-flex shrink-0 items-center gap-2 text-base font-semibold text-slate-800 transition-colors hover:text-slate-950`}
           onClick={() => setOpen(false)}
         >
           <PixelSquidLogo className="w-6 shrink-0 sm:w-7" />
-          <span className="truncate">KrillionPro</span>
+          <span className="hidden truncate sm:inline">KrillionPro</span>
         </Link>
 
         <AnswersProductNav />
@@ -287,7 +288,8 @@ export default function Header() {
           onClick={() => setOpen((v) => !v)}
           className={`${pixelFont.className} ml-auto inline-flex shrink-0 items-center gap-1.5 border border-slate-300 bg-slate-50 px-3 py-1.5 text-[8px] text-slate-700 transition-colors hover:border-slate-400 hover:bg-white sm:text-[9px]`}
         >
-          Krillion Games {open ? '−' : '+'}
+          <span className="sm:hidden">More {open ? '−' : '+'}</span>
+          <span className="hidden sm:inline">Krillion Games {open ? '−' : '+'}</span>
         </button>
 
         {open && (
