@@ -93,6 +93,11 @@ export type AnswersDiveDay = {
   };
   /** Optional Gemini-enriched FAQ copy; falls back to generated FAQs when absent */
   seoFaqs?: AnswersSeoFaqItem[];
+  /**
+   * Optional provenance. `gemini-fallback` means cron auto-created the pack
+   * to keep daily pages live; replace with real Dive data when available.
+   */
+  source?: 'manual' | 'gemini-fallback' | string;
 };
 
 export type AnswersArchiveItem = {

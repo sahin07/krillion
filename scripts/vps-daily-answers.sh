@@ -1,20 +1,21 @@
 #!/usr/bin/env bash
 # Daily Krillion Answers SEO job for a VPS.
 #
-# 1) Requires data/krillion-answers-seo/YYYY-MM-DD.json already present
-# 2) Runs Gemini enrich (hints + FAQ only)
+# 1) If today's JSON is missing → Gemini creates a fallback day pack
+# 2) Gemini enriches hints + FAQ (safe no-op if already good)
 # 3) Rebuilds/restarts Docker so the new day is live
 #
+# You can replace any gemini-fallback JSON later with real Dive data.
+#
 # Setup:
-#   chmod +x scripts/vps-daily-answers.sh
-#   # put GEMINI_API_KEY in .env.local (or .env.production)
-#   crontab -e
-#   15 6 * * * /var/www/krillionpro/scripts/vps-daily-answers.sh >> /var/log/krillion-answers-daily.log 2>&1
+#   chmod +x scripts/vps-daily-answers.sh scripts/install-vps-daily-cron.sh
+#   ./scripts/install-vps-daily-cron.sh
 #
 # Optional env:
-#   DATE=2026-12-11           # override UTC date
-#   SKIP_REBUILD=1           # enrich only
-#   APP_DIR=/path/to/repo    # override repo root
+#   DATE=2026-12-11
+#   SKIP_REBUILD=1
+#   SKIP_GENERATE=1
+#   APP_DIR=/opt/krillionpro
 #   COMPOSE_CMD="docker compose"
 set -euo pipefail
 
@@ -29,12 +30,7 @@ LOG_PREFIX="[vps-daily-answers ${DATE}]"
 
 log() { echo "${LOG_PREFIX} $*"; }
 
-if [[ ! -f "$DAY_FILE" ]]; then
-  log "SKIP — missing ${DAY_FILE}. Add the day pack first, then re-run."
-  exit 0
-fi
-
-# Load secrets for the enrich script (does not export into docker build unless compose env_file is set)
+# Load secrets
 if [[ -f .env.local ]]; then
   set -a
   # shellcheck disable=SC1091
@@ -53,20 +49,42 @@ if [[ -z "${GEMINI_API_KEY:-}" || "${GEMINI_API_KEY}" == "MY_GEMINI_API_KEY" ]];
 fi
 
 if ! command -v node >/dev/null 2>&1; then
-  log "ERROR — node not found on host. Install Node 20+ or run enrich inside a Node container."
+  log "ERROR — node not found on host. Install Node 20+."
   exit 1
 fi
 
-log "Enriching ${DAY_FILE}"
+# Ensure Gemini SDK is available on the host for scripts
+if [[ ! -d node_modules/@google/genai ]]; then
+  log "Installing npm dependencies for host scripts…"
+  npm ci --omit=dev
+fi
+
+if [[ ! -f "$DAY_FILE" ]]; then
+  if [[ "${SKIP_GENERATE:-0}" == "1" ]]; then
+    log "SKIP — missing ${DAY_FILE} and SKIP_GENERATE=1"
+    exit 0
+  fi
+  log "No day file — generating Gemini fallback pack"
+  node scripts/generate-answers-seo-day.mjs "$DATE"
+else
+  log "Day file exists — ${DAY_FILE}"
+fi
+
+if [[ ! -f "$DAY_FILE" ]]; then
+  log "ERROR — day file still missing after generate"
+  exit 1
+fi
+
+log "Enriching hints/FAQ"
 node scripts/enrich-answers-seo-day.mjs "$DATE"
 
 if [[ "${SKIP_REBUILD:-0}" == "1" ]]; then
-  log "SKIP_REBUILD=1 — enrich done, not rebuilding Docker."
+  log "SKIP_REBUILD=1 — generate/enrich done, not rebuilding Docker."
   exit 0
 fi
 
 if ! command -v docker >/dev/null 2>&1; then
-  log "ERROR — docker not found; enrich finished but app was not rebuilt."
+  log "ERROR — docker not found; content ready but app was not rebuilt."
   exit 1
 fi
 

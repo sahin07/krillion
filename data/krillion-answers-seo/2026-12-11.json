@@ -1,0 +1,784 @@
+{
+  "date": "2026-12-11",
+  "diveNumber": 149,
+  "updatedAt": "2026-12-10T14:30:33.622Z",
+  "source": "gemini-fallback",
+  "totals": {
+    "answersIndexed": 80,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d149-p1",
+      "prompt": "Name a musical instrument played by blowing air into it",
+      "slug": "name-a-musical-instrument-played-by-blowing-air-into-it",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Guitar",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Didgeridoo",
+        "note": "An ancient wind instrument developed by Indigenous Australians from northern Australia."
+      },
+      "deepCutBackup": {
+        "label": "Bassoon"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Watch out for string instruments. This prompt starts with the letter F."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "It is a 5-letter word commonly found in marching bands and orchestras."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "It starts with F and ends with E."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Didgeridoo",
+              "note": "An ancient wind instrument developed by Indigenous Australians from northern Australia."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            {
+              "label": "English horn"
+            },
+            {
+              "label": "Bagpipes"
+            },
+            {
+              "label": "Piccolo"
+            },
+            {
+              "label": "Tuba"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Saxophone"
+            },
+            {
+              "label": "Clarinet"
+            },
+            {
+              "label": "Trombone"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Flute"
+            },
+            {
+              "label": "Trumpet"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Guitar"
+            },
+            {
+              "label": "Piano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d149-p2",
+      "prompt": "Name a tree that loses its leaves in autumn",
+      "slug": "name-a-tree-that-loses-its-leaves-in-autumn",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Pine tree",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Ginkgo biloba",
+        "note": "A living fossil tree species native to China with unique fan-shaped leaves."
+      },
+      "deepCutBackup": {
+        "label": "Sycamore"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Remember, evergreens keep their needles. This prompt starts with M."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "This deciduous tree is famous for its sweet syrup."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "It starts with M and ends with E."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Ginkgo biloba",
+              "note": "A living fossil tree species native to China with unique fan-shaped leaves."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Hornbeam"
+            },
+            {
+              "label": "Sweetgum"
+            },
+            {
+              "label": "Larch"
+            },
+            {
+              "label": "Boxelder"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Elm"
+            },
+            {
+              "label": "Willow"
+            },
+            {
+              "label": "Ash"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Maple"
+            },
+            {
+              "label": "Oak"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Pine"
+            },
+            {
+              "label": "Palm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d149-p3",
+      "prompt": "Name a unit of measurement for distance",
+      "slug": "name-a-unit-of-measurement-for-distance",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Kilogram",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Parsec",
+        "note": "Equal to about 3.26 light-years, used by astronomers to measure vast cosmic distances."
+      },
+      "deepCutBackup": {
+        "label": "Furlong"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid units of weight. This prompt starts with M."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "It is a standard metric unit equal to one thousand meters."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "It starts with K and ends with R."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Parsec",
+              "note": "Equal to about 3.26 light-years, used by astronomers to measure vast cosmic distances."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Nautical mile"
+            },
+            {
+              "label": "League"
+            },
+            {
+              "label": "Astronomical unit"
+            },
+            {
+              "label": "Cubit"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Centimeter"
+            },
+            {
+              "label": "Millimeter"
+            },
+            {
+              "label": "Yard"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Kilometer"
+            },
+            {
+              "label": "Mile"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Kilogram"
+            },
+            {
+              "label": "Second"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d149-p4",
+      "prompt": "Name a mammal that can fly",
+      "slug": "name-a-mammal-that-can-fly",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Penguin",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Kicking flying fox",
+        "note": "A massive fruit bat species found in tropical regions of Oceania and Asia."
+      },
+      "deepCutBackup": {
+        "label": "Vampire bat"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Penguins are birds that swim, not mammals. This prompt starts with B."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "A nocturnal creature that hangs upside down to rest."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "It starts with B and ends with T."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Kicking flying fox",
+              "note": "A massive fruit bat species found in tropical regions of Oceania and Asia."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Flying squirrel"
+            },
+            {
+              "label": "Sugar glider"
+            },
+            {
+              "label": "Colugo"
+            },
+            {
+              "label": "Bumblebee bat"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Fruit bat"
+            },
+            {
+              "label": "Microbat"
+            },
+            {
+              "label": "Megabat"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Bat"
+            },
+            {
+              "label": "Flying fox"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Penguin"
+            },
+            {
+              "label": "Ostrich"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d149-p5",
+      "prompt": "Name a planet in our solar system",
+      "slug": "name-a-planet-in-our-solar-system",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Sun",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Haumea",
+        "note": "Though a dwarf planet in the Kuiper belt, it has a fascinating elongated shape and rings."
+      },
+      "deepCutBackup": {
+        "label": "Neptune"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "The Sun is a star, not a planet. This prompt starts with M."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "The red planet named after the Roman god of war."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "It starts with M and ends with S."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Haumea",
+              "note": "Though a dwarf planet in the Kuiper belt, it has a fascinating elongated shape and rings."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Ceres"
+            },
+            {
+              "label": "Makemake"
+            },
+            {
+              "label": "Uranus"
+            },
+            {
+              "label": "Mercury"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Saturn"
+            },
+            {
+              "label": "Pluto"
+            },
+            {
+              "label": "Jupiter"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Mars"
+            },
+            {
+              "label": "Venus"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Sun"
+            },
+            {
+              "label": "Moon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d149-p6",
+      "prompt": "Name a tool used for woodworking",
+      "slug": "name-a-tool-used-for-woodworking",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Stethoscope",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Adze",
+        "note": "An ancient cutting tool similar to an axe but with a curved blade set at a right angle."
+      },
+      "deepCutBackup": {
+        "label": "Router"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Medical instruments don't belong here. This prompt starts with C."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "A hand tool with a sharp edge used for carving or cutting away small amounts of wood."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "It starts with C and ends with L."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Adze",
+              "note": "An ancient cutting tool similar to an axe but with a curved blade set at a right angle."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            {
+              "label": "Spokeshave"
+            },
+            {
+              "label": "Hand plane"
+            },
+            {
+              "label": "Copingsaw"
+            },
+            {
+              "label": "Mallet"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            {
+              "label": "Chisel"
+            },
+            {
+              "label": "Clamp"
+            },
+            {
+              "label": "Sander"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Saw"
+            },
+            {
+              "label": "Hammer"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Stethoscope"
+            },
+            {
+              "label": "Wrench"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d149-p7",
+      "prompt": "Name an ocean on Earth",
+      "slug": "name-an-ocean-on-earth",
+      "acceptedCount": 8,
+      "gemCount": 1,
+      "commonTrap": {
+        "label": "Mediterranean Sea",
+        "points": 10,
+        "tier": "plankton"
+      },
+      "gem": {
+        "label": "Southern Ocean",
+        "note": "Also known as the Antarctic Ocean, officially recognized as the fifth global ocean."
+      },
+      "deepCutBackup": {
+        "label": "Arctic Ocean"
+      },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Seas are smaller than oceans. This prompt starts with I."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "A vast body of salt water named after a major Asian country."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "It starts with I and ends with N."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Southern Ocean",
+              "note": "Also known as the Antarctic Ocean, officially recognized as the fifth global ocean."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Southern Ocean"
+            },
+            {
+              "label": "Arctic Ocean"
+            }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Indian Ocean"
+            }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Atlantic Ocean"
+            },
+            {
+              "label": "Pacific Ocean"
+            }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Mediterranean Sea"
+            },
+            {
+              "label": "Caribbean Sea"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What is Krillion Answers Dive 149?",
+      "answer": "Dive 149 is our temporary ranking-maintenance pack for December 11, 2026, featuring family-friendly trivia prompts and tiered answers."
+    },
+    {
+      "question": "How do Krillion Answers point tiers work?",
+      "answer": "Points range from ultra-rare 'one_in_a_krillion' picks down to common 'plankton' traps, rewarding both niche knowledge and broad word association."
+    },
+    {
+      "question": "Can I replace these fallback SEO prompts later?",
+      "answer": "Yes, site owners can swap out these temporary ranking packs with custom Dive data whenever they are ready."
+    },
+    {
+      "question": "Are the answers family-friendly?",
+      "answer": "All trivia answers in Dive 149 are curated to be completely safe, educational, and fun for players of all ages."
+    },
+    {
+      "question": "What makes a 'gem' answer special in Krillion Answers?",
+      "answer": "Gems are obscure, highly specific 100-point trivia picks accompanied by an interesting historical or scientific note."
+    },
+    {
+      "question": "How do progressive hints help players?",
+      "answer": "The three-tier hint system gradually reveals trap warnings, word lengths, and starting or ending letters without instantly giving away the answer."
+    }
+  ]
+}

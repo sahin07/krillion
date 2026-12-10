@@ -9,6 +9,7 @@
     "lint": "eslint .",
     "clean": "next clean",
     "enrich:answers-seo": "node scripts/enrich-answers-seo-day.mjs",
+    "generate:answers-seo": "node scripts/generate-answers-seo-day.mjs",
     "vps:daily-answers": "bash scripts/vps-daily-answers.sh",
     "vps:install-cron": "bash scripts/install-vps-daily-cron.sh"
   },
