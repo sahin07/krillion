@@ -101,7 +101,7 @@ export default function VariantDailyGame() {
 
   const [phase, setPhase] = useState<DivePhase>('lobby');
   const [answer, setAnswer] = useState('');
-  const [secondsLeft, setSecondsLeft] = useState(VARIANT_DAILY_CONFIG.promptSeconds);
+  const [secondsLeft, setSecondsLeft] = useState<number>(VARIANT_DAILY_CONFIG.promptSeconds);
   const [lastResult, setLastResult] = useState<PromptResult | null>(null);
   const [meterTier, setMeterTier] = useState<TierId | null>(null);
   const [processing, setProcessing] = useState(false);
