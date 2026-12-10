@@ -14,7 +14,7 @@ export type AnswersProductPill = {
   active?: boolean;
 };
 
-/** Horizontal product pills in the site header on answers pages. */
+/** Horizontal product pills in the site header (global). */
 export const ANSWERS_PRODUCT_PILLS: AnswersProductPill[] = [
   { id: 'dive', label: "Today's Dive", href: '/daily-challenge' },
   { id: 'hints', label: 'Daily Hints', href: '/guides/answers-today' },
