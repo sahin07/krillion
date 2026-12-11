@@ -10,6 +10,15 @@ import {
   listArchiveQuestions,
 } from '@/lib/archive/catalog';
 import { DAILY_ARCHIVE_DAYS, listDailyArchiveItems } from '@/lib/dive/daily';
+import {
+  loadAnswersArchive,
+  loadLatestAnswersDay,
+} from '@/lib/krillion-answers-seo/catalog';
+import {
+  answersArchivePath,
+  answersDayPath,
+  answersTodayPath,
+} from '@/lib/krillion-answers-seo/urls';
 import { bodyFont, displayFont, pixelFont } from '@/lib/fonts';
 import { SITE_CONFIG } from '@/lib/site-data';
 
@@ -90,6 +99,8 @@ export default function KrillionArchivePage() {
   const { today, items } = listDailyArchiveItems(DAILY_ARCHIVE_DAYS);
   const questions = listArchiveQuestions();
   const recentQuestions = questions.slice(0, 8);
+  const answersToday = loadLatestAnswersDay();
+  const answersArchive = loadAnswersArchive().slice(0, 5);
 
   const faqJsonLd = {
     '@context': 'https://schema.org',
@@ -160,6 +171,12 @@ export default function KrillionArchivePage() {
                 Explore Archive
               </a>
               <a
+                href="#answers-today"
+                className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-bold text-slate-100 hover:border-cyan-300/50`}
+              >
+                Answers Today
+              </a>
+              <a
                 href="#browse-questions"
                 className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-bold text-slate-100 hover:border-cyan-300/50`}
               >
@@ -194,12 +211,125 @@ export default function KrillionArchivePage() {
               </li>
             </ul>
             <p className={`${bodyFont.className} mt-4 text-sm text-slate-400`}>
-              Looking for spoilers? See{' '}
+              Looking for fair-play hints only? See{' '}
               <Link href="/guides/answers-today" className="font-semibold text-cyan-300 hover:underline">
-                Answers today (hints only)
+                Answers today (hints)
+              </Link>
+              . For today’s dive sheet and past answer days, use{' '}
+              <Link
+                href={answersTodayPath()}
+                className="font-semibold text-cyan-300 hover:underline"
+              >
+                Krillion Answers Today
               </Link>{' '}
-              — we still will not publish answer dumps.
+              below.
             </p>
+          </section>
+
+          {/* Krillion Answers Today */}
+          <section
+            id="answers-today"
+            aria-labelledby="answers-today-heading"
+            className="mt-14 scroll-mt-24"
+          >
+            <h2
+              id="answers-today-heading"
+              className={`${displayFont.className} text-2xl font-bold text-white sm:text-3xl`}
+            >
+              Krillion Answers Today
+            </h2>
+            <p className={`${bodyFont.className} mt-3 max-w-2xl text-base text-slate-300`}>
+              Jump to today’s Daily Dive answer sheet, browse recent answer days, or open the
+              answers hub. Pair with the prompt archive above when you want questions without
+              leaving the archive flow.
+            </p>
+
+            <div className="mt-8 overflow-hidden rounded-2xl border border-cyan-400/35 bg-[#07101f] shadow-[0_12px_40px_rgba(0,0,0,0.45)]">
+              <div className="border-b border-cyan-400/20 bg-gradient-to-r from-cyan-500/15 to-transparent px-5 py-5 sm:px-6">
+                <p
+                  className={`${pixelFont.className} text-[8px] uppercase tracking-[0.18em] text-cyan-300`}
+                >
+                  Answers product · UTC
+                </p>
+                {answersToday ? (
+                  <>
+                    <h3 className={`${displayFont.className} mt-2 text-xl font-bold text-white`}>
+                      Dive #{answersToday.diveNumber} · {answersToday.date}
+                    </h3>
+                    <p className={`${bodyFont.className} mt-2 text-sm text-slate-300`}>
+                      {answersToday.totals.promptCount} prompts ·{' '}
+                      {answersToday.totals.answersIndexed} answers indexed
+                    </p>
+                  </>
+                ) : (
+                  <h3 className={`${displayFont.className} mt-2 text-xl font-bold text-white`}>
+                    Krillion Answers Today
+                  </h3>
+                )}
+                <div className="mt-5 flex flex-wrap gap-3">
+                  <Link
+                    href={answersTodayPath()}
+                    className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border-2 border-cyan-300/70 bg-gradient-to-r from-cyan-500 to-blue-900 px-6 py-2.5 text-sm font-bold text-white`}
+                  >
+                    Open Answers Today →
+                  </Link>
+                  <Link
+                    href={answersArchivePath()}
+                    className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-semibold text-slate-100 hover:border-cyan-300/50`}
+                  >
+                    Answers archive
+                  </Link>
+                  <Link
+                    href="/krillion-answers"
+                    className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-semibold text-slate-100 hover:border-cyan-300/50`}
+                  >
+                    Answers hub
+                  </Link>
+                  <Link
+                    href="/guides/answers-today"
+                    className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-semibold text-slate-100 hover:border-cyan-300/50`}
+                  >
+                    Hints only
+                  </Link>
+                </div>
+              </div>
+
+              {answersArchive.length > 0 ? (
+                <div className="px-5 py-5 sm:px-6">
+                  <h3 className={`${displayFont.className} text-lg font-bold text-white`}>
+                    Recent answer days
+                  </h3>
+                  <ul className="mt-4 space-y-2">
+                    {answersArchive.map((day) => (
+                      <li key={day.date}>
+                        <Link
+                          href={answersDayPath(day.date)}
+                          className={`${bodyFont.className} flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-sm text-slate-200 transition-colors hover:border-cyan-400/40 hover:text-white`}
+                        >
+                          <span>
+                            <span className="font-semibold text-white">{day.date}</span>
+                            <span className="ml-2 text-slate-400">Dive #{day.diveNumber}</span>
+                          </span>
+                          <span className="text-cyan-300/90">
+                            {day.promptCount} prompts · {day.answersIndexed} answers
+                          </span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className={`${bodyFont.className} mt-4 text-sm text-slate-400`}>
+                    Full calendar and search live on{' '}
+                    <Link
+                      href={answersTodayPath()}
+                      className="font-semibold text-cyan-300 hover:underline"
+                    >
+                      Krillion Answers Today
+                    </Link>
+                    .
+                  </p>
+                </div>
+              ) : null}
+            </div>
           </section>
 
           {/* Search + daily list */}
