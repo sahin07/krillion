@@ -1,0 +1,119 @@
+{
+  "id": "east-asian-food-1",
+  "title": "East Asian Food Krillion · Regional Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "eaf-1-p1",
+      "prompt": "Name a Japanese noodle dish",
+      "answers": [
+        { "label": "Ramen", "aliases": ["ramen"], "points": 10, "tier": "plankton" },
+        { "label": "Udon", "aliases": ["udon"], "points": 10, "tier": "plankton" },
+        { "label": "Soba", "aliases": ["soba", "buckwheat noodles"], "points": 20, "tier": "too_clever" },
+        { "label": "Yakisoba", "aliases": ["yakisoba"], "points": 20, "tier": "too_clever" },
+        { "label": "Somen", "aliases": ["somen", "sōmen"], "points": 40, "tier": "schooler" },
+        { "label": "Tsukemen", "aliases": ["tsukemen", "dipping ramen"], "points": 40, "tier": "schooler" },
+        { "label": "Hiyashi chuka", "aliases": ["hiyashi chuka", "hiyashi chuuka", "cold chinese noodles"], "points": 60, "tier": "rare" },
+        { "label": "Houtou", "aliases": ["houtou", "hōtō", "yamanashi houtou"], "points": 80, "tier": "deep_cut" },
+        { "label": "Kishimen", "aliases": ["kishimen", "nagoya kishimen"], "points": 80, "tier": "deep_cut" },
+        { "label": "Inaniwa udon", "aliases": ["inaniwa udon", "inaniwa"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eaf-1-p2",
+      "prompt": "Name a Korean street food or snack",
+      "answers": [
+        { "label": "Tteokbokki", "aliases": ["tteokbokki", "topokki", "ddeokbokki", "spicy rice cakes"], "points": 10, "tier": "plankton" },
+        { "label": "Korean corn dog", "aliases": ["korean corn dog", "corn dog", "hot dog"], "points": 10, "tier": "plankton" },
+        { "label": "Hotteok", "aliases": ["hotteok", "korean pancake", "sweet pancake"], "points": 20, "tier": "too_clever" },
+        { "label": "Odeng", "aliases": ["odeng", "eomuk", "fish cake skewer"], "points": 20, "tier": "too_clever" },
+        { "label": "Bungeoppang", "aliases": ["bungeoppang", "fish-shaped pastry", "tai yaki korean"], "points": 40, "tier": "schooler" },
+        { "label": "Gyeranppang", "aliases": ["gyeranppang", "egg bread"], "points": 40, "tier": "schooler" },
+        { "label": "Twigim", "aliases": ["twigim", "korean fried snacks"], "points": 60, "tier": "rare" },
+        { "label": "Kkochi", "aliases": ["kkochi", "skewers", "dak kkochi"], "points": 60, "tier": "rare" },
+        { "label": "Hoppang", "aliases": ["hoppang", "steamed bun snack"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gukhwappang", "aliases": ["gukhwappang", "chrysanthemum bread"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eaf-1-p3",
+      "prompt": "Name a Chinese dumpling or wrapped bite",
+      "answers": [
+        { "label": "Dumpling", "aliases": ["dumpling", "dumplings", "jiaozi"], "points": 10, "tier": "plankton" },
+        { "label": "Soup dumpling", "aliases": ["soup dumpling", "xiaolongbao", "xiao long bao", "xlb"], "points": 10, "tier": "plankton" },
+        { "label": "Wonton", "aliases": ["wonton", "wanton", "hundun"], "points": 20, "tier": "too_clever" },
+        { "label": "Potsticker", "aliases": ["potsticker", "pot stickers", "guotie"], "points": 20, "tier": "too_clever" },
+        { "label": "Shumai", "aliases": ["shumai", "siu mai", "shaomai"], "points": 40, "tier": "schooler" },
+        { "label": "Har gow", "aliases": ["har gow", "har gau", "shrimp dumpling"], "points": 40, "tier": "schooler" },
+        { "label": "Shengjianbao", "aliases": ["shengjianbao", "sheng jian bao", "pan-fried bun"], "points": 60, "tier": "rare" },
+        { "label": "Tangbao", "aliases": ["tangbao", "soup bun"], "points": 60, "tier": "rare" },
+        { "label": "Zongzi", "aliases": ["zongzi", "sticky rice dumpling", "bamboo leaf dumpling"], "points": 80, "tier": "deep_cut" },
+        { "label": "Guotie from Tianjin", "aliases": ["guotie", "tianjin guotie"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eaf-1-p4",
+      "prompt": "Name an East Asian fermented food",
+      "answers": [
+        { "label": "Kimchi", "aliases": ["kimchi"], "points": 10, "tier": "plankton" },
+        { "label": "Miso", "aliases": ["miso", "miso paste"], "points": 10, "tier": "plankton" },
+        { "label": "Soy sauce", "aliases": ["soy sauce", "shoyu", "soya sauce"], "points": 20, "tier": "too_clever" },
+        { "label": "Natto", "aliases": ["natto", "nattō"], "points": 20, "tier": "too_clever" },
+        { "label": "Doenjang", "aliases": ["doenjang", "korean soybean paste"], "points": 40, "tier": "schooler" },
+        { "label": "Gochujang", "aliases": ["gochujang", "korean chili paste"], "points": 40, "tier": "schooler" },
+        { "label": "Doubanjiang", "aliases": ["doubanjiang", "douban jiang", "chili bean paste", "pixian"], "points": 60, "tier": "rare" },
+        { "label": "Pickled radish", "aliases": ["pickled radish", "danmuji", "takuan", "yellow pickled radish"], "points": 60, "tier": "rare" },
+        { "label": "Suan cai", "aliases": ["suan cai", "suancai", "chinese sauerkraut"], "points": 80, "tier": "deep_cut" },
+        { "label": "Meigan cai", "aliases": ["meigan cai", "mei gan cai", "dried mustard greens"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eaf-1-p5",
+      "prompt": "Name a rice dish from East Asia",
+      "answers": [
+        { "label": "Fried rice", "aliases": ["fried rice", "chinese fried rice"], "points": 10, "tier": "plankton" },
+        { "label": "Sushi", "aliases": ["sushi", "nigiri", "maki"], "points": 10, "tier": "plankton" },
+        { "label": "Bibimbap", "aliases": ["bibimbap", "bi bim bap"], "points": 20, "tier": "too_clever" },
+        { "label": "Onigiri", "aliases": ["onigiri", "rice ball", "omusubi"], "points": 20, "tier": "too_clever" },
+        { "label": "Donburi", "aliases": ["donburi", "don", "rice bowl"], "points": 40, "tier": "schooler" },
+        { "label": "Clay pot rice", "aliases": ["clay pot rice", "bo zai fan", "rice casserole"], "points": 40, "tier": "schooler" },
+        { "label": "Omurice", "aliases": ["omurice", "omu rice", "omelette rice"], "points": 60, "tier": "rare" },
+        { "label": "Gimbap", "aliases": ["gimbap", "kimbap", "korean seaweed rice"], "points": 60, "tier": "rare" },
+        { "label": "Ochazuke", "aliases": ["ochazuke", "chazuke", "tea over rice"], "points": 80, "tier": "deep_cut" },
+        { "label": "Nurungji", "aliases": ["nurungji", "scorched rice", "sungnyung"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eaf-1-p6",
+      "prompt": "Name a Taiwanese or regional East Asian specialty dish",
+      "answers": [
+        { "label": "Beef noodle soup", "aliases": ["beef noodle soup", "taiwanese beef noodle", "niu rou mian"], "points": 10, "tier": "plankton" },
+        { "label": "Xiaolongbao", "aliases": ["xiaolongbao", "soup dumpling", "xlb"], "points": 10, "tier": "plankton" },
+        { "label": "Stinky tofu", "aliases": ["stinky tofu", "chou doufu", "chou tofu"], "points": 20, "tier": "too_clever" },
+        { "label": "Lu rou fan", "aliases": ["lu rou fan", "braised pork rice", "minced pork rice"], "points": 20, "tier": "too_clever" },
+        { "label": "Gua bao", "aliases": ["gua bao", "pork belly bun", "taiwanese hamburger"], "points": 40, "tier": "schooler" },
+        { "label": "Oyster omelette", "aliases": ["oyster omelette", "o-a-jian", "oyster pancake"], "points": 40, "tier": "schooler" },
+        { "label": "Three cup chicken", "aliases": ["three cup chicken", "san bei ji", "sanbeiji"], "points": 60, "tier": "rare" },
+        { "label": "Intestine noodle soup", "aliases": ["intestine noodle", "da chang mian", "large intestine noodles"], "points": 60, "tier": "rare" },
+        { "label": "A-gei", "aliases": ["a-gei", "agei", "tamsui a-gei"], "points": 80, "tier": "deep_cut" },
+        { "label": "Wheel cake", "aliases": ["wheel cake", "che lun bing", "imagawayaki taiwan"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eaf-1-p7",
+      "prompt": "Name an East Asian cooking technique or kitchen method",
+      "answers": [
+        { "label": "Stir-fry", "aliases": ["stir-fry", "stir fry", "stirfried", "chao"], "points": 10, "tier": "plankton" },
+        { "label": "Steam", "aliases": ["steam", "steaming", "steamed"], "points": 10, "tier": "plankton" },
+        { "label": "Deep-fry", "aliases": ["deep-fry", "deep fry", "tempura style"], "points": 20, "tier": "too_clever" },
+        { "label": "Braise", "aliases": ["braise", "braising", "hong shao", "red braise"], "points": 20, "tier": "too_clever" },
+        { "label": "Hot pot", "aliases": ["hot pot", "huoguo", "shabu shabu"], "points": 40, "tier": "schooler" },
+        { "label": "Char siu roast", "aliases": ["char siu", "cha shao", "barbecue roast"], "points": 40, "tier": "schooler" },
+        { "label": "Velveting", "aliases": ["velveting", "velvet", "velvet meat"], "points": 60, "tier": "rare" },
+        { "label": "Smoke roasting", "aliases": ["smoke roasting", "camphor tea smoking", "smoked duck"], "points": 60, "tier": "rare" },
+        { "label": "Clay pot cooking", "aliases": ["clay pot", "sand pot", "donabe"], "points": 80, "tier": "deep_cut" },
+        { "label": "Katsuobushi shaving", "aliases": ["katsuobushi", "bonito flake shaving", "kezuri"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

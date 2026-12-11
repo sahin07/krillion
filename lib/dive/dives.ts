@@ -36,6 +36,8 @@ import { getChristmasPackById } from '@/lib/dive/christmas';
 import { getBaseballPackById } from '@/lib/dive/baseball';
 import { getDeltarunePackById } from '@/lib/dive/deltarune';
 import { getMarvelPackById } from '@/lib/dive/marvel';
+import { getEastAsianFoodPackById } from '@/lib/dive/east-asian-food';
+import { getEastAsianFoodOrDrinkPackById } from '@/lib/dive/east-asian-food-or-drink';
 import { getVariantDailyPackById } from '@/lib/dive/variant-daily';
 
 import classic1 from '@/data/dives/classic-1.json';
@@ -149,6 +151,10 @@ export function resolvePackById(id: string): DivePack | null {
   if (deltarune) return deltarune;
   const marvel = getMarvelPackById(id);
   if (marvel) return marvel;
+  const eastAsianFood = getEastAsianFoodPackById(id);
+  if (eastAsianFood) return eastAsianFood;
+  const eastAsianFoodOrDrink = getEastAsianFoodOrDrinkPackById(id);
+  if (eastAsianFoodOrDrink) return eastAsianFoodOrDrink;
   return getVariantDailyPackById(id);
 }
 

@@ -287,6 +287,23 @@ export default function FoodSeoArticle() {
           </h3>
           <ul className={`${bodyFont.className} mt-4 space-y-2 text-base text-slate-300`}>
             <li>
+              <Link
+                href="/asian-food-krillion"
+                className="font-semibold text-lime-300 hover:underline"
+              >
+                Asian Food Krillion hub
+              </Link>{' '}
+              — regional Asian food challenges
+            </li>
+            <li>
+              <Link
+                href="/east-asian-food-krillion"
+                className="font-semibold text-lime-300 hover:underline"
+              >
+                East Asian Food Krillion
+              </Link>
+            </li>
+            <li>
               <Link href="/movies-krillion" className="font-semibold text-lime-300 hover:underline">
                 Movies Krillion
               </Link>

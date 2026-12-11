@@ -241,6 +241,24 @@ const HUB_CARDS = [
     body: 'Directors, films, genres, craft — uncommon cuts score more. Chase Movies Legend.',
   },
   {
+    href: '/asian-food-krillion',
+    title: 'Asian Food Krillion',
+    kicker: 'Food directory',
+    body: 'Browse Asian food rarity games — East Asian Food, Food or Drink, and more as they launch.',
+  },
+  {
+    href: '/east-asian-food-krillion',
+    title: 'East Asian Food Krillion',
+    kicker: 'Regional food',
+    body: 'Japanese, Korean, Chinese, Taiwanese food rarity — seven rounds, uncommon plates score more.',
+  },
+  {
+    href: '/east-asian-food-or-drink-krillion',
+    title: 'East Asian Food or Drink Krillion',
+    kicker: 'Food + drink',
+    body: 'Teas, sodas, desserts, snacks — mixed East Asian food-or-drink rarity dive.',
+  },
+  {
     href: '/food-krillion',
     title: 'Food Krillion',
     kicker: 'Kitchen rarity',

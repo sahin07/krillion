@@ -42,6 +42,13 @@ export const RELATED_GAMES: RelatedGameLink[] = [
   { id: 'space', label: 'Space Krillion', href: '/space-krillion' },
   { id: 'movies', label: 'Movies Krillion', href: '/movies-krillion' },
   { id: 'food', label: 'Food Krillion', href: '/food-krillion' },
+  { id: 'asian-food', label: 'Asian Food Krillion', href: '/asian-food-krillion' },
+  { id: 'east-asian-food', label: 'East Asian Food Krillion', href: '/east-asian-food-krillion' },
+  {
+    id: 'east-asian-food-or-drink',
+    label: 'East Asian Food or Drink',
+    href: '/east-asian-food-or-drink-krillion',
+  },
   { id: 'history', label: 'History Krillion', href: '/history-krillion' },
   { id: 'music', label: 'Music Krillion', href: '/music-krillion' },
   { id: 'gridiron', label: 'Gridiron Krillion', href: '/gridiron-krillion' },

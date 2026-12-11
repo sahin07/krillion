@@ -45,6 +45,8 @@ const VARIANT_LINKS = [
   { label: 'Medical Krillion', href: '/medical-krillion' },
   { label: 'Space Krillion', href: '/space-krillion' },
   { label: 'Movies Krillion', href: '/movies-krillion' },
+  { label: 'Asian Food Krillion', href: '/asian-food-krillion' },
+  { label: 'East Asian Food Krillion', href: '/east-asian-food-krillion' },
   { label: 'Food Krillion', href: '/food-krillion' },
   { label: 'History Krillion', href: '/history-krillion' },
   { label: 'Music Krillion', href: '/music-krillion' },

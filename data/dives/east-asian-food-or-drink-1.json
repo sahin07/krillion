@@ -1,0 +1,119 @@
+{
+  "id": "east-asian-food-or-drink-1",
+  "title": "East Asian Food or Drink Krillion · Mixed Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "eafd-1-p1",
+      "prompt": "Name an East Asian food or drink",
+      "answers": [
+        { "label": "Ramen", "aliases": ["ramen"], "points": 10, "tier": "plankton" },
+        { "label": "Sushi", "aliases": ["sushi", "nigiri", "maki"], "points": 10, "tier": "plankton" },
+        { "label": "Kimchi", "aliases": ["kimchi"], "points": 20, "tier": "too_clever" },
+        { "label": "Bubble tea", "aliases": ["bubble tea", "boba", "pearl milk tea", "boba tea"], "points": 20, "tier": "too_clever" },
+        { "label": "Hot pot", "aliases": ["hot pot", "huoguo", "hotpot"], "points": 40, "tier": "schooler" },
+        { "label": "Matcha", "aliases": ["matcha", "matcha latte"], "points": 40, "tier": "schooler" },
+        { "label": "Gua bao", "aliases": ["gua bao", "pork belly bun", "taiwanese hamburger"], "points": 60, "tier": "rare" },
+        { "label": "Sikhye", "aliases": ["sikhye", "sweet rice drink"], "points": 60, "tier": "rare" },
+        { "label": "Amazake", "aliases": ["amazake", "sweet sake"], "points": 80, "tier": "deep_cut" },
+        { "label": "Injeolmi", "aliases": ["injeolmi", "korean rice cake"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eafd-1-p2",
+      "prompt": "Name a Japanese noodle dish",
+      "answers": [
+        { "label": "Ramen", "aliases": ["ramen"], "points": 10, "tier": "plankton" },
+        { "label": "Udon", "aliases": ["udon"], "points": 10, "tier": "plankton" },
+        { "label": "Soba", "aliases": ["soba", "buckwheat noodles"], "points": 20, "tier": "too_clever" },
+        { "label": "Yakisoba", "aliases": ["yakisoba"], "points": 20, "tier": "too_clever" },
+        { "label": "Somen", "aliases": ["somen", "sōmen"], "points": 40, "tier": "schooler" },
+        { "label": "Tsukemen", "aliases": ["tsukemen", "dipping ramen"], "points": 40, "tier": "schooler" },
+        { "label": "Hiyashi chuka", "aliases": ["hiyashi chuka", "hiyashi chuuka"], "points": 60, "tier": "rare" },
+        { "label": "Kishimen", "aliases": ["kishimen", "nagoya kishimen"], "points": 80, "tier": "deep_cut" },
+        { "label": "Houtou", "aliases": ["houtou", "hōtō"], "points": 80, "tier": "deep_cut" },
+        { "label": "Inaniwa udon", "aliases": ["inaniwa udon", "inaniwa"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eafd-1-p3",
+      "prompt": "Name a Chinese dumpling or wrapped bite",
+      "answers": [
+        { "label": "Dumpling", "aliases": ["dumpling", "dumplings", "jiaozi"], "points": 10, "tier": "plankton" },
+        { "label": "Wonton", "aliases": ["wonton", "wanton", "hundun"], "points": 10, "tier": "plankton" },
+        { "label": "Baozi", "aliases": ["baozi", "bao", "steamed bun"], "points": 20, "tier": "too_clever" },
+        { "label": "Soup dumpling", "aliases": ["soup dumpling", "xiaolongbao", "xiao long bao", "xlb"], "points": 20, "tier": "too_clever" },
+        { "label": "Shumai", "aliases": ["shumai", "siu mai", "shaomai"], "points": 40, "tier": "schooler" },
+        { "label": "Har gow", "aliases": ["har gow", "har gau", "shrimp dumpling"], "points": 40, "tier": "schooler" },
+        { "label": "Shengjianbao", "aliases": ["shengjianbao", "sheng jian bao", "pan-fried bun"], "points": 60, "tier": "rare" },
+        { "label": "Tangbao", "aliases": ["tangbao", "soup bun"], "points": 60, "tier": "rare" },
+        { "label": "Zongzi", "aliases": ["zongzi", "sticky rice dumpling"], "points": 80, "tier": "deep_cut" },
+        { "label": "Guotie", "aliases": ["guotie", "potsticker", "pot stickers"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eafd-1-p4",
+      "prompt": "Name a Korean street food or snack",
+      "answers": [
+        { "label": "Tteokbokki", "aliases": ["tteokbokki", "topokki", "ddeokbokki", "spicy rice cakes"], "points": 10, "tier": "plankton" },
+        { "label": "Korean corn dog", "aliases": ["korean corn dog", "corn dog"], "points": 10, "tier": "plankton" },
+        { "label": "Hotteok", "aliases": ["hotteok", "sweet pancake"], "points": 20, "tier": "too_clever" },
+        { "label": "Odeng", "aliases": ["odeng", "eomuk", "fish cake skewer"], "points": 20, "tier": "too_clever" },
+        { "label": "Bungeoppang", "aliases": ["bungeoppang", "fish-shaped pastry"], "points": 40, "tier": "schooler" },
+        { "label": "Gyeranppang", "aliases": ["gyeranppang", "egg bread"], "points": 40, "tier": "schooler" },
+        { "label": "Twigim", "aliases": ["twigim", "korean fried snacks"], "points": 60, "tier": "rare" },
+        { "label": "Hoppang", "aliases": ["hoppang", "steamed bun snack"], "points": 60, "tier": "rare" },
+        { "label": "Kkochi", "aliases": ["kkochi", "dak kkochi", "skewers"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gukhwappang", "aliases": ["gukhwappang", "chrysanthemum bread"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eafd-1-p5",
+      "prompt": "Name an East Asian tea or classic drink",
+      "answers": [
+        { "label": "Green tea", "aliases": ["green tea", "ocha"], "points": 10, "tier": "plankton" },
+        { "label": "Bubble tea", "aliases": ["bubble tea", "boba", "pearl milk tea"], "points": 10, "tier": "plankton" },
+        { "label": "Jasmine tea", "aliases": ["jasmine tea", "jasmine green tea"], "points": 20, "tier": "too_clever" },
+        { "label": "Oolong", "aliases": ["oolong", "wulong", "oolong tea"], "points": 20, "tier": "too_clever" },
+        { "label": "Barley tea", "aliases": ["barley tea", "mugicha", "boricha"], "points": 40, "tier": "schooler" },
+        { "label": "Soy milk", "aliases": ["soy milk", "soymilk", "doujiang"], "points": 40, "tier": "schooler" },
+        { "label": "Sikhye", "aliases": ["sikhye", "sweet rice drink"], "points": 60, "tier": "rare" },
+        { "label": "Suanmeitang", "aliases": ["suanmeitang", "sour plum drink"], "points": 60, "tier": "rare" },
+        { "label": "Winter melon tea", "aliases": ["winter melon tea", "dong gua cha"], "points": 80, "tier": "deep_cut" },
+        { "label": "Amazake", "aliases": ["amazake", "sweet sake"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eafd-1-p6",
+      "prompt": "Name an East Asian dessert or sweet snack",
+      "answers": [
+        { "label": "Mochi", "aliases": ["mochi", "daifuku"], "points": 10, "tier": "plankton" },
+        { "label": "Taiyaki", "aliases": ["taiyaki", "fish pastry"], "points": 10, "tier": "plankton" },
+        { "label": "Egg tart", "aliases": ["egg tart", "dan tat"], "points": 20, "tier": "too_clever" },
+        { "label": "Bingsu", "aliases": ["bingsu", "patbingsu", "shaved ice"], "points": 20, "tier": "too_clever" },
+        { "label": "Dorayaki", "aliases": ["dorayaki"], "points": 40, "tier": "schooler" },
+        { "label": "Mooncake", "aliases": ["mooncake", "moon cake"], "points": 40, "tier": "schooler" },
+        { "label": "Tangyuan", "aliases": ["tangyuan", "glutinous rice balls", "yuanxiao"], "points": 60, "tier": "rare" },
+        { "label": "Castella", "aliases": ["castella", "kasutera"], "points": 60, "tier": "rare" },
+        { "label": "Injeolmi", "aliases": ["injeolmi"], "points": 80, "tier": "deep_cut" },
+        { "label": "Imagawayaki", "aliases": ["imagawayaki", "obanyaki", "wheel cake"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "eafd-1-p7",
+      "prompt": "Name an unusual East Asian food or drink",
+      "answers": [
+        { "label": "Natto", "aliases": ["natto", "nattō"], "points": 10, "tier": "plankton" },
+        { "label": "Stinky tofu", "aliases": ["stinky tofu", "chou doufu", "chou tofu"], "points": 10, "tier": "plankton" },
+        { "label": "Ramune", "aliases": ["ramune", "japanese soda"], "points": 20, "tier": "too_clever" },
+        { "label": "Sujeonggwa", "aliases": ["sujeonggwa", "cinnamon punch", "persimmon punch"], "points": 20, "tier": "too_clever" },
+        { "label": "Youtiao", "aliases": ["youtiao", "chinese fried dough", "chinese cruller"], "points": 40, "tier": "schooler" },
+        { "label": "Congee", "aliases": ["congee", "rice porridge", "jook", "zhou"], "points": 40, "tier": "schooler" },
+        { "label": "Century egg", "aliases": ["century egg", "pidan", "thousand year egg"], "points": 60, "tier": "rare" },
+        { "label": "Aiyu jelly", "aliases": ["aiyu jelly", "aiyu", "ice jelly"], "points": 60, "tier": "rare" },
+        { "label": "HeySong Sarsaparilla", "aliases": ["heysong", "hey song", "sarsaparilla", "heysong sarsaparilla"], "points": 80, "tier": "deep_cut" },
+        { "label": "Meigan cai", "aliases": ["meigan cai", "mei gan cai", "dried mustard greens"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

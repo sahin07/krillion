@@ -52,6 +52,10 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Hunger Games Krillion](${base}/hunger-games-krillion)
 - [Christmas Krillion](${base}/christmas-krillion)
 - [Baseball Krillion](${base}/baseball-krillion)
+- [Asian Food Krillion](${base}/asian-food-krillion): Asian food games directory
+- [East Asian Food Krillion](${base}/east-asian-food-krillion)
+- [East Asian Food or Drink Krillion](${base}/east-asian-food-or-drink-krillion)
+- [Food Krillion](${base}/food-krillion)
 - [Premier League Krillion](${base}/premier-league-krillion): Original football rarity challenge (PL-flavoured bank; fan-made)
 - [Champions League Krillion](${base}/champions-league-krillion): Original European football rarity (UCL / European Cup bank; fan-made)
 - [Brawl Stars Krillion](${base}/brawl-stars-krillion)

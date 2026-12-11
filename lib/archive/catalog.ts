@@ -8,6 +8,8 @@ import classic5 from '@/data/dives/classic-5.json';
 import countries1 from '@/data/dives/countries-1.json';
 import farflung1 from '@/data/dives/farflung-1.json';
 import food1 from '@/data/dives/food-1.json';
+import eastAsianFood1 from '@/data/dives/east-asian-food-1.json';
+import eastAsianFoodOrDrink1 from '@/data/dives/east-asian-food-or-drink-1.json';
 import geography1 from '@/data/dives/geography-1.json';
 import greatApe1 from '@/data/dives/great-ape-1.json';
 import gridiron1 from '@/data/dives/gridiron-1.json';
@@ -133,6 +135,8 @@ const SOURCES: ArchiveSource[] = [
   { packId: 'wordplay-1', packTitle: 'Wordplay Krillion', playHref: '/wordplay-krillion', category: 'general', recency: 46 },
   { packId: 'oik-1', packTitle: 'One in a Krillion', playHref: '/one-in-a-krillion', category: 'general', recency: 47 },
   { packId: 'food-1', packTitle: 'Food Krillion', playHref: '/food-krillion', category: 'general', recency: 57 },
+  { packId: 'east-asian-food-1', packTitle: 'East Asian Food Krillion', playHref: '/east-asian-food-krillion', category: 'general', recency: 62 },
+  { packId: 'east-asian-food-or-drink-1', packTitle: 'East Asian Food or Drink Krillion', playHref: '/east-asian-food-or-drink-krillion', category: 'general', recency: 63 },
   { packId: 'history-1', packTitle: 'History Krillion', playHref: '/history-krillion', category: 'general', recency: 59 },
   { packId: 'wonderhop-1', packTitle: 'WonderHop', playHref: '/wonderhop', category: 'general', recency: 35 },
 ];
@@ -169,6 +173,8 @@ const PACK_BY_ID: Record<string, CatalogPack> = {
   'wordplay-1': wordplay1,
   'oik-1': oik1,
   'food-1': food1,
+  'east-asian-food-1': eastAsianFood1,
+  'east-asian-food-or-drink-1': eastAsianFoodOrDrink1,
   'history-1': history1,
   'wonderhop-1': wonderhop1,
 };

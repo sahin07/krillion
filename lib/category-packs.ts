@@ -164,6 +164,27 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'food',
   },
   {
+    id: 'asian-food',
+    title: 'Asian Food Krillion',
+    href: '/asian-food-krillion',
+    blurb: 'Directory of Asian food rarity games — East Asian packs and more as they launch.',
+    kind: 'food',
+  },
+  {
+    id: 'east-asian-food',
+    title: 'East Asian Food Krillion',
+    href: '/east-asian-food-krillion',
+    blurb: 'Japanese, Korean, Chinese, and Taiwanese food rarity — noodles, dumplings, ferments.',
+    kind: 'food',
+  },
+  {
+    id: 'east-asian-food-or-drink',
+    title: 'East Asian Food or Drink Krillion',
+    href: '/east-asian-food-or-drink-krillion',
+    blurb: 'Mixed teas, sodas, desserts, snacks, and classic East Asian bites.',
+    kind: 'food',
+  },
+  {
     id: 'history',
     title: 'History Krillion',
     href: '/history-krillion',

@@ -189,6 +189,11 @@ const MEGA_GAMES: MegaGame[] = [
     icon: <Clapperboard className="h-4 w-4" />,
   },
   {
+    name: 'Asian Food Krillion',
+    href: '/asian-food-krillion',
+    icon: <UtensilsCrossed className="h-4 w-4" />,
+  },
+  {
     name: 'Food Krillion',
     href: '/food-krillion',
     icon: <UtensilsCrossed className="h-4 w-4" />,
