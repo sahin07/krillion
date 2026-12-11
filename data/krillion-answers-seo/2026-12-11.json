@@ -1,10 +1,10 @@
 {
   "date": "2026-12-11",
   "diveNumber": 149,
-  "updatedAt": "2026-12-11T08:45:00.000Z",
-  "source": "manual-seo",
+  "updatedAt": "2026-12-11T11:40:00.000Z",
+  "source": "manual",
   "totals": {
-    "answersIndexed": 98,
+    "answersIndexed": 91,
     "gems": 7,
     "tiersInPlay": 5,
     "promptCount": 7
@@ -13,28 +13,28 @@
     {
       "index": 1,
       "id": "d149-p1",
-      "prompt": "Name an East Asian food or drink",
-      "slug": "name-an-east-asian-food-or-drink",
-      "acceptedCount": 24,
+      "prompt": "Name a person who lived before the year 1 AD",
+      "slug": "name-a-person-who-lived-before-the-year-1-ad",
+      "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Dumplings", "points": 10, "tier": "plankton" },
+      "commonTrap": { "label": "Cleopatra", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Nu'er hong",
-        "note": "Sealed away at a daughter's birth, it was opened at her wedding."
+        "label": "Arrhichion",
+        "note": "Pankration champion who won an Olympic crown even after dying in the bout."
       },
-      "deepCutBackup": { "label": "Makgeolli" },
+      "deepCutBackup": { "label": "Hypatia" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Avoid plankton picks like Dumplings, Rice, or Noodles (10 pts). The featured 100-pt East Asian drink starts with “N”."
+          "body": "Skip the usual Cleopatra / Caesar plankton hits. Featured 100-pt starts with “A”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "2+ words · Chinese celebratory wine with an apostrophe: N··e· ···g"
+          "body": "1 word · ancient Olympic fighter whose crown came after a fatal finish."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "Nu’er ···g — traditionally buried at a daughter’s birth and opened at her wedding."
+          "body": "A········n — pankration, not a household emperor name."
         }
       ],
       "tiers": [
@@ -44,60 +44,50 @@
           "count": 1,
           "answers": [
             {
-              "label": "Nu'er hong",
-              "note": "Sealed away at a daughter's birth, it was opened at her wedding."
+              "label": "Arrhichion",
+              "note": "Pankration champion who won an Olympic crown even after dying in the bout."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 8,
+          "count": 4,
           "answers": [
-            { "label": "Makgeolli" },
-            { "label": "Yuba" },
-            { "label": "Tangyuan" },
-            { "label": "Doenjang" },
-            { "label": "Sikhye" },
-            { "label": "Yuba tofu skin" },
-            { "label": "Osmanthus wine" },
-            { "label": "Dongchimi" }
+            { "label": "Hypatia" },
+            { "label": "Enheduanna" },
+            { "label": "Ashurbanipal" },
+            { "label": "Hannibal" }
           ]
         },
         {
           "tier": "rare",
           "points": 60,
-          "count": 6,
+          "count": 3,
           "answers": [
-            { "label": "Bibimbap" },
-            { "label": "Ramen" },
-            { "label": "Matcha" },
-            { "label": "Soju" },
-            { "label": "Miso soup" },
-            { "label": "Pho" }
+            { "label": "Socrates" },
+            { "label": "Aristotle" },
+            { "label": "Alexander the Great" }
           ]
         },
         {
           "tier": "schooler",
           "points": 30,
-          "count": 5,
+          "count": 3,
           "answers": [
-            { "label": "Sushi" },
-            { "label": "Kimchi" },
-            { "label": "Tea" },
-            { "label": "Ramen noodles" },
-            { "label": "Soy sauce" }
+            { "label": "Julius Caesar" },
+            { "label": "Plato" },
+            { "label": "Homer" }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
-          "count": 4,
+          "count": 3,
           "answers": [
-            { "label": "Dumplings" },
-            { "label": "Rice" },
-            { "label": "Noodles" },
-            { "label": "Soup" }
+            { "label": "Cleopatra" },
+            { "label": "Jesus" },
+            { "label": "Caesar" }
           ]
         }
       ]
@@ -105,28 +95,28 @@
     {
       "index": 2,
       "id": "d149-p2",
-      "prompt": "Name a fizzy drink",
-      "slug": "name-a-fizzy-drink",
-      "acceptedCount": 14,
+      "prompt": "Name a country with a J, Q, X, or Z in its name",
+      "slug": "name-a-country-with-a-j-q-x-or-z-in-its-name",
+      "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Coca-Cola", "points": 10, "tier": "plankton" },
+      "commonTrap": { "label": "Japan", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Selters",
-        "note": "Its spa town of Selters gave English the word seltzer."
+        "label": "Tajikistan",
+        "note": "Central Asian republic whose English name packs both a J and a Z."
       },
-      "deepCutBackup": { "label": "Irn-Bru" },
+      "deepCutBackup": { "label": "Mozambique" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Skip Coca-Cola / Pepsi plankton. Featured 100-pt starts with “S”."
+          "body": "Avoid Japan / Brazil reflex. Featured 100-pt starts with “T” and hides J + Z."
         },
         {
           "title": "Word & letter pattern",
-          "body": "1 word · German spa mineral water that named “seltzer.”"
+          "body": "1 word · -stan country in Central Asia."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "S·····s — town + water brand behind the English word."
+          "body": "T···k····n — look past the obvious J-countries."
         }
       ],
       "tiers": [
@@ -136,8 +126,8 @@
           "count": 1,
           "answers": [
             {
-              "label": "Selters",
-              "note": "Its spa town of Selters gave English the word seltzer."
+              "label": "Tajikistan",
+              "note": "Central Asian republic whose English name packs both a J and a Z."
             }
           ]
         },
@@ -146,10 +136,10 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Irn-Bru" },
-            { "label": "Moxie" },
-            { "label": "Chinotto" },
-            { "label": "Club-Mate" }
+            { "label": "Mozambique" },
+            { "label": "Azerbaijan" },
+            { "label": "Kazakhstan" },
+            { "label": "Uzbekistan" }
           ]
         },
         {
@@ -157,19 +147,18 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Jarritos" },
-            { "label": "Cheerwine" },
-            { "label": "Poppi" }
+            { "label": "Mexico" },
+            { "label": "New Zealand" },
+            { "label": "Switzerland" }
           ]
         },
         {
           "tier": "schooler",
           "points": 30,
-          "count": 3,
+          "count": 2,
           "answers": [
-            { "label": "Sprite" },
-            { "label": "Fanta" },
-            { "label": "Ginger ale" }
+            { "label": "Brazil" },
+            { "label": "Spain" }
           ]
         },
         {
@@ -177,9 +166,9 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Coca-Cola" },
-            { "label": "Pepsi" },
-            { "label": "Soda" }
+            { "label": "Japan" },
+            { "label": "China" },
+            { "label": "Egypt" }
           ]
         }
       ]
@@ -187,28 +176,28 @@
     {
       "index": 3,
       "id": "d149-p3",
-      "prompt": "Name a city that ends in O",
-      "slug": "name-a-city-that-ends-in-o",
+      "prompt": "Name something with a built-in drain",
+      "slug": "name-something-with-a-built-in-drain",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Tokyo", "points": 10, "tier": "plankton" },
+      "commonTrap": { "label": "Sink", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Tuxedo",
-        "note": "Tuxedo jackets are named for Tuxedo Park in New York."
+        "label": "Piscina",
+        "note": "In church architecture, a basin with a drain for disposing of sacred water."
       },
-      "deepCutBackup": { "label": "Oviedo" },
+      "deepCutBackup": { "label": "Bidet" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Avoid Tokyo / Toronto reflex. Featured 100-pt starts with “T” and ends in O."
+          "body": "Skip Sink / Bathtub plankton. Featured 100-pt starts with “P”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "1 word · New York place that named formal jackets."
+          "body": "1 word · liturgical basin that empties consecrated water."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "T·····o — formalwear namesake town/park."
+          "body": "P······ — church sacristy hardware, not a kitchen fixture."
         }
       ],
       "tiers": [
@@ -218,8 +207,8 @@
           "count": 1,
           "answers": [
             {
-              "label": "Tuxedo",
-              "note": "Tuxedo jackets are named for Tuxedo Park in New York."
+              "label": "Piscina",
+              "note": "In church architecture, a basin with a drain for disposing of sacred water."
             }
           ]
         },
@@ -228,9 +217,9 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Oviedo" },
-            { "label": "Puebla" },
-            { "label": "Quito" }
+            { "label": "Bidet" },
+            { "label": "Floor drain" },
+            { "label": "Urinal" }
           ]
         },
         {
@@ -238,9 +227,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Oslo" },
-            { "label": "Porto" },
-            { "label": "Mexico" }
+            { "label": "Shower" },
+            { "label": "Washing machine" },
+            { "label": "Dishwasher" }
           ]
         },
         {
@@ -248,8 +237,8 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Chicago" },
-            { "label": "San Diego" }
+            { "label": "Bathtub" },
+            { "label": "Toilet" }
           ]
         },
         {
@@ -257,9 +246,9 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Tokyo" },
-            { "label": "Toronto" },
-            { "label": "Cairo" }
+            { "label": "Sink" },
+            { "label": "Drain" },
+            { "label": "Pool" }
           ]
         }
       ]
@@ -267,28 +256,28 @@
     {
       "index": 4,
       "id": "d149-p4",
-      "prompt": "Name an electronic device you wear",
-      "slug": "name-an-electronic-device-you-wear",
-      "acceptedCount": 12,
+      "prompt": "Name an animal with at least 8 arms, legs, or tentacles in total",
+      "slug": "name-an-animal-with-at-least-8-arms-legs-or-tentacles-in-total",
+      "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Smartwatch", "points": 10, "tier": "plankton" },
+      "commonTrap": { "label": "Octopus", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Tongue vision device",
-        "note": "Experimental wearable that maps camera input onto the tongue."
+        "label": "Pink Floyd pistol shrimp",
+        "note": "Snapping shrimp named for the band — small body, big asymmetric claw."
       },
-      "deepCutBackup": { "label": "Bone-conduction headset" },
+      "deepCutBackup": { "label": "Nautilus" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Skip Smartwatch / AirPods plankton. Featured 100-pt starts with “T”."
+          "body": "Avoid Octopus / Squid plankton. Featured 100-pt starts with “P” and nods to a rock band."
         },
         {
           "title": "Word & letter pattern",
-          "body": "3 words · camera-to-tongue sensory wearable."
+          "body": "3+ words · snapping shrimp with a famous band name."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "Tongue ······ device."
+          "body": "Pink ····· pistol shrimp."
         }
       ],
       "tiers": [
@@ -298,19 +287,20 @@
           "count": 1,
           "answers": [
             {
-              "label": "Tongue vision device",
-              "note": "Experimental wearable that maps camera input onto the tongue."
+              "label": "Pink Floyd pistol shrimp",
+              "note": "Snapping shrimp named for the band — small body, big asymmetric claw."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 3,
+          "count": 4,
           "answers": [
-            { "label": "Bone-conduction headset" },
-            { "label": "EEG headband" },
-            { "label": "Smart ring" }
+            { "label": "Nautilus" },
+            { "label": "Cuttlefish" },
+            { "label": "Horseshoe crab" },
+            { "label": "Centipede" }
           ]
         },
         {
@@ -318,9 +308,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Fitness tracker" },
-            { "label": "Hearing aid" },
-            { "label": "VR headset" }
+            { "label": "Spider" },
+            { "label": "Scorpion" },
+            { "label": "Squid" }
           ]
         },
         {
@@ -328,8 +318,8 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Smart glasses" },
-            { "label": "Earbuds" }
+            { "label": "Crab" },
+            { "label": "Lobster" }
           ]
         },
         {
@@ -337,9 +327,9 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Smartwatch" },
-            { "label": "AirPods" },
-            { "label": "Watch" }
+            { "label": "Octopus" },
+            { "label": "Spider" },
+            { "label": "Ant" }
           ]
         }
       ]
@@ -347,28 +337,28 @@
     {
       "index": 5,
       "id": "d149-p5",
-      "prompt": "Name something you rub or wipe your body with to get clean",
-      "slug": "name-something-you-rub-or-wipe-your-body-with-to-get-clean",
-      "acceptedCount": 12,
+      "prompt": "Name a type of paint (colors don’t count)",
+      "slug": "name-a-type-of-paint-colors-dont-count",
+      "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Soap", "points": 10, "tier": "plankton" },
+      "commonTrap": { "label": "Oil paint", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Otjize",
-        "note": "Ochre-butter paste used by Himba people for skin care and protection."
+        "label": "Queen marking paint",
+        "note": "Beekeepers dab this on a queen so she’s easy to spot in the hive."
       },
-      "deepCutBackup": { "label": "Loofah" },
+      "deepCutBackup": { "label": "Tempera" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Avoid Soap / Towel plankton. Featured 100-pt starts with “O”."
+          "body": "Colors don’t count — and skip Oil / Acrylic plankton. Featured 100-pt starts with “Q”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "1 word · Himba ochre-and-butter body paste."
+          "body": "3 words · beekeeper’s spot-mark for the hive queen."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "O····e — reddish paste, not a Western bath sponge."
+          "body": "Queen ······· paint."
         }
       ],
       "tiers": [
@@ -378,19 +368,20 @@
           "count": 1,
           "answers": [
             {
-              "label": "Otjize",
-              "note": "Ochre-butter paste used by Himba people for skin care and protection."
+              "label": "Queen marking paint",
+              "note": "Beekeepers dab this on a queen so she’s easy to spot in the hive."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 3,
+          "count": 4,
           "answers": [
-            { "label": "Loofah" },
-            { "label": "African net sponge" },
-            { "label": "Exfoliating mitt" }
+            { "label": "Tempera" },
+            { "label": "Encaustic" },
+            { "label": "Gouache" },
+            { "label": "Casein" }
           ]
         },
         {
@@ -398,9 +389,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Washcloth" },
-            { "label": "Body scrub" },
-            { "label": "Shower gel" }
+            { "label": "Watercolor" },
+            { "label": "Enamel" },
+            { "label": "Spray paint" }
           ]
         },
         {
@@ -408,8 +399,8 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Sponge" },
-            { "label": "Towel" }
+            { "label": "Acrylic" },
+            { "label": "Latex" }
           ]
         },
         {
@@ -417,9 +408,9 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Soap" },
-            { "label": "Water" },
-            { "label": "Shampoo" }
+            { "label": "Oil paint" },
+            { "label": "House paint" },
+            { "label": "Paint" }
           ]
         }
       ]
@@ -427,28 +418,28 @@
     {
       "index": 6,
       "id": "d149-p6",
-      "prompt": "Name a field of science",
-      "slug": "name-a-field-of-science",
-      "acceptedCount": 12,
+      "prompt": "Name a man-made structure over 150 metres (about 492 feet) tall",
+      "slug": "name-a-man-made-structure-over-150-metres-about-492-feet-tall",
+      "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Biology", "points": 10, "tier": "plankton" },
+      "commonTrap": { "label": "Eiffel Tower", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Garbology",
-        "note": "The study of modern refuse and trash as a cultural record."
+        "label": "Kijong-dong Flagpole",
+        "note": "Propaganda village flagpole in the Korean DMZ — built to dwarf the South’s pole."
       },
-      "deepCutBackup": { "label": "Speleology" },
+      "deepCutBackup": { "label": "CN Tower" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Avoid Biology / Chemistry plankton. Featured 100-pt starts with “G”."
+          "body": "Avoid Eiffel Tower / Empire State plankton. Featured 100-pt starts with “K”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "1 word · science of garbage / refuse."
+          "body": "2 words · DMZ propaganda village’s oversized flagpole."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "G·······y — trash as research subject."
+          "body": "Kijong-dong ········."
         }
       ],
       "tiers": [
@@ -458,19 +449,20 @@
           "count": 1,
           "answers": [
             {
-              "label": "Garbology",
-              "note": "The study of modern refuse and trash as a cultural record."
+              "label": "Kijong-dong Flagpole",
+              "note": "Propaganda village flagpole in the Korean DMZ — built to dwarf the South’s pole."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 3,
+          "count": 4,
           "answers": [
-            { "label": "Speleology" },
-            { "label": "Dendrochronology" },
-            { "label": "Cryogenics" }
+            { "label": "CN Tower" },
+            { "label": "Tokyo Skytree" },
+            { "label": "Shanghai Tower" },
+            { "label": "Ostankino Tower" }
           ]
         },
         {
@@ -478,9 +470,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Astronomy" },
-            { "label": "Geology" },
-            { "label": "Ecology" }
+            { "label": "Burj Khalifa" },
+            { "label": "Empire State Building" },
+            { "label": "Space Needle" }
           ]
         },
         {
@@ -488,8 +480,8 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Physics" },
-            { "label": "Chemistry" }
+            { "label": "Skyscraper" },
+            { "label": "Radio tower" }
           ]
         },
         {
@@ -497,9 +489,9 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Biology" },
-            { "label": "Math" },
-            { "label": "Science" }
+            { "label": "Eiffel Tower" },
+            { "label": "Statue of Liberty" },
+            { "label": "Tower" }
           ]
         }
       ]
@@ -507,28 +499,28 @@
     {
       "index": 7,
       "id": "d149-p7",
-      "prompt": "Name a game you can play without any equipment",
-      "slug": "name-a-game-you-can-play-without-any-equipment",
-      "acceptedCount": 12,
+      "prompt": "Name a flower that naturally blooms yellow or white",
+      "slug": "name-a-flower-that-naturally-blooms-yellow-or-white",
+      "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Tag", "points": 10, "tier": "plankton" },
+      "commonTrap": { "label": "Daisy", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Prisoner's base",
-        "note": "Old chasing game with two teams and home bases — cousin to Capture the Flag."
+        "label": "Potato",
+        "note": "Potato plants flower in white or pale yellow before the tubers form."
       },
-      "deepCutBackup": { "label": "Red rover" },
+      "deepCutBackup": { "label": "Narcissus" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Avoid Tag / Hide and seek plankton. Featured 100-pt starts with “P”."
+          "body": "Skip Daisy / Rose plankton. Featured 100-pt starts with “P” — and it is also a food crop."
         },
         {
           "title": "Word & letter pattern",
-          "body": "2 words · classic base-running chase game."
+          "body": "1 word · underground crop that still blooms pale yellow/white above ground."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "Prisoner’s ····."
+          "body": "P····· — think tuber, not florist bouquet."
         }
       ],
       "tiers": [
@@ -538,19 +530,20 @@
           "count": 1,
           "answers": [
             {
-              "label": "Prisoner's base",
-              "note": "Old chasing game with two teams and home bases — cousin to Capture the Flag."
+              "label": "Potato",
+              "note": "Potato plants flower in white or pale yellow before the tubers form."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 3,
+          "count": 4,
           "answers": [
-            { "label": "Red rover" },
-            { "label": "Duck duck goose" },
-            { "label": "Mother may I" }
+            { "label": "Narcissus" },
+            { "label": "Primrose" },
+            { "label": "Jasmine" },
+            { "label": "Magnolia" }
           ]
         },
         {
@@ -558,9 +551,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Charades" },
-            { "label": "Twenty questions" },
-            { "label": "Simon says" }
+            { "label": "Daffodil" },
+            { "label": "Lily" },
+            { "label": "Chrysanthemum" }
           ]
         },
         {
@@ -568,8 +561,8 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Hide and seek" },
-            { "label": "Hopscotch" }
+            { "label": "Sunflower" },
+            { "label": "Tulip" }
           ]
         },
         {
@@ -577,9 +570,9 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Tag" },
-            { "label": "Race" },
-            { "label": "Wrestling" }
+            { "label": "Daisy" },
+            { "label": "Rose" },
+            { "label": "Flower" }
           ]
         }
       ]
@@ -587,28 +580,32 @@
   ],
   "seoFaqs": [
     {
-      "question": "What is the East Asian food or drink Krillion answer?",
-      "answer": "For the “Name an East Asian food or drink” prompt, the featured One in a Krillion answer is Nu'er hong — a Chinese celebratory wine traditionally sealed at a daughter’s birth and opened at her wedding. Use the East Asian module on this page for ranked rarer picks beyond Dumplings / Rice / Noodles."
+      "question": "What are the Krillion One in a Krillion answers for December 11, 2026?",
+      "answer": "Dive #149 gems are Arrhichion, Tajikistan, Piscina, Pink Floyd pistol shrimp, Queen marking paint, Kijong-dong Flagpole, and Potato."
     },
     {
-      "question": "What are today’s East Asian foods answers in Krillion?",
-      "answer": "Dive #149 indexes East Asian foods and drinks across five rarity tiers — from plankton staples like Dumplings to Deep Cuts such as Makgeolli, Tangyuan, and Doenjang, topped by the 100-pt Nu'er hong gem. Search any guess on this page to see exact points."
+      "question": "What are today’s Krillion questions for December 11, 2026?",
+      "answer": "Name a person who lived before 1 AD; a country with J/Q/X/Z; something with a built-in drain; an animal with at least 8 limbs/tentacles; a type of paint (not colors); a man-made structure over 150 metres; and a flower that blooms yellow or white."
     },
     {
-      "question": "What were the Krillion One in a Krillion answers for December 10, 2026?",
-      "answer": "Dec 10 Dive #148 gems were Selters, Tuxedo, Tongue vision device, Nu'er hong, Otjize, Garbology, and Prisoner's base. Open the dated Dec 10 sheet or the East Asian child page if you specifically need that day’s board."
+      "question": "What is the One in a Krillion answer for a person who lived before 1 AD?",
+      "answer": "Arrhichion — the pankration athlete remembered for winning an Olympic crown after dying in the match."
     },
     {
-      "question": "What is the One in a Krillion answer for Name an East Asian food or drink?",
-      "answer": "Nu'er hong (100 pts). Makgeolli is a strong Deep Cut backup. Avoid low-scoring traps like Dumplings, Rice, and Noodles."
+      "question": "What is the One in a Krillion answer for a country with a J, Q, X, or Z?",
+      "answer": "Tajikistan. Stronger Deep Cut backups include Mozambique and Azerbaijan; Japan is a common low-scoring trap."
     },
     {
-      "question": "How do I find East Asian food or drink Krillion answers without the timer?",
-      "answer": "Use Krillion Answers Today: jump to the East Asian prompt module, open progressive hints, or paste what you typed into search to reveal the rarity tier and points."
+      "question": "What is the One in a Krillion answer for something with a built-in drain?",
+      "answer": "Piscina — the church basin designed to drain sacred water. Sink and bathtub are plankton-tier traps."
     },
     {
-      "question": "Does Krillion Answers Today cover fizzy drink, city ending in O, and wearable device prompts too?",
-      "answer": "Yes. Dive #149 also lists Selters (fizzy drink), Tuxedo (city ending in O), Tongue vision device (wearable), Otjize, Garbology, and Prisoner's base — matching the same prompt set players searched after Dec 10."
+      "question": "What is the One in a Krillion animal with at least 8 arms, legs, or tentacles?",
+      "answer": "Pink Floyd pistol shrimp. Octopus is the classic plankton dodge."
+    },
+    {
+      "question": "What is the One in a Krillion paint type (colors don’t count)?",
+      "answer": "Queen marking paint — the spot beekeepers use on a hive queen. Oil and acrylic are common shallow hits."
     }
   ]
 }
