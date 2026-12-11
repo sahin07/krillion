@@ -116,7 +116,7 @@ function ComingSoonCard({ title, body }: { title: string; body?: string }) {
 }
 
 export default function AsianFoodKrillionHubPage() {
-  const liveCount = LIVE_GAMES.length;
+  const liveCount: number = LIVE_GAMES.length;
 
   const itemListJsonLd = {
     '@context': 'https://schema.org',
