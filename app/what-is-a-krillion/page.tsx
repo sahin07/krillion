@@ -64,11 +64,11 @@ const FAQS = [
   },
   {
     q: 'What does “one in a krillion” mean?',
-    a: 'It pushes “one in a million” further — rarer than any real number could describe. The joke line shows up in Happy Feet Two (2011), where a krill character calls himself “one in a krillion.” On KrillionPro it is the top rarity tier (often 100 points) and the name of a playable mode.',
+    a: 'Think “one in a million,” then crank the absurdity until the number stops being a number. On KrillionPro that line is the rarest scoring band (usually 100 points) and a playable mode — a valid answer that feels like you alone found it.',
   },
   {
-    q: 'Is “one in a krillion” from Happy Feet?',
-    a: 'The phrase is widely tied to Happy Feet Two: a krill voiced in that film uses “one in a krillion,” and the line later spread as a meme. KrillionPro uses the same rare-flex idea for scoring — not as a movie tie-in or official studio product.',
+    q: 'Where did people hear “one in a krillion” before the game?',
+    a: 'A lot of folks first caught the joke in Happy Feet Two, when a tiny krill tries to sound impossibly unique. We borrow the vibe for rarity scoring; we are not a movie site or a studio product.',
   },
   {
     q: 'How do I play Krillion on KrillionPro?',
@@ -250,57 +250,34 @@ export default function WhatIsAKrillionPage() {
             What does “one in a krillion” mean?
           </h2>
           <p className="mt-3">
-            “One in a million” already means rare and special. “One in a krillion” pushes the joke
-            past any real statistic: rarer than the language of official numbers can measure. The
-            line is famously tied to <strong className="text-white">Happy Feet Two</strong> (2011),
-            where a krill character calls himself “one in a krillion” — a punchline that later
-            circulated as a meme and fits the rarity-flex of this game style.
+            Most people already know “one in a million.” “One in a krillion” is the same brag with
+            the numbers turned into nonsense on purpose — so rare it stops sounding like math and
+            starts sounding like a flex. If you have ever heard a cartoon krill say it in{' '}
+            <strong className="text-white">Happy Feet Two</strong>, that is where a lot of players
+            first met the joke. We keep that spirit for scoring; we do not pretend this site is a
+            film franchise.
           </p>
           <p className="mt-3">
-            On KrillionPro it is three related things — a{' '}
+            Here it shows up three ways: a{' '}
             <Link href="/i-am-one-in-a-krillion" className="font-semibold text-cyan-300 hover:underline">
-              brand punchline
+              catchphrase
             </Link>
-            , the top rarity tier on many packs, and a{' '}
+            , the top band on many answer banks, and a{' '}
             <Link href="/one-in-a-krillion" className="font-semibold text-cyan-300 hover:underline">
-              playable mode
+              dedicated dive
             </Link>
-            . We are not a Happy Feet product; the movie line is cultural context for the phrase.
+            . Same idea every time — correct, then uncommon.
           </p>
           <p className="mt-3">
-            Scoring on our site uses <strong className="text-white">curated rarity tiers</strong>,
-            not a live “how many other players typed this today” percentage. Each prompt ships with
-            a prepared bank:
-          </p>
-          <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm text-slate-300">
-            <li>
-              <strong className="text-white">Miss</strong> — no valid answer in time (0 pts)
-            </li>
-            <li>
-              <strong className="text-white">Plankton</strong> — 10 pts (crowd hit)
-            </li>
-            <li>
-              <strong className="text-white">Too Clever</strong> — 15 pts (clever but common)
-            </li>
-            <li>
-              <strong className="text-white">Schooler</strong> — 30 pts
-            </li>
-            <li>
-              <strong className="text-white">Rare</strong> — 60 pts
-            </li>
-            <li>
-              <strong className="text-white">Deep Cut</strong> — 85 pts
-            </li>
-            <li>
-              <strong className="text-white">One in a Krillion</strong> — 100 pts (top tier)
-            </li>
-          </ul>
-          <p className="mt-3 text-sm text-slate-400">
-            Depth math on ocean-style modes: about 10 metres per point. A 100-point top-tier hit
-            alone sinks 1,000 m. A perfect 700-point style run would land around 7,000 m. Details
-            live in{' '}
+            Points on KrillionPro come from <strong className="text-white">prepared rarity
+            bands</strong>, not a live “percentage of players today” meter. Miss the clock and you
+            get nothing. Land the crowd favorite and you barely leave the shallows (Plankton, about
+            10). Clever-but-still-common answers sit just above that (Too Clever). Then the ocean
+            gets interesting: Schooler, Rare, Deep Cut, and the 100-point top shelf — One in a
+            Krillion. Roughly ten metres of depth per point, so a perfect-feeling run can sink
+            thousands of metres. More in{' '}
             <Link href="/how-to-play-krillion" className="font-semibold text-cyan-300 hover:underline">
-              How to play Krillion
+              How to play
             </Link>{' '}
             and the{' '}
             <Link href="/#krillion-guide" className="font-semibold text-cyan-300 hover:underline">

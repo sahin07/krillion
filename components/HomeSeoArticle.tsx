@@ -145,7 +145,7 @@ const FAQS = [
   },
   {
     q: 'What does “one in a krillion” mean?',
-    a: 'It is the top tier: a correct answer almost nobody else would give first (100 points — about ten times a plankton hit). The joke line is famously linked to Happy Feet Two, where a krill says “one in a krillion.” See What is a Krillion? and I am one in a krillion for the full meaning.',
+    a: 'The top shelf on a prompt: correct, and almost nobody else would type it first (usually 100 points). Some players first heard the gag from Happy Feet Two; on KrillionPro it is how we name that rarest band. More on What is a Krillion? and I am one in a krillion.',
   },
   {
     q: 'Is there a Krillion app?',
