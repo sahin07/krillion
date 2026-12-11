@@ -1,10 +1,10 @@
 {
   "date": "2026-12-11",
   "diveNumber": 149,
-  "updatedAt": "2026-12-10T14:30:33.622Z",
-  "source": "gemini-fallback",
+  "updatedAt": "2026-12-11T08:45:00.000Z",
+  "source": "manual-seo",
   "totals": {
-    "answersIndexed": 80,
+    "answersIndexed": 98,
     "gems": 7,
     "tiersInPlay": 5,
     "promptCount": 7
@@ -13,34 +13,28 @@
     {
       "index": 1,
       "id": "d149-p1",
-      "prompt": "Name a musical instrument played by blowing air into it",
-      "slug": "name-a-musical-instrument-played-by-blowing-air-into-it",
-      "acceptedCount": 12,
+      "prompt": "Name an East Asian food or drink",
+      "slug": "name-an-east-asian-food-or-drink",
+      "acceptedCount": 24,
       "gemCount": 1,
-      "commonTrap": {
-        "label": "Guitar",
-        "points": 10,
-        "tier": "plankton"
-      },
+      "commonTrap": { "label": "Dumplings", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Didgeridoo",
-        "note": "An ancient wind instrument developed by Indigenous Australians from northern Australia."
+        "label": "Nu'er hong",
+        "note": "Sealed away at a daughter's birth, it was opened at her wedding."
       },
-      "deepCutBackup": {
-        "label": "Bassoon"
-      },
+      "deepCutBackup": { "label": "Makgeolli" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Watch out for string instruments. This prompt starts with the letter F."
+          "body": "Avoid plankton picks like Dumplings, Rice, or Noodles (10 pts). The featured 100-pt East Asian drink starts with “N”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "It is a 5-letter word commonly found in marching bands and orchestras."
+          "body": "2+ words · Chinese celebratory wine with an apostrophe: N··e· ···g"
         },
         {
           "title": "Edge-letter nudge",
-          "body": "It starts with F and ends with E."
+          "body": "Nu’er ···g — traditionally buried at a daughter’s birth and opened at her wedding."
         }
       ],
       "tiers": [
@@ -50,70 +44,60 @@
           "count": 1,
           "answers": [
             {
-              "label": "Didgeridoo",
-              "note": "An ancient wind instrument developed by Indigenous Australians from northern Australia."
+              "label": "Nu'er hong",
+              "note": "Sealed away at a daughter's birth, it was opened at her wedding."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 4,
+          "count": 8,
           "answers": [
-            {
-              "label": "English horn"
-            },
-            {
-              "label": "Bagpipes"
-            },
-            {
-              "label": "Piccolo"
-            },
-            {
-              "label": "Tuba"
-            }
+            { "label": "Makgeolli" },
+            { "label": "Yuba" },
+            { "label": "Tangyuan" },
+            { "label": "Doenjang" },
+            { "label": "Sikhye" },
+            { "label": "Yuba tofu skin" },
+            { "label": "Osmanthus wine" },
+            { "label": "Dongchimi" }
           ]
         },
         {
           "tier": "rare",
           "points": 60,
-          "count": 3,
+          "count": 6,
           "answers": [
-            {
-              "label": "Saxophone"
-            },
-            {
-              "label": "Clarinet"
-            },
-            {
-              "label": "Trombone"
-            }
+            { "label": "Bibimbap" },
+            { "label": "Ramen" },
+            { "label": "Matcha" },
+            { "label": "Soju" },
+            { "label": "Miso soup" },
+            { "label": "Pho" }
           ]
         },
         {
           "tier": "schooler",
           "points": 30,
-          "count": 2,
+          "count": 5,
           "answers": [
-            {
-              "label": "Flute"
-            },
-            {
-              "label": "Trumpet"
-            }
+            { "label": "Sushi" },
+            { "label": "Kimchi" },
+            { "label": "Tea" },
+            { "label": "Ramen noodles" },
+            { "label": "Soy sauce" }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
-          "count": 2,
+          "count": 4,
           "answers": [
-            {
-              "label": "Guitar"
-            },
-            {
-              "label": "Piano"
-            }
+            { "label": "Dumplings" },
+            { "label": "Rice" },
+            { "label": "Noodles" },
+            { "label": "Soup" }
           ]
         }
       ]
@@ -121,34 +105,28 @@
     {
       "index": 2,
       "id": "d149-p2",
-      "prompt": "Name a tree that loses its leaves in autumn",
-      "slug": "name-a-tree-that-loses-its-leaves-in-autumn",
-      "acceptedCount": 12,
+      "prompt": "Name a fizzy drink",
+      "slug": "name-a-fizzy-drink",
+      "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": {
-        "label": "Pine tree",
-        "points": 10,
-        "tier": "plankton"
-      },
+      "commonTrap": { "label": "Coca-Cola", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Ginkgo biloba",
-        "note": "A living fossil tree species native to China with unique fan-shaped leaves."
+        "label": "Selters",
+        "note": "Its spa town of Selters gave English the word seltzer."
       },
-      "deepCutBackup": {
-        "label": "Sycamore"
-      },
+      "deepCutBackup": { "label": "Irn-Bru" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Remember, evergreens keep their needles. This prompt starts with M."
+          "body": "Skip Coca-Cola / Pepsi plankton. Featured 100-pt starts with “S”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "This deciduous tree is famous for its sweet syrup."
+          "body": "1 word · German spa mineral water that named “seltzer.”"
         },
         {
           "title": "Edge-letter nudge",
-          "body": "It starts with M and ends with E."
+          "body": "S·····s — town + water brand behind the English word."
         }
       ],
       "tiers": [
@@ -158,8 +136,8 @@
           "count": 1,
           "answers": [
             {
-              "label": "Ginkgo biloba",
-              "note": "A living fossil tree species native to China with unique fan-shaped leaves."
+              "label": "Selters",
+              "note": "Its spa town of Selters gave English the word seltzer."
             }
           ]
         },
@@ -168,18 +146,10 @@
           "points": 85,
           "count": 4,
           "answers": [
-            {
-              "label": "Hornbeam"
-            },
-            {
-              "label": "Sweetgum"
-            },
-            {
-              "label": "Larch"
-            },
-            {
-              "label": "Boxelder"
-            }
+            { "label": "Irn-Bru" },
+            { "label": "Moxie" },
+            { "label": "Chinotto" },
+            { "label": "Club-Mate" }
           ]
         },
         {
@@ -187,41 +157,29 @@
           "points": 60,
           "count": 3,
           "answers": [
-            {
-              "label": "Elm"
-            },
-            {
-              "label": "Willow"
-            },
-            {
-              "label": "Ash"
-            }
+            { "label": "Jarritos" },
+            { "label": "Cheerwine" },
+            { "label": "Poppi" }
           ]
         },
         {
           "tier": "schooler",
           "points": 30,
-          "count": 2,
+          "count": 3,
           "answers": [
-            {
-              "label": "Maple"
-            },
-            {
-              "label": "Oak"
-            }
+            { "label": "Sprite" },
+            { "label": "Fanta" },
+            { "label": "Ginger ale" }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
-          "count": 2,
+          "count": 3,
           "answers": [
-            {
-              "label": "Pine"
-            },
-            {
-              "label": "Palm"
-            }
+            { "label": "Coca-Cola" },
+            { "label": "Pepsi" },
+            { "label": "Soda" }
           ]
         }
       ]
@@ -229,34 +187,28 @@
     {
       "index": 3,
       "id": "d149-p3",
-      "prompt": "Name a unit of measurement for distance",
-      "slug": "name-a-unit-of-measurement-for-distance",
+      "prompt": "Name a city that ends in O",
+      "slug": "name-a-city-that-ends-in-o",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": {
-        "label": "Kilogram",
-        "points": 10,
-        "tier": "plankton"
-      },
+      "commonTrap": { "label": "Tokyo", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Parsec",
-        "note": "Equal to about 3.26 light-years, used by astronomers to measure vast cosmic distances."
+        "label": "Tuxedo",
+        "note": "Tuxedo jackets are named for Tuxedo Park in New York."
       },
-      "deepCutBackup": {
-        "label": "Furlong"
-      },
+      "deepCutBackup": { "label": "Oviedo" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Avoid units of weight. This prompt starts with M."
+          "body": "Avoid Tokyo / Toronto reflex. Featured 100-pt starts with “T” and ends in O."
         },
         {
           "title": "Word & letter pattern",
-          "body": "It is a standard metric unit equal to one thousand meters."
+          "body": "1 word · New York place that named formal jackets."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "It starts with K and ends with R."
+          "body": "T·····o — formalwear namesake town/park."
         }
       ],
       "tiers": [
@@ -266,28 +218,19 @@
           "count": 1,
           "answers": [
             {
-              "label": "Parsec",
-              "note": "Equal to about 3.26 light-years, used by astronomers to measure vast cosmic distances."
+              "label": "Tuxedo",
+              "note": "Tuxedo jackets are named for Tuxedo Park in New York."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 4,
+          "count": 3,
           "answers": [
-            {
-              "label": "Nautical mile"
-            },
-            {
-              "label": "League"
-            },
-            {
-              "label": "Astronomical unit"
-            },
-            {
-              "label": "Cubit"
-            }
+            { "label": "Oviedo" },
+            { "label": "Puebla" },
+            { "label": "Quito" }
           ]
         },
         {
@@ -295,15 +238,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            {
-              "label": "Centimeter"
-            },
-            {
-              "label": "Millimeter"
-            },
-            {
-              "label": "Yard"
-            }
+            { "label": "Oslo" },
+            { "label": "Porto" },
+            { "label": "Mexico" }
           ]
         },
         {
@@ -311,25 +248,18 @@
           "points": 30,
           "count": 2,
           "answers": [
-            {
-              "label": "Kilometer"
-            },
-            {
-              "label": "Mile"
-            }
+            { "label": "Chicago" },
+            { "label": "San Diego" }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
-          "count": 2,
+          "count": 3,
           "answers": [
-            {
-              "label": "Kilogram"
-            },
-            {
-              "label": "Second"
-            }
+            { "label": "Tokyo" },
+            { "label": "Toronto" },
+            { "label": "Cairo" }
           ]
         }
       ]
@@ -337,34 +267,28 @@
     {
       "index": 4,
       "id": "d149-p4",
-      "prompt": "Name a mammal that can fly",
-      "slug": "name-a-mammal-that-can-fly",
+      "prompt": "Name an electronic device you wear",
+      "slug": "name-an-electronic-device-you-wear",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": {
-        "label": "Penguin",
-        "points": 10,
-        "tier": "plankton"
-      },
+      "commonTrap": { "label": "Smartwatch", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Kicking flying fox",
-        "note": "A massive fruit bat species found in tropical regions of Oceania and Asia."
+        "label": "Tongue vision device",
+        "note": "Experimental wearable that maps camera input onto the tongue."
       },
-      "deepCutBackup": {
-        "label": "Vampire bat"
-      },
+      "deepCutBackup": { "label": "Bone-conduction headset" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Penguins are birds that swim, not mammals. This prompt starts with B."
+          "body": "Skip Smartwatch / AirPods plankton. Featured 100-pt starts with “T”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "A nocturnal creature that hangs upside down to rest."
+          "body": "3 words · camera-to-tongue sensory wearable."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "It starts with B and ends with T."
+          "body": "Tongue ······ device."
         }
       ],
       "tiers": [
@@ -374,28 +298,19 @@
           "count": 1,
           "answers": [
             {
-              "label": "Kicking flying fox",
-              "note": "A massive fruit bat species found in tropical regions of Oceania and Asia."
+              "label": "Tongue vision device",
+              "note": "Experimental wearable that maps camera input onto the tongue."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 4,
+          "count": 3,
           "answers": [
-            {
-              "label": "Flying squirrel"
-            },
-            {
-              "label": "Sugar glider"
-            },
-            {
-              "label": "Colugo"
-            },
-            {
-              "label": "Bumblebee bat"
-            }
+            { "label": "Bone-conduction headset" },
+            { "label": "EEG headband" },
+            { "label": "Smart ring" }
           ]
         },
         {
@@ -403,15 +318,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            {
-              "label": "Fruit bat"
-            },
-            {
-              "label": "Microbat"
-            },
-            {
-              "label": "Megabat"
-            }
+            { "label": "Fitness tracker" },
+            { "label": "Hearing aid" },
+            { "label": "VR headset" }
           ]
         },
         {
@@ -419,25 +328,18 @@
           "points": 30,
           "count": 2,
           "answers": [
-            {
-              "label": "Bat"
-            },
-            {
-              "label": "Flying fox"
-            }
+            { "label": "Smart glasses" },
+            { "label": "Earbuds" }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
-          "count": 2,
+          "count": 3,
           "answers": [
-            {
-              "label": "Penguin"
-            },
-            {
-              "label": "Ostrich"
-            }
+            { "label": "Smartwatch" },
+            { "label": "AirPods" },
+            { "label": "Watch" }
           ]
         }
       ]
@@ -445,34 +347,28 @@
     {
       "index": 5,
       "id": "d149-p5",
-      "prompt": "Name a planet in our solar system",
-      "slug": "name-a-planet-in-our-solar-system",
+      "prompt": "Name something you rub or wipe your body with to get clean",
+      "slug": "name-something-you-rub-or-wipe-your-body-with-to-get-clean",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": {
-        "label": "Sun",
-        "points": 10,
-        "tier": "plankton"
-      },
+      "commonTrap": { "label": "Soap", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Haumea",
-        "note": "Though a dwarf planet in the Kuiper belt, it has a fascinating elongated shape and rings."
+        "label": "Otjize",
+        "note": "Ochre-butter paste used by Himba people for skin care and protection."
       },
-      "deepCutBackup": {
-        "label": "Neptune"
-      },
+      "deepCutBackup": { "label": "Loofah" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "The Sun is a star, not a planet. This prompt starts with M."
+          "body": "Avoid Soap / Towel plankton. Featured 100-pt starts with “O”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "The red planet named after the Roman god of war."
+          "body": "1 word · Himba ochre-and-butter body paste."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "It starts with M and ends with S."
+          "body": "O····e — reddish paste, not a Western bath sponge."
         }
       ],
       "tiers": [
@@ -482,28 +378,19 @@
           "count": 1,
           "answers": [
             {
-              "label": "Haumea",
-              "note": "Though a dwarf planet in the Kuiper belt, it has a fascinating elongated shape and rings."
+              "label": "Otjize",
+              "note": "Ochre-butter paste used by Himba people for skin care and protection."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 4,
+          "count": 3,
           "answers": [
-            {
-              "label": "Ceres"
-            },
-            {
-              "label": "Makemake"
-            },
-            {
-              "label": "Uranus"
-            },
-            {
-              "label": "Mercury"
-            }
+            { "label": "Loofah" },
+            { "label": "African net sponge" },
+            { "label": "Exfoliating mitt" }
           ]
         },
         {
@@ -511,15 +398,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            {
-              "label": "Saturn"
-            },
-            {
-              "label": "Pluto"
-            },
-            {
-              "label": "Jupiter"
-            }
+            { "label": "Washcloth" },
+            { "label": "Body scrub" },
+            { "label": "Shower gel" }
           ]
         },
         {
@@ -527,25 +408,18 @@
           "points": 30,
           "count": 2,
           "answers": [
-            {
-              "label": "Mars"
-            },
-            {
-              "label": "Venus"
-            }
+            { "label": "Sponge" },
+            { "label": "Towel" }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
-          "count": 2,
+          "count": 3,
           "answers": [
-            {
-              "label": "Sun"
-            },
-            {
-              "label": "Moon"
-            }
+            { "label": "Soap" },
+            { "label": "Water" },
+            { "label": "Shampoo" }
           ]
         }
       ]
@@ -553,34 +427,28 @@
     {
       "index": 6,
       "id": "d149-p6",
-      "prompt": "Name a tool used for woodworking",
-      "slug": "name-a-tool-used-for-woodworking",
+      "prompt": "Name a field of science",
+      "slug": "name-a-field-of-science",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": {
-        "label": "Stethoscope",
-        "points": 10,
-        "tier": "plankton"
-      },
+      "commonTrap": { "label": "Biology", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Adze",
-        "note": "An ancient cutting tool similar to an axe but with a curved blade set at a right angle."
+        "label": "Garbology",
+        "note": "The study of modern refuse and trash as a cultural record."
       },
-      "deepCutBackup": {
-        "label": "Router"
-      },
+      "deepCutBackup": { "label": "Speleology" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Medical instruments don't belong here. This prompt starts with C."
+          "body": "Avoid Biology / Chemistry plankton. Featured 100-pt starts with “G”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "A hand tool with a sharp edge used for carving or cutting away small amounts of wood."
+          "body": "1 word · science of garbage / refuse."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "It starts with C and ends with L."
+          "body": "G·······y — trash as research subject."
         }
       ],
       "tiers": [
@@ -590,28 +458,19 @@
           "count": 1,
           "answers": [
             {
-              "label": "Adze",
-              "note": "An ancient cutting tool similar to an axe but with a curved blade set at a right angle."
+              "label": "Garbology",
+              "note": "The study of modern refuse and trash as a cultural record."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 4,
+          "count": 3,
           "answers": [
-            {
-              "label": "Spokeshave"
-            },
-            {
-              "label": "Hand plane"
-            },
-            {
-              "label": "Copingsaw"
-            },
-            {
-              "label": "Mallet"
-            }
+            { "label": "Speleology" },
+            { "label": "Dendrochronology" },
+            { "label": "Cryogenics" }
           ]
         },
         {
@@ -619,15 +478,9 @@
           "points": 60,
           "count": 3,
           "answers": [
-            {
-              "label": "Chisel"
-            },
-            {
-              "label": "Clamp"
-            },
-            {
-              "label": "Sander"
-            }
+            { "label": "Astronomy" },
+            { "label": "Geology" },
+            { "label": "Ecology" }
           ]
         },
         {
@@ -635,25 +488,18 @@
           "points": 30,
           "count": 2,
           "answers": [
-            {
-              "label": "Saw"
-            },
-            {
-              "label": "Hammer"
-            }
+            { "label": "Physics" },
+            { "label": "Chemistry" }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
-          "count": 2,
+          "count": 3,
           "answers": [
-            {
-              "label": "Stethoscope"
-            },
-            {
-              "label": "Wrench"
-            }
+            { "label": "Biology" },
+            { "label": "Math" },
+            { "label": "Science" }
           ]
         }
       ]
@@ -661,34 +507,28 @@
     {
       "index": 7,
       "id": "d149-p7",
-      "prompt": "Name an ocean on Earth",
-      "slug": "name-an-ocean-on-earth",
-      "acceptedCount": 8,
+      "prompt": "Name a game you can play without any equipment",
+      "slug": "name-a-game-you-can-play-without-any-equipment",
+      "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": {
-        "label": "Mediterranean Sea",
-        "points": 10,
-        "tier": "plankton"
-      },
+      "commonTrap": { "label": "Tag", "points": 10, "tier": "plankton" },
       "gem": {
-        "label": "Southern Ocean",
-        "note": "Also known as the Antarctic Ocean, officially recognized as the fifth global ocean."
+        "label": "Prisoner's base",
+        "note": "Old chasing game with two teams and home bases — cousin to Capture the Flag."
       },
-      "deepCutBackup": {
-        "label": "Arctic Ocean"
-      },
+      "deepCutBackup": { "label": "Red rover" },
       "hints": [
         {
           "title": "Trap check & first letter",
-          "body": "Seas are smaller than oceans. This prompt starts with I."
+          "body": "Avoid Tag / Hide and seek plankton. Featured 100-pt starts with “P”."
         },
         {
           "title": "Word & letter pattern",
-          "body": "A vast body of salt water named after a major Asian country."
+          "body": "2 words · classic base-running chase game."
         },
         {
           "title": "Edge-letter nudge",
-          "body": "It starts with I and ends with N."
+          "body": "Prisoner’s ····."
         }
       ],
       "tiers": [
@@ -698,32 +538,29 @@
           "count": 1,
           "answers": [
             {
-              "label": "Southern Ocean",
-              "note": "Also known as the Antarctic Ocean, officially recognized as the fifth global ocean."
+              "label": "Prisoner's base",
+              "note": "Old chasing game with two teams and home bases — cousin to Capture the Flag."
             }
           ]
         },
         {
           "tier": "deep_cut",
           "points": 85,
-          "count": 2,
+          "count": 3,
           "answers": [
-            {
-              "label": "Southern Ocean"
-            },
-            {
-              "label": "Arctic Ocean"
-            }
+            { "label": "Red rover" },
+            { "label": "Duck duck goose" },
+            { "label": "Mother may I" }
           ]
         },
         {
           "tier": "rare",
           "points": 60,
-          "count": 1,
+          "count": 3,
           "answers": [
-            {
-              "label": "Indian Ocean"
-            }
+            { "label": "Charades" },
+            { "label": "Twenty questions" },
+            { "label": "Simon says" }
           ]
         },
         {
@@ -731,25 +568,18 @@
           "points": 30,
           "count": 2,
           "answers": [
-            {
-              "label": "Atlantic Ocean"
-            },
-            {
-              "label": "Pacific Ocean"
-            }
+            { "label": "Hide and seek" },
+            { "label": "Hopscotch" }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
-          "count": 2,
+          "count": 3,
           "answers": [
-            {
-              "label": "Mediterranean Sea"
-            },
-            {
-              "label": "Caribbean Sea"
-            }
+            { "label": "Tag" },
+            { "label": "Race" },
+            { "label": "Wrestling" }
           ]
         }
       ]
@@ -757,28 +587,28 @@
   ],
   "seoFaqs": [
     {
-      "question": "What is Krillion Answers Dive 149?",
-      "answer": "Dive 149 is our temporary ranking-maintenance pack for December 11, 2026, featuring family-friendly trivia prompts and tiered answers."
+      "question": "What is the East Asian food or drink Krillion answer?",
+      "answer": "For the “Name an East Asian food or drink” prompt, the featured One in a Krillion answer is Nu'er hong — a Chinese celebratory wine traditionally sealed at a daughter’s birth and opened at her wedding. Use the East Asian module on this page for ranked rarer picks beyond Dumplings / Rice / Noodles."
     },
     {
-      "question": "How do Krillion Answers point tiers work?",
-      "answer": "Points range from ultra-rare 'one_in_a_krillion' picks down to common 'plankton' traps, rewarding both niche knowledge and broad word association."
+      "question": "What are today’s East Asian foods answers in Krillion?",
+      "answer": "Dive #149 indexes East Asian foods and drinks across five rarity tiers — from plankton staples like Dumplings to Deep Cuts such as Makgeolli, Tangyuan, and Doenjang, topped by the 100-pt Nu'er hong gem. Search any guess on this page to see exact points."
     },
     {
-      "question": "Can I replace these fallback SEO prompts later?",
-      "answer": "Yes, site owners can swap out these temporary ranking packs with custom Dive data whenever they are ready."
+      "question": "What were the Krillion One in a Krillion answers for December 10, 2026?",
+      "answer": "Dec 10 Dive #148 gems were Selters, Tuxedo, Tongue vision device, Nu'er hong, Otjize, Garbology, and Prisoner's base. Open the dated Dec 10 sheet or the East Asian child page if you specifically need that day’s board."
     },
     {
-      "question": "Are the answers family-friendly?",
-      "answer": "All trivia answers in Dive 149 are curated to be completely safe, educational, and fun for players of all ages."
+      "question": "What is the One in a Krillion answer for Name an East Asian food or drink?",
+      "answer": "Nu'er hong (100 pts). Makgeolli is a strong Deep Cut backup. Avoid low-scoring traps like Dumplings, Rice, and Noodles."
     },
     {
-      "question": "What makes a 'gem' answer special in Krillion Answers?",
-      "answer": "Gems are obscure, highly specific 100-point trivia picks accompanied by an interesting historical or scientific note."
+      "question": "How do I find East Asian food or drink Krillion answers without the timer?",
+      "answer": "Use Krillion Answers Today: jump to the East Asian prompt module, open progressive hints, or paste what you typed into search to reveal the rarity tier and points."
     },
     {
-      "question": "How do progressive hints help players?",
-      "answer": "The three-tier hint system gradually reveals trap warnings, word lengths, and starting or ending letters without instantly giving away the answer."
+      "question": "Does Krillion Answers Today cover fizzy drink, city ending in O, and wearable device prompts too?",
+      "answer": "Yes. Dive #149 also lists Selters (fizzy drink), Tuxedo (city ending in O), Tongue vision device (wearable), Otjize, Garbology, and Prisoner's base — matching the same prompt set players searched after Dec 10."
     }
   ]
 }

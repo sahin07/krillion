@@ -33,6 +33,16 @@ export function buildAnswersSeoDescription(day: AnswersDiveDay): string {
 }
 
 export function buildAnswersSeoKeywords(day: AnswersDiveDay): string[] {
+  const promptBits = day.prompts.flatMap((p) => {
+    const base = p.prompt.toLowerCase();
+    return [
+      base,
+      `${base} krillion`,
+      `krillion ${base}`,
+      p.gem?.label ? `${p.gem.label.toLowerCase()} krillion` : '',
+    ].filter(Boolean);
+  });
+
   return [
     'krillion answers today',
     'krillion answers',
@@ -40,7 +50,11 @@ export function buildAnswersSeoKeywords(day: AnswersDiveDay): string[] {
     'one in a krillion answers',
     'krillion 100 point answers',
     'daily krillion answers',
+    'east asian food or drink krillion',
+    'east asian food or drink',
+    'east asian foods',
     formatLongDate(day.date).toLowerCase(),
+    ...promptBits,
   ];
 }
 
