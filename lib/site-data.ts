@@ -168,7 +168,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'what-is-one-in-a-krillion',
     question: 'What does “one in a krillion” mean?',
     answer:
-      'One in a krillion is the top rarity tier: a correct answer almost nobody else would type first. It is worth 100 points — about ten times a basic plankton hit.',
+      'One in a krillion is the top rarity tier: a correct answer almost nobody else would type first (100 points — about ten times a plankton hit). The phrase is widely tied to Happy Feet Two, where a krill character uses the line. Full explainer: What is a Krillion? and I am one in a krillion.',
   },
   {
     id: 'what-is-the-krillion',

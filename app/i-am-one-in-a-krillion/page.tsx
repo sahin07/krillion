@@ -15,6 +15,8 @@ export const metadata: Metadata = {
     'one in a krillion',
     'one in krillion',
     'one in a krillion meaning',
+    'one in a krillion happy feet',
+    'happy feet one in a krillion',
     'Krillion meme',
     'rarest Krillion answer',
   ],
@@ -32,7 +34,11 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: 'What does “I am one in a krillion” mean?',
-    a: 'It is the brand punchline for the rarest kind of hit — a valid answer almost nobody else would type first. On KrillionPro it also names the top rarity tier and a playable mode. “One in krillion” without the “a” is the same idea.',
+    a: 'It is the brand punchline for the rarest kind of hit — a valid answer almost nobody else would type first. The joke is famously linked to Happy Feet Two, where a krill character says “one in a krillion.” On KrillionPro it also names the top rarity tier and a playable mode. “One in krillion” without the “a” is the same idea.',
+  },
+  {
+    q: 'Is “I am one in a krillion” from Happy Feet?',
+    a: 'The catchphrase is widely associated with Happy Feet Two (2011). KrillionPro uses that rare-flex energy for scoring and branding — it is not an official Happy Feet game.',
   },
   {
     q: 'Is One in a Krillion a tier or a game?',
@@ -72,7 +78,7 @@ export default function IAmOneInAKrillionPage() {
       <GuideShell
         eyebrow="Brand · Meme"
         title="I am one in a krillion"
-        lead="The phrase is the rarest flex in rare-answer play — a correct hit so uncommon it feels like you alone found it. Searches for “one in krillion” (missing the “a”) mean the same line. Here is what it means on KrillionPro."
+        lead="The phrase is the rarest flex in rare-answer play — a correct hit so uncommon it feels like you alone found it. Searches for “one in krillion” (missing the “a”) mean the same line. Here is what it means on KrillionPro — including the Happy Feet Two connection."
         parent={null}
       >
         <section className="rounded-2xl border border-fuchsia-400/35 bg-fuchsia-500/10 p-5">
@@ -86,6 +92,19 @@ export default function IAmOneInAKrillionPage() {
           </p>
           <p className="mt-3 text-sm text-slate-300">
             Not “I got lucky.” Not “I typed fast.” Valid — and almost nobody else went there first.
+          </p>
+        </section>
+
+        <section>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            Happy Feet Two and the meme
+          </h2>
+          <p className="mt-3">
+            The catchphrase is widely tied to <strong className="text-white">Happy Feet Two</strong>{' '}
+            (2011): a krill character calls himself “one in a krillion,” twisting “one in a million”
+            into a swarm joke. That line spread online as a meme and now doubles as the name of the
+            rarest scoring tier in rare-answer trivia. KrillionPro is independent fan-style play —
+            not a studio or Happy Feet product.
           </p>
         </section>
 

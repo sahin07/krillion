@@ -145,7 +145,7 @@ const FAQS = [
   },
   {
     q: 'What does “one in a krillion” mean?',
-    a: 'It is the top tier: a correct answer almost nobody else would give first. Worth 100 points — ten times a basic plankton hit.',
+    a: 'It is the top tier: a correct answer almost nobody else would give first (100 points — about ten times a plankton hit). The joke line is famously linked to Happy Feet Two, where a krill says “one in a krillion.” See What is a Krillion? and I am one in a krillion for the full meaning.',
   },
   {
     q: 'Is there a Krillion app?',
