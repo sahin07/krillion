@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-12",
+  "diveNumber": 150,
+  "updatedAt": "2026-12-12T11:30:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 91,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d150-p1",
+      "prompt": "Name an app that shows your location on a map",
+      "slug": "name-an-app-that-shows-your-location-on-a-map",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Google Maps", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Falling Fruit",
+        "note": "Crowdsourced map of public fruit trees and forage spots — not a navigation app."
+      },
+      "deepCutBackup": { "label": "Organic Maps" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Google Maps / Apple Maps / Uber plankton. Featured 100-pt starts with “F”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · foraging map of public fruit trees, not turn-by-turn directions."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "F······ F···t — think harvest spots on a city map."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Falling Fruit",
+              "note": "Crowdsourced map of public fruit trees and forage spots — not a navigation app."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Organic Maps" },
+            { "label": "OsmAnd" },
+            { "label": "Guru Maps" },
+            { "label": "Citymapper" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Waze" },
+            { "label": "MapMyRun" },
+            { "label": "Strava" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Find My" },
+            { "label": "Uber" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Google Maps" },
+            { "label": "Apple Maps" },
+            { "label": "Maps" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d150-p2",
+      "prompt": "Name something a waiter brings to your table other than food or drinks",
+      "slug": "name-something-a-waiter-brings-to-your-table-other-than-food-or-drinks",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Napkin", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Saddle",
+        "note": "Ultra-rare table prop / cut presentation hit — not napkin, menu, or check plankton."
+      },
+      "deepCutBackup": { "label": "Finger bowl" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Napkin / Menu / Bill plankton. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · unexpected service prop, not a utensil everyone names first."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "S····· — think beyond silverware and the check."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Saddle",
+              "note": "Ultra-rare table prop / cut presentation hit — not napkin, menu, or check plankton."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Finger bowl" },
+            { "label": "Crumb scraper" },
+            { "label": "Wine cradle" },
+            { "label": "High chair" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Corkscrew" },
+            { "label": "Pepper mill" },
+            { "label": "Candle" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Silverware" },
+            { "label": "Plate" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Napkin" },
+            { "label": "Menu" },
+            { "label": "Bill" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d150-p3",
+      "prompt": "Name something designed to be swung by hand",
+      "slug": "name-something-designed-to-be-swung-by-hand",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Bat", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Slapstick",
+        "note": "Comedy percussion paddle built to be swung for a loud “slap” sound effect."
+      },
+      "deepCutBackup": { "label": "Nunchaku" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Bat / Hammer / Axe plankton. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · stage/comedy prop made to clap when swung."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "S········ — think vaudeville noise maker, not sports gear."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Slapstick",
+              "note": "Comedy percussion paddle built to be swung for a loud “slap” sound effect."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Nunchaku" },
+            { "label": "Flail" },
+            { "label": "Boomerang" },
+            { "label": "Lasso" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Golf club" },
+            { "label": "Tennis racket" },
+            { "label": "Mace" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Sword" },
+            { "label": "Club" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Bat" },
+            { "label": "Hammer" },
+            { "label": "Axe" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d150-p4",
+      "prompt": "Name a country entirely south of the equator",
+      "slug": "name-a-country-entirely-south-of-the-equator",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Australia", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Burundi",
+        "note": "East African republic that sits entirely south of the equator — smaller than the usual Australia hit."
+      },
+      "deepCutBackup": { "label": "Lesotho" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Australia / Brazil / South Africa plankton. Featured 100-pt starts with “B”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · small East African country, entirely in the Southern Hemisphere."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "B······ — near Rwanda, not a continent-sized answer."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Burundi",
+              "note": "East African republic that sits entirely south of the equator — smaller than the usual Australia hit."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Lesotho" },
+            { "label": "Eswatini" },
+            { "label": "Rwanda" },
+            { "label": "Botswana" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "New Zealand" },
+            { "label": "Chile" },
+            { "label": "Argentina" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "South Africa" },
+            { "label": "Uruguay" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Australia" },
+            { "label": "Brazil" },
+            { "label": "Africa" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d150-p5",
+      "prompt": "Name a kind of suit you can wear",
+      "slug": "name-a-kind-of-suit-you-can-wear",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Business suit", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Jade burial suit",
+        "note": "Han-dynasty ceremonial armor of jade plaques — worn (or fitted) for the afterlife."
+      },
+      "deepCutBackup": { "label": "Ghillie suit" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Business / Swim / Space suit plankton. Featured 100-pt starts with “J”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · ancient Chinese burial garment made of jade plates."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "J··· b····· s··· — think archaeology, not office wear."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Jade burial suit",
+              "note": "Han-dynasty ceremonial armor of jade plaques — worn (or fitted) for the afterlife."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Ghillie suit" },
+            { "label": "Zoot suit" },
+            { "label": "Boilersuit" },
+            { "label": "Union suit" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Wetsuit" },
+            { "label": "Hazmat suit" },
+            { "label": "Tracksuit" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Spacesuit" },
+            { "label": "Tuxedo" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Business suit" },
+            { "label": "Swimsuit" },
+            { "label": "Suit" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d150-p6",
+      "prompt": "Name a fruit with a part inside that people usually don’t eat (or eat separately from the flesh)",
+      "slug": "name-a-fruit-with-a-part-inside-that-people-usually-dont-eat-or-eat-separately-from-the-flesh",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Apple", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Pequi",
+        "note": "Brazilian cerrado fruit with sharp internal spines — flesh is eaten carefully around them."
+      },
+      "deepCutBackup": { "label": "Rambutan" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Apple / Orange / Avocado plankton. Featured 100-pt starts with “P”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Brazilian fruit famous for spines inside the flesh."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "P···· — cerrado fruit; eat around the thorns."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Pequi",
+              "note": "Brazilian cerrado fruit with sharp internal spines — flesh is eaten carefully around them."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Rambutan" },
+            { "label": "Durian" },
+            { "label": "Lychee" },
+            { "label": "Jackfruit" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Pomegranate" },
+            { "label": "Mango" },
+            { "label": "Papaya" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Peach" },
+            { "label": "Cherry" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Apple" },
+            { "label": "Orange" },
+            { "label": "Banana" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d150-p7",
+      "prompt": "Name an action movie (1,000+ IMDb votes)",
+      "slug": "name-an-action-movie-1000-imdb-votes",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Die Hard", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Who Killed Captain Alex?",
+        "note": "Ugandan micro-budget action film that still clears the 1,000-vote IMDb bar."
+      },
+      "deepCutBackup": { "label": "The Raid" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Die Hard / John Wick / Avengers plankton. Featured 100-pt starts with “W”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4 words · Ugandan action cult film with a question-mark title."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "W·· K····· C······ A···? — Wakaliwood, not Hollywood."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Who Killed Captain Alex?",
+              "note": "Ugandan micro-budget action film that still clears the 1,000-vote IMDb bar."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "The Raid" },
+            { "label": "Hard Boiled" },
+            { "label": "Police Story" },
+            { "label": "Ip Man" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Kill Bill" },
+            { "label": "Mad Max: Fury Road" },
+            { "label": "The Matrix" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Mission: Impossible" },
+            { "label": "Terminator" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Die Hard" },
+            { "label": "John Wick" },
+            { "label": "Avengers" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 12, 2026?",
+      "answer": "Dive #150 gems are Falling Fruit, Saddle, Slapstick, Burundi, Jade burial suit, Pequi, and Who Killed Captain Alex?"
+    },
+    {
+      "question": "What are today’s Krillion questions for December 12, 2026?",
+      "answer": "Name an app that shows your location on a map; something a waiter brings other than food or drinks; something designed to be swung by hand; a country entirely south of the equator; a kind of suit you can wear; a fruit with an inside part people usually don’t eat; and an action movie with 1,000+ IMDb votes."
+    },
+    {
+      "question": "What is the One in a Krillion answer for an app that shows your location on a map?",
+      "answer": "Falling Fruit — the foraging map of public fruit trees. Google Maps is a classic plankton trap."
+    },
+    {
+      "question": "What is the One in a Krillion answer for something a waiter brings other than food or drinks?",
+      "answer": "Saddle. Napkin, menu, and bill are common low-scoring traps."
+    },
+    {
+      "question": "What is the One in a Krillion answer for something designed to be swung by hand?",
+      "answer": "Slapstick — the comedy noise paddle. Bat and hammer are shallow hits."
+    },
+    {
+      "question": "What is the One in a Krillion country entirely south of the equator?",
+      "answer": "Burundi. Australia is the usual plankton dodge; Lesotho and Rwanda are strong deep cuts."
+    },
+    {
+      "question": "What is the One in a Krillion kind of suit you can wear?",
+      "answer": "Jade burial suit — the Han-dynasty jade-plaque garment. Business suit is plankton."
+    }
+  ]
+}
