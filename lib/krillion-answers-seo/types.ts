@@ -105,4 +105,6 @@ export type AnswersArchiveItem = {
   diveNumber: number;
   promptCount: number;
   answersIndexed: number;
+  /** One in a Krillion (100-pt) labels in prompt order */
+  gems: string[];
 };

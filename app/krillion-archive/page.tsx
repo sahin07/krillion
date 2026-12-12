@@ -10,13 +10,13 @@ import {
   listArchiveQuestions,
 } from '@/lib/archive/catalog';
 import { DAILY_ARCHIVE_DAYS, listDailyArchiveItems } from '@/lib/dive/daily';
+import PastAnswersTable from '@/components/krillion-answers-seo/PastAnswersTable';
 import {
   loadAnswersArchive,
   loadLatestAnswersDay,
 } from '@/lib/krillion-answers-seo/catalog';
 import {
   answersArchivePath,
-  answersDayPath,
   answersTodayPath,
 } from '@/lib/krillion-answers-seo/urls';
 import { bodyFont, displayFont, pixelFont } from '@/lib/fonts';
@@ -67,11 +67,11 @@ const FAQS = [
   },
   {
     q: 'Does the archive show rare answers?',
-    a: 'No answer dumps. Rarity is earned in play. Detail pages never list curated answers, points, or tiers — open the linked game to discover rarity yourself.',
+    a: 'The Krillion Archive question browser stays anti-spoiler. Past Daily Dive One in a Krillion gems are listed in the Past answers table and on Krillion Answers Today / archive for days we have indexed.',
   },
   {
-    q: 'Are all answers verified?',
-    a: 'The archive does not publish answer records. Accepted answers live only inside each game’s curated bank and are judged when you submit during play.',
+    q: 'Are all past answers listed?',
+    a: 'Only days we have published into the Answers SEO data set appear in the table (recent UTC dives). Older history is added as we backfill day files — not every Krillion dive since launch is indexed yet.',
   },
   {
     q: 'Can I submit an answer?',
@@ -100,7 +100,7 @@ export default function KrillionArchivePage() {
   const questions = listArchiveQuestions();
   const recentQuestions = questions.slice(0, 8);
   const answersToday = loadLatestAnswersDay();
-  const answersArchive = loadAnswersArchive().slice(0, 5);
+  const answersArchive = loadAnswersArchive();
 
   const faqJsonLd = {
     '@context': 'https://schema.org',
@@ -297,28 +297,24 @@ export default function KrillionArchivePage() {
               {answersArchive.length > 0 ? (
                 <div className="px-5 py-5 sm:px-6">
                   <h3 className={`${displayFont.className} text-lg font-bold text-white`}>
-                    Recent answer days
+                    Past answers table
                   </h3>
-                  <ul className="mt-4 space-y-2">
-                    {answersArchive.map((day) => (
-                      <li key={day.date}>
-                        <Link
-                          href={answersDayPath(day.date)}
-                          className={`${bodyFont.className} flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/10 bg-black/30 px-4 py-3 text-sm text-slate-200 transition-colors hover:border-cyan-400/40 hover:text-white`}
-                        >
-                          <span>
-                            <span className="font-semibold text-white">{day.date}</span>
-                            <span className="ml-2 text-slate-400">Dive #{day.diveNumber}</span>
-                          </span>
-                          <span className="text-cyan-300/90">
-                            {day.promptCount} prompts · {day.answersIndexed} answers
-                          </span>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
+                  <p className={`${bodyFont.className} mt-2 text-sm text-slate-400`}>
+                    All indexed Daily Dive days with their Seven One in a Krillion gems. Open a
+                    row for the full tier sheet.
+                  </p>
+                  <div className="mt-5">
+                    <PastAnswersTable items={answersArchive} />
+                  </div>
                   <p className={`${bodyFont.className} mt-4 text-sm text-slate-400`}>
-                    Full calendar and search live on{' '}
+                    Same table also lives on the dedicated{' '}
+                    <Link
+                      href={answersArchivePath()}
+                      className="font-semibold text-cyan-300 hover:underline"
+                    >
+                      Answers archive
+                    </Link>{' '}
+                    and today’s sheet at{' '}
                     <Link
                       href={answersTodayPath()}
                       className="font-semibold text-cyan-300 hover:underline"

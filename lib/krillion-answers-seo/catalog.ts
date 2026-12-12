@@ -55,6 +55,7 @@ export function loadAnswersArchive(): AnswersArchiveItem[] {
       diveNumber: day.diveNumber,
       promptCount: day.totals.promptCount,
       answersIndexed: day.totals.answersIndexed,
+      gems: day.prompts.map((p) => p.gem.label),
     }));
 }
 

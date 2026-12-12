@@ -1,13 +1,10 @@
 import Link from 'next/link';
 import { bodyFont, pixelFont } from '@/lib/fonts';
 import type { AnswersArchiveItem, AnswersDiveDay } from '@/lib/krillion-answers-seo/types';
-import { formatLongDate } from '@/lib/krillion-answers-seo/format';
 import { buildAnswersDateRail } from '@/lib/krillion-answers-seo/nav';
-import {
-  answersDayPath,
-  answersTodayPath,
-} from '@/lib/krillion-answers-seo/urls';
+import { answersTodayPath } from '@/lib/krillion-answers-seo/urls';
 import { cn } from '@/lib/utils';
+import PastAnswersTable from '@/components/krillion-answers-seo/PastAnswersTable';
 
 export default function AnswersArchiveView({
   items,
@@ -70,36 +67,17 @@ export default function AnswersArchiveView({
         </header>
 
         <section className="mx-auto w-full max-w-5xl px-4 py-10 sm:px-6">
-          {items.length === 0 ? (
-            <p className={`${bodyFont.className} text-slate-400`}>
-              No archived dives yet.
-            </p>
-          ) : (
-            <ul className="space-y-2">
-              {items.map((item) => (
-                <li key={item.date}>
-                  <Link
-                    href={answersDayPath(item.date)}
-                    className={`${bodyFont.className} flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/10 bg-[#07122b]/80 px-4 py-4 transition hover:border-cyan-400/35`}
-                  >
-                    <span>
-                      <span className="block font-bold text-white">
-                        Dive #{item.diveNumber} · {formatLongDate(item.date)}
-                      </span>
-                      <span className="mt-1 block text-sm text-slate-400">
-                        {item.promptCount} prompts ·{' '}
-                        {item.answersIndexed.toLocaleString('en-US')} answers
-                        indexed
-                      </span>
-                    </span>
-                    <span className="text-sm font-semibold text-cyan-300">
-                      Open →
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          )}
+          <h2
+            className={`${pixelFont.className} text-[10px] tracking-wider text-cyan-300`}
+          >
+            PAST ANSWERS TABLE
+          </h2>
+          <p className={`${bodyFont.className} mt-2 mb-6 max-w-2xl text-sm text-slate-400`}>
+            Every indexed UTC day with its Seven One in a Krillion gems. Open a
+            row for the full rarity sheet, hints, and search.
+          </p>
+
+          <PastAnswersTable items={items} />
 
           <p className={`${bodyFont.className} mt-8 text-sm text-slate-400`}>
             Looking for the live sheet?{' '}
