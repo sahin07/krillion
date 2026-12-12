@@ -10,15 +10,18 @@ import { SITE_CONFIG } from '@/lib/site-data';
 export const metadata: Metadata = {
   title: 'Sports Krillion Games | NBA & Sports Trivia Packs | KrillionPro',
   description:
-    'Sports Krillion on KrillionPro is the sports games listing: browse NBA, Soccer, Premier League, Champions League, Gridiron, NFL, and other sports rare-answer trivia packs. Fan-made — not affiliated with any league.',
+    'Sports Krillion on KrillionPro is the sports games listing: browse NBA, Soccer, La Liga, Premier League, Champions League, Baseball, MLB, Gridiron, NFL, and other sports rare-answer trivia packs. Fan-made — not affiliated with any league.',
   keywords: [
     'sports krillion',
     'krillion sports',
     'sports krillion games',
     'nba krillion',
     'soccer krillion',
+    'la liga krillion',
     'premier league krillion',
     'champions league krillion',
+    'baseball krillion',
+    'mlb krillion',
     'basketball krillion',
     'sports trivia games',
   ],
@@ -73,6 +76,15 @@ const SPORTS_GAMES = [
     thumbAlt: 'Soccer Krillion gameplay prompt with timer and answer field',
   },
   {
+    href: '/la-liga-krillion',
+    title: 'La Liga Krillion',
+    kicker: 'La Liga–facing',
+    body: 'Fan-made La Liga–style rare-answer dive (same pack as Soccer). Not affiliated with LaLiga.',
+    cta: 'Play La Liga →',
+    thumb: '/screenshots/soccer-prompt.webp?v=w1',
+    thumbAlt: 'La Liga Krillion gameplay prompt with timer and answer field (shared Soccer pack)',
+  },
+  {
     href: '/premier-league-krillion',
     title: 'Premier League Krillion',
     kicker: 'Football rarity',
@@ -116,6 +128,15 @@ const SPORTS_GAMES = [
     cta: 'Play Baseball →',
     thumb: '/screenshots/bb-prompt.webp?v=1',
     thumbAlt: 'Baseball Krillion gameplay prompt with timer and answer field',
+  },
+  {
+    href: '/mlb-krillion',
+    title: 'MLB Krillion',
+    kicker: 'MLB-facing',
+    body: 'Fan-made MLB-style rare-answer dive (same pack as Baseball). Not affiliated with MLB.',
+    cta: 'Play MLB →',
+    thumb: '/screenshots/bb-prompt.webp?v=1',
+    thumbAlt: 'MLB Krillion gameplay prompt with timer and answer field (shared Baseball pack)',
   },
 ] as const;
 

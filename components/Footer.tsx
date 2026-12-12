@@ -15,6 +15,8 @@ const PLAY_LINKS = [
   { label: 'Puffer Party', href: '/puffer-party-krillion' },
   { label: 'Doomscrolling Krillion', href: '/doomscrolling-krillion' },
   { label: 'Unkrillion', href: '/unkrillion' },
+  { label: 'Too Clever Krillion', href: '/too-clever-krillion' },
+  { label: 'Bible Krillion', href: '/bible-krillion' },
   { label: 'UFC Krillion', href: '/ufc-krillion' },
   { label: 'Brawl Stars Krillion', href: '/brawl-stars-krillion' },
   { label: 'Fortnite Krillion', href: '/fortnite-krillion' },
@@ -33,6 +35,7 @@ const VARIANT_LINKS = [
   { label: 'Basketball Krillion', href: '/basketball-krillion' },
   { label: 'NFL Krillion', href: '/nfl-krillion' },
   { label: 'Soccer Krillion', href: '/soccer-krillion' },
+  { label: 'La Liga Krillion', href: '/la-liga-krillion' },
   { label: 'Premier League Krillion', href: '/premier-league-krillion' },
   { label: 'Champions League Krillion', href: '/champions-league-krillion' },
   { label: 'UFC Krillion', href: '/ufc-krillion' },
@@ -61,6 +64,8 @@ const VARIANT_LINKS = [
   { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
   { label: 'Doomscrolling Krillion', href: '/doomscrolling-krillion' },
   { label: 'Unkrillion', href: '/unkrillion' },
+  { label: 'Too Clever Krillion', href: '/too-clever-krillion' },
+  { label: 'Bible Krillion', href: '/bible-krillion' },
 ] as const;
 
 /** Guides + SEO landings (competitor guide / spelling links) */
@@ -83,6 +88,7 @@ const EXPLORE_LINKS = [
   { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
   { label: 'Christmas Krillion', href: '/christmas-krillion' },
   { label: 'Baseball Krillion', href: '/baseball-krillion' },
+  { label: 'MLB Krillion', href: '/mlb-krillion' },
   { label: 'Medrare', href: '/medrare' },
   { label: 'Mineillion', href: '/mineillion' },
   { label: 'Pokekrillion', href: '/pokekrillion' },

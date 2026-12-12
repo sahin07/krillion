@@ -81,6 +81,10 @@ type SoccerChrome = {
   activeId?: string;
   title?: string;
   description?: string;
+  lobbyKicker?: string;
+  lobbyHeadline?: string;
+  lobbyBody?: string;
+  footerNote?: string;
 };
 
 type Props = {
@@ -106,6 +110,14 @@ export default function SoccerDiveGame({ initialPack, chrome }: Props) {
   const introDescription =
     chrome?.description ??
     'Think like a football expert. Find the answers nobody else thinks of. Seven pitch rounds — uncommon correct answers score higher.';
+  const lobbyKicker = chrome?.lobbyKicker ?? 'PITCH CHALLENGE';
+  const lobbyHeadline = chrome?.lobbyHeadline ?? 'THINK RARER. STRIKE HARDER';
+  const lobbyBody =
+    chrome?.lobbyBody ??
+    'Clubs. Players. Positions. Tactics. Stadiums. Seven rounds — uncommon accepted kicks earn more.';
+  const footerNote =
+    chrome?.footerNote ??
+    'Original soccer / football rare-answer mode on';
   const [publicPack, setPublicPack] = useState<PublicDivePack>(initialPack);
   const [loadError, setLoadError] = useState<string | null>(null);
 
@@ -455,17 +467,17 @@ export default function SoccerDiveGame({ initialPack, chrome }: Props) {
                     <p
                       className={`${pixelFont.className} text-[8px] tracking-[0.18em] text-emerald-300`}
                     >
-                      PITCH CHALLENGE
+                      {lobbyKicker}
                     </p>
                     <h2
                       className={`${pixelFont.className} mt-3 text-[clamp(1.1rem,3.8vw,1.85rem)] leading-tight text-white [text-shadow:3px_0_0_#064e3b,-2px_0_0_#5eead4,0_0_28px_rgba(52,211,153,0.4)]`}
                     >
-                      THINK RARER. STRIKE HARDER
+                      {lobbyHeadline}
                     </h2>
                     <p
                       className={`${bodyFont.className} mt-4 text-sm leading-relaxed text-slate-200 sm:text-base`}
                     >
-                      Clubs. Players. Positions. Tactics. Stadiums. Seven rounds — uncommon accepted kicks earn more.
+                      {lobbyBody}
                     </p>
                     <dl className="mx-auto mt-6 grid max-w-md grid-cols-3 gap-2">
                       {[
@@ -727,7 +739,7 @@ export default function SoccerDiveGame({ initialPack, chrome }: Props) {
           </div>
 
           <p className={`${bodyFont.className} mt-4 text-center text-sm text-slate-400`}>
-            Original soccer / football rare-answer mode on{' '}
+            {footerNote}{' '}
             <strong className="font-semibold text-white">KrillionPro</strong>.
           </p>
         </div>

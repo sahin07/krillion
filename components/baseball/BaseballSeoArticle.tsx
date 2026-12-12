@@ -236,6 +236,10 @@ export default function BaseballSeoArticle() {
         <section className="mt-12">
           <h3 className={`${displayFont.className} text-2xl font-bold text-white`}>Related games</h3>
           <p className={`${bodyFont.className} mt-3 text-sm text-slate-400`}>
+            <Link href="/mlb-krillion" className="text-emerald-300 hover:underline">
+              MLB Krillion
+            </Link>
+            {' · '}
             <Link href="/one-in-a-krillion" className="text-emerald-300 hover:underline">
               One in a Krillion
             </Link>

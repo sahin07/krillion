@@ -276,6 +276,13 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'sports',
   },
   {
+    id: 'la-liga',
+    title: 'La Liga Krillion',
+    href: '/la-liga-krillion',
+    blurb: 'La Liga–facing landing for the same soccer rare-answer dive. Fan-made — not affiliated.',
+    kind: 'sports',
+  },
+  {
     id: 'premier-league',
     title: 'Premier League Krillion',
     href: '/premier-league-krillion',
@@ -339,10 +346,31 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'sports',
   },
   {
+    id: 'mlb',
+    title: 'MLB Krillion',
+    href: '/mlb-krillion',
+    blurb: 'MLB-facing landing for the same baseball rare-answer dive. Fan-made — not affiliated.',
+    kind: 'sports',
+  },
+  {
     id: 'unkrillion',
     title: 'Unkrillion',
     href: '/unkrillion',
     blurb: 'Unusual valid answers to unexpected questions — rarity from Ordinary to Unkrillion.',
+    kind: 'core',
+  },
+  {
+    id: 'too-clever',
+    title: 'Too Clever Krillion',
+    href: '/too-clever-krillion',
+    blurb: 'Riddles and lateral thinking — uncommon valid answers climb from Common Thinker to Too Clever.',
+    kind: 'core',
+  },
+  {
+    id: 'bible',
+    title: 'Bible Krillion',
+    href: '/bible-krillion',
+    blurb: 'Bible knowledge rarity — people, places, books, and stories. Common to Bible Legend.',
     kind: 'core',
   },
   {

@@ -302,6 +302,11 @@ export default function ChampionsLeagueSeoArticle() {
               </Link>
             </li>
             <li>
+              <Link href="/la-liga-krillion" className="font-semibold text-amber-300 hover:underline">
+                La Liga Krillion
+              </Link>
+            </li>
+            <li>
               <Link
                 href="/premier-league-krillion"
                 className="font-semibold text-amber-300 hover:underline"

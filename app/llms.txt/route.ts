@@ -51,11 +51,14 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Fortnite Krillion](${base}/fortnite-krillion)
 - [Hunger Games Krillion](${base}/hunger-games-krillion)
 - [Christmas Krillion](${base}/christmas-krillion)
-- [Baseball Krillion](${base}/baseball-krillion)
+- [Baseball Krillion](${base}/baseball-krillion): Baseball rare-answer diamond challenge
+- [MLB Krillion](${base}/mlb-krillion): MLB-facing landing for the same baseball pack (fan-made; not affiliated)
 - [Asian Food Krillion](${base}/asian-food-krillion): Asian food games directory
 - [East Asian Food Krillion](${base}/east-asian-food-krillion)
 - [East Asian Food or Drink Krillion](${base}/east-asian-food-or-drink-krillion)
 - [Food Krillion](${base}/food-krillion)
+- [Soccer Krillion](${base}/soccer-krillion): Soccer / football rare-answer pitch challenge
+- [La Liga Krillion](${base}/la-liga-krillion): La Liga–facing landing for the same soccer pack (fan-made; not affiliated)
 - [Premier League Krillion](${base}/premier-league-krillion): Original football rarity challenge (PL-flavoured bank; fan-made)
 - [Champions League Krillion](${base}/champions-league-krillion): Original European football rarity (UCL / European Cup bank; fan-made)
 - [Brawl Stars Krillion](${base}/brawl-stars-krillion)
@@ -66,6 +69,11 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Medical Krillion](${base}/medical-krillion)
 - [Animal Krillion](${base}/krillion-animal)
 - [Farflung](${base}/farflung)
+- [Unkrillion](${base}/unkrillion)
+- [Too Clever Krillion](${base}/too-clever-krillion): Riddles / lateral-thinking rarity challenge
+- [Bible Krillion](${base}/bible-krillion): Bible knowledge rarity challenge (66-book Protestant canon v1)
+- [One in a Krillion](${base}/one-in-a-krillion)
+- [Wordplay Krillion](${base}/wordplay-krillion)
 
 ## Legal
 

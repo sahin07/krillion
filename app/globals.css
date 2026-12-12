@@ -2321,6 +2321,188 @@
     0 0 32px rgba(20, 184, 166, 0.22);
 }
 
+/* —— Too Clever Krillion: deep navy / electric purple / yellow spark —— */
+.tck-wash {
+  background:
+    radial-gradient(ellipse 70% 50% at 42% -5%, rgba(168, 85, 247, 0.22), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 88% 55%, rgba(250, 204, 21, 0.1), transparent 50%),
+    linear-gradient(180deg, #1a1035 0%, #0b1024 48%, #060814 100%);
+}
+
+.tck-glow {
+  background: radial-gradient(ellipse 42% 32% at 50% 38%, rgba(139, 92, 246, 0.2), transparent 62%);
+  animation: tck-glow-pulse 10s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes tck-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.tck-maze {
+  background-image:
+    linear-gradient(rgba(168, 85, 247, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(168, 85, 247, 0.07) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 20%, transparent 75%);
+  opacity: 0.55;
+}
+
+.tck-spark {
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.85);
+  animation: tck-spark-pulse 3.2s ease-in-out infinite;
+}
+.tck-spark-delay {
+  animation-delay: 0.6s;
+}
+.tck-spark-delay2 {
+  animation-delay: 1.3s;
+}
+
+@keyframes tck-spark-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 1;
+  }
+}
+
+.tck-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(192, 132, 252, 0.75),
+    0 0 12px rgba(250, 204, 21, 0.22);
+}
+
+.tck-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(216, 180, 254, 0.85),
+    0 0 14px rgba(250, 204, 21, 0.28);
+}
+
+.tck-question-card {
+  box-shadow:
+    0 0 0 1px rgba(168, 85, 247, 0.55),
+    0 0 0 3px rgba(11, 16, 36, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(rgba(24, 16, 48, 0.92), rgba(8, 10, 28, 0.95));
+}
+
+.tck-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(192, 132, 252, 0.7),
+    0 0 14px rgba(250, 204, 21, 0.2);
+}
+
+.tck-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(253, 224, 71, 0.4),
+    0 0 20px rgba(168, 85, 247, 0.45),
+    0 0 32px rgba(99, 102, 241, 0.22);
+}
+
+/* —— Bible Krillion: deep burgundy / parchment / antique gold —— */
+.bible-wash {
+  background:
+    radial-gradient(ellipse 70% 50% at 40% -5%, rgba(185, 28, 28, 0.22), transparent 55%),
+    radial-gradient(ellipse 45% 40% at 88% 55%, rgba(234, 179, 8, 0.1), transparent 50%),
+    linear-gradient(180deg, #3b1518 0%, #1a0c10 48%, #0c0708 100%);
+}
+
+.bible-glow {
+  background: radial-gradient(ellipse 42% 32% at 50% 38%, rgba(190, 24, 93, 0.16), transparent 62%);
+  animation: bible-glow-pulse 11s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes bible-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.bible-parchment {
+  background-image:
+    linear-gradient(rgba(253, 230, 138, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(253, 230, 138, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, black 20%, transparent 75%);
+  opacity: 0.5;
+}
+
+.bible-spark {
+  box-shadow: 0 0 12px rgba(250, 204, 21, 0.75);
+  animation: bible-spark-pulse 3.4s ease-in-out infinite;
+}
+.bible-spark-delay {
+  animation-delay: 0.7s;
+}
+.bible-spark-delay2 {
+  animation-delay: 1.4s;
+}
+
+@keyframes bible-spark-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.35);
+    opacity: 1;
+  }
+}
+
+.bible-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(252, 211, 77, 0.65),
+    0 0 12px rgba(190, 24, 93, 0.28);
+}
+
+.bible-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(252, 211, 77, 0.75),
+    0 0 14px rgba(153, 27, 27, 0.35);
+}
+
+.bible-question-card {
+  box-shadow:
+    0 0 0 1px rgba(252, 211, 77, 0.45),
+    0 0 0 3px rgba(26, 12, 16, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.28);
+  background: linear-gradient(rgba(61, 24, 28, 0.94), rgba(20, 10, 12, 0.96));
+}
+
+.bible-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(252, 211, 77, 0.55),
+    0 0 14px rgba(190, 24, 93, 0.22);
+}
+
+.bible-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(253, 230, 138, 0.45),
+    0 0 20px rgba(185, 28, 28, 0.4),
+    0 0 32px rgba(234, 179, 8, 0.18);
+}
+
 /* —— Doomscrolling Krillion: neon feed / glitch HUD —— */
 .doom-wash {
   background:

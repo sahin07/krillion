@@ -61,6 +61,18 @@ const HUB_CARDS = [
     body: 'Seven unexpected questions — type unusual but valid answers. Ordinary to Unkrillion rarity tiers.',
   },
   {
+    href: '/too-clever-krillion',
+    title: 'Too Clever Krillion',
+    kicker: 'Lateral thinking',
+    body: 'Seven riddle rounds — think sideways. Common Thinker to Too Clever rarity tiers with streak bonuses.',
+  },
+  {
+    href: '/bible-krillion',
+    title: 'Bible Krillion',
+    kicker: 'Scripture rarity',
+    body: 'Seven Bible knowledge rounds — uncommon valid people, places, and books score more.',
+  },
+  {
     href: '/ufc-krillion',
     title: 'UFC Krillion',
     kicker: 'MMA rarity',
@@ -95,6 +107,12 @@ const HUB_CARDS = [
     title: 'Baseball Krillion',
     kicker: 'Diamond rarity',
     body: 'Baseball rare-answer challenge — teams, players, positions, rules, stadiums. Not affiliated with MLB.',
+  },
+  {
+    href: '/mlb-krillion',
+    title: 'MLB Krillion',
+    kicker: 'MLB-facing baseball',
+    body: 'Fan-made MLB-style rare-answer dive (same pack as Baseball). Not affiliated with MLB.',
   },
   {
     href: '/one-in-a-krillion',
@@ -293,6 +311,12 @@ const HUB_CARDS = [
     title: 'Soccer Krillion',
     kicker: 'Pitch rarity',
     body: 'Soccer clubs, players, positions, tactics — uncommon kicks score more. Chase Soccer Legend.',
+  },
+  {
+    href: '/la-liga-krillion',
+    title: 'La Liga Krillion',
+    kicker: 'La Liga–facing football',
+    body: 'Fan-made La Liga–style rare-answer dive (same pack as Soccer). Not affiliated with LaLiga.',
   },
   {
     href: '/premier-league-krillion',

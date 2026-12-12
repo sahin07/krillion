@@ -298,6 +298,12 @@ export default function SoccerSeoArticle() {
               {' — '}sports games hub
             </li>
             <li>
+              <Link href="/la-liga-krillion" className="font-semibold text-emerald-300 hover:underline">
+                La Liga Krillion
+              </Link>
+              {' — '}La Liga–facing landing for this same soccer dive
+            </li>
+            <li>
               <Link
                 href="/premier-league-krillion"
                 className="font-semibold text-emerald-300 hover:underline"

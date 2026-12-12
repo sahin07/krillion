@@ -1,0 +1,170 @@
+{
+  "id": "bible-1",
+  "title": "Bible Krillion · Scripture Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "bible-1-p1",
+      "prompt": "Name a person from the Bible.",
+      "answers": [
+        { "label": "Moses", "aliases": ["moses"], "points": 10, "tier": "plankton" },
+        { "label": "Abraham", "aliases": ["abraham", "abram"], "points": 10, "tier": "plankton" },
+        { "label": "David", "aliases": ["david", "king david"], "points": 10, "tier": "plankton" },
+        { "label": "Jesus", "aliases": ["jesus", "jesus christ", "christ", "yeshua"], "points": 10, "tier": "plankton" },
+        { "label": "Peter", "aliases": ["peter", "simon peter", "cephas"], "points": 10, "tier": "plankton" },
+        { "label": "Paul", "aliases": ["paul", "saul", "saul of tarsus", "apostle paul"], "points": 10, "tier": "plankton" },
+        { "label": "Mary", "aliases": ["mary", "mary mother of jesus", "virgin mary"], "points": 10, "tier": "plankton" },
+        { "label": "Noah", "aliases": ["noah"], "points": 10, "tier": "plankton" },
+        { "label": "Deborah", "aliases": ["deborah"], "points": 60, "tier": "rare" },
+        { "label": "Gideon", "aliases": ["gideon", "jerubbaal"], "points": 60, "tier": "rare" },
+        { "label": "Esther", "aliases": ["esther", "hadassah"], "points": 40, "tier": "schooler" },
+        { "label": "Barnabas", "aliases": ["barnabas", "joseph barnabas"], "points": 60, "tier": "rare" },
+        { "label": "Huldah", "aliases": ["huldah"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ehud", "aliases": ["ehud"], "points": 80, "tier": "deep_cut" },
+        { "label": "Bezalel", "aliases": ["bezalel", "bezaleel"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Jethro", "aliases": ["jethro", "reuel"], "points": 60, "tier": "rare" },
+        { "label": "Silas", "aliases": ["silas", "silvanus"], "points": 40, "tier": "schooler" },
+        { "label": "Miriam", "aliases": ["miriam"], "points": 40, "tier": "schooler" },
+        { "label": "Joshua", "aliases": ["joshua", "hoshea"], "points": 20, "tier": "too_clever" },
+        { "label": "Ruth", "aliases": ["ruth"], "points": 20, "tier": "too_clever" },
+        { "label": "Solomon", "aliases": ["solomon"], "points": 20, "tier": "too_clever" },
+        { "label": "Daniel", "aliases": ["daniel"], "points": 20, "tier": "too_clever" },
+        { "label": "Anna", "aliases": ["anna", "anna the prophetess"], "points": 80, "tier": "deep_cut" },
+        { "label": "Phinehas", "aliases": ["phinehas", "phineas"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bible-1-p2",
+      "prompt": "Name a book of the Old Testament.",
+      "answers": [
+        { "label": "Genesis", "aliases": ["genesis"], "points": 10, "tier": "plankton" },
+        { "label": "Exodus", "aliases": ["exodus"], "points": 10, "tier": "plankton" },
+        { "label": "Psalms", "aliases": ["psalms", "psalm", "the psalms"], "points": 10, "tier": "plankton" },
+        { "label": "Isaiah", "aliases": ["isaiah"], "points": 20, "tier": "too_clever" },
+        { "label": "Proverbs", "aliases": ["proverbs"], "points": 20, "tier": "too_clever" },
+        { "label": "Ruth", "aliases": ["ruth"], "points": 40, "tier": "schooler" },
+        { "label": "Ezra", "aliases": ["ezra"], "points": 40, "tier": "schooler" },
+        { "label": "Nehemiah", "aliases": ["nehemiah"], "points": 40, "tier": "schooler" },
+        { "label": "Habakkuk", "aliases": ["habakkuk"], "points": 80, "tier": "deep_cut" },
+        { "label": "Obadiah", "aliases": ["obadiah"], "points": 80, "tier": "deep_cut" },
+        { "label": "Haggai", "aliases": ["haggai"], "points": 80, "tier": "deep_cut" },
+        { "label": "Nahum", "aliases": ["nahum"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Zephaniah", "aliases": ["zephaniah"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Leviticus", "aliases": ["leviticus"], "points": 40, "tier": "schooler" },
+        { "label": "Job", "aliases": ["job"], "points": 20, "tier": "too_clever" },
+        { "label": "Jonah", "aliases": ["jonah"], "points": 20, "tier": "too_clever" },
+        { "label": "Daniel", "aliases": ["daniel"], "points": 20, "tier": "too_clever" },
+        { "label": "Malachi", "aliases": ["malachi"], "points": 60, "tier": "rare" },
+        { "label": "Amos", "aliases": ["amos"], "points": 60, "tier": "rare" },
+        { "label": "Micah", "aliases": ["micah"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "bible-1-p3",
+      "prompt": "Name a biblical city.",
+      "answers": [
+        { "label": "Jerusalem", "aliases": ["jerusalem"], "points": 10, "tier": "plankton" },
+        { "label": "Bethlehem", "aliases": ["bethlehem"], "points": 10, "tier": "plankton" },
+        { "label": "Jericho", "aliases": ["jericho"], "points": 20, "tier": "too_clever" },
+        { "label": "Nazareth", "aliases": ["nazareth"], "points": 20, "tier": "too_clever" },
+        { "label": "Nineveh", "aliases": ["nineveh"], "points": 60, "tier": "rare" },
+        { "label": "Capernaum", "aliases": ["capernaum"], "points": 60, "tier": "rare" },
+        { "label": "Ephesus", "aliases": ["ephesus"], "points": 40, "tier": "schooler" },
+        { "label": "Corinth", "aliases": ["corinth"], "points": 40, "tier": "schooler" },
+        { "label": "Damascus", "aliases": ["damascus"], "points": 40, "tier": "schooler" },
+        { "label": "Hebron", "aliases": ["hebron"], "points": 80, "tier": "deep_cut" },
+        { "label": "Shechem", "aliases": ["shechem"], "points": 80, "tier": "deep_cut" },
+        { "label": "Shiloh", "aliases": ["shiloh"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Beersheba", "aliases": ["beersheba", "beer-sheba", "beer sheba"], "points": 80, "tier": "deep_cut" },
+        { "label": "Tyre", "aliases": ["tyre"], "points": 60, "tier": "rare" },
+        { "label": "Sidon", "aliases": ["sidon"], "points": 60, "tier": "rare" },
+        { "label": "Babylon", "aliases": ["babylon"], "points": 20, "tier": "too_clever" },
+        { "label": "Antioch", "aliases": ["antioch"], "points": 40, "tier": "schooler" },
+        { "label": "Philippi", "aliases": ["philippi"], "points": 60, "tier": "rare" },
+        { "label": "Joppa", "aliases": ["joppa", "jaffa"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bible-1-p4",
+      "prompt": "Name one of Jesus' disciples.",
+      "answers": [
+        { "label": "Peter", "aliases": ["peter", "simon peter", "simon"], "points": 10, "tier": "plankton" },
+        { "label": "John", "aliases": ["john", "john the apostle"], "points": 10, "tier": "plankton" },
+        { "label": "Matthew", "aliases": ["matthew", "levi"], "points": 20, "tier": "too_clever" },
+        { "label": "Andrew", "aliases": ["andrew"], "points": 40, "tier": "schooler" },
+        { "label": "James", "aliases": ["james", "james son of zebedee"], "points": 20, "tier": "too_clever" },
+        { "label": "Thomas", "aliases": ["thomas", "didymus"], "points": 40, "tier": "schooler" },
+        { "label": "Philip", "aliases": ["philip"], "points": 40, "tier": "schooler" },
+        { "label": "Bartholomew", "aliases": ["bartholomew", "nathanael", "nathaniel"], "points": 80, "tier": "deep_cut" },
+        { "label": "Thaddaeus", "aliases": ["thaddaeus", "thaddeus", "jude", "judas son of james", "lebbæus", "lebbaeus"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Simon the Zealot", "aliases": ["simon the zealot", "simon zealot", "simon the canaanite"], "points": 80, "tier": "deep_cut" },
+        { "label": "Judas Iscariot", "aliases": ["judas", "judas iscariot", "iscariot"], "points": 20, "tier": "too_clever" },
+        { "label": "James son of Alphaeus", "aliases": ["james son of alphaeus", "james the less", "james the younger"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "bible-1-p5",
+      "prompt": "Name a parable told by Jesus.",
+      "answers": [
+        { "label": "The Good Samaritan", "aliases": ["good samaritan", "the good samaritan", "samaritan"], "points": 20, "tier": "too_clever" },
+        { "label": "The Prodigal Son", "aliases": ["prodigal son", "the prodigal son", "lost son"], "points": 20, "tier": "too_clever" },
+        { "label": "The Sower", "aliases": ["sower", "the sower", "parable of the sower", "soils"], "points": 40, "tier": "schooler" },
+        { "label": "The Lost Sheep", "aliases": ["lost sheep", "the lost sheep"], "points": 40, "tier": "schooler" },
+        { "label": "The Mustard Seed", "aliases": ["mustard seed", "the mustard seed"], "points": 40, "tier": "schooler" },
+        { "label": "The Talents", "aliases": ["talents", "the talents", "parable of the talents"], "points": 60, "tier": "rare" },
+        { "label": "The Ten Virgins", "aliases": ["ten virgins", "the ten virgins", "wise and foolish virgins"], "points": 80, "tier": "deep_cut" },
+        { "label": "The Pearl of Great Price", "aliases": ["pearl of great price", "the pearl", "pearl"], "points": 80, "tier": "deep_cut" },
+        { "label": "The Unjust Steward", "aliases": ["unjust steward", "the unjust steward", "shrewd manager", "dishonest manager"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "The Rich Fool", "aliases": ["rich fool", "the rich fool"], "points": 80, "tier": "deep_cut" },
+        { "label": "The Pharisee and the Tax Collector", "aliases": ["pharisee and the tax collector", "pharisee and tax collector", "pharisee and publican"], "points": 60, "tier": "rare" },
+        { "label": "The Lost Coin", "aliases": ["lost coin", "the lost coin"], "points": 60, "tier": "rare" },
+        { "label": "The Wedding Banquet", "aliases": ["wedding banquet", "wedding feast", "great banquet"], "points": 60, "tier": "rare" },
+        { "label": "The Sheep and the Goats", "aliases": ["sheep and the goats", "sheep and goats"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "bible-1-p6",
+      "prompt": "Name a biblical animal.",
+      "answers": [
+        { "label": "Lamb", "aliases": ["lamb", "sheep"], "points": 10, "tier": "plankton" },
+        { "label": "Dove", "aliases": ["dove", "pigeon"], "points": 20, "tier": "too_clever" },
+        { "label": "Lion", "aliases": ["lion"], "points": 20, "tier": "too_clever" },
+        { "label": "Donkey", "aliases": ["donkey", "ass", "colt"], "points": 40, "tier": "schooler" },
+        { "label": "Raven", "aliases": ["raven"], "points": 60, "tier": "rare" },
+        { "label": "Whale", "aliases": ["whale", "great fish", "fish that swallowed jonah"], "points": 20, "tier": "too_clever" },
+        { "label": "Camel", "aliases": ["camel"], "points": 40, "tier": "schooler" },
+        { "label": "Serpent", "aliases": ["serpent", "snake"], "points": 20, "tier": "too_clever" },
+        { "label": "Eagle", "aliases": ["eagle"], "points": 40, "tier": "schooler" },
+        { "label": "Locust", "aliases": ["locust", "locusts"], "points": 60, "tier": "rare" },
+        { "label": "Quail", "aliases": ["quail", "quails"], "points": 80, "tier": "deep_cut" },
+        { "label": "Leviathan", "aliases": ["leviathan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Behemoth", "aliases": ["behemoth"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Ox", "aliases": ["ox", "oxen", "bull"], "points": 40, "tier": "schooler" },
+        { "label": "Goat", "aliases": ["goat", "goats"], "points": 20, "tier": "too_clever" },
+        { "label": "Frog", "aliases": ["frog", "frogs"], "points": 60, "tier": "rare" },
+        { "label": "Viper", "aliases": ["viper", "adder"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "bible-1-p7",
+      "prompt": "Name a biblical object associated with worship.",
+      "answers": [
+        { "label": "Altar", "aliases": ["altar", "an altar"], "points": 20, "tier": "too_clever" },
+        { "label": "Ark of the Covenant", "aliases": ["ark of the covenant", "the ark", "covenant ark", "ark"], "points": 40, "tier": "schooler" },
+        { "label": "Lampstand", "aliases": ["lampstand", "menorah", "candlestick", "golden lampstand"], "points": 60, "tier": "rare" },
+        { "label": "Incense", "aliases": ["incense", "frankincense"], "points": 40, "tier": "schooler" },
+        { "label": "Scroll", "aliases": ["scroll", "a scroll", "book scroll"], "points": 40, "tier": "schooler" },
+        { "label": "Tabernacle", "aliases": ["tabernacle", "the tabernacle"], "points": 40, "tier": "schooler" },
+        { "label": "Temple", "aliases": ["temple", "the temple", "solomon's temple"], "points": 10, "tier": "plankton" },
+        { "label": "Ephod", "aliases": ["ephod"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Breastpiece", "aliases": ["breastpiece", "breastplate", "priestly breastplate"], "points": 80, "tier": "deep_cut" },
+        { "label": "Censer", "aliases": ["censer", "incense burner"], "points": 80, "tier": "deep_cut" },
+        { "label": "Showbread", "aliases": ["showbread", "shewbread", "bread of the presence"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Trumpet", "aliases": ["trumpet", "shofar", "ram's horn"], "points": 60, "tier": "rare" },
+        { "label": "Harp", "aliases": ["harp", "lyre"], "points": 40, "tier": "schooler" },
+        { "label": "Cross", "aliases": ["cross", "the cross"], "points": 10, "tier": "plankton" },
+        { "label": "Basin", "aliases": ["basin", "laver", "bronze basin"], "points": 80, "tier": "deep_cut" }
+      ]
+    }
+  ]
+}

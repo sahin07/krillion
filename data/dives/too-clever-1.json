@@ -1,0 +1,101 @@
+{
+  "id": "too-clever-1",
+  "title": "Too Clever Krillion · Lateral Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "tck-1-p1",
+      "prompt": "What gets bigger the more you take away from it?",
+      "answers": [
+        { "label": "A hole", "aliases": ["hole", "a hole", "an hole"], "points": 60, "tier": "rare" },
+        { "label": "A pit", "aliases": ["pit", "a pit"], "points": 40, "tier": "schooler" },
+        { "label": "A tunnel", "aliases": ["tunnel", "a tunnel"], "points": 80, "tier": "deep_cut" },
+        { "label": "A ditch", "aliases": ["ditch", "a ditch"], "points": 40, "tier": "schooler" },
+        { "label": "Debt", "aliases": ["debt", "your debt", "a debt"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "A crater", "aliases": ["crater", "a crater"], "points": 80, "tier": "deep_cut" },
+        { "label": "A space", "aliases": ["space", "empty space", "a space"], "points": 20, "tier": "too_clever" },
+        { "label": "Nothing", "aliases": ["nothing"], "points": 10, "tier": "plankton" }
+      ]
+    },
+    {
+      "id": "tck-1-p2",
+      "prompt": "What can travel around the world while staying in one corner?",
+      "answers": [
+        { "label": "A stamp", "aliases": ["stamp", "a stamp", "postage stamp"], "points": 60, "tier": "rare" },
+        { "label": "A postage stamp", "aliases": ["postage stamp", "a postage stamp"], "points": 80, "tier": "deep_cut" },
+        { "label": "A sticker", "aliases": ["sticker", "a sticker"], "points": 20, "tier": "too_clever" },
+        { "label": "A postmark", "aliases": ["postmark", "a postmark"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Mail", "aliases": ["mail", "a letter", "letter"], "points": 10, "tier": "plankton" },
+        { "label": "An envelope stamp", "aliases": ["envelope stamp"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "tck-1-p3",
+      "prompt": "What word becomes shorter when you add two letters to it?",
+      "answers": [
+        { "label": "Short", "aliases": ["short", "the word short"], "points": 80, "tier": "deep_cut" },
+        { "label": "Short becomes shorter", "aliases": ["shorter"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Brief", "aliases": ["brief"], "points": 20, "tier": "too_clever" },
+        { "label": "Small", "aliases": ["small"], "points": 10, "tier": "plankton" },
+        { "label": "Tiny", "aliases": ["tiny"], "points": 10, "tier": "plankton" },
+        { "label": "Concise", "aliases": ["concise"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "tck-1-p4",
+      "prompt": "Name something that can be broken without being touched.",
+      "answers": [
+        { "label": "A promise", "aliases": ["promise", "a promise"], "points": 60, "tier": "rare" },
+        { "label": "Silence", "aliases": ["silence", "the silence"], "points": 80, "tier": "deep_cut" },
+        { "label": "A heart", "aliases": ["heart", "a heart", "someone's heart"], "points": 40, "tier": "schooler" },
+        { "label": "A record", "aliases": ["record", "a record", "world record"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Trust", "aliases": ["trust"], "points": 60, "tier": "rare" },
+        { "label": "A rule", "aliases": ["rule", "a rule", "rules"], "points": 40, "tier": "schooler" },
+        { "label": "News", "aliases": ["news", "the news"], "points": 80, "tier": "deep_cut" },
+        { "label": "Glass", "aliases": ["glass"], "points": 10, "tier": "plankton" },
+        { "label": "A vow", "aliases": ["vow", "a vow"], "points": 60, "tier": "rare" },
+        { "label": "Concentration", "aliases": ["concentration", "focus"], "points": 20, "tier": "too_clever" }
+      ]
+    },
+    {
+      "id": "tck-1-p5",
+      "prompt": "What has many keys but cannot open a lock?",
+      "answers": [
+        { "label": "A piano", "aliases": ["piano", "a piano"], "points": 60, "tier": "rare" },
+        { "label": "A keyboard", "aliases": ["keyboard", "a keyboard", "computer keyboard"], "points": 40, "tier": "schooler" },
+        { "label": "A typewriter", "aliases": ["typewriter", "a typewriter"], "points": 80, "tier": "deep_cut" },
+        { "label": "A map", "aliases": ["map", "a map"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "A flute", "aliases": ["flute", "a flute"], "points": 20, "tier": "too_clever" },
+        { "label": "An organ", "aliases": ["organ", "a pipe organ", "pipe organ"], "points": 80, "tier": "deep_cut" },
+        { "label": "A keychain", "aliases": ["keychain", "a keychain", "key ring"], "points": 10, "tier": "plankton" },
+        { "label": "A saxophone", "aliases": ["saxophone", "a saxophone", "sax"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "tck-1-p6",
+      "prompt": "What belongs to you but other people use it more than you do?",
+      "answers": [
+        { "label": "Your name", "aliases": ["name", "your name", "my name"], "points": 80, "tier": "deep_cut" },
+        { "label": "Your reputation", "aliases": ["reputation", "your reputation"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Your nickname", "aliases": ["nickname", "your nickname"], "points": 40, "tier": "schooler" },
+        { "label": "Your phone number", "aliases": ["phone number", "your phone number", "number"], "points": 20, "tier": "too_clever" },
+        { "label": "Your email", "aliases": ["email", "your email", "e-mail"], "points": 20, "tier": "too_clever" },
+        { "label": "Your voice", "aliases": ["voice", "your voice"], "points": 60, "tier": "rare" },
+        { "label": "Your time", "aliases": ["time", "your time"], "points": 10, "tier": "plankton" }
+      ]
+    },
+    {
+      "id": "tck-1-p7",
+      "prompt": "What disappears as soon as you say its name?",
+      "answers": [
+        { "label": "Silence", "aliases": ["silence", "the silence"], "points": 80, "tier": "deep_cut" },
+        { "label": "Quiet", "aliases": ["quiet", "the quiet"], "points": 40, "tier": "schooler" },
+        { "label": "A secret", "aliases": ["secret", "a secret"], "points": 20, "tier": "too_clever" },
+        { "label": "Mystery", "aliases": ["mystery", "a mystery"], "points": 10, "tier": "plankton" },
+        { "label": "Peace", "aliases": ["peace"], "points": 10, "tier": "plankton" },
+        { "label": "Stillness", "aliases": ["stillness"], "points": 60, "tier": "rare" },
+        { "label": "Hush", "aliases": ["hush", "a hush"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

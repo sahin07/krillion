@@ -144,6 +144,13 @@ export default function TooCleverGuidePage() {
             </Link>
             .
           </p>
+          <p className="mt-3">
+            Want a dedicated riddle / lateral-thinking challenge? Play{' '}
+            <Link href="/too-clever-krillion" className="font-semibold text-cyan-300 hover:underline">
+              Too Clever Krillion
+            </Link>{' '}
+            — on that page, “Too Clever” is the top 100-pt tier, not this guide’s mid-low trap.
+          </p>
         </section>
 
         <section>

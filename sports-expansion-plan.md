@@ -74,9 +74,9 @@ Day-by-day build order for KrillionPro. Implement **one day at a time**. Do not 
 | **Type** | Facing page — shared Soccer pack |
 | **SEO** | Unique La Liga guide + league/club disclaimer |
 
-- [ ] Page + SEO + FAQ
-- [ ] Wire sports hub + sitemap + nav
-- [ ] Cross-link other football facings
+- [x] Page + SEO + FAQ
+- [x] Wire sports hub + sitemap + nav
+- [x] Cross-link other football facings
 
 ---
 
@@ -89,9 +89,9 @@ Day-by-day build order for KrillionPro. Implement **one day at a time**. Do not 
 | **Play** | Reuse `BaseballDiveGame` + chrome |
 | **SEO** | MLB-facing guide + “not affiliated with MLB” |
 
-- [ ] Page + SEO + FAQ
-- [ ] Wire sports hub + sitemap + nav
-- [ ] Cross-link `/baseball-krillion`
+- [x] Page + SEO + FAQ
+- [x] Wire sports hub + sitemap + nav
+- [x] Cross-link `/baseball-krillion`
 
 ---
 
@@ -262,8 +262,8 @@ Day-by-day build order for KrillionPro. Implement **one day at a time**. Do not 
 |-----|------|--------|---------|
 | 1 | Premier League (original pack) | [x] | Local — `/premier-league-krillion` |
 | 2 | Champions League (original pack) | [x] | Local — `/champions-league-krillion` |
-| 3 | La Liga | [ ] | |
-| 4 | MLB | [ ] | |
+| 3 | La Liga | [x] | Local — `/la-liga-krillion` |
+| 4 | MLB | [x] | Local — `/mlb-krillion` |
 | 5 | Golf (pack) | [ ] | |
 | 6 | PGA | [ ] | |
 | 7 | F1 | [ ] | |

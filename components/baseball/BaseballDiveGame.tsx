@@ -76,9 +76,22 @@ function RarityMeter({ tier }: { tier: TierId | null }) {
   );
 }
 
+type BaseballChrome = {
+  playId?: string;
+  activeId?: string;
+  title?: string;
+  description?: string;
+  lobbyKicker?: string;
+  lobbyHeadline?: string;
+  lobbyBody?: string;
+  footerNote?: string;
+};
+
 type Props = {
   /** Server-hydrated pack — skips client loading gate */
   initialPack: PublicDivePack;
+  /** League-facing landings can override lobby chrome (same pack). */
+  chrome?: BaseballChrome;
 };
 
 function emptyRunFromPack(pack: PublicDivePack): DiveRun {
@@ -90,7 +103,19 @@ function emptyRunFromPack(pack: PublicDivePack): DiveRun {
   });
 }
 
-export default function BaseballDiveGame({ initialPack }: Props) {
+export default function BaseballDiveGame({ initialPack, chrome }: Props) {
+  const playId = chrome?.playId ?? 'bb-play';
+  const activeId = chrome?.activeId ?? 'baseball';
+  const introTitle = chrome?.title ?? 'Play Baseball Krillion – The Baseball Rarity Challenge';
+  const introDescription =
+    chrome?.description ??
+    'Enter the ballpark. Find the rare answer. Seven diamond rounds — teams, players, positions, rules, stadiums, history.';
+  const lobbyKicker = chrome?.lobbyKicker ?? 'DIAMOND DIVE';
+  const lobbyHeadline = chrome?.lobbyHeadline ?? 'ENTER THE BALLPARK';
+  const lobbyBody =
+    chrome?.lobbyBody ??
+    'Teams. Players. Positions. Rules. Stadiums. Equipment. History — uncommon valid answers score more.';
+  const footerNote = chrome?.footerNote ?? 'Original baseball rare-answer mode on';
   const [publicPack, setPublicPack] = useState<PublicDivePack>(initialPack);
   const [loadError, setLoadError] = useState<string | null>(null);
 
@@ -349,15 +374,15 @@ export default function BaseballDiveGame({ initialPack }: Props) {
   }
 
   return (
-    <div id="bb-play" className="relative isolate min-h-[100svh] scroll-mt-20 bg-[#06140f] text-white">
+    <div id={playId} className="relative isolate min-h-[100svh] scroll-mt-20 bg-[#06140f] text-white">
       <BaseballAtmosphere variant="page" priority />
 
       <div className="relative z-10">
         <GamePageIntro
           tone="minecraft"
-          activeId="baseball"
-          title="Play Baseball Krillion – The Baseball Rarity Challenge"
-          description="Enter the ballpark. Find the rare answer. Seven diamond rounds — teams, players, positions, rules, stadiums, history."
+          activeId={activeId}
+          title={introTitle}
+          description={introDescription}
         />
 
         <div className="mx-auto w-full max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">
@@ -440,17 +465,17 @@ export default function BaseballDiveGame({ initialPack }: Props) {
                     <p
                       className={`${pixelFont.className} text-[8px] tracking-[0.18em] text-emerald-300`}
                     >
-                      DIAMOND DIVE
+                      {lobbyKicker}
                     </p>
                     <h2
                       className={`${pixelFont.className} mt-3 text-[clamp(1.1rem,3.8vw,1.85rem)] leading-tight text-white [text-shadow:3px_0_0_#14532d,-2px_0_0_#fbbf24,0_0_28px_rgba(52,211,153,0.35)]`}
                     >
-                      ENTER THE BALLPARK
+                      {lobbyHeadline}
                     </h2>
                     <p
                       className={`${bodyFont.className} mt-4 text-sm leading-relaxed text-slate-200 sm:text-base`}
                     >
-                      Teams. Players. Positions. Rules. Stadiums. Equipment. History — uncommon valid answers score more.
+                      {lobbyBody}
                     </p>
                     <dl className="mx-auto mt-6 grid max-w-md grid-cols-3 gap-2">
                       {[
@@ -712,7 +737,7 @@ export default function BaseballDiveGame({ initialPack }: Props) {
           </div>
 
           <p className={`${bodyFont.className} mt-4 text-center text-sm text-slate-400`}>
-            Original baseball rare-answer mode on{' '}
+            {footerNote}{' '}
             <strong className="font-semibold text-white">KrillionPro</strong>.
           </p>
         </div>

@@ -224,6 +224,11 @@ const MEGA_GAMES: MegaGame[] = [
     icon: <Trophy className="h-4 w-4" />,
   },
   {
+    name: 'La Liga Krillion',
+    href: '/la-liga-krillion',
+    icon: <Target className="h-4 w-4" />,
+  },
+  {
     name: 'Basketball Krillion',
     href: '/basketball-krillion',
     icon: <Target className="h-4 w-4" />,
