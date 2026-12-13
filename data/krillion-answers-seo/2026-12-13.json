@@ -1,0 +1,611 @@
+{
+  "date": "2026-12-13",
+  "diveNumber": 151,
+  "updatedAt": "2026-12-13T09:10:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 91,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d151-p1",
+      "prompt": "Name a body part in the human digestive system",
+      "slug": "name-a-body-part-in-the-human-digestive-system",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Stomach", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Tubarial salivary gland",
+        "note": "Recently described salivary glands near the torus tubarius — far past stomach/intestine plankton."
+      },
+      "deepCutBackup": { "label": "Ileum" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Stomach / Intestine / Liver plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · obscure salivary gland near the ear tube, not a textbook organ everyone names first."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "T······· s······· g···· — radiology rediscovery, not intestine."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Tubarial salivary gland",
+              "note": "Recently described salivary glands near the torus tubarius — far past stomach/intestine plankton."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Ileum" },
+            { "label": "Jejunum" },
+            { "label": "Duodenum" },
+            { "label": "Cecum" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Pancreas" },
+            { "label": "Gallbladder" },
+            { "label": "Esophagus" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Colon" },
+            { "label": "Mouth" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Stomach" },
+            { "label": "Intestine" },
+            { "label": "Liver" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d151-p2",
+      "prompt": "Name a type of animal that talks in The Lion King, Finding Nemo, or Kung Fu Panda",
+      "slug": "name-a-type-of-animal-that-talks-in-the-lion-king-finding-nemo-or-kung-fu-panda",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Lion", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Arowana",
+        "note": "Silver arowana (Bubbles) in Finding Nemo — a deep aquarium cut past fish/lion plankton."
+      },
+      "deepCutBackup": { "label": "Mandrill" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Lion / Fish / Panda plankton. Featured 100-pt starts with “A”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · aquarium fish from Finding Nemo’s tank crew."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "A······ — tank fish with a long body, not Nemo himself."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Arowana",
+              "note": "Silver arowana (Bubbles) in Finding Nemo — a deep aquarium cut past fish/lion plankton."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Mandrill" },
+            { "label": "Hornbill" },
+            { "label": "Warthog" },
+            { "label": "Red panda" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Meerkat" },
+            { "label": "Clownfish" },
+            { "label": "Turtle" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Tiger" },
+            { "label": "Shark" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Lion" },
+            { "label": "Fish" },
+            { "label": "Panda" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d151-p3",
+      "prompt": "Name a brown or black sauce, dip, or condiment",
+      "slug": "name-a-brown-or-black-sauce-dip-or-condiment",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Soy sauce", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Monkey gland sauce",
+        "note": "South African steakhouse sauce — fruit, chutney, and vinegar energy, not soy plankton."
+      },
+      "deepCutBackup": { "label": "XO sauce" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Soy sauce / BBQ / Ketchup plankton. Featured 100-pt starts with “M”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · South African steakhouse condiment with a wild name."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "M····· g···· s···· — no actual monkey; think Johannesburg menus."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Monkey gland sauce",
+              "note": "South African steakhouse sauce — fruit, chutney, and vinegar energy, not soy plankton."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "XO sauce" },
+            { "label": "Mole negro" },
+            { "label": "HP Sauce" },
+            { "label": "Black bean sauce" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Worcestershire sauce" },
+            { "label": "Balsamic vinegar" },
+            { "label": "Oyster sauce" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Gravy" },
+            { "label": "Steak sauce" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Soy sauce" },
+            { "label": "BBQ sauce" },
+            { "label": "Ketchup" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d151-p4",
+      "prompt": "Name a country that starts and ends with a consonant (Y counts)",
+      "slug": "name-a-country-that-starts-and-ends-with-a-consonant-y-counts",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "France", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Turkmenistan",
+        "note": "Central Asian -stan that opens on T and closes on N — both consonants."
+      },
+      "deepCutBackup": { "label": "Kyrgyzstan" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid France / Brazil / Spain plankton (vowel endings). Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · -stan country; first and last letters are consonants."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "T··········n — Central Asia, ends in N not A."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Turkmenistan",
+              "note": "Central Asian -stan that opens on T and closes on N — both consonants."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Kyrgyzstan" },
+            { "label": "Tajikistan" },
+            { "label": "Luxembourg" },
+            { "label": "Bangladesh" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Thailand" },
+            { "label": "Portugal" },
+            { "label": "Denmark" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Germany" },
+            { "label": "Egypt" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "France" },
+            { "label": "Brazil" },
+            { "label": "Spain" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d151-p5",
+      "prompt": "Name an object with a hinge",
+      "slug": "name-an-object-with-a-hinge",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Door", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Misericord",
+        "note": "Medieval choir stall seat that hinges up for a discreet lean during long services."
+      },
+      "deepCutBackup": { "label": "Clamshell phone" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Door / Gate / Laptop plankton. Featured 100-pt starts with “M”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · hinged choir-stall seat from medieval churches."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "M········· — mercy seat under a monk’s bum, not a door."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Misericord",
+              "note": "Medieval choir stall seat that hinges up for a discreet lean during long services."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Clamshell phone" },
+            { "label": "Spectacles" },
+            { "label": "Trapdoor" },
+            { "label": "Jewelry box" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Laptop" },
+            { "label": "Suitcase" },
+            { "label": "Piano lid" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Window" },
+            { "label": "Cabinet" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Door" },
+            { "label": "Gate" },
+            { "label": "Box" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d151-p6",
+      "prompt": "Name a sport or event scored by height, distance, or accuracy (scoring zones or closest to a target)",
+      "slug": "name-a-sport-or-event-scored-by-height-distance-or-accuracy-scoring-zones-or-closest-to-a-target",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Archery", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Tejo",
+        "note": "Colombian target sport: toss a metal disc at a clay board with an exploding mecha in the center."
+      },
+      "deepCutBackup": { "label": "Petanque" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Archery / Darts / High jump plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Colombian national sport with a clay target and a bang."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "T··· — disc + mecha; think Bogotá, not Olympic archery."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Tejo",
+              "note": "Colombian target sport: toss a metal disc at a clay board with an exploding mecha in the center."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Petanque" },
+            { "label": "Bocce" },
+            { "label": "Curling" },
+            { "label": "Javelin" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Pole vault" },
+            { "label": "Long jump" },
+            { "label": "Discus" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Golf" },
+            { "label": "Darts" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Archery" },
+            { "label": "High jump" },
+            { "label": "Bowling" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d151-p7",
+      "prompt": "Name something a chat app lets you do to a message before or after it’s sent",
+      "slug": "name-something-a-chat-app-lets-you-do-to-a-message-before-or-after-its-sent",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Delete", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Write in Morse code",
+        "note": "Niche chat input / formatting trick — far past delete/edit/react plankton."
+      },
+      "deepCutBackup": { "label": "Schedule send" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Delete / Edit / React plankton. Featured 100-pt starts with “W”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4 words · encode the message itself in dots and dashes."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "W···· i· M···· c··· — telegraph vibes inside a chat app."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Write in Morse code",
+              "note": "Niche chat input / formatting trick — far past delete/edit/react plankton."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Schedule send" },
+            { "label": "Disappearing message" },
+            { "label": "Star / bookmark" },
+            { "label": "Forward privately" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Pin" },
+            { "label": "Reply" },
+            { "label": "Encrypt" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 2,
+          "answers": [
+            { "label": "Edit" },
+            { "label": "React" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Delete" },
+            { "label": "Send" },
+            { "label": "Copy" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 13, 2026?",
+      "answer": "Dive #151 gems are Tubarial salivary gland, Arowana, Monkey gland sauce, Turkmenistan, Misericord, Tejo, and Write in Morse code."
+    },
+    {
+      "question": "What are today’s Krillion questions for December 13, 2026?",
+      "answer": "Name a body part in the human digestive system; a talking animal from The Lion King, Finding Nemo, or Kung Fu Panda; a brown or black sauce/dip/condiment; a country that starts and ends with a consonant (Y counts); an object with a hinge; a sport scored by height, distance, or accuracy; and something a chat app lets you do to a message before or after it’s sent."
+    },
+    {
+      "question": "What is the One in a Krillion digestive system body part?",
+      "answer": "Tubarial salivary gland. Stomach and intestine are classic plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion talking animal from Lion King / Finding Nemo / Kung Fu Panda?",
+      "answer": "Arowana — Bubbles from the Finding Nemo tank. Lion and panda are shallow hits."
+    },
+    {
+      "question": "What is the One in a Krillion brown or black sauce?",
+      "answer": "Monkey gland sauce — the South African steakhouse condiment. Soy sauce is plankton."
+    },
+    {
+      "question": "What is the One in a Krillion country that starts and ends with a consonant?",
+      "answer": "Turkmenistan. France and Spain fail the ending-consonant rule for most players’ first guess."
+    },
+    {
+      "question": "What is the One in a Krillion hinged object?",
+      "answer": "Misericord — the hinged medieval choir-stall seat. Door is the usual plankton dodge."
+    }
+  ]
+}
