@@ -426,7 +426,7 @@ export default function HomeSeoArticle() {
               One in a Krillion
             </Link>
             . Stuck mid-tier? Read the{' '}
-            <Link href="/guides/too-clever" className="font-semibold text-cyan-300 hover:underline">
+            <Link href="/what-is-too-clever-in-krillion" className="font-semibold text-cyan-300 hover:underline">
               Too Clever scoring guide
             </Link>
             . Looking for today’s answers? We don’t publish spoilers — only{' '}

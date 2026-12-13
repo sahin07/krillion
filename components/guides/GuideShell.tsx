@@ -10,7 +10,7 @@ const GUIDE_LINKS = [
   { href: '/unkrillion', label: 'Unkrillion' },
   { href: '/doomscrolling-krillion', label: 'Doomscrolling Krillion' },
   { href: '/one-in-a-krillion', label: 'One in a Krillion' },
-  { href: '/guides/too-clever', label: 'Too Clever tips' },
+  { href: '/what-is-too-clever-in-krillion', label: 'What is Too Clever?' },
   { href: '/guides/answers-today', label: 'Answers today (hints)' },
   { href: '/krillion-answers', label: 'Krillion answers hub' },
   { href: '/krillion-variants', label: 'Krillion variants' },

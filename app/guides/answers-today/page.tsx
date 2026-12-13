@@ -151,7 +151,7 @@ export default function AnswersTodayGuidePage() {
             <li>
               If the reveal says <strong className="text-white">Too Clever</strong>, you were smart
               but not rare — see the{' '}
-              <Link href="/guides/too-clever" className="font-semibold text-cyan-300 hover:underline">
+              <Link href="/what-is-too-clever-in-krillion" className="font-semibold text-cyan-300 hover:underline">
                 Too Clever guide
               </Link>
               .

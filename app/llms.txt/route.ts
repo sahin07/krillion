@@ -30,7 +30,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 
 - [How to play Krillion](${base}/how-to-play-krillion)
 - [What is a Krillion?](${base}/what-is-a-krillion)
-- [Too Clever tips](${base}/guides/too-clever)
+- [What is Too Clever in Krillion?](${base}/what-is-too-clever-in-krillion)
 - [Answers today (hints only)](${base}/guides/answers-today)
 - [Krillion answers hub](${base}/krillion-answers): Anti-spoiler hub — never answer dumps
 - [Krillion variants](${base}/krillion-variants): Themed modes + nickname family tree

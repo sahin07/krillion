@@ -153,7 +153,7 @@ export default function MedrarePage() {
               Open Medical Krillion
             </Link>
             <Link
-              href="/guides/too-clever"
+              href="/what-is-too-clever-in-krillion"
               className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-full border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-bold text-slate-100`}
             >
               Too Clever guide

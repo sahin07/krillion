@@ -74,6 +74,22 @@ const nextConfig: NextConfig = {
         destination: '/long-shot-krillion',
         permanent: true,
       },
+      // Too Clever meaning queries → keyword URL
+      {
+        source: '/guides/too-clever',
+        destination: '/what-is-too-clever-in-krillion',
+        permanent: true,
+      },
+      {
+        source: '/what-does-too-clever-mean-in-krillion',
+        destination: '/what-is-too-clever-in-krillion',
+        permanent: true,
+      },
+      {
+        source: '/what-is-a-too-clever-in-krillion',
+        destination: '/what-is-too-clever-in-krillion',
+        permanent: true,
+      },
     ];
   },
   // Allow access to remote image placeholder.

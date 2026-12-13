@@ -60,7 +60,7 @@ const HUB_CARDS = [
     body: 'UTC daily framing, fair-play hints, scoring ladder — still zero spoilers.',
   },
   {
-    href: '/guides/too-clever',
+    href: '/what-is-too-clever-in-krillion',
     title: 'Too Clever tips',
     body: 'Why clever-but-common answers stall depth, and how to dig rarer.',
   },

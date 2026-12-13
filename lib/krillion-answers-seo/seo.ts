@@ -43,6 +43,10 @@ export function buildAnswersSeoKeywords(day: AnswersDiveDay): string[] {
     ].filter(Boolean);
   });
 
+  const gemLabels = day.prompts
+    .map((p) => p.gem?.label?.toLowerCase())
+    .filter((label): label is string => Boolean(label));
+
   return [
     'krillion answers today',
     'krillion answers',
@@ -53,7 +57,13 @@ export function buildAnswersSeoKeywords(day: AnswersDiveDay): string[] {
     'east asian food or drink krillion',
     'east asian food or drink',
     'east asian foods',
+    'niche action movies',
+    'action movies krillion',
+    'types of suits krillion',
+    'what is too clever in krillion',
+    'krillion too clever',
     formatLongDate(day.date).toLowerCase(),
+    ...gemLabels,
     ...promptBits,
   ];
 }

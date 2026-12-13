@@ -44,8 +44,8 @@ const RELATED = [
     body: 'Fresh sets anytime when the daily is done and you still want rare-answer reps.',
   },
   {
-    href: '/guides/too-clever',
-    title: 'Too Clever tips',
+    href: '/what-is-too-clever-in-krillion',
+    title: 'What is Too Clever in Krillion?',
     body: 'Why clever-but-common answers stall at 15 pts — and how to dig past them.',
   },
   {

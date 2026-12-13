@@ -14,9 +14,9 @@ const MESH = [
     href: '/guides/answers-today',
   },
   {
-    title: 'Too Clever tips',
+    title: 'What is Too Clever in Krillion?',
     body: 'Why clever-but-common answers stall at 15 pts — and how to dig past them.',
-    href: '/guides/too-clever',
+    href: '/what-is-too-clever-in-krillion',
   },
   {
     title: 'Krillion Archive',

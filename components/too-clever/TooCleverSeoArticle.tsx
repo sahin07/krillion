@@ -176,7 +176,7 @@ export default function TooCleverSeoArticle() {
               unrelated words score zero. The top tier on this mode is labeled{' '}
               <strong className="text-yellow-200">Too Clever</strong> (100 pts) — different from the
               Daily Dive mid-tier trap of the same name (
-              <Link href="/guides/too-clever" className="font-semibold text-violet-300 hover:underline">
+              <Link href="/what-is-too-clever-in-krillion" className="font-semibold text-violet-300 hover:underline">
                 scoring tips
               </Link>
               ).

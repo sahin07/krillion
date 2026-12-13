@@ -77,7 +77,7 @@ const EXPLORE_LINKS = [
   { label: 'Answers today (no spoilers)', href: '/guides/answers-today' },
   { label: 'Krillion answers hub', href: '/krillion-answers' },
   { label: 'Krillion variants', href: '/krillion-variants' },
-  { label: 'Too Clever tips', href: '/guides/too-clever' },
+  { label: 'What is Too Clever in Krillion?', href: '/what-is-too-clever-in-krillion' },
   { label: 'Games like Krillion', href: '/games-like-krillion' },
   { label: 'Is Krillion AI?', href: '/is-krillion-ai' },
   { label: 'I am one in a krillion', href: '/i-am-one-in-a-krillion' },

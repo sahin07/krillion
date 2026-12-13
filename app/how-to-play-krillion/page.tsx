@@ -238,7 +238,7 @@ export default function HowToPlayKrillionPage() {
           </ul>
           <p className="mt-3 text-sm">
             Stuck on the mid tier? Read{' '}
-            <Link href="/guides/too-clever" className="font-semibold text-cyan-300 hover:underline">
+            <Link href="/what-is-too-clever-in-krillion" className="font-semibold text-cyan-300 hover:underline">
               Too Clever tips
             </Link>
             .

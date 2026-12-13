@@ -36,9 +36,9 @@ const CARDS = [
     body: 'Playable rare-answer dive — seven signals, streak bonuses, final rarity rank.',
   },
   {
-    href: '/guides/too-clever',
-    title: 'Too Clever tips',
-    body: 'What the Too Clever tier means, why clever-but-common answers stall depth, and how to dig rarer.',
+    href: '/what-is-too-clever-in-krillion',
+    title: 'What is Too Clever in Krillion?',
+    body: 'Meaning of the Too Clever tier, why clever-but-common answers stall depth, and how to dig rarer.',
   },
   {
     href: '/guides/answers-today',

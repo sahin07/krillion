@@ -91,7 +91,7 @@ const DIVE_MENU: MenuItem[] = [
   { kind: 'soon', label: 'My Krillion', icon: <User className="h-5 w-5" /> },
   { kind: 'soon', label: 'Friends', icon: <Users className="h-5 w-5" /> },
   { kind: 'soon', label: 'Settings', icon: <Settings className="h-5 w-5" /> },
-  { kind: 'link', label: 'Too Clever tips', href: '/guides/too-clever', icon: <HelpCircle className="h-5 w-5" /> },
+  { kind: 'link', label: 'What is Too Clever?', href: '/what-is-too-clever-in-krillion', icon: <HelpCircle className="h-5 w-5" /> },
   { kind: 'link', label: 'FAQ', href: '/#faq', icon: <HelpCircle className="h-5 w-5" /> },
 ];
 

@@ -147,7 +147,7 @@ export default function IAmOneInAKrillionPage() {
               How to play Krillion
             </Link>
             . Climbing past mid tiers?{' '}
-            <Link href="/guides/too-clever" className="font-semibold text-cyan-300 hover:underline">
+            <Link href="/what-is-too-clever-in-krillion" className="font-semibold text-cyan-300 hover:underline">
               Too Clever tips
             </Link>
             .

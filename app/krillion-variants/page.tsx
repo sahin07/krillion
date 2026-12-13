@@ -281,7 +281,7 @@ export default function KrillionVariantsPage() {
             Most KrillionPro variants keep the rare-answer rule: valid answers score; uncommon valid
             answers score more. Reverse / Noillirk flips it. Timers and tier names change by pack —
             the craft of skipping the crowd answer stays the same. Tips:{' '}
-            <Link href="/guides/too-clever" className="font-semibold text-white hover:underline">
+            <Link href="/what-is-too-clever-in-krillion" className="font-semibold text-white hover:underline">
               Too Clever
             </Link>
             .
