@@ -1,0 +1,609 @@
+{
+  "date": "2026-12-14",
+  "diveNumber": 152,
+  "updatedAt": "2026-12-14T08:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 112,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d152-p1",
+      "prompt": "Name a vehicle you steer without a steering wheel",
+      "slug": "name-a-vehicle-you-steer-without-a-steering-wheel",
+      "acceptedCount": 16,
+      "gemCount": 1,
+      "commonTrap": { "label": "Bicycle", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Chukudu",
+        "note": "A wooden scooter-bike used as a cargo vehicle in parts of the Democratic Republic of the Congo."
+      },
+      "deepCutBackup": { "label": "Buckboard" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Bicycle / Motorcycle plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Congolese wooden cargo scooter: C······"
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "C··k··· — wood frame, foot-powered, not a bike shop staple."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Chukudu",
+              "note": "A wooden scooter-bike used as a cargo vehicle in parts of the Democratic Republic of the Congo."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Buckboard" },
+            { "label": "Hovershoes" },
+            { "label": "Kolek" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Crane" },
+            { "label": "Glider" },
+            { "label": "Locomotive" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Airplane" },
+            { "label": "Boat" },
+            { "label": "Segway" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Bicycle" },
+            { "label": "Kick Scooter" },
+            { "label": "Motorcycle" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d152-p2",
+      "prompt": "Name a song by Rihanna, Bruno Mars, Adele, Beyonce, Ed Sheeran or The Weeknd",
+      "slug": "name-a-song-by-rihanna-bruno-mars-adele-beyonce-ed-sheeran-or-the-weeknd",
+      "acceptedCount": 16,
+      "gemCount": 1,
+      "commonTrap": { "label": "Umbrella", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Sausage Rolls for Everyone",
+        "note": "A charity Christmas single featuring Ed Sheeran with LadBaby."
+      },
+      "deepCutBackup": { "label": "My Man" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Umbrella / Perfect / Halo plankton. Featured 100-pt starts with “S” and sounds like a snack."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4 words · Ed Sheeran charity Christmas track about pastry."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Sausage ····· for Everyone."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Sausage Rolls for Everyone",
+              "note": "A charity Christmas single featuring Ed Sheeran with LadBaby."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "My Man" },
+            { "label": "Nobody" },
+            { "label": "Signs" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Cozy" },
+            { "label": "Drive" },
+            { "label": "Heaven" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Bad Habits" },
+            { "label": "Grenade" },
+            { "label": "Marry You" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Halo" },
+            { "label": "Perfect" },
+            { "label": "Umbrella" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d152-p3",
+      "prompt": "Name a type of cheese or a type of yogurt (flavors don't count)",
+      "slug": "name-a-type-of-cheese-or-a-type-of-yogurt-flavors-dont-count",
+      "acceptedCount": 16,
+      "gemCount": 1,
+      "commonTrap": { "label": "Cheddar", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Brouere",
+        "note": "A French Alpine-style cheese with a name that looks like a Brie/Gruyère mashup."
+      },
+      "deepCutBackup": { "label": "Capron" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Cheddar / Greek Yoghurt plankton. Flavors don’t count. Featured 100-pt starts with “B”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Alpine French cheese: B······"
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "B·····e — not Brie, not Gruyère, but rhymes with the vibe."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Brouere",
+              "note": "A French Alpine-style cheese with a name that looks like a Brie/Gruyère mashup."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "1608" },
+            { "label": "Capron" },
+            { "label": "Hayloft" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Edam" },
+            { "label": "Muller Corner" },
+            { "label": "Sheep Cheese" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Feta" },
+            { "label": "Brie" },
+            { "label": "Ricotta" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Cheddar" },
+            { "label": "Greek Yoghurt" },
+            { "label": "Parmesan" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d152-p4",
+      "prompt": "Name a city or town in France, Spain, Germany, Switzerland, or Austria",
+      "slug": "name-a-city-or-town-in-france-spain-germany-switzerland-or-austria",
+      "acceptedCount": 16,
+      "gemCount": 1,
+      "commonTrap": { "label": "Paris", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Herzogenaurach",
+        "note": "Bavarian town home to both Adidas and Puma headquarters."
+      },
+      "deepCutBackup": { "label": "Flensburg" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Paris / Berlin / Barcelona plankton. Featured 100-pt starts with “H”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 long German town · sportswear HQ twin town."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "H············ — Adidas and Puma both started here."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Herzogenaurach",
+              "note": "Bavarian town home to both Adidas and Puma headquarters."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Flensburg" },
+            { "label": "Bun" },
+            { "label": "Alcaraz" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Aachen" },
+            { "label": "Girona" },
+            { "label": "Grenoble" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Dortmund" },
+            { "label": "Ibiza" },
+            { "label": "Lyon" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Barcelona" },
+            { "label": "Berlin" },
+            { "label": "Paris" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d152-p5",
+      "prompt": "Name a job where you wear gloves",
+      "slug": "name-a-job-where-you-wear-gloves",
+      "acceptedCount": 16,
+      "gemCount": 1,
+      "commonTrap": { "label": "Doctor", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Platform Pusher",
+        "note": "Transit staff who help pack trains and keep platforms moving safely."
+      },
+      "deepCutBackup": { "label": "Billiards Referee" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Doctor / Nurse / Dentist plankton. Featured 100-pt starts with “P”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · train-station role that squeezes crowds aboard."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Platform ······ — gloves optional, crowd-control energy required."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Platform Pusher",
+              "note": "Transit staff who help pack trains and keep platforms moving safely."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Billiards Referee" },
+            { "label": "Food Scientist" },
+            { "label": "Tanner" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Cyclist" },
+            { "label": "Falconer" },
+            { "label": "Knight" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Boxer" },
+            { "label": "Cleaner" },
+            { "label": "Chef" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Dentist" },
+            { "label": "Doctor" },
+            { "label": "Nurse" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d152-p6",
+      "prompt": "Name a one-word animal with a double letter (like rabbit)",
+      "slug": "name-a-one-word-animal-with-a-double-letter-like-rabbit",
+      "acceptedCount": 16,
+      "gemCount": 1,
+      "commonTrap": { "label": "Sheep", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Sparklemuffin",
+        "note": "A peacock spider with a sparkling courtship display — and a double letter in the name."
+      },
+      "deepCutBackup": { "label": "Hogshell" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Sheep / Bee / Llama plankton. One word, double letter. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · peacock spider with a glittery nickname."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "S······muffin — tiny arachnid, maximal sparkle."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Sparklemuffin",
+              "note": "A peacock spider with a sparkling courtship display — and a double letter in the name."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Darr" },
+            { "label": "Fell" },
+            { "label": "Hogshell" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Chimpanzee" },
+            { "label": "Grasshopper" },
+            { "label": "Leech" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Aardvark" },
+            { "label": "Hippopotamus" },
+            { "label": "Krill" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Bee" },
+            { "label": "Llama" },
+            { "label": "Sheep" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d152-p7",
+      "prompt": "Name a man-made object with legs",
+      "slug": "name-a-man-made-object-with-legs",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Chair", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Mortar",
+        "note": "Some field mortars sit on bipod or tripod legs for stability."
+      },
+      "deepCutBackup": { "label": "Band Saw" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Chair / Table plankton. Featured 100-pt starts with “M”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · weapon or tool mount that stands on legs."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "M····· — think bipod/tripod hardware, not dining furniture."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Mortar",
+              "note": "Some field mortars sit on bipod or tripod legs for stability."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 2,
+          "answers": [
+            { "label": "Band Saw" },
+            { "label": "Gargoyle" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Cradle" },
+            { "label": "LEGO Minifigure" },
+            { "label": "Xylophone" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Armchair" },
+            { "label": "Doll" },
+            { "label": "Ladder" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Chair" },
+            { "label": "Table" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 14, 2026?",
+      "answer": "Dive #152 gems are Chukudu, Sausage Rolls for Everyone, Brouere, Herzogenaurach, Platform Pusher, Sparklemuffin, and Mortar."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 14, 2026?",
+      "answer": "Vehicle without a steering wheel; a song by Rihanna/Bruno Mars/Adele/Beyoncé/Ed Sheeran/The Weeknd; cheese or yogurt type; a city/town in France/Spain/Germany/Switzerland/Austria; a gloved job; a one-word double-letter animal; and a man-made object with legs."
+    },
+    {
+      "question": "What is the One in a Krillion vehicle you steer without a steering wheel?",
+      "answer": "Chukudu. Bicycle and motorcycle are common plankton hits; Buckboard and Hovershoes sit in Deep Cut."
+    },
+    {
+      "question": "What is the One in a Krillion song answer for Dive #152?",
+      "answer": "Sausage Rolls for Everyone — the Ed Sheeran charity Christmas track. Umbrella, Perfect, and Halo are shallow traps."
+    },
+    {
+      "question": "What is the One in a Krillion cheese or yogurt for December 14?",
+      "answer": "Brouere. Flavors don’t count. Cheddar and Greek yoghurt are plankton; Capron and Hayloft are Deep Cut backups."
+    },
+    {
+      "question": "What is the One in a Krillion European city or town today?",
+      "answer": "Herzogenaurach — the Bavarian town behind Adidas and Puma. Paris, Berlin, and Barcelona are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion double-letter animal today?",
+      "answer": "Sparklemuffin. Sheep, bee, and llama are low-scoring; look past rabbit-style doubles for peacock-spider territory."
+    }
+  ]
+}
