@@ -318,6 +318,14 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'media',
   },
   {
+    id: 'starillion',
+    title: 'Starillion',
+    href: '/starillion-brawl-stars',
+    blurb:
+      'Starillion-branded Brawl Stars rarity arena — same pack, Starillion tiers. Fan-made; not affiliated with Supercell.',
+    kind: 'media',
+  },
+  {
     id: 'fortnite',
     title: 'Fortnite Krillion',
     href: '/fortnite-krillion',

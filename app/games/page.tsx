@@ -85,6 +85,12 @@ const HUB_CARDS = [
     body: 'Fan-made Brawl Stars rare-answer challenge — brawlers, modes, maps. Not affiliated with Supercell.',
   },
   {
+    href: '/starillion-brawl-stars',
+    title: 'Starillion',
+    kicker: 'Starillion arena',
+    body: 'Starillion-branded Brawl Stars rarity challenge — same pack, Starillion tiers. Fan-made; not affiliated with Supercell.',
+  },
+  {
     href: '/fortnite-krillion',
     title: 'Fortnite Krillion',
     kicker: 'Island rarity',

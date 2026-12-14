@@ -84,6 +84,11 @@ const MEGA_GAMES: MegaGame[] = [
     icon: <Sparkles className="h-4 w-4" />,
   },
   {
+    name: 'Starillion',
+    href: '/starillion-brawl-stars',
+    icon: <Sparkles className="h-4 w-4" />,
+  },
+  {
     name: 'Fortnite Krillion',
     href: '/fortnite-krillion',
     icon: <Sparkles className="h-4 w-4" />,

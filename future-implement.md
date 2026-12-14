@@ -36,6 +36,15 @@ User hold list — do **not** drop; ship when capacity allows (with other themed
 | **P2** | **Zebra Krillion** | `/zebra-krillion` | [ ] | New themed mode TBD — animal / pattern / safari rarity; follow game-page structure + screenshots |
 | **P3** | Other brand / theme extras | TBD | [ ] | Keep with Curryillion + Zebra in the same future sprint bucket (variants / nicknames / animal-adjacent) |
 
+### Starillion shipped (2026-12-14)
+
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P1** | **Starillion** | `/starillion-brawl-stars` | [x] | Playable + SEO + shots; reuses Brawl Stars pack; sibling of `/brawl-stars-krillion` |
+| **P2** | Starillion daily leaderboard | — | [ ] | Deferred — not in v1 |
+| **P2** | Live submission-frequency rarity DB | — | [ ] | Deferred — curated pack only for now |
+| **P3** | Mystery-round / multiplayer extras | — | [ ] | Deferred beyond the 7 curated prompts |
+
 ### American sports polish wave (2026-12-14)
 
 User order: American sports first. Full SEO article + gameplay screenshots (prompt / reveal / miss / results).

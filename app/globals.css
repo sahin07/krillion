@@ -1753,6 +1753,95 @@
     0 0 32px rgba(56, 189, 248, 0.25);
 }
 
+/* —— Starillion: neon arena scene + HUD chrome (stl- prefix; st- is Stranger Things) —— */
+.stl-kenburns {
+  animation: stl-kenburns 34s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes stl-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate(1%, -0.5%);
+  }
+}
+
+.stl-scene-glow {
+  background:
+    radial-gradient(ellipse 44% 36% at 50% 42%, rgba(56, 189, 248, 0.18), transparent 62%),
+    radial-gradient(ellipse 30% 26% at 72% 28%, rgba(250, 204, 21, 0.12), transparent 55%),
+    radial-gradient(ellipse 28% 24% at 22% 58%, rgba(139, 92, 246, 0.16), transparent 55%);
+  animation: stl-glow-pulse 11s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes stl-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.stl-spark {
+  animation-name: stl-spark-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes stl-spark-fall {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+.stl-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.8),
+    0 0 12px rgba(139, 92, 246, 0.35);
+}
+
+.stl-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(125, 211, 252, 0.9),
+    0 0 14px rgba(250, 204, 21, 0.3);
+}
+
+.stl-question-card {
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.55),
+    0 0 0 3px rgba(7, 8, 24, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(rgba(16, 28, 64, 0.94), rgba(8, 10, 28, 0.96));
+}
+
+.stl-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(125, 211, 252, 0.75),
+    0 0 14px rgba(139, 92, 246, 0.3);
+}
+
+.stl-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(254, 240, 138, 0.4),
+    0 0 20px rgba(56, 189, 248, 0.45),
+    0 0 32px rgba(139, 92, 246, 0.3);
+}
+
 /* —— Fortnite Krillion: storm-island wash (no official art) —— */
 .fn-wash {
   background:
@@ -3797,7 +3886,10 @@
   .bs-glow,
   .bs-arena,
   .bs-orb,
-  .bs-spark-row {
+  .bs-spark-row,
+  .stl-kenburns,
+  .stl-scene-glow,
+  .stl-spark {
     animation: none !important;
   }
 }

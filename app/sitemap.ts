@@ -72,6 +72,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/bible-krillion',
     '/ufc-krillion',
     '/brawl-stars-krillion',
+    '/starillion-brawl-stars',
     '/fortnite-krillion',
     '/hunger-games-krillion',
     '/medrare',

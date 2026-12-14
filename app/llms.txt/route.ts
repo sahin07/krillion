@@ -62,6 +62,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Premier League Krillion](${base}/premier-league-krillion): Original football rarity challenge (PL-flavoured bank; fan-made)
 - [Champions League Krillion](${base}/champions-league-krillion): Original European football rarity (UCL / European Cup bank; fan-made)
 - [Brawl Stars Krillion](${base}/brawl-stars-krillion)
+- [Starillion](${base}/starillion-brawl-stars): Starillion-branded Brawl Stars rarity arena (fan-made; not affiliated with Supercell)
 - [UFC Krillion](${base}/ufc-krillion)
 - [Stranger Things Krillion](${base}/stranger-things-krillion)
 - [Deltarune Krillion](${base}/deltarune-krillion): Dark World RPG rarity challenge (fan-made; not affiliated)

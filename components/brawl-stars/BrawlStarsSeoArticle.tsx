@@ -101,6 +101,9 @@ const FAQS = [
 export const BRAWL_STARS_FAQ_ITEMS = FAQS;
 
 const MORE = [
+  { href: '/starillion-brawl-stars', label: 'Starillion' },
+  { href: '/fortnite-krillion', label: 'Fortnite Krillion' },
+  { href: '/hunger-games-krillion', label: 'Hunger Games Krillion' },
   { href: '/krillion-animal', label: 'Animal Krillion' },
   { href: '/science-krillion', label: 'Science Krillion' },
   { href: '/wordplay-krillion', label: 'Wordplay Krillion' },
@@ -136,7 +139,12 @@ export default function BrawlStarsSeoArticle() {
           <strong className="text-white">valid</strong> answers and earn rarity points.
         </p>
         <p className={`${bodyFont.className} mt-3 text-base leading-relaxed text-slate-300`}>
-          Tagline: <em className="text-sky-200">Enter the arena. Think beyond the obvious.</em>
+          Tagline: <em className="text-sky-200">Enter the arena. Think beyond the obvious.</em>{' '}
+          Prefer the Starillion brand? Play{' '}
+          <Link href="/starillion-brawl-stars" className="font-semibold text-yellow-300 hover:underline">
+            Starillion
+          </Link>{' '}
+          — same rarity pack, Starillion tiers and arena chrome.
         </p>
         <p
           className={`${bodyFont.className} mt-4 rounded-xl border border-yellow-400/30 bg-yellow-500/10 px-4 py-3 text-sm text-yellow-50`}
