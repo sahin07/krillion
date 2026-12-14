@@ -2,27 +2,49 @@ import type { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import SportsDiveGame from '@/components/sports/SportsDiveGame';
-import SportsSeoArticle, { SPORTS_FAQ_ITEMS } from '@/components/sports/SportsSeoArticle';
+import NbaSeoArticle, { NBA_FAQ_ITEMS } from '@/components/nba/NbaSeoArticle';
+import { SITE_CONFIG } from '@/lib/site-data';
+
+const PAGE_PATH = '/nba-krillion';
+const PAGE_URL = `${SITE_CONFIG.url}${PAGE_PATH}`;
 
 export const metadata: Metadata = {
-  title: 'NBA Krillion Game | Rare-Answer Basketball Trivia | KrillionPro',
+  title: 'NBA Krillion – Play the NBA Trivia Rarity Game Online',
   description:
-    'Play NBA Krillion on KrillionPro: basketball rare-answer trivia — seven prompts, 25 seconds each. Listed under Sports Krillion. Fan-made — not affiliated with the NBA.',
+    'Play NBA Krillion, a fan-made NBA-style rare-answer basketball challenge. Seven prompts, 25 seconds each — uncommon correct answers score higher. Not affiliated with the NBA.',
   keywords: [
+    'NBA Krillion',
+    'NBA Krillion game',
     'nba krillion',
     'krillion nba',
-    'nba krillion game',
+    'NBA trivia game',
+    'NBA quiz online',
+    'basketball rare answer game',
     'sports krillion',
-    'nba trivia',
   ],
-  alternates: { canonical: '/nba-krillion' },
+  alternates: { canonical: PAGE_PATH },
+  openGraph: {
+    type: 'website',
+    url: PAGE_URL,
+    siteName: SITE_CONFIG.name,
+    title: 'NBA Krillion – Play the NBA Trivia Rarity Game Online',
+    description:
+      'Fan-made NBA-style rare-answer basketball challenge — seven rounds of franchises, players, awards, and arenas.',
+    locale: 'en_US',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'NBA Krillion – Fan-Made NBA Trivia Rarity Game',
+    description:
+      'Think rarer. Find uncommon basketball answers on KrillionPro. Not affiliated with the NBA.',
+  },
 };
 
 export default function NbaKrillionPage() {
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: SPORTS_FAQ_ITEMS.map((item) => ({
+    mainEntity: NBA_FAQ_ITEMS.map((item) => ({
       '@type': 'Question',
       name: item.q,
       acceptedAnswer: { '@type': 'Answer', text: item.a },
@@ -38,7 +60,7 @@ export default function NbaKrillionPage() {
       <Header />
       <main className="flex-1">
         <SportsDiveGame />
-        <SportsSeoArticle />
+        <NbaSeoArticle />
       </main>
       <Footer />
     </div>

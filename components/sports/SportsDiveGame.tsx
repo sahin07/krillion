@@ -290,7 +290,7 @@ export default function SportsDiveGame() {
   }
 
   return (
-    <div className="relative isolate bg-[#140810] text-white">
+    <div id="nba-play" className="relative isolate scroll-mt-20 bg-[#140810] text-white">
       {/* Adventure art behind hero — same GamePageIntro fonts as other modes */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}

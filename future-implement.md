@@ -26,6 +26,28 @@ Prior refresh: **2026-11-19**.
 Source: competitor theme / SEO surface on `krillion.cc` (categories hub + related landings).  
 Build **original** KrillionPro modes (curated banks + unique art) — do not copy their packs or copy.
 
+### Hold for future implementation (2026-12-14)
+
+User hold list — do **not** drop; ship when capacity allows (with other themed / brand packs).
+
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P2** | **Curryillion** (expand) | `/curryillion` | [ ] | Soft SEO landing already live — future: richer / playable curry–food rarity pack (not thin stub) |
+| **P2** | **Zebra Krillion** | `/zebra-krillion` | [ ] | New themed mode TBD — animal / pattern / safari rarity; follow game-page structure + screenshots |
+| **P3** | Other brand / theme extras | TBD | [ ] | Keep with Curryillion + Zebra in the same future sprint bucket (variants / nicknames / animal-adjacent) |
+
+### American sports polish wave (2026-12-14)
+
+User order: American sports first. Full SEO article + gameplay screenshots (prompt / reveal / miss / results).
+
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P1** | **NBA Krillion** (article + shots) | `/nba-krillion` | [x] | Dedicated `NbaSeoArticle` + `nba-*.webp` shots |
+| **P1** | **MLB Krillion** (article + shots) | `/mlb-krillion` | [x] | Dedicated article + `mlb-*.webp` shots (local; push if needed) |
+| **P2** | NFL / Gridiron polish | `/nfl-krillion` · `/gridiron-krillion` | [ ] | Already have articles — verify shot coverage vs NBA bar |
+| **P2** | Long Shot / Basketball polish | `/long-shot-krillion` · `/basketball-krillion` | [ ] | Same bar if thin |
+| **P2** | UFC polish | `/ufc-krillion` | [ ] | Same bar if thin |
+
 ### Seasonal / Trends extras (2026-12-06)
 | Priority | Item | Route | Status | Notes |
 |---|---|---|---|---|

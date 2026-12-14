@@ -1,0 +1,18 @@
+---
+description: Held future theme packs (Curryillion expand, Zebra Krillion, others)
+alwaysApply: true
+---
+
+# Future theme holds
+
+Do not forget these when planning new game / SEO pages. Full backlog: `future-implement.md` → **Hold for future implementation (2026-12-14)**.
+
+## Hold list
+
+| Item | Route | Notes |
+|------|-------|-------|
+| **Curryillion** (expand) | `/curryillion` | Soft landing exists — future: richer / playable curry–food rarity pack |
+| **Zebra Krillion** | `/zebra-krillion` | Not built yet — animal / pattern / safari themed mode |
+| **Other** brand/theme extras | TBD | Same future sprint bucket as the two above |
+
+When implementing: follow `.cursor/rules/game-page-structure.mdc` (playable + SEO article + gameplay screenshots). No thin stubs.

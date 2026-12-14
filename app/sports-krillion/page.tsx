@@ -36,7 +36,7 @@ const SPORTS_GAMES = [
     kicker: 'Basketball',
     body: 'Seven basketball prompts, 25 seconds each. Rare correct answers sink deeper. Daily Challenge + Unlimited.',
     cta: 'Play NBA →',
-    thumb: '/screenshots/sports-prompt.webp?v=w1',
+    thumb: '/screenshots/nba-prompt.webp?v=2',
     thumbAlt: 'NBA Krillion gameplay prompt with timer and answer field',
   },
   {
