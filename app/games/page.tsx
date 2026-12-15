@@ -229,6 +229,12 @@ const HUB_CARDS = [
     body: 'Think beyond the animal kingdom — seven rare-answer wildlife rounds. Chase the Animal Legend rank.',
   },
   {
+    href: '/zebra-krillion',
+    title: 'Zebra Krillion',
+    kicker: 'Stripe rarity',
+    body: 'Zebra species, stripes, habitats, and African wildlife — uncommon answers score more. Chase Zebra Legend.',
+  },
+  {
     href: '/wordplay-krillion',
     title: 'Wordplay Krillion',
     kicker: 'Rare words',
@@ -305,6 +311,12 @@ const HUB_CARDS = [
     title: 'Food Krillion',
     kicker: 'Kitchen rarity',
     body: 'Dishes, spices, cuisines, techniques — uncommon flavors score more. Chase Food Legend.',
+  },
+  {
+    href: '/curryillion',
+    title: 'Curryillion',
+    kicker: 'Curry rarity',
+    body: 'Indian, Thai, Japanese, and global curry challenge — spices, regional dishes, uncommon answers score more.',
   },
   {
     href: '/history-krillion',

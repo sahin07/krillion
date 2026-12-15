@@ -57,6 +57,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [East Asian Food Krillion](${base}/east-asian-food-krillion)
 - [East Asian Food or Drink Krillion](${base}/east-asian-food-or-drink-krillion)
 - [Food Krillion](${base}/food-krillion)
+- [Curryillion](${base}/curryillion): Curry rarity challenge — Indian, Thai, Japanese, and global curry culture
 - [Soccer Krillion](${base}/soccer-krillion): Soccer / football rare-answer pitch challenge
 - [La Liga Krillion](${base}/la-liga-krillion): La Liga–facing landing for the same soccer pack (fan-made; not affiliated)
 - [Premier League Krillion](${base}/premier-league-krillion): Original football rarity challenge (PL-flavoured bank; fan-made)
@@ -70,6 +71,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Marvel Krillion](${base}/variant-marvel-krillion): variant marvel krillion superhero rarity (fan-made; not affiliated)
 - [Medical Krillion](${base}/medical-krillion)
 - [Animal Krillion](${base}/krillion-animal)
+- [Zebra Krillion](${base}/zebra-krillion): Zebra species, stripes, habitats, and African wildlife rarity
 - [Farflung](${base}/farflung)
 - [Unkrillion](${base}/unkrillion)
 - [Unkrillion Unlimited](${base}/unkrillion-unlimited): Endless unusual-answer challenges (Continue / End Run)

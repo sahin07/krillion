@@ -159,6 +159,11 @@ const MEGA_GAMES: MegaGame[] = [
     icon: <PawPrint className="h-4 w-4" />,
   },
   {
+    name: 'Zebra Krillion',
+    href: '/zebra-krillion',
+    icon: <PawPrint className="h-4 w-4" />,
+  },
+  {
     name: 'Wordplay Krillion',
     href: '/wordplay-krillion',
     icon: <BookOpen className="h-4 w-4" />,
@@ -211,6 +216,11 @@ const MEGA_GAMES: MegaGame[] = [
   {
     name: 'Food Krillion',
     href: '/food-krillion',
+    icon: <UtensilsCrossed className="h-4 w-4" />,
+  },
+  {
+    name: 'Curryillion',
+    href: '/curryillion',
     icon: <UtensilsCrossed className="h-4 w-4" />,
   },
   {

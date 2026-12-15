@@ -50,6 +50,7 @@ const VARIANT_LINKS = [
   { label: 'Geography Krillion', href: '/geography-krillion' },
   { label: 'Countries Krillion', href: '/countries-krillion' },
   { label: 'Animal Krillion', href: '/krillion-animal' },
+  { label: 'Zebra Krillion', href: '/zebra-krillion' },
   { label: 'Science Krillion', href: '/science-krillion' },
   { label: 'Medical Krillion', href: '/medical-krillion' },
   { label: 'Space Krillion', href: '/space-krillion' },

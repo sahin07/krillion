@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/variant-marvel-krillion',
     '/farflung',
     '/krillion-animal',
+    '/zebra-krillion',
     '/wordplay-krillion',
     '/science-krillion',
     '/medical-krillion',

@@ -68,7 +68,7 @@ const CARDS = [
   {
     href: '/curryillion',
     title: 'Curryillion',
-    body: 'Playful food-flavoured Krillion spelling — soft SEO landing into Daily Dive / Food Krillion.',
+    body: 'Playable curry rarity challenge — Indian, Thai, Japanese, and global dishes. Think spicy, answer differently.',
   },
   {
     href: '/footbillion',

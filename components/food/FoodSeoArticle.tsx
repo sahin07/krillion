@@ -287,6 +287,12 @@ export default function FoodSeoArticle() {
           </h3>
           <ul className={`${bodyFont.className} mt-4 space-y-2 text-base text-slate-300`}>
             <li>
+              <Link href="/curryillion" className="font-semibold text-lime-300 hover:underline">
+                Curryillion
+              </Link>{' '}
+              — Indian-led global curry rarity challenge
+            </li>
+            <li>
               <Link
                 href="/asian-food-krillion"
                 className="font-semibold text-lime-300 hover:underline"

@@ -1,5 +1,5 @@
 ---
-description: Held future theme packs (Curryillion expand, Zebra Krillion, others)
+description: Held future theme packs (brand/animal extras; Curryillion + Zebra shipped)
 alwaysApply: true
 ---
 
@@ -11,8 +11,8 @@ Do not forget these when planning new game / SEO pages. Full backlog: `future-im
 
 | Item | Route | Notes |
 |------|-------|-------|
-| **Curryillion** (expand) | `/curryillion` | Soft landing exists — future: richer / playable curry–food rarity pack |
-| **Zebra Krillion** | `/zebra-krillion` | Not built yet — animal / pattern / safari themed mode |
-| **Other** brand/theme extras | TBD | Same future sprint bucket as the two above |
+| **Other** brand/theme extras | TBD | Variants / nicknames / animal-adjacent spinoffs |
+| ~~Curryillion~~ | `/curryillion` | Shipped playable 2026-12-15 |
+| ~~Zebra Krillion~~ | `/zebra-krillion` | Shipped playable 2026-12-15 |
 
 When implementing: follow `.cursor/rules/game-page-structure.mdc` (playable + SEO article + gameplay screenshots). No thin stubs.

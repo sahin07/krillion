@@ -122,6 +122,13 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'wildlife',
   },
   {
+    id: 'zebra',
+    title: 'Zebra Krillion',
+    href: '/zebra-krillion',
+    blurb: 'Zebra species, stripes, savanna habitats, and African wildlife rarity.',
+    kind: 'wildlife',
+  },
+  {
     id: 'great-ape',
     title: 'Great Ape Krillion',
     href: '/great-ape-krillion',
@@ -161,6 +168,13 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     title: 'Food Krillion',
     href: '/food-krillion',
     blurb: 'Dishes, spices, cuisines, techniques, drinks, and sweets.',
+    kind: 'food',
+  },
+  {
+    id: 'curryillion',
+    title: 'Curryillion',
+    href: '/curryillion',
+    blurb: 'Indian-led global curry rarity — spices, regional dishes, Thai & Japanese classics.',
     kind: 'food',
   },
   {

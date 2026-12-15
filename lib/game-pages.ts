@@ -32,6 +32,7 @@ export const RELATED_GAMES: RelatedGameLink[] = [
   { id: 'marvel', label: 'Marvel Krillion', href: '/variant-marvel-krillion' },
   { id: 'farflung', label: 'Farflung', href: '/farflung' },
   { id: 'animal', label: 'Animal Krillion', href: '/krillion-animal' },
+  { id: 'zebra', label: 'Zebra Krillion', href: '/zebra-krillion' },
   { id: 'wordplay', label: 'Wordplay Krillion', href: '/wordplay-krillion' },
   { id: 'science', label: 'Science Krillion', href: '/science-krillion' },
   { id: 'medical', label: 'Medical Krillion', href: '/medical-krillion' },
@@ -42,6 +43,7 @@ export const RELATED_GAMES: RelatedGameLink[] = [
   { id: 'space', label: 'Space Krillion', href: '/space-krillion' },
   { id: 'movies', label: 'Movies Krillion', href: '/movies-krillion' },
   { id: 'food', label: 'Food Krillion', href: '/food-krillion' },
+  { id: 'curryillion', label: 'Curryillion', href: '/curryillion' },
   { id: 'asian-food', label: 'Asian Food Krillion', href: '/asian-food-krillion' },
   { id: 'east-asian-food', label: 'East Asian Food Krillion', href: '/east-asian-food-krillion' },
   {

@@ -288,6 +288,12 @@ export default function AnimalSeoArticle() {
           </h3>
           <ul className={`${bodyFont.className} mt-4 space-y-2 text-base text-slate-300`}>
             <li>
+              <Link href="/zebra-krillion" className="font-semibold text-lime-300 hover:underline">
+                Zebra Krillion
+              </Link>{' '}
+              — zebra species, stripes, and savanna wildlife rarity
+            </li>
+            <li>
               <Link href="/" className="font-semibold text-lime-300 hover:underline">
                 Krillion
               </Link>{' '}

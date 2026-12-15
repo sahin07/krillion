@@ -32,9 +32,25 @@ User hold list — do **not** drop; ship when capacity allows (with other themed
 
 | Priority | Item | Route | Status | Notes |
 |---|---|---|---|---|
-| **P2** | **Curryillion** (expand) | `/curryillion` | [ ] | Soft SEO landing already live — future: richer / playable curry–food rarity pack (not thin stub) |
-| **P2** | **Zebra Krillion** | `/zebra-krillion` | [ ] | New themed mode TBD — animal / pattern / safari rarity; follow game-page structure + screenshots |
-| **P3** | Other brand / theme extras | TBD | [ ] | Keep with Curryillion + Zebra in the same future sprint bucket (variants / nicknames / animal-adjacent) |
+| **P3** | Other brand / theme extras | TBD | [ ] | Variants / nicknames / animal-adjacent spinoffs (lion/giraffe/etc. only with own banks) |
+
+### Zebra Krillion shipped (2026-12-15)
+
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P1** | **Zebra Krillion** | `/zebra-krillion` | [x] | Playable + SEO + savanna bg; zebra-led pack with African wildlife support; 7×45s |
+| **P2** | Daily Zebra Challenge | — | [ ] | Deferred — not in v1 |
+| **P2** | Live submission-frequency rarity DB | — | [ ] | Deferred — curated pack only for now |
+| **P3** | Species / stripe specials + sibling animal routes | — | [ ] | Deferred (`/lion-krillion` etc. only when each has its own bank) |
+
+### Curryillion playable shipped (2026-12-15)
+
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P1** | **Curryillion** (playable upgrade) | `/curryillion` | [x] | Replaced soft spelling landing with playable + SEO + feast bg; Indian-led global curry pack; 7×45s |
+| **P2** | Daily Curryillion | — | [ ] | Deferred — not in v1 |
+| **P2** | Live submission-frequency rarity DB | — | [ ] | Deferred — curated pack only for now |
+| **P3** | Mystery / spice / regional specials + sibling routes | — | [ ] | Deferred (`/indian-curry-krillion` etc. only when each has its own bank) |
 
 ### Starillion shipped (2026-12-14)
 
@@ -93,7 +109,7 @@ User order: American sports first. Full SEO article + gameplay screenshots (prom
 | **P1** | Baseball Krillion | `/baseball-krillion` | [x] | Playable 7×45s diamond bank + ballpark atmosphere + SEO |
 | **P1** | Answers hub expand | `/guides/answers-today` + `/krillion-answers` | [x] | Hints only — no spoilers; richer FAQ / phrase coverage |
 | **P1** | Unlimited free/endless SEO | `/unlimited-krillion` | [x] | Meta/OG/FAQ + free/endless/infinite phrase polish |
-| **P2** | mineillion / pokekrillion | `/mineillion` · `/pokekrillion` | [x] | Mineillion upgraded to playable (2026-12-15); Pokekrillion still nickname → Pokémon |
+| **P2** | mineillion / pokekrillion / curryillion | `/mineillion` · `/pokekrillion` · `/curryillion` | [x] | Mineillion + Curryillion playable (2026-12-15); Pokekrillion still nickname → Pokémon |
 | **P2** | Krillion variants hub | `/krillion-variants` | [x] | Guide: core + nicknames + themed packs (distinct from games-like) |
 
 ### Ship next (priority order)
@@ -118,7 +134,7 @@ User order: American sports first. Full SEO article + gameplay screenshots (prom
 | **P2** | **How to play page** | `/how-to-play-krillion` | [x] | Live: dedicated how-to + HowTo JSON-LD |
 | **P2** | **Is Krillion AI?** | `/is-krillion-ai` | [x] | Live: trust / FAQ landing |
 | **P2** | **I am one in a krillion** | `/i-am-one-in-a-krillion` | [x] | Live: meme / brand story SEO |
-| **P3** | Brand spellings | `/curryillion` `/footbillion` `/kegillion` | [x] | Live soft SEO landings → play CTAs |
+| **P3** | Brand spellings | `/curryillion` `/footbillion` `/kegillion` | [x] | Curryillion now playable; Footbillion / Kegillion still soft landings → play CTAs |
 | **P3** | Adjacent games | Clueffy / Stranded / Eraly / Hopdown / Anthropeum | [x] | Mentioned on `/games-like-krillion` only — not rebuilt |
 | **P3** | Embed guide | `/embed-guide` | [ ] | Later; after multiplayer / traffic need |
 

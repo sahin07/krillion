@@ -106,7 +106,7 @@ const NICKNAMES: VariantCard[] = [
   {
     href: '/curryillion',
     title: 'Curryillion',
-    body: 'Food-flavored -illion explainer in the same family.',
+    body: 'Playable curry rarity mode — Indian-led global curry pack with spice & dish prompts.',
   },
   {
     href: '/footbillion',

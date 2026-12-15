@@ -1,0 +1,119 @@
+{
+  "id": "zebra-1",
+  "title": "Zebra Krillion · Savanna Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "zebra-1-p1",
+      "prompt": "Name a species of zebra",
+      "answers": [
+        { "label": "Plains zebra", "aliases": ["plains zebra", "common zebra", "burchell's zebra", "equus quagga"], "points": 10, "tier": "plankton" },
+        { "label": "Mountain zebra", "aliases": ["mountain zebra", "equus zebra"], "points": 20, "tier": "too_clever" },
+        { "label": "Grevy's zebra", "aliases": ["grevy's zebra", "grevys zebra", "grevy zebra", "imperial zebra", "equus grevyi"], "points": 40, "tier": "schooler" },
+        { "label": "Grant's zebra", "aliases": ["grant's zebra", "grants zebra", "grant zebra"], "points": 60, "tier": "rare" },
+        { "label": "Chapman's zebra", "aliases": ["chapman's zebra", "chapmans zebra", "chapman zebra"], "points": 60, "tier": "rare" },
+        { "label": "Hartmann's mountain zebra", "aliases": ["hartmann's mountain zebra", "hartmanns mountain zebra", "hartmann's zebra"], "points": 80, "tier": "deep_cut" },
+        { "label": "Cape mountain zebra", "aliases": ["cape mountain zebra", "equus zebra zebra"], "points": 80, "tier": "deep_cut" },
+        { "label": "Crawshay's zebra", "aliases": ["crawshay's zebra", "crawshays zebra", "crawshay zebra"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Selous' zebra", "aliases": ["selous' zebra", "selous zebra", "selous's zebra"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Quagga", "aliases": ["quagga", "equus quagga quagga"], "points": 40, "tier": "schooler" }
+      ]
+    },
+    {
+      "id": "zebra-1-p2",
+      "prompt": "Name an animal that lives alongside zebras",
+      "answers": [
+        { "label": "Wildebeest", "aliases": ["wildebeest", "gnu", "blue wildebeest"], "points": 10, "tier": "plankton" },
+        { "label": "Giraffe", "aliases": ["giraffe", "giraffes"], "points": 10, "tier": "plankton" },
+        { "label": "Ostrich", "aliases": ["ostrich", "common ostrich"], "points": 20, "tier": "too_clever" },
+        { "label": "Gazelle", "aliases": ["gazelle", "thomson's gazelle", "grant's gazelle"], "points": 20, "tier": "too_clever" },
+        { "label": "Impala", "aliases": ["impala"], "points": 40, "tier": "schooler" },
+        { "label": "Warthog", "aliases": ["warthog", "common warthog"], "points": 40, "tier": "schooler" },
+        { "label": "Eland", "aliases": ["eland", "common eland"], "points": 60, "tier": "rare" },
+        { "label": "Topi", "aliases": ["topi", "tsessebe"], "points": 80, "tier": "deep_cut" },
+        { "label": "Hartebeest", "aliases": ["hartebeest", "kongoni"], "points": 80, "tier": "deep_cut" },
+        { "label": "Oryx", "aliases": ["oryx", "gemsbok"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "zebra-1-p3",
+      "prompt": "Name something zebras eat",
+      "answers": [
+        { "label": "Grass", "aliases": ["grass", "grasses", "short grass"], "points": 10, "tier": "plankton" },
+        { "label": "Leaves", "aliases": ["leaves", "leaf"], "points": 20, "tier": "too_clever" },
+        { "label": "Bark", "aliases": ["bark", "tree bark"], "points": 40, "tier": "schooler" },
+        { "label": "Twigs", "aliases": ["twigs", "shoots", "browse"], "points": 40, "tier": "schooler" },
+        { "label": "Herbs", "aliases": ["herbs", "forbs"], "points": 60, "tier": "rare" },
+        { "label": "Seeds", "aliases": ["seeds", "seed heads"], "points": 60, "tier": "rare" },
+        { "label": "Roots", "aliases": ["roots", "root"], "points": 80, "tier": "deep_cut" },
+        { "label": "Fruit", "aliases": ["fruit", "fallen fruit"], "points": 80, "tier": "deep_cut" },
+        { "label": "Stem pith", "aliases": ["stem pith", "pith", "stems"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Sedges", "aliases": ["sedges", "sedge"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "zebra-1-p4",
+      "prompt": "Name a country where wild zebras live",
+      "answers": [
+        { "label": "Kenya", "aliases": ["kenya"], "points": 10, "tier": "plankton" },
+        { "label": "Tanzania", "aliases": ["tanzania"], "points": 10, "tier": "plankton" },
+        { "label": "Namibia", "aliases": ["namibia"], "points": 20, "tier": "too_clever" },
+        { "label": "South Africa", "aliases": ["south africa", "rsa"], "points": 20, "tier": "too_clever" },
+        { "label": "Botswana", "aliases": ["botswana"], "points": 40, "tier": "schooler" },
+        { "label": "Zimbabwe", "aliases": ["zimbabwe"], "points": 40, "tier": "schooler" },
+        { "label": "Ethiopia", "aliases": ["ethiopia"], "points": 60, "tier": "rare" },
+        { "label": "Mozambique", "aliases": ["mozambique"], "points": 60, "tier": "rare" },
+        { "label": "Angola", "aliases": ["angola"], "points": 80, "tier": "deep_cut" },
+        { "label": "Somalia", "aliases": ["somalia"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "zebra-1-p5",
+      "prompt": "Name an animal that hunts zebras",
+      "answers": [
+        { "label": "Lion", "aliases": ["lion", "lions", "african lion"], "points": 10, "tier": "plankton" },
+        { "label": "Hyena", "aliases": ["hyena", "hyenas", "spotted hyena", "hyaena"], "points": 20, "tier": "too_clever" },
+        { "label": "Crocodile", "aliases": ["crocodile", "nile crocodile", "croc"], "points": 20, "tier": "too_clever" },
+        { "label": "Leopard", "aliases": ["leopard", "african leopard"], "points": 40, "tier": "schooler" },
+        { "label": "Cheetah", "aliases": ["cheetah"], "points": 40, "tier": "schooler" },
+        { "label": "Wild dog", "aliases": ["wild dog", "african wild dog", "painted dog", "painted wolf"], "points": 60, "tier": "rare" },
+        { "label": "Python", "aliases": ["python", "african rock python"], "points": 80, "tier": "deep_cut" },
+        { "label": "Nile monitor", "aliases": ["nile monitor", "monitor lizard"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Jackal", "aliases": ["jackal", "black-backed jackal"], "points": 60, "tier": "rare" },
+        { "label": "Human", "aliases": ["human", "humans", "people", "poachers"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "zebra-1-p6",
+      "prompt": "Name something distinctive about zebras",
+      "answers": [
+        { "label": "Stripes", "aliases": ["stripes", "black and white stripes", "stripe pattern"], "points": 10, "tier": "plankton" },
+        { "label": "Upright mane", "aliases": ["upright mane", "mane", "stiff mane"], "points": 20, "tier": "too_clever" },
+        { "label": "Unique stripe pattern", "aliases": ["unique stripe pattern", "fingerprint stripes", "individual stripes"], "points": 40, "tier": "schooler" },
+        { "label": "Shadow stripes", "aliases": ["shadow stripes", "brown shadow stripes"], "points": 60, "tier": "rare" },
+        { "label": "Dewlap", "aliases": ["dewlap"], "points": 80, "tier": "deep_cut" },
+        { "label": "Large rounded ears", "aliases": ["large rounded ears", "rounded ears", "big ears"], "points": 40, "tier": "schooler" },
+        { "label": "Dazzle camouflage", "aliases": ["dazzle", "dazzle camouflage", "motion dazzle"], "points": 60, "tier": "rare" },
+        { "label": "Fly deterrence", "aliases": ["fly deterrence", "biting fly defense", "tsetse deterrence"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gridiron pattern on rump", "aliases": ["gridiron pattern", "rump gridiron", "gridiron stripes"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Callosities", "aliases": ["callosities", "chestnuts", "ergots"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "zebra-1-p7",
+      "prompt": "Name a habitat where zebras live",
+      "answers": [
+        { "label": "Savanna", "aliases": ["savanna", "savannah"], "points": 10, "tier": "plankton" },
+        { "label": "Grassland", "aliases": ["grassland", "grasslands", "plains"], "points": 10, "tier": "plankton" },
+        { "label": "Woodland", "aliases": ["woodland", "open woodland"], "points": 20, "tier": "too_clever" },
+        { "label": "Mountains", "aliases": ["mountains", "mountain slopes", "highland"], "points": 40, "tier": "schooler" },
+        { "label": "Semi-desert", "aliases": ["semi-desert", "semidesert", "arid grassland"], "points": 40, "tier": "schooler" },
+        { "label": "Floodplain", "aliases": ["floodplain", "flood plains"], "points": 60, "tier": "rare" },
+        { "label": "Thornbush", "aliases": ["thornbush", "thornveld", "acacia scrub"], "points": 80, "tier": "deep_cut" },
+        { "label": "Escarpment", "aliases": ["escarpment", "rocky escarpment"], "points": 80, "tier": "deep_cut" },
+        { "label": "Miombo woodland", "aliases": ["miombo", "miombo woodland"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Karoo", "aliases": ["karoo", "karoo scrub"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

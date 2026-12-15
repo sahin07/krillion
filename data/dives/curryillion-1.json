@@ -1,0 +1,119 @@
+{
+  "id": "curryillion-1",
+  "title": "Curryillion · Spice Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "curry-1-p1",
+      "prompt": "Name an Indian curry",
+      "answers": [
+        { "label": "Butter chicken", "aliases": ["butter chicken", "murgh makhani", "chicken makhani"], "points": 10, "tier": "plankton" },
+        { "label": "Chicken tikka masala", "aliases": ["chicken tikka masala", "tikka masala", "ctm"], "points": 10, "tier": "plankton" },
+        { "label": "Korma", "aliases": ["korma", "chicken korma", "qorma"], "points": 20, "tier": "too_clever" },
+        { "label": "Vindaloo", "aliases": ["vindaloo", "vindalho"], "points": 20, "tier": "too_clever" },
+        { "label": "Rogan josh", "aliases": ["rogan josh", "rogan josh lamb", "roganjos"], "points": 40, "tier": "schooler" },
+        { "label": "Chana masala", "aliases": ["chana masala", "chole masala", "chole"], "points": 40, "tier": "schooler" },
+        { "label": "Laal maas", "aliases": ["laal maas", "lal maas", "laal mas"], "points": 60, "tier": "rare" },
+        { "label": "Kosha mangsho", "aliases": ["kosha mangsho", "kosha mangso", "bengali mutton curry"], "points": 80, "tier": "deep_cut" },
+        { "label": "Nihari", "aliases": ["nihari", "nalli nihari"], "points": 80, "tier": "deep_cut" },
+        { "label": "Chettinad chicken", "aliases": ["chettinad chicken", "chicken chettinad", "chettinad curry"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "curry-1-p2",
+      "prompt": "Name a curry made with chicken",
+      "answers": [
+        { "label": "Butter chicken", "aliases": ["butter chicken", "murgh makhani"], "points": 10, "tier": "plankton" },
+        { "label": "Chicken tikka masala", "aliases": ["chicken tikka masala", "tikka masala"], "points": 10, "tier": "plankton" },
+        { "label": "Chicken korma", "aliases": ["chicken korma", "korma"], "points": 20, "tier": "too_clever" },
+        { "label": "Chicken vindaloo", "aliases": ["chicken vindaloo", "vindaloo"], "points": 20, "tier": "too_clever" },
+        { "label": "Chicken chettinad", "aliases": ["chicken chettinad", "chettinad chicken"], "points": 40, "tier": "schooler" },
+        { "label": "Chicken Madras", "aliases": ["chicken madras", "madras curry", "madras"], "points": 40, "tier": "schooler" },
+        { "label": "Chicken jalfrezi", "aliases": ["chicken jalfrezi", "jalfrezi"], "points": 60, "tier": "rare" },
+        { "label": "Kozhi curry", "aliases": ["kozhi curry", "kerala chicken curry", "nadan kozhi"], "points": 80, "tier": "deep_cut" },
+        { "label": "Chicken xacuti", "aliases": ["chicken xacuti", "xacuti", "shakuti"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Chicken cafreal", "aliases": ["chicken cafreal", "cafreal"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "curry-1-p3",
+      "prompt": "Name a vegetarian curry",
+      "answers": [
+        { "label": "Palak paneer", "aliases": ["palak paneer", "saag paneer", "spinach paneer"], "points": 10, "tier": "plankton" },
+        { "label": "Chana masala", "aliases": ["chana masala", "chole masala", "chickpea curry"], "points": 10, "tier": "plankton" },
+        { "label": "Dal makhani", "aliases": ["dal makhani", "daal makhani", "black dal"], "points": 20, "tier": "too_clever" },
+        { "label": "Aloo gobi", "aliases": ["aloo gobi", "aloo gobhi", "potato cauliflower"], "points": 20, "tier": "too_clever" },
+        { "label": "Baingan bharta", "aliases": ["baingan bharta", "baigan bharta", "eggplant bharta"], "points": 40, "tier": "schooler" },
+        { "label": "Malai kofta", "aliases": ["malai kofta", "kofta curry"], "points": 40, "tier": "schooler" },
+        { "label": "Avial", "aliases": ["avial", "aviyal"], "points": 60, "tier": "rare" },
+        { "label": "Olan", "aliases": ["olan", "kerala olan"], "points": 80, "tier": "deep_cut" },
+        { "label": "Undhiyu", "aliases": ["undhiyu", "gujarati undhiyu"], "points": 80, "tier": "deep_cut" },
+        { "label": "Erissery", "aliases": ["erissery", "ellissery"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "curry-1-p4",
+      "prompt": "Name a Thai curry",
+      "answers": [
+        { "label": "Green curry", "aliases": ["green curry", "gaeng keow wan", "thai green curry"], "points": 10, "tier": "plankton" },
+        { "label": "Red curry", "aliases": ["red curry", "gaeng phet", "thai red curry"], "points": 10, "tier": "plankton" },
+        { "label": "Yellow curry", "aliases": ["yellow curry", "gaeng kari", "thai yellow curry"], "points": 20, "tier": "too_clever" },
+        { "label": "Massaman curry", "aliases": ["massaman", "massaman curry", "matsaman"], "points": 20, "tier": "too_clever" },
+        { "label": "Panang curry", "aliases": ["panang", "panang curry", "phanaeng"], "points": 40, "tier": "schooler" },
+        { "label": "Jungle curry", "aliases": ["jungle curry", "gaeng pa"], "points": 60, "tier": "rare" },
+        { "label": "Khua kling", "aliases": ["khua kling", "kua kling"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gaeng som", "aliases": ["gaeng som", "sour curry", "kaeng som"], "points": 80, "tier": "deep_cut" },
+        { "label": "Gaeng hung lay", "aliases": ["gaeng hung lay", "hung lay", "northern pork curry"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Gaeng tai pla", "aliases": ["gaeng tai pla", "tai pla curry"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "curry-1-p5",
+      "prompt": "Name a curry spice",
+      "answers": [
+        { "label": "Turmeric", "aliases": ["turmeric", "haldi", "curcuma"], "points": 10, "tier": "plankton" },
+        { "label": "Cumin", "aliases": ["cumin", "jeera", "zeera"], "points": 10, "tier": "plankton" },
+        { "label": "Coriander", "aliases": ["coriander", "dhania", "coriander seed"], "points": 20, "tier": "too_clever" },
+        { "label": "Cardamom", "aliases": ["cardamom", "elaichi", "cardamon"], "points": 20, "tier": "too_clever" },
+        { "label": "Fenugreek", "aliases": ["fenugreek", "methi", "fenugreek seed"], "points": 40, "tier": "schooler" },
+        { "label": "Curry leaves", "aliases": ["curry leaves", "curry leaf", "kadi patta"], "points": 40, "tier": "schooler" },
+        { "label": "Mustard seeds", "aliases": ["mustard seeds", "rai", "black mustard"], "points": 60, "tier": "rare" },
+        { "label": "Asafoetida", "aliases": ["asafoetida", "hing", "asafetida"], "points": 80, "tier": "deep_cut" },
+        { "label": "Kashmiri chili", "aliases": ["kashmiri chili", "kashmiri chilli", "kashmiri red chili"], "points": 80, "tier": "deep_cut" },
+        { "label": "Kalonji", "aliases": ["kalonji", "nigella", "nigella seeds", "black cumin"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "curry-1-p6",
+      "prompt": "Name a curry containing coconut milk",
+      "answers": [
+        { "label": "Thai green curry", "aliases": ["thai green curry", "green curry"], "points": 10, "tier": "plankton" },
+        { "label": "Thai red curry", "aliases": ["thai red curry", "red curry"], "points": 10, "tier": "plankton" },
+        { "label": "Goan fish curry", "aliases": ["goan fish curry", "goan curry"], "points": 20, "tier": "too_clever" },
+        { "label": "Massaman curry", "aliases": ["massaman", "massaman curry"], "points": 20, "tier": "too_clever" },
+        { "label": "Kerala fish curry", "aliases": ["kerala fish curry", "meen curry", "meen moilee"], "points": 40, "tier": "schooler" },
+        { "label": "Chicken moilee", "aliases": ["chicken moilee", "moilee", "moli"], "points": 60, "tier": "rare" },
+        { "label": "Laksa", "aliases": ["laksa", "curry laksa", "laksa curry"], "points": 40, "tier": "schooler" },
+        { "label": "Rendang", "aliases": ["rendang", "beef rendang", "chicken rendang"], "points": 60, "tier": "rare" },
+        { "label": "Fish molee", "aliases": ["fish molee", "fish moilee", "meen molee"], "points": 80, "tier": "deep_cut" },
+        { "label": "Amok", "aliases": ["amok", "fish amok", "amok trei"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "curry-1-p7",
+      "prompt": "Name a Japanese curry dish",
+      "answers": [
+        { "label": "Katsu curry", "aliases": ["katsu curry", "chicken katsu curry", "tonkatsu curry"], "points": 10, "tier": "plankton" },
+        { "label": "Japanese curry rice", "aliases": ["japanese curry rice", "kare raisu", "curry rice"], "points": 10, "tier": "plankton" },
+        { "label": "Curry udon", "aliases": ["curry udon", "kare udon"], "points": 20, "tier": "too_clever" },
+        { "label": "Curry bread", "aliases": ["curry bread", "kare pan", "curry pan"], "points": 40, "tier": "schooler" },
+        { "label": "Soup curry", "aliases": ["soup curry", "sapporo soup curry"], "points": 40, "tier": "schooler" },
+        { "label": "Curry ramen", "aliases": ["curry ramen", "kare ramen"], "points": 60, "tier": "rare" },
+        { "label": "Hayashi rice", "aliases": ["hayashi rice", "hayashi"], "points": 80, "tier": "deep_cut" },
+        { "label": "Curry nanban", "aliases": ["curry nanban", "kare nanban"], "points": 80, "tier": "deep_cut" },
+        { "label": "Yaki curry", "aliases": ["yaki curry", "baked curry"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Horumon curry", "aliases": ["horumon curry", "offal curry"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}
