@@ -41,7 +41,7 @@ const FAQS = [
   },
   {
     q: 'Is Mineillion / Pokekrillion a Krillion variant?',
-    a: 'Those are nickname searches. On KrillionPro, Mineillion explains Minecraft Krillion and Pokekrillion explains Pokémon Krillion — same rarity craft, themed banks.',
+    a: 'Yes. Mineillion is the Mineillion-branded Minecraft rarity adventure (sibling of Minecraft Krillion). Pokekrillion still explains Pokémon Krillion — same rarity craft, themed banks.',
   },
   {
     q: 'How is this different from Categories or Games?',
@@ -86,7 +86,7 @@ const NICKNAMES: VariantCard[] = [
   {
     href: '/mineillion',
     title: 'Mineillion',
-    body: 'Minecraft × Krillion nickname → play Minecraft Krillion.',
+    body: 'Mineillion-branded Minecraft rarity adventure — playable 7×45s sibling of Minecraft Krillion.',
   },
   {
     href: '/pokekrillion',

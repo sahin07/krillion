@@ -61,6 +61,12 @@ const HUB_CARDS = [
     body: 'Seven unexpected questions — type unusual but valid answers. Ordinary to Unkrillion rarity tiers.',
   },
   {
+    href: '/unkrillion-unlimited',
+    title: 'Unkrillion Unlimited',
+    kicker: 'Endless rarity',
+    body: 'Keep going past seven — shuffled unusual questions, Continue or End Run, personal best in-browser.',
+  },
+  {
     href: '/too-clever-krillion',
     title: 'Too Clever Krillion',
     kicker: 'Lateral thinking',
@@ -89,6 +95,12 @@ const HUB_CARDS = [
     title: 'Starillion',
     kicker: 'Starillion arena',
     body: 'Starillion-branded Brawl Stars rarity challenge — same pack, Starillion tiers. Fan-made; not affiliated with Supercell.',
+  },
+  {
+    href: '/frat-krillion',
+    title: 'Frat Krillion',
+    kicker: 'Campus culture',
+    body: 'College culture rarity — Greek letters, traditions, student life. Fan-made; not an official fraternity product.',
   },
   {
     href: '/fortnite-krillion',
@@ -173,6 +185,12 @@ const HUB_CARDS = [
     title: 'Minecraft Krillion',
     kicker: 'Themed pack',
     body: 'Minecraft-themed rare-answer trivia. Same rarity twist — fan-made, not affiliated with Mojang.',
+  },
+  {
+    href: '/mineillion',
+    title: 'Mineillion',
+    kicker: 'Mineillion adventure',
+    body: 'Mineillion-branded Minecraft rarity challenge — 7×45s, Mineillion tiers. Fan-made; not affiliated with Mojang.',
   },
   {
     href: '/stranger-things-krillion',

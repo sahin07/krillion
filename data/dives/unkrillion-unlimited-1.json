@@ -1,0 +1,327 @@
+{
+  "id": "unkrillion-unlimited-1",
+  "title": "Unkrillion Unlimited · Endless Pool",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "unku-1-p1",
+      "prompt": "Name something people rarely take on vacation",
+      "answers": [
+        { "label": "Clothes", "aliases": ["clothes", "clothing"], "points": 10, "tier": "plankton" },
+        { "label": "A suitcase", "aliases": ["suitcase", "luggage"], "points": 10, "tier": "plankton" },
+        { "label": "A musical instrument", "aliases": ["musical instrument", "guitar", "violin"], "points": 20, "tier": "too_clever" },
+        { "label": "A telescope", "aliases": ["telescope", "a telescope"], "points": 40, "tier": "schooler" },
+        { "label": "A desktop computer", "aliases": ["desktop computer", "desktop pc"], "points": 40, "tier": "schooler" },
+        { "label": "A sewing machine", "aliases": ["sewing machine"], "points": 60, "tier": "rare" },
+        { "label": "A lawnmower", "aliases": ["lawnmower", "lawn mower"], "points": 60, "tier": "rare" },
+        { "label": "A filing cabinet", "aliases": ["filing cabinet"], "points": 80, "tier": "deep_cut" },
+        { "label": "A portable microscope", "aliases": ["portable microscope", "microscope"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "An anvil", "aliases": ["anvil"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "unku-1-p2",
+      "prompt": "Name a rare or unusual fizzy drink",
+      "answers": [
+        { "label": "Cola", "aliases": ["cola", "coke", "coca-cola"], "points": 10, "tier": "plankton" },
+        { "label": "Lemon-lime soda", "aliases": ["sprite", "7up", "lemon lime soda"], "points": 10, "tier": "plankton" },
+        { "label": "Ginger ale", "aliases": ["ginger ale", "ginger beer"], "points": 20, "tier": "too_clever" },
+        { "label": "Root beer", "aliases": ["root beer"], "points": 20, "tier": "too_clever" },
+        { "label": "Cream soda", "aliases": ["cream soda"], "points": 40, "tier": "schooler" },
+        { "label": "Birch beer", "aliases": ["birch beer"], "points": 60, "tier": "rare" },
+        { "label": "Dandelion and burdock", "aliases": ["dandelion and burdock", "dandelion & burdock", "d&b"], "points": 80, "tier": "deep_cut" },
+        { "label": "Ramune", "aliases": ["ramune"], "points": 60, "tier": "rare" },
+        { "label": "Irn-Bru", "aliases": ["irn-bru", "irn bru"], "points": 40, "tier": "schooler" },
+        { "label": "Moxie", "aliases": ["moxie"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p3",
+      "prompt": "Name an unusual animal",
+      "answers": [
+        { "label": "Dog", "aliases": ["dog"], "points": 10, "tier": "plankton" },
+        { "label": "Cat", "aliases": ["cat"], "points": 10, "tier": "plankton" },
+        { "label": "Capybara", "aliases": ["capybara"], "points": 20, "tier": "too_clever" },
+        { "label": "Axolotl", "aliases": ["axolotl"], "points": 20, "tier": "too_clever" },
+        { "label": "Quokka", "aliases": ["quokka"], "points": 40, "tier": "schooler" },
+        { "label": "Okapi", "aliases": ["okapi"], "points": 40, "tier": "schooler" },
+        { "label": "Pangolin", "aliases": ["pangolin"], "points": 60, "tier": "rare" },
+        { "label": "Aye-aye", "aliases": ["aye-aye", "aye aye"], "points": 80, "tier": "deep_cut" },
+        { "label": "Kakapo", "aliases": ["kakapo"], "points": 80, "tier": "deep_cut" },
+        { "label": "Solenodon", "aliases": ["solenodon"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p4",
+      "prompt": "Name something you might find in an abandoned building",
+      "answers": [
+        { "label": "Dust", "aliases": ["dust"], "points": 10, "tier": "plankton" },
+        { "label": "Graffiti", "aliases": ["graffiti"], "points": 10, "tier": "plankton" },
+        { "label": "Broken furniture", "aliases": ["broken furniture", "old chair", "broken chair"], "points": 20, "tier": "too_clever" },
+        { "label": "Newspapers", "aliases": ["newspapers", "old newspapers"], "points": 20, "tier": "too_clever" },
+        { "label": "Wallpaper scraps", "aliases": ["wallpaper", "peeling wallpaper"], "points": 40, "tier": "schooler" },
+        { "label": "A typewriter", "aliases": ["typewriter"], "points": 40, "tier": "schooler" },
+        { "label": "Rotary phone", "aliases": ["rotary phone", "old telephone"], "points": 60, "tier": "rare" },
+        { "label": "Film canisters", "aliases": ["film canisters", "35mm film"], "points": 80, "tier": "deep_cut" },
+        { "label": "Asbestos warning tags", "aliases": ["asbestos tags", "asbestos warning"], "points": 80, "tier": "deep_cut" },
+        { "label": "A pigeon nest in a filing cabinet", "aliases": ["pigeon nest", "bird nest in cabinet"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p5",
+      "prompt": "Name an object that people collect",
+      "answers": [
+        { "label": "Stamps", "aliases": ["stamps", "postage stamps"], "points": 10, "tier": "plankton" },
+        { "label": "Coins", "aliases": ["coins", "coin collecting"], "points": 10, "tier": "plankton" },
+        { "label": "Trading cards", "aliases": ["trading cards", "baseball cards", "pokemon cards"], "points": 20, "tier": "too_clever" },
+        { "label": "Vinyl records", "aliases": ["vinyl", "records", "vinyl records"], "points": 20, "tier": "too_clever" },
+        { "label": "Action figures", "aliases": ["action figures", "figurines"], "points": 40, "tier": "schooler" },
+        { "label": "Postcards", "aliases": ["postcards"], "points": 40, "tier": "schooler" },
+        { "label": "Matchbooks", "aliases": ["matchbooks", "matchboxes"], "points": 60, "tier": "rare" },
+        { "label": "Hotel keycards", "aliases": ["hotel keycards", "key cards"], "points": 80, "tier": "deep_cut" },
+        { "label": "Barbed wire samples", "aliases": ["barbed wire", "barbed wire samples"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Thimbles", "aliases": ["thimbles"], "points": 60, "tier": "rare" }
+      ]
+    },
+    {
+      "id": "unku-1-p6",
+      "prompt": "Name a food that looks unusual",
+      "answers": [
+        { "label": "Durian", "aliases": ["durian"], "points": 20, "tier": "too_clever" },
+        { "label": "Dragon fruit", "aliases": ["dragon fruit", "pitaya"], "points": 20, "tier": "too_clever" },
+        { "label": "Pizza", "aliases": ["pizza"], "points": 10, "tier": "plankton" },
+        { "label": "Burger", "aliases": ["burger", "hamburger"], "points": 10, "tier": "plankton" },
+        { "label": "Black ice cream", "aliases": ["black ice cream", "charcoal ice cream"], "points": 40, "tier": "schooler" },
+        { "label": "Century egg", "aliases": ["century egg", "thousand year egg"], "points": 60, "tier": "rare" },
+        { "label": "Hákarl", "aliases": ["hakarl", "hákarl", "fermented shark"], "points": 80, "tier": "deep_cut" },
+        { "label": "Balut", "aliases": ["balut"], "points": 60, "tier": "rare" },
+        { "label": "Blue cheese", "aliases": ["blue cheese", "bleu cheese"], "points": 40, "tier": "schooler" },
+        { "label": "Casu marzu", "aliases": ["casu marzu", "maggot cheese"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p7",
+      "prompt": "Name something that can float but is not alive",
+      "answers": [
+        { "label": "A boat", "aliases": ["boat", "ship"], "points": 10, "tier": "plankton" },
+        { "label": "A balloon", "aliases": ["balloon", "helium balloon"], "points": 10, "tier": "plankton" },
+        { "label": "Ice", "aliases": ["ice", "iceberg"], "points": 20, "tier": "too_clever" },
+        { "label": "Cork", "aliases": ["cork"], "points": 20, "tier": "too_clever" },
+        { "label": "Pumice", "aliases": ["pumice", "pumice stone"], "points": 40, "tier": "schooler" },
+        { "label": "Foam", "aliases": ["foam", "styrofoam"], "points": 40, "tier": "schooler" },
+        { "label": "Oil slick", "aliases": ["oil", "oil slick"], "points": 60, "tier": "rare" },
+        { "label": "A space station", "aliases": ["space station", "iss"], "points": 80, "tier": "deep_cut" },
+        { "label": "Soap bubbles", "aliases": ["soap bubble", "bubbles"], "points": 20, "tier": "too_clever" },
+        { "label": "Aerogel brick", "aliases": ["aerogel", "aerogel brick"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p8",
+      "prompt": "Name a place where very few people live",
+      "answers": [
+        { "label": "Antarctica", "aliases": ["antarctica"], "points": 20, "tier": "too_clever" },
+        { "label": "Desert", "aliases": ["desert", "the desert"], "points": 10, "tier": "plankton" },
+        { "label": "A small town", "aliases": ["small town", "village"], "points": 10, "tier": "plankton" },
+        { "label": "Svalbard", "aliases": ["svalbard"], "points": 40, "tier": "schooler" },
+        { "label": "Pitcairn Island", "aliases": ["pitcairn", "pitcairn island"], "points": 60, "tier": "rare" },
+        { "label": "Tristan da Cunha", "aliases": ["tristan da cunha"], "points": 80, "tier": "deep_cut" },
+        { "label": "McMurdo Station", "aliases": ["mcmurdo", "mcmurdo station"], "points": 60, "tier": "rare" },
+        { "label": "Vatican City", "aliases": ["vatican", "vatican city"], "points": 40, "tier": "schooler" },
+        { "label": "An oil rig", "aliases": ["oil rig", "offshore platform"], "points": 20, "tier": "too_clever" },
+        { "label": "Alert, Nunavut", "aliases": ["alert", "alert nunavut"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p9",
+      "prompt": "Name something people lose frequently",
+      "answers": [
+        { "label": "Keys", "aliases": ["keys", "car keys", "house keys"], "points": 10, "tier": "plankton" },
+        { "label": "Phone", "aliases": ["phone", "cellphone", "mobile"], "points": 10, "tier": "plankton" },
+        { "label": "Wallet", "aliases": ["wallet", "purse"], "points": 20, "tier": "too_clever" },
+        { "label": "Glasses", "aliases": ["glasses", "spectacles"], "points": 20, "tier": "too_clever" },
+        { "label": "Umbrella", "aliases": ["umbrella"], "points": 40, "tier": "schooler" },
+        { "label": "Socks", "aliases": ["socks", "a sock"], "points": 40, "tier": "schooler" },
+        { "label": "TV remote", "aliases": ["remote", "tv remote"], "points": 20, "tier": "too_clever" },
+        { "label": "Loyalty punch cards", "aliases": ["loyalty card", "punch card"], "points": 60, "tier": "rare" },
+        { "label": "Library due-date slips", "aliases": ["library slip", "due date slip"], "points": 80, "tier": "deep_cut" },
+        { "label": "Single cufflinks", "aliases": ["cufflink", "one cufflink"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p10",
+      "prompt": "Name an unusual natural phenomenon",
+      "answers": [
+        { "label": "Rainbow", "aliases": ["rainbow"], "points": 10, "tier": "plankton" },
+        { "label": "Lightning", "aliases": ["lightning", "thunder"], "points": 10, "tier": "plankton" },
+        { "label": "Aurora", "aliases": ["aurora", "northern lights", "aurora borealis"], "points": 20, "tier": "too_clever" },
+        { "label": "Eclipse", "aliases": ["eclipse", "solar eclipse", "lunar eclipse"], "points": 20, "tier": "too_clever" },
+        { "label": "Ball lightning", "aliases": ["ball lightning"], "points": 60, "tier": "rare" },
+        { "label": "Fire rainbow", "aliases": ["fire rainbow", "circumhorizontal arc"], "points": 80, "tier": "deep_cut" },
+        { "label": "Will-o'-the-wisp", "aliases": ["will o the wisp", "will-o'-the-wisp", "ignis fatuus"], "points": 60, "tier": "rare" },
+        { "label": "Red sprites", "aliases": ["red sprites", "sprites"], "points": 80, "tier": "deep_cut" },
+        { "label": "Volcanic lightning", "aliases": ["volcanic lightning", "dirty thunderstorm"], "points": 40, "tier": "schooler" },
+        { "label": "Catatumbo lightning", "aliases": ["catatumbo lightning", "catatumbo"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p11",
+      "prompt": "Name something that exists only in fiction",
+      "answers": [
+        { "label": "Dragon", "aliases": ["dragon", "dragons"], "points": 10, "tier": "plankton" },
+        { "label": "Unicorn", "aliases": ["unicorn"], "points": 10, "tier": "plankton" },
+        { "label": "Time machine", "aliases": ["time machine"], "points": 20, "tier": "too_clever" },
+        { "label": "Lightsaber", "aliases": ["lightsaber", "light sabre"], "points": 20, "tier": "too_clever" },
+        { "label": "Hogwarts", "aliases": ["hogwarts"], "points": 40, "tier": "schooler" },
+        { "label": "Warp drive", "aliases": ["warp drive", "hyperspace"], "points": 40, "tier": "schooler" },
+        { "label": "TARDIS", "aliases": ["tardis"], "points": 60, "tier": "rare" },
+        { "label": "Soul gem", "aliases": ["soul gem", "infinity stone"], "points": 60, "tier": "rare" },
+        { "label": "Babel fish", "aliases": ["babel fish"], "points": 80, "tier": "deep_cut" },
+        { "label": "Pym Particle", "aliases": ["pym particle", "pym particles"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p12",
+      "prompt": "Name something people might keep in a secret drawer",
+      "answers": [
+        { "label": "Cash", "aliases": ["cash", "money", "emergency cash"], "points": 10, "tier": "plankton" },
+        { "label": "Letters", "aliases": ["letters", "old letters", "love letters"], "points": 20, "tier": "too_clever" },
+        { "label": "Photos", "aliases": ["photos", "photographs"], "points": 10, "tier": "plankton" },
+        { "label": "A diary", "aliases": ["diary", "journal"], "points": 20, "tier": "too_clever" },
+        { "label": "Spare keys", "aliases": ["spare keys", "extra keys"], "points": 40, "tier": "schooler" },
+        { "label": "Passport", "aliases": ["passport"], "points": 40, "tier": "schooler" },
+        { "label": "A will", "aliases": ["will", "last will"], "points": 60, "tier": "rare" },
+        { "label": "Childhood report cards", "aliases": ["report cards", "old report card"], "points": 80, "tier": "deep_cut" },
+        { "label": "A broken friendship bracelet", "aliases": ["friendship bracelet"], "points": 80, "tier": "deep_cut" },
+        { "label": "A stamped but unsent postcard", "aliases": ["unsent postcard", "stamped postcard"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p13",
+      "prompt": "Name a strange occupation",
+      "answers": [
+        { "label": "Doctor", "aliases": ["doctor", "physician"], "points": 10, "tier": "plankton" },
+        { "label": "Teacher", "aliases": ["teacher"], "points": 10, "tier": "plankton" },
+        { "label": "Professional sleeper", "aliases": ["professional sleeper", "sleep tester"], "points": 40, "tier": "schooler" },
+        { "label": "Food taster", "aliases": ["food taster", "official taster"], "points": 20, "tier": "too_clever" },
+        { "label": "Iceberg mover", "aliases": ["iceberg mover", "iceberg towing"], "points": 80, "tier": "deep_cut" },
+        { "label": "Golf ball diver", "aliases": ["golf ball diver", "golf ball scavenger"], "points": 60, "tier": "rare" },
+        { "label": "Pet food tester", "aliases": ["pet food tester"], "points": 40, "tier": "schooler" },
+        { "label": "Snake milker", "aliases": ["snake milker", "venom extractor"], "points": 60, "tier": "rare" },
+        { "label": "Odor judge", "aliases": ["odor judge", "smell tester", "fragrance evaluator"], "points": 80, "tier": "deep_cut" },
+        { "label": "Watermelon seed spitting coach", "aliases": ["seed spitting coach", "watermelon seed coach"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p14",
+      "prompt": "Name an unusual musical instrument",
+      "answers": [
+        { "label": "Guitar", "aliases": ["guitar"], "points": 10, "tier": "plankton" },
+        { "label": "Piano", "aliases": ["piano"], "points": 10, "tier": "plankton" },
+        { "label": "Theremin", "aliases": ["theremin"], "points": 40, "tier": "schooler" },
+        { "label": "Bagpipes", "aliases": ["bagpipes"], "points": 20, "tier": "too_clever" },
+        { "label": "Didgeridoo", "aliases": ["didgeridoo", "didjeridu"], "points": 40, "tier": "schooler" },
+        { "label": "Glass harmonica", "aliases": ["glass harmonica", "armonica"], "points": 80, "tier": "deep_cut" },
+        { "label": "Hang drum", "aliases": ["hang drum", "handpan"], "points": 60, "tier": "rare" },
+        { "label": "Ondes Martenot", "aliases": ["ondes martenot"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Hurdy-gurdy", "aliases": ["hurdy-gurdy", "hurdy gurdy"], "points": 60, "tier": "rare" },
+        { "label": "Nose flute", "aliases": ["nose flute"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "unku-1-p15",
+      "prompt": "Name something that makes a strange sound",
+      "answers": [
+        { "label": "A frog", "aliases": ["frog", "toad"], "points": 10, "tier": "plankton" },
+        { "label": "A door hinge", "aliases": ["hinge", "squeaky door", "door hinge"], "points": 10, "tier": "plankton" },
+        { "label": "A theremin", "aliases": ["theremin"], "points": 40, "tier": "schooler" },
+        { "label": "A dial-up modem", "aliases": ["dial-up", "modem", "dial up modem"], "points": 40, "tier": "schooler" },
+        { "label": "A didgeridoo", "aliases": ["didgeridoo"], "points": 20, "tier": "too_clever" },
+        { "label": "Ice quakes", "aliases": ["ice quake", "cryoseism", "ice cracking"], "points": 80, "tier": "deep_cut" },
+        { "label": "A singing sand dune", "aliases": ["singing sand", "booming dunes"], "points": 80, "tier": "deep_cut" },
+        { "label": "A whale song", "aliases": ["whale song", "whale"], "points": 20, "tier": "too_clever" },
+        { "label": "A glass armonica", "aliases": ["glass armonica", "glass harmonica"], "points": 60, "tier": "rare" },
+        { "label": "A singing kettle on Mars (fictionally)", "aliases": ["mars kettle", "singing kettle"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p16",
+      "prompt": "Name an unusual thing found in the ocean",
+      "answers": [
+        { "label": "Fish", "aliases": ["fish"], "points": 10, "tier": "plankton" },
+        { "label": "Seaweed", "aliases": ["seaweed", "kelp"], "points": 10, "tier": "plankton" },
+        { "label": "Shipwreck", "aliases": ["shipwreck", "wreck"], "points": 20, "tier": "too_clever" },
+        { "label": "Message in a bottle", "aliases": ["message in a bottle"], "points": 40, "tier": "schooler" },
+        { "label": "Giant squid", "aliases": ["giant squid"], "points": 40, "tier": "schooler" },
+        { "label": "Hydrothermal vent", "aliases": ["hydrothermal vent", "black smoker"], "points": 60, "tier": "rare" },
+        { "label": "Rubber duck flotilla debris", "aliases": ["rubber ducks", "friendly floatees"], "points": 80, "tier": "deep_cut" },
+        { "label": "Whale fall", "aliases": ["whale fall"], "points": 80, "tier": "deep_cut" },
+        { "label": "Anglerfish", "aliases": ["anglerfish", "angler fish"], "points": 20, "tier": "too_clever" },
+        { "label": "A WWII chocolate bar still wrapped", "aliases": ["wwii chocolate", "wartime chocolate"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p17",
+      "prompt": "Name something people bring on a camping trip",
+      "answers": [
+        { "label": "Tent", "aliases": ["tent"], "points": 10, "tier": "plankton" },
+        { "label": "Sleeping bag", "aliases": ["sleeping bag"], "points": 10, "tier": "plankton" },
+        { "label": "Flashlight", "aliases": ["flashlight", "torch"], "points": 20, "tier": "too_clever" },
+        { "label": "Marshmallows", "aliases": ["marshmallows", "s'mores"], "points": 20, "tier": "too_clever" },
+        { "label": "First-aid kit", "aliases": ["first aid kit", "first-aid kit"], "points": 40, "tier": "schooler" },
+        { "label": "Portable stove", "aliases": ["camp stove", "portable stove"], "points": 40, "tier": "schooler" },
+        { "label": "Bear canister", "aliases": ["bear canister", "bear vault"], "points": 60, "tier": "rare" },
+        { "label": "Star chart", "aliases": ["star chart", "planisphere"], "points": 80, "tier": "deep_cut" },
+        { "label": "Trowel for Leave No Trace", "aliases": ["trowel", "cathole trowel"], "points": 80, "tier": "deep_cut" },
+        { "label": "A tiny rubber chicken for morale", "aliases": ["rubber chicken"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p18",
+      "prompt": "Name a mysterious historical object",
+      "answers": [
+        { "label": "The Ark of the Covenant", "aliases": ["ark of the covenant", "the ark"], "points": 20, "tier": "too_clever" },
+        { "label": "Treasure map", "aliases": ["treasure map"], "points": 10, "tier": "plankton" },
+        { "label": "Crown jewels", "aliases": ["crown jewels"], "points": 10, "tier": "plankton" },
+        { "label": "Antikythera mechanism", "aliases": ["antikythera", "antikythera mechanism"], "points": 60, "tier": "rare" },
+        { "label": "Voynich manuscript", "aliases": ["voynich", "voynich manuscript"], "points": 60, "tier": "rare" },
+        { "label": "Crystal skull", "aliases": ["crystal skull"], "points": 40, "tier": "schooler" },
+        { "label": "Baghdad Battery", "aliases": ["baghdad battery"], "points": 80, "tier": "deep_cut" },
+        { "label": "Phobos monolith", "aliases": ["phobos monolith"], "points": 100, "tier": "one_in_a_krillion" },
+        { "label": "Dead Sea Scrolls", "aliases": ["dead sea scrolls"], "points": 40, "tier": "schooler" },
+        { "label": "Roman dodecahedron", "aliases": ["roman dodecahedron", "dodecahedron"], "points": 80, "tier": "deep_cut" }
+      ]
+    },
+    {
+      "id": "unku-1-p19",
+      "prompt": "Name something that can glow in the dark",
+      "answers": [
+        { "label": "Glow stick", "aliases": ["glow stick", "glowstick"], "points": 10, "tier": "plankton" },
+        { "label": "Firefly", "aliases": ["firefly", "lightning bug"], "points": 10, "tier": "plankton" },
+        { "label": "Watch dial", "aliases": ["watch dial", "lume watch"], "points": 20, "tier": "too_clever" },
+        { "label": "Phosphorescent paint", "aliases": ["glow paint", "phosphorescent paint"], "points": 20, "tier": "too_clever" },
+        { "label": "Jellyfish", "aliases": ["jellyfish", "bioluminescent jellyfish"], "points": 40, "tier": "schooler" },
+        { "label": "Radium dial (historical)", "aliases": ["radium dial", "radium watch"], "points": 60, "tier": "rare" },
+        { "label": "Foxfire", "aliases": ["foxfire", "bioluminescent fungi"], "points": 80, "tier": "deep_cut" },
+        { "label": "Tritium keychain", "aliases": ["tritium", "tritium vial"], "points": 60, "tier": "rare" },
+        { "label": "Anglerfish lure", "aliases": ["anglerfish lure", "esca"], "points": 40, "tier": "schooler" },
+        { "label": "Aegyptiaca luminous scarab myth", "aliases": ["luminous scarab", "glowing scarab"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "unku-1-p20",
+      "prompt": "Name something that is difficult to find",
+      "answers": [
+        { "label": "A matching sock", "aliases": ["matching sock", "lost sock"], "points": 10, "tier": "plankton" },
+        { "label": "Quiet", "aliases": ["quiet", "silence", "peace and quiet"], "points": 20, "tier": "too_clever" },
+        { "label": "A four-leaf clover", "aliases": ["four-leaf clover", "four leaf clover"], "points": 20, "tier": "too_clever" },
+        { "label": "Free parking downtown", "aliases": ["free parking", "parking spot"], "points": 10, "tier": "plankton" },
+        { "label": "A needle in a haystack", "aliases": ["needle in a haystack"], "points": 40, "tier": "schooler" },
+        { "label": "Honest tech support", "aliases": ["honest tech support"], "points": 40, "tier": "schooler" },
+        { "label": "A phone charger that fits", "aliases": ["right charger", "matching charger"], "points": 20, "tier": "too_clever" },
+        { "label": "A left-handed can opener that works", "aliases": ["left handed can opener"], "points": 80, "tier": "deep_cut" },
+        { "label": "A parking meter that still takes coins", "aliases": ["coin parking meter"], "points": 60, "tier": "rare" },
+        { "label": "A library book returned early", "aliases": ["early library book", "book returned early"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

@@ -220,6 +220,14 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'media',
   },
   {
+    id: 'mineillion',
+    title: 'Mineillion',
+    href: '/mineillion',
+    blurb:
+      'Mineillion-branded Minecraft rarity adventure — same pack, Mineillion tiers, 45s. Fan-made; not affiliated with Mojang.',
+    kind: 'media',
+  },
+  {
     id: 'pokemon',
     title: 'Pokémon Krillion',
     href: '/pokemon-krillion',
@@ -326,6 +334,14 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     kind: 'media',
   },
   {
+    id: 'frat',
+    title: 'Frat Krillion',
+    href: '/frat-krillion',
+    blurb:
+      'College culture rarity — Greek letters, campus traditions, student life. Fan-made; not an official fraternity product.',
+    kind: 'media',
+  },
+  {
     id: 'fortnite',
     title: 'Fortnite Krillion',
     href: '/fortnite-krillion',
@@ -365,6 +381,14 @@ export const CATEGORY_PACKS: CategoryPack[] = [
     title: 'Unkrillion',
     href: '/unkrillion',
     blurb: 'Unusual valid answers to unexpected questions — rarity from Ordinary to Unkrillion.',
+    kind: 'media',
+  },
+  {
+    id: 'unkrillion-unlimited',
+    title: 'Unkrillion Unlimited',
+    href: '/unkrillion-unlimited',
+    blurb:
+      'Endless unusual-answer challenges — Continue until you End Run; personal best in-browser.',
     kind: 'core',
   },
   {

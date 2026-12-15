@@ -1,0 +1,119 @@
+{
+  "id": "frat-1",
+  "title": "Frat Krillion · Campus Dive",
+  "diveNumber": 1,
+  "prompts": [
+    {
+      "id": "frat-1-p1",
+      "prompt": "Name something associated with American fraternity life",
+      "answers": [
+        { "label": "Greek letters", "aliases": ["greek letters", "letters", "greek letter"], "points": 10, "tier": "plankton" },
+        { "label": "Chapter house", "aliases": ["chapter house", "frat house", "house"], "points": 10, "tier": "plankton" },
+        { "label": "Pledge", "aliases": ["pledge", "pledging", "new member"], "points": 20, "tier": "too_clever" },
+        { "label": "Brotherhood", "aliases": ["brotherhood", "brothers"], "points": 20, "tier": "too_clever" },
+        { "label": "Rush", "aliases": ["rush", "recruitment", "rush week"], "points": 40, "tier": "schooler" },
+        { "label": "Formal", "aliases": ["formal", "fraternity formal", "date party"], "points": 40, "tier": "schooler" },
+        { "label": "Alumni", "aliases": ["alumni", "alum", "alumnus"], "points": 60, "tier": "rare" },
+        { "label": "Philanthropy", "aliases": ["philanthropy", "charity event", "fundraiser"], "points": 60, "tier": "rare" },
+        { "label": "Composite photo", "aliases": ["composite", "composite photo", "chapter composite"], "points": 80, "tier": "deep_cut" },
+        { "label": "Chapter bylaws", "aliases": ["bylaws", "chapter bylaws", "constitution"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "frat-1-p2",
+      "prompt": "Name a Greek letter",
+      "answers": [
+        { "label": "Alpha", "aliases": ["alpha", "α"], "points": 10, "tier": "plankton" },
+        { "label": "Beta", "aliases": ["beta", "β"], "points": 10, "tier": "plankton" },
+        { "label": "Omega", "aliases": ["omega", "ω"], "points": 20, "tier": "too_clever" },
+        { "label": "Delta", "aliases": ["delta", "δ"], "points": 20, "tier": "too_clever" },
+        { "label": "Gamma", "aliases": ["gamma", "γ"], "points": 40, "tier": "schooler" },
+        { "label": "Sigma", "aliases": ["sigma", "σ"], "points": 40, "tier": "schooler" },
+        { "label": "Theta", "aliases": ["theta", "θ"], "points": 60, "tier": "rare" },
+        { "label": "Lambda", "aliases": ["lambda", "λ"], "points": 60, "tier": "rare" },
+        { "label": "Xi", "aliases": ["xi", "ξ"], "points": 80, "tier": "deep_cut" },
+        { "label": "Upsilon", "aliases": ["upsilon", "υ"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "frat-1-p3",
+      "prompt": "Name a college social event or campus gathering",
+      "answers": [
+        { "label": "Homecoming", "aliases": ["homecoming", "homecoming weekend"], "points": 10, "tier": "plankton" },
+        { "label": "Mixer", "aliases": ["mixer", "social", "mixers"], "points": 20, "tier": "too_clever" },
+        { "label": "Formal", "aliases": ["formal", "semi-formal", "semiformal"], "points": 20, "tier": "too_clever" },
+        { "label": "Tailgate", "aliases": ["tailgate", "tailgating"], "points": 40, "tier": "schooler" },
+        { "label": "Pep rally", "aliases": ["pep rally", "rally"], "points": 40, "tier": "schooler" },
+        { "label": "Welcome week", "aliases": ["welcome week", "orientation week", "frosh week"], "points": 60, "tier": "rare" },
+        { "label": "Club fair", "aliases": ["club fair", "activities fair", "involvement fair"], "points": 60, "tier": "rare" },
+        { "label": "Parents weekend", "aliases": ["parents weekend", "family weekend"], "points": 80, "tier": "deep_cut" },
+        { "label": "Founders Day", "aliases": ["founders day", "founder's day", "founders' day"], "points": 80, "tier": "deep_cut" },
+        { "label": "Candlelight vigil", "aliases": ["candlelight vigil", "vigil", "memorial vigil"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "frat-1-p4",
+      "prompt": "Name something found in a chapter or student house common room",
+      "answers": [
+        { "label": "Couch", "aliases": ["couch", "sofa", "sectional"], "points": 10, "tier": "plankton" },
+        { "label": "TV", "aliases": ["tv", "television", "big screen"], "points": 10, "tier": "plankton" },
+        { "label": "Banner", "aliases": ["banner", "flag", "pennant"], "points": 20, "tier": "too_clever" },
+        { "label": "Trophy", "aliases": ["trophy", "trophies", "plaque"], "points": 20, "tier": "too_clever" },
+        { "label": "Pool table", "aliases": ["pool table", "billiards", "ping pong table"], "points": 40, "tier": "schooler" },
+        { "label": "Composite", "aliases": ["composite", "composite photo", "group photo"], "points": 40, "tier": "schooler" },
+        { "label": "Crest", "aliases": ["crest", "coat of arms", "shield"], "points": 60, "tier": "rare" },
+        { "label": "Study table", "aliases": ["study table", "desk", "homework table"], "points": 60, "tier": "rare" },
+        { "label": "Chapter minutes binder", "aliases": ["minutes binder", "chapter minutes", "meeting minutes"], "points": 80, "tier": "deep_cut" },
+        { "label": "Guest sign-in book", "aliases": ["guest book", "sign-in book", "visitor log"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "frat-1-p5",
+      "prompt": "Name a college tradition or campus custom",
+      "answers": [
+        { "label": "Homecoming", "aliases": ["homecoming"], "points": 10, "tier": "plankton" },
+        { "label": "School rivalry", "aliases": ["rivalry", "school rivalry", "rivalry game"], "points": 20, "tier": "too_clever" },
+        { "label": "Senior walk", "aliases": ["senior walk", "senior send-off"], "points": 40, "tier": "schooler" },
+        { "label": "Convocation", "aliases": ["convocation", "opening convocation"], "points": 40, "tier": "schooler" },
+        { "label": "Commencement", "aliases": ["commencement", "graduation"], "points": 20, "tier": "too_clever" },
+        { "label": "Fight song", "aliases": ["fight song", "alma mater"], "points": 60, "tier": "rare" },
+        { "label": "Ring dunk", "aliases": ["ring dunk", "class ring dunk"], "points": 60, "tier": "rare" },
+        { "label": "Torchlight parade", "aliases": ["torchlight parade", "lantern parade"], "points": 80, "tier": "deep_cut" },
+        { "label": "Painting the rock", "aliases": ["painting the rock", "the rock", "campus rock"], "points": 80, "tier": "deep_cut" },
+        { "label": "Midnight breakfast", "aliases": ["midnight breakfast", "finals breakfast"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "frat-1-p6",
+      "prompt": "Name a university organization or student group",
+      "answers": [
+        { "label": "Student council", "aliases": ["student council", "student government", "sga"], "points": 10, "tier": "plankton" },
+        { "label": "Debate club", "aliases": ["debate club", "debate team", "speech and debate"], "points": 20, "tier": "too_clever" },
+        { "label": "Marching band", "aliases": ["marching band", "band"], "points": 20, "tier": "too_clever" },
+        { "label": "Honor society", "aliases": ["honor society", "honors society"], "points": 40, "tier": "schooler" },
+        { "label": "Intramural team", "aliases": ["intramurals", "intramural team", "im sports"], "points": 40, "tier": "schooler" },
+        { "label": "A cappella group", "aliases": ["a cappella", "acapella", "a cappella group"], "points": 60, "tier": "rare" },
+        { "label": "Campus newspaper", "aliases": ["campus newspaper", "student newspaper", "school paper"], "points": 60, "tier": "rare" },
+        { "label": "Residence hall council", "aliases": ["residence hall council", "hall council", "rhc"], "points": 80, "tier": "deep_cut" },
+        { "label": "Mock trial", "aliases": ["mock trial", "mock trial team"], "points": 80, "tier": "deep_cut" },
+        { "label": "Model UN", "aliases": ["model un", "model united nations", "mun"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    },
+    {
+      "id": "frat-1-p7",
+      "prompt": "Name a fraternity or Greek-life related term",
+      "answers": [
+        { "label": "Chapter", "aliases": ["chapter"], "points": 10, "tier": "plankton" },
+        { "label": "Alumni", "aliases": ["alumni", "alum"], "points": 10, "tier": "plankton" },
+        { "label": "Initiation", "aliases": ["initiation", "initiation ceremony"], "points": 20, "tier": "too_clever" },
+        { "label": "Bid", "aliases": ["bid", "bid day"], "points": 20, "tier": "too_clever" },
+        { "label": "IFC", "aliases": ["ifc", "interfraternity council"], "points": 40, "tier": "schooler" },
+        { "label": "Panhellenic", "aliases": ["panhellenic", "panhel", "npc"], "points": 40, "tier": "schooler" },
+        { "label": "Legacy", "aliases": ["legacy"], "points": 60, "tier": "rare" },
+        { "label": "Active", "aliases": ["active", "active member"], "points": 60, "tier": "rare" },
+        { "label": "Colonization", "aliases": ["colonization", "colony", "expansion"], "points": 80, "tier": "deep_cut" },
+        { "label": "Quorum", "aliases": ["quorum", "chapter quorum"], "points": 100, "tier": "one_in_a_krillion" }
+      ]
+    }
+  ]
+}

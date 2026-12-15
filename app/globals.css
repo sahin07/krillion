@@ -1753,6 +1753,273 @@
     0 0 32px rgba(56, 189, 248, 0.25);
 }
 
+/* —— Unkrillion Unlimited: cosmic portal + HUD (unku- prefix) —— */
+.unku-kenburns {
+  animation: unku-kenburns 34s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes unku-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate(1%, -0.5%);
+  }
+}
+
+.unku-scene-glow {
+  background:
+    radial-gradient(ellipse 44% 36% at 50% 42%, rgba(55, 107, 255, 0.18), transparent 62%),
+    radial-gradient(ellipse 30% 26% at 72% 28%, rgba(168, 85, 247, 0.16), transparent 55%),
+    radial-gradient(ellipse 28% 24% at 22% 58%, rgba(245, 196, 81, 0.1), transparent 55%);
+  animation: unku-glow-pulse 11s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes unku-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.unku-spark {
+  animation-name: unku-spark-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes unku-spark-fall {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+.unku-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(168, 85, 247, 0.85),
+    0 0 12px rgba(55, 107, 255, 0.35);
+}
+
+.unku-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(196, 181, 253, 0.9),
+    0 0 14px rgba(245, 196, 81, 0.3);
+}
+
+.unku-question-card {
+  box-shadow:
+    0 0 0 1px rgba(168, 85, 247, 0.55),
+    0 0 0 3px rgba(16, 13, 27, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(rgba(36, 17, 63, 0.94), rgba(16, 13, 27, 0.96));
+}
+
+.unku-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(167, 139, 250, 0.75),
+    0 0 14px rgba(55, 107, 255, 0.3);
+}
+
+.unku-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(245, 196, 81, 0.4),
+    0 0 20px rgba(55, 107, 255, 0.45),
+    0 0 32px rgba(168, 85, 247, 0.35);
+}
+
+/* —— Frat Krillion: varsity campus + HUD chrome (frat- prefix) —— */
+.frat-kenburns {
+  animation: frat-kenburns 34s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes frat-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate(1%, -0.5%);
+  }
+}
+
+.frat-scene-glow {
+  background:
+    radial-gradient(ellipse 44% 36% at 50% 42%, rgba(229, 185, 76, 0.16), transparent 62%),
+    radial-gradient(ellipse 30% 26% at 72% 28%, rgba(167, 139, 250, 0.14), transparent 55%),
+    radial-gradient(ellipse 28% 24% at 22% 58%, rgba(255, 245, 223, 0.08), transparent 55%);
+  animation: frat-glow-pulse 11s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes frat-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.frat-spark {
+  animation-name: frat-spark-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes frat-spark-fall {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+.frat-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(229, 185, 76, 0.85),
+    0 0 12px rgba(167, 139, 250, 0.3);
+}
+
+.frat-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(229, 185, 76, 0.9),
+    0 0 14px rgba(255, 245, 223, 0.25);
+}
+
+.frat-question-card {
+  box-shadow:
+    0 0 0 1px rgba(229, 185, 76, 0.55),
+    0 0 0 3px rgba(23, 21, 29, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(rgba(33, 19, 51, 0.94), rgba(23, 21, 29, 0.96));
+}
+
+.frat-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(229, 185, 76, 0.75),
+    0 0 14px rgba(167, 139, 250, 0.28);
+}
+
+.frat-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(255, 245, 223, 0.4),
+    0 0 20px rgba(229, 185, 76, 0.45),
+    0 0 32px rgba(88, 28, 135, 0.35);
+}
+
+/* —— Mineillion: voxel world + HUD chrome (mil- prefix) —— */
+.mil-kenburns {
+  animation: mil-kenburns 34s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@keyframes mil-kenburns {
+  0% {
+    transform: scale(1) translate(0, 0);
+  }
+  100% {
+    transform: scale(1.06) translate(1%, -0.5%);
+  }
+}
+
+.mil-scene-glow {
+  background:
+    radial-gradient(ellipse 44% 36% at 50% 42%, rgba(74, 222, 128, 0.18), transparent 62%),
+    radial-gradient(ellipse 30% 26% at 72% 28%, rgba(34, 211, 238, 0.14), transparent 55%),
+    radial-gradient(ellipse 28% 24% at 22% 58%, rgba(250, 204, 21, 0.1), transparent 55%);
+  animation: mil-glow-pulse 11s ease-in-out infinite;
+  mix-blend-mode: soft-light;
+}
+
+@keyframes mil-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.mil-spark {
+  animation-name: mil-spark-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes mil-spark-fall {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+.mil-hud-chip {
+  clip-path: polygon(6% 0, 94% 0, 100% 28%, 100% 72%, 94% 100%, 6% 100%, 0 72%, 0 28%);
+  box-shadow:
+    0 0 0 1px rgba(74, 222, 128, 0.85),
+    0 0 12px rgba(34, 211, 238, 0.35);
+}
+
+.mil-meter-frame {
+  clip-path: polygon(10% 0, 90% 0, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0 90%, 0 10%);
+  box-shadow:
+    0 0 0 2px rgba(110, 231, 183, 0.9),
+    0 0 14px rgba(34, 211, 238, 0.35);
+}
+
+.mil-question-card {
+  box-shadow:
+    0 0 0 1px rgba(74, 222, 128, 0.55),
+    0 0 0 3px rgba(10, 20, 16, 0.55),
+    inset 0 0 36px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(rgba(12, 28, 20, 0.94), rgba(8, 16, 12, 0.96));
+}
+
+.mil-answer-field {
+  box-shadow:
+    0 0 0 2px rgba(110, 231, 183, 0.75),
+    0 0 14px rgba(34, 211, 238, 0.3);
+}
+
+.mil-submit-pill {
+  box-shadow:
+    0 0 0 1px rgba(190, 242, 100, 0.4),
+    0 0 20px rgba(74, 222, 128, 0.45),
+    0 0 32px rgba(34, 211, 238, 0.3);
+}
+
 /* —— Starillion: neon arena scene + HUD chrome (stl- prefix; st- is Stranger Things) —— */
 .stl-kenburns {
   animation: stl-kenburns 34s ease-in-out infinite alternate;
@@ -3889,7 +4156,16 @@
   .bs-spark-row,
   .stl-kenburns,
   .stl-scene-glow,
-  .stl-spark {
+  .stl-spark,
+  .mil-kenburns,
+  .mil-scene-glow,
+  .mil-spark,
+  .frat-kenburns,
+  .frat-scene-glow,
+  .frat-spark,
+  .unku-kenburns,
+  .unku-scene-glow,
+  .unku-spark {
     animation: none !important;
   }
 }

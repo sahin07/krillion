@@ -36,7 +36,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Krillion variants](${base}/krillion-variants): Themed modes + nickname family tree
 - [Is Krillion AI?](${base}/is-krillion-ai)
 - [Medrare](${base}/medrare): Medical × rare brand explainer
-- [Mineillion](${base}/mineillion): Minecraft × rare nickname → Minecraft Krillion
+- [Mineillion](${base}/mineillion): Mineillion-branded Minecraft rarity adventure (fan-made; not affiliated with Mojang)
 - [Pokekrillion](${base}/pokekrillion): Pokémon × rare nickname → Pokémon Krillion
 - [Ocean Quahog](${base}/ocean-quahog): Rare ocean-culture explainer
 - [Opposite of Krillion](${base}/opposite-of-krillion): Reverse / Noillirk scoring flip explainer
@@ -63,6 +63,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Champions League Krillion](${base}/champions-league-krillion): Original European football rarity (UCL / European Cup bank; fan-made)
 - [Brawl Stars Krillion](${base}/brawl-stars-krillion)
 - [Starillion](${base}/starillion-brawl-stars): Starillion-branded Brawl Stars rarity arena (fan-made; not affiliated with Supercell)
+- [Frat Krillion](${base}/frat-krillion): College culture rarity — Greek letters, campus traditions (fan-made; not an official fraternity product)
 - [UFC Krillion](${base}/ufc-krillion)
 - [Stranger Things Krillion](${base}/stranger-things-krillion)
 - [Deltarune Krillion](${base}/deltarune-krillion): Dark World RPG rarity challenge (fan-made; not affiliated)
@@ -71,6 +72,7 @@ KrillionPro is an independent rare-answer trivia site. Open prompts, curated val
 - [Animal Krillion](${base}/krillion-animal)
 - [Farflung](${base}/farflung)
 - [Unkrillion](${base}/unkrillion)
+- [Unkrillion Unlimited](${base}/unkrillion-unlimited): Endless unusual-answer challenges (Continue / End Run)
 - [Too Clever Krillion](${base}/too-clever-krillion): Riddles / lateral-thinking rarity challenge
 - [Bible Krillion](${base}/bible-krillion): Bible knowledge rarity challenge (66-book Protestant canon v1)
 - [One in a Krillion](${base}/one-in-a-krillion)

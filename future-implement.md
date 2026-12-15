@@ -45,6 +45,34 @@ User hold list — do **not** drop; ship when capacity allows (with other themed
 | **P2** | Live submission-frequency rarity DB | — | [ ] | Deferred — curated pack only for now |
 | **P3** | Mystery-round / multiplayer extras | — | [ ] | Deferred beyond the 7 curated prompts |
 
+### Mineillion playable shipped (2026-12-15)
+
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P1** | **Mineillion** (playable upgrade) | `/mineillion` | [x] | Replaced nickname GuideShell with playable + SEO + voxel bg; reuses Minecraft unlimited pack; 45s; sibling of `/minecraft-krillion-game` |
+| **P2** | Mineillion daily leaderboard | — | [ ] | Deferred — not in v1 |
+| **P2** | Live submission-frequency rarity DB | — | [ ] | Deferred — curated pack only for now |
+| **P3** | Mystery-block / version / dimension specials | — | [ ] | Deferred beyond the 7 curated prompts |
+
+### Frat Krillion shipped (2026-12-15)
+
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P1** | **Frat Krillion** | `/frat-krillion` | [x] | New campus-culture pack + playable + SEO + varsity bg; safe content (no hazing / unsafe drinking rewards) |
+| **P2** | Frat daily leaderboard | — | [ ] | Deferred — not in v1 |
+| **P2** | Live submission-frequency rarity DB | — | [ ] | Deferred — curated pack only for now |
+| **P3** | Greek-letter grid UI / mystery rounds | — | [ ] | Deferred — typed answers only in v1 |
+
+### Unkrillion Unlimited shipped (2026-12-15)
+
+| Priority | Item | Route | Status | Notes |
+|---|---|---|---|---|
+| **P0** | **Unkrillion Unlimited** | `/unkrillion-unlimited` | [x] | Endless sibling of `/unkrillion`; ~20-prompt pool; Continue/End Run; localStorage personal best |
+| **P1** | Mystery / Speed / Ultra Rare modes | — | [ ] | Deferred — Endless only in v1 |
+| **P1** | Daily Unlimited Challenge | — | [ ] | Deferred |
+| **P2** | Multiplayer leaderboard | — | [ ] | Deferred — personal best only |
+| **P2** | Live submission-frequency rarity DB | — | [ ] | Deferred — curated tiers |
+
 ### American sports polish wave (2026-12-14)
 
 User order: American sports first. Full SEO article + gameplay screenshots (prompt / reveal / miss / results).
@@ -65,7 +93,7 @@ User order: American sports first. Full SEO article + gameplay screenshots (prom
 | **P1** | Baseball Krillion | `/baseball-krillion` | [x] | Playable 7×45s diamond bank + ballpark atmosphere + SEO |
 | **P1** | Answers hub expand | `/guides/answers-today` + `/krillion-answers` | [x] | Hints only — no spoilers; richer FAQ / phrase coverage |
 | **P1** | Unlimited free/endless SEO | `/unlimited-krillion` | [x] | Meta/OG/FAQ + free/endless/infinite phrase polish |
-| **P2** | mineillion / pokekrillion | `/mineillion` · `/pokekrillion` | [x] | Rich nickname explainers (not thin stubs) → MC / Pokémon play |
+| **P2** | mineillion / pokekrillion | `/mineillion` · `/pokekrillion` | [x] | Mineillion upgraded to playable (2026-12-15); Pokekrillion still nickname → Pokémon |
 | **P2** | Krillion variants hub | `/krillion-variants` | [x] | Guide: core + nicknames + themed packs (distinct from games-like) |
 
 ### Ship next (priority order)

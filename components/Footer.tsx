@@ -15,11 +15,13 @@ const PLAY_LINKS = [
   { label: 'Puffer Party', href: '/puffer-party-krillion' },
   { label: 'Doomscrolling Krillion', href: '/doomscrolling-krillion' },
   { label: 'Unkrillion', href: '/unkrillion' },
+  { label: 'Unkrillion Unlimited', href: '/unkrillion-unlimited' },
   { label: 'Too Clever Krillion', href: '/too-clever-krillion' },
   { label: 'Bible Krillion', href: '/bible-krillion' },
   { label: 'UFC Krillion', href: '/ufc-krillion' },
   { label: 'Brawl Stars Krillion', href: '/brawl-stars-krillion' },
   { label: 'Starillion', href: '/starillion-brawl-stars' },
+  { label: 'Frat Krillion', href: '/frat-krillion' },
   { label: 'Fortnite Krillion', href: '/fortnite-krillion' },
   { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
   { label: 'Cosmillion', href: '/cosmillion' },
@@ -31,6 +33,7 @@ const PLAY_LINKS = [
 /** Themed packs (competitor “Variants” column) */
 const VARIANT_LINKS = [
   { label: 'Minecraft Krillion', href: '/minecraft-krillion-game' },
+  { label: 'Mineillion', href: '/mineillion' },
   { label: 'Pokémon Krillion', href: '/pokemon-krillion' },
   { label: 'Sports Krillion', href: '/sports-krillion' },
   { label: 'Basketball Krillion', href: '/basketball-krillion' },
@@ -42,6 +45,7 @@ const VARIANT_LINKS = [
   { label: 'UFC Krillion', href: '/ufc-krillion' },
   { label: 'Brawl Stars Krillion', href: '/brawl-stars-krillion' },
   { label: 'Starillion', href: '/starillion-brawl-stars' },
+  { label: 'Frat Krillion', href: '/frat-krillion' },
   { label: 'Gridiron Krillion', href: '/gridiron-krillion' },
   { label: 'Geography Krillion', href: '/geography-krillion' },
   { label: 'Countries Krillion', href: '/countries-krillion' },
@@ -66,6 +70,7 @@ const VARIANT_LINKS = [
   { label: 'Hunger Games Krillion', href: '/hunger-games-krillion' },
   { label: 'Doomscrolling Krillion', href: '/doomscrolling-krillion' },
   { label: 'Unkrillion', href: '/unkrillion' },
+  { label: 'Unkrillion Unlimited', href: '/unkrillion-unlimited' },
   { label: 'Too Clever Krillion', href: '/too-clever-krillion' },
   { label: 'Bible Krillion', href: '/bible-krillion' },
 ] as const;

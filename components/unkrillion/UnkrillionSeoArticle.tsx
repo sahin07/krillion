@@ -101,6 +101,7 @@ const FAQS = [
 export const UNKRILLION_FAQ_ITEMS = FAQS;
 
 const MORE = [
+  { href: '/unkrillion-unlimited', label: 'Unkrillion Unlimited' },
   { href: '/one-in-a-krillion', label: 'One in a Krillion' },
   { href: '/wordplay-krillion', label: 'Wordplay Krillion' },
   { href: '/krillion-animal', label: 'Animal Krillion' },
@@ -135,7 +136,12 @@ export default function UnkrillionSeoArticle() {
         </p>
         <p className={`${bodyFont.className} mt-3 text-base leading-relaxed text-slate-300`}>
           Tagline: <em className="text-amber-200">The answer everyone knows isn&apos;t always the
-          answer worth finding.</em>
+          answer worth finding.</em>{' '}
+          Want endless challenges? Play{' '}
+          <Link href="/unkrillion-unlimited" className="font-semibold text-lime-300 hover:underline">
+            Unkrillion Unlimited
+          </Link>
+          .
         </p>
         <p className="mt-5 flex flex-wrap gap-3">
           <a

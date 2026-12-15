@@ -98,7 +98,7 @@ const CARDS = [
   {
     href: '/mineillion',
     title: 'Mineillion',
-    body: 'Nickname for Minecraft rare-answer play — wiki-default traps, then jump into Minecraft Krillion.',
+    body: 'Mineillion-branded Minecraft rarity adventure — 7×45s playable sibling of Minecraft Krillion.',
   },
   {
     href: '/pokekrillion',

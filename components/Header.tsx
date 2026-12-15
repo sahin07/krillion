@@ -74,6 +74,11 @@ const MEGA_GAMES: MegaGame[] = [
     icon: <Sparkles className="h-4 w-4" />,
   },
   {
+    name: 'Unkrillion Unlimited',
+    href: '/unkrillion-unlimited',
+    icon: <Sparkles className="h-4 w-4" />,
+  },
+  {
     name: 'UFC Krillion',
     href: '/ufc-krillion',
     icon: <Trophy className="h-4 w-4" />,
@@ -86,6 +91,11 @@ const MEGA_GAMES: MegaGame[] = [
   {
     name: 'Starillion',
     href: '/starillion-brawl-stars',
+    icon: <Sparkles className="h-4 w-4" />,
+  },
+  {
+    name: 'Frat Krillion',
+    href: '/frat-krillion',
     icon: <Sparkles className="h-4 w-4" />,
   },
   {
@@ -241,6 +251,11 @@ const MEGA_GAMES: MegaGame[] = [
   {
     name: 'Minecraft Krillion',
     href: '/minecraft-krillion-game',
+    icon: <Boxes className="h-4 w-4" />,
+  },
+  {
+    name: 'Mineillion',
+    href: '/mineillion',
     icon: <Boxes className="h-4 w-4" />,
   },
   {
