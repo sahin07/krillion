@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-15",
+  "diveNumber": 153,
+  "updatedAt": "2026-12-15T08:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 133,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d153-p1",
+      "prompt": "Name something designed to spray water",
+      "slug": "name-something-designed-to-spray-water",
+      "acceptedCount": 20,
+      "gemCount": 2,
+      "commonTrap": { "label": "Garden hose", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Aspergillum",
+        "note": "A liturgical sprinkler used to scatter holy water."
+      },
+      "deepCutBackup": { "label": "Hydraulophone" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Garden hose / Shower / Sprinkler plankton. Featured 100-pt starts with “A”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · church holy-water sprinkler."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "A········· — Latin-rooted ritual tool, not a backyard hose."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Aspergillum",
+              "note": "A liturgical sprinkler used to scatter holy water."
+            },
+            { "label": "Hydraulophone" }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Air shooter" },
+            { "label": "Cage washer" },
+            { "label": "Garden engine" },
+            { "label": "Mushroom shower" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 4,
+          "answers": [
+            { "label": "Bidet sprayer" },
+            { "label": "Fireboat" },
+            { "label": "Spray mop" },
+            { "label": "Water jetpack" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 4,
+          "answers": [
+            { "label": "Car wash" },
+            { "label": "Elephant trunk" },
+            { "label": "Fire hose" },
+            { "label": "Spray nozzle" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 4,
+          "answers": [
+            { "label": "Garden hose" },
+            { "label": "Shower" },
+            { "label": "Sprinkler" },
+            { "label": "Water gun" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d153-p2",
+      "prompt": "Name a movie where the main character is female (1,000+ IMDb votes)",
+      "slug": "name-a-movie-where-the-main-character-is-female-1-000-imdb-votes",
+      "acceptedCount": 20,
+      "gemCount": 2,
+      "commonTrap": { "label": "Barbie", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Daisies",
+        "note": "1966 Czech New Wave film centered on two rebellious young women."
+      },
+      "deepCutBackup": { "label": "Ninotchka" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Barbie / Frozen / Mean Girls plankton. Featured 100-pt starts with “D”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · 1960s Czech New Wave title about two women."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "D······ — flower name, not a Disney princess."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Daisies",
+              "note": "1966 Czech New Wave film centered on two rebellious young women."
+            },
+            { "label": "Ninotchka" }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "…First Do No Harm" },
+            { "label": "10 Days Before the Wedding" },
+            { "label": "A Country Wedding" },
+            { "label": "'Tis the Season for Love" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 4,
+          "answers": [
+            { "label": "10 Cloverfield Lane" },
+            { "label": "Abigail" },
+            { "label": "Book Club" },
+            { "label": "Emma." }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 4,
+          "answers": [
+            { "label": "10 Things I Hate About You" },
+            { "label": "13 Going on 30" },
+            { "label": "27 Dresses" },
+            { "label": "Gone Girl" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 4,
+          "answers": [
+            { "label": "Barbie" },
+            { "label": "Frozen" },
+            { "label": "Legally Blonde" },
+            { "label": "Mean Girls" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d153-p3",
+      "prompt": "Name a way to move on foot",
+      "slug": "name-a-way-to-move-on-foot",
+      "acceptedCount": 18,
+      "gemCount": 2,
+      "commonTrap": { "label": "Walk", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Shanks's pony",
+        "note": "Old idiom for traveling on your own two feet."
+      },
+      "deepCutBackup": { "label": "Yomp" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Walk / Run / Jog plankton. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · British/Irish idiom for walking."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Shanks’s ···· — your legs are the “pony.”"
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Shanks's pony",
+              "note": "Old idiom for traveling on your own two feet."
+            },
+            { "label": "Yomp" }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Advance" },
+            { "label": "Barge" },
+            { "label": "Flap" },
+            { "label": "Gorilla walk" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 4,
+          "answers": [
+            { "label": "Base running" },
+            { "label": "Dodge" },
+            { "label": "Hobble" },
+            { "label": "Pounce" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 4,
+          "answers": [
+            { "label": "Climb" },
+            { "label": "Gallop" },
+            { "label": "Hop" },
+            { "label": "Leap" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 4,
+          "answers": [
+            { "label": "Jog" },
+            { "label": "Run" },
+            { "label": "Skip" },
+            { "label": "Walk" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d153-p4",
+      "prompt": "Name a real spoken language that doesn’t end in -an, -ish, or -ese",
+      "slug": "name-a-real-spoken-language-that-doesnt-end-in-an-ish-or-ese",
+      "acceptedCount": 20,
+      "gemCount": 2,
+      "commonTrap": { "label": "French", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Guugu Yimithirr",
+        "note": "An Australian Aboriginal language from Far North Queensland."
+      },
+      "deepCutBackup": { "label": "Taíno" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid French / Arabic / Hindi plankton — and anything ending -an/-ish/-ese. Featured 100-pt starts with “G”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Australian Aboriginal language."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Guugu ········· — Queensland, not a European -ish/-ese name."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Guugu Yimithirr",
+              "note": "An Australian Aboriginal language from Far North Queensland."
+            },
+            { "label": "Taíno" }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Abaga" },
+            { "label": "Caka" },
+            { "label": "Datooga" },
+            { "label": "Fayu" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 4,
+          "answers": [
+            { "label": "Algerian Arabic" },
+            { "label": "Bhojpuri" },
+            { "label": "Cheyenne" },
+            { "label": "Delaware" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 4,
+          "answers": [
+            { "label": "Afrikaans" },
+            { "label": "Czech" },
+            { "label": "Farsi" },
+            { "label": "Slovak" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 4,
+          "answers": [
+            { "label": "Arabic" },
+            { "label": "French" },
+            { "label": "Hindi" },
+            { "label": "Latin" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d153-p5",
+      "prompt": "Name an animal with spots or stripes",
+      "slug": "name-an-animal-with-spots-or-stripes",
+      "acceptedCount": 19,
+      "gemCount": 2,
+      "commonTrap": { "label": "Leopard", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Striped dumpling squid",
+        "note": "A small cephalopod with a banded, dumpling-like look."
+      },
+      "deepCutBackup": { "label": "Wedgetail triggerfish" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Leopard / Cheetah / Cow plankton. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · striped cephalopod with a dumpling nickname."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Striped ······· squid."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Striped dumpling squid",
+              "note": "A small cephalopod with a banded, dumpling-like look."
+            },
+            { "label": "Wedgetail triggerfish" }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "12-spot ladybird" },
+            { "label": "Aidi" },
+            { "label": "Caribbean Banner" },
+            { "label": "Martial eagle" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 4,
+          "answers": [
+            { "label": "Aardwolf" },
+            { "label": "Armadillo" },
+            { "label": "Boxer" },
+            { "label": "Eel" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 4,
+          "answers": [
+            { "label": "Bee" },
+            { "label": "Okapi" },
+            { "label": "Wasp" },
+            { "label": "Yellow jacket" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 4,
+          "answers": [
+            { "label": "Cheetah" },
+            { "label": "Cow" },
+            { "label": "Leopard" },
+            { "label": "Ladybug" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d153-p6",
+      "prompt": "Name a fictional restaurant, café, or bar",
+      "slug": "name-a-fictional-restaurant-cafe-or-bar",
+      "acceptedCount": 19,
+      "gemCount": 2,
+      "commonTrap": { "label": "Central Perk", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Harga's House of Ribs",
+        "note": "Fictional ribs joint from the Dune universe."
+      },
+      "deepCutBackup": { "label": "Sisko's Creole Kitchen" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Central Perk / Krusty Krab / Moe’s plankton. Featured 100-pt starts with “H”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4 words · Dune-universe ribs house."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Harga’s House of ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Harga's House of Ribs",
+              "note": "Fictional ribs joint from the Dune universe."
+            },
+            { "label": "Sisko's Creole Kitchen" }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "10 Donuts" },
+            { "label": "B.B.Q." },
+            { "label": "Lighthouse Lounge" },
+            { "label": "Pirates’ Haul" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 4,
+          "answers": [
+            { "label": "Afterlife" },
+            { "label": "Castle Burger" },
+            { "label": "Coco Bongo" },
+            { "label": "Frosty Palace" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 4,
+          "answers": [
+            { "label": "Bada Bing!" },
+            { "label": "Monk’s Café" },
+            { "label": "The Max" },
+            { "label": "The Winchester" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 4,
+          "answers": [
+            { "label": "Bob’s Burgers" },
+            { "label": "Central Perk" },
+            { "label": "Krusty Krab" },
+            { "label": "Moe’s Tavern" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d153-p7",
+      "prompt": "Name something that retracts",
+      "slug": "name-something-that-retracts",
+      "acceptedCount": 17,
+      "gemCount": 2,
+      "commonTrap": { "label": "Cat claws", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Disappearing gun",
+        "note": "Stage/prop firearm that appears to vanish or pull back into itself."
+      },
+      "deepCutBackup": { "label": "Goblin shark jaws" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Cat claws / Tape measure / Turtle plankton. Featured 100-pt starts with “D”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · theatrical/prop firearm that vanishes."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Disappearing ··· — not a household retractable cord."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 2,
+          "answers": [
+            {
+              "label": "Disappearing gun",
+              "note": "Stage/prop firearm that appears to vanish or pull back into itself."
+            },
+            { "label": "Goblin shark jaws" }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 4,
+          "answers": [
+            { "label": "Aerial refueling probe" },
+            { "label": "Cone snail" },
+            { "label": "Pseudopod" },
+            { "label": "White cane" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 4,
+          "answers": [
+            { "label": "Anchor" },
+            { "label": "Foreskin" },
+            { "label": "Tripod leg" },
+            { "label": "Wing flaps" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 4,
+          "answers": [
+            { "label": "Antenna" },
+            { "label": "Lipstick" },
+            { "label": "Retractable cord" },
+            { "label": "Snail" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 4,
+          "answers": [
+            { "label": "Cat claws" },
+            { "label": "Retractable leash" },
+            { "label": "Tape measure" },
+            { "label": "Turtle" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 15, 2026?",
+      "answer": "Dive #153 featured gems include Aspergillum, Daisies, Shanks’s pony, Guugu Yimithirr, Striped dumpling squid, Harga’s House of Ribs, and Disappearing gun — with alternate 100-pt picks like Hydraulophone, Ninotchka, Yomp, Taíno, Wedgetail triggerfish, Sisko’s Creole Kitchen, and Goblin shark jaws."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 15, 2026?",
+      "answer": "Something designed to spray water; a movie with a female main character (1,000+ IMDb votes); a way to move on foot; a real spoken language not ending in -an/-ish/-ese; an animal with spots or stripes; a fictional restaurant/café/bar; and something that retracts."
+    },
+    {
+      "question": "What is the One in a Krillion answer for something designed to spray water?",
+      "answer": "Aspergillum (holy-water sprinkler). Hydraulophone is another 100-pt option. Garden hose and sprinkler are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion movie with a female main character today?",
+      "answer": "Daisies. Ninotchka also lands at 100. Barbie and Frozen are shallow traps."
+    },
+    {
+      "question": "What is the One in a Krillion way to move on foot?",
+      "answer": "Shanks’s pony — with Yomp as another top-tier pick. Walk/run/jog are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion language that doesn’t end in -an, -ish, or -ese?",
+      "answer": "Guugu Yimithirr. Taíno is another 100-pt answer. French and Arabic are low-scoring."
+    },
+    {
+      "question": "What is the One in a Krillion fictional restaurant today?",
+      "answer": "Harga’s House of Ribs (Dune). Sisko’s Creole Kitchen is also 100. Central Perk and Krusty Krab are plankton."
+    }
+  ]
+}
