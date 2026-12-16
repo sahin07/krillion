@@ -1,0 +1,610 @@
+{
+  "date": "2026-12-16",
+  "diveNumber": 154,
+  "updatedAt": "2026-12-16T08:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 100,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d154-p1",
+      "prompt": "Name something you wear on your head",
+      "slug": "name-something-you-wear-on-your-head",
+      "acceptedCount": 15,
+      "gemCount": 1,
+      "commonTrap": { "label": "Hat", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Egyptian Head Cone",
+        "note": "Cone-shaped headwear shown in ancient Egyptian art, sometimes linked to ritual or scent."
+      },
+      "deepCutBackup": { "label": "Jousting Helmet" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Hat / Cap / Headband plankton. Featured 100-pt starts with “E”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · ancient Nile headwear shaped like a cone."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Egyptian ···· Cone."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Egyptian Head Cone",
+              "note": "Cone-shaped headwear shown in ancient Egyptian art, sometimes linked to ritual or scent."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Jousting Helmet" },
+            { "label": "Flowerpot Hat" },
+            { "label": "Nose Clip" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Beard Net" },
+            { "label": "Earrings" },
+            { "label": "Paper Crown" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Beret" },
+            { "label": "Glasses" },
+            { "label": "Wig" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Cap" },
+            { "label": "Headband" },
+            { "label": "Hat" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d154-p2",
+      "prompt": "Name a country that starts and ends with a vowel (Y doesn't count)",
+      "slug": "name-a-country-that-starts-and-ends-with-a-vowel-y-doesnt-count",
+      "acceptedCount": 15,
+      "gemCount": 1,
+      "commonTrap": { "label": "India", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Antigua and Barbuda",
+        "note": "Caribbean island nation — starts with A, ends with A (Y doesn’t count)."
+      },
+      "deepCutBackup": { "label": "Equatorial Guinea" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid India / Australia / USA plankton. Starts and ends with a vowel; Y doesn’t count. Featured 100-pt starts with “A”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · Caribbean twin-island country."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Antigua and ·······."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Antigua and Barbuda",
+              "note": "Caribbean island nation — starts with A, ends with A (Y doesn’t count)."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Equatorial Guinea" },
+            { "label": "Eritrea" },
+            { "label": "Eswatini" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Angola" },
+            { "label": "Uganda" },
+            { "label": "Ukraine" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Austria" },
+            { "label": "Ethiopia" },
+            { "label": "Indonesia" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "India" },
+            { "label": "Australia" },
+            { "label": "USA" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d154-p3",
+      "prompt": "Name something round with a hole through the middle",
+      "slug": "name-something-round-with-a-hole-through-the-middle",
+      "acceptedCount": 15,
+      "gemCount": 1,
+      "commonTrap": { "label": "Donut", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Rai Stone",
+        "note": "Giant Yap Island limestone discs used as traditional money, each with a center hole."
+      },
+      "deepCutBackup": { "label": "Charm Bead" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Bagel / Donut / Tire plankton. Featured 100-pt starts with “R”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Micronesian stone currency with a center hole."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Rai ····· — Yap Island money, not breakfast."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Rai Stone",
+              "note": "Giant Yap Island limestone discs used as traditional money, each with a center hole."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Charm Bead" },
+            { "label": "Float Tube" },
+            { "label": "HD DVD" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Engagement Ring" },
+            { "label": "Lock Washer" },
+            { "label": "Hose" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Cheerios" },
+            { "label": "Disc" },
+            { "label": "Pipe" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Bagel" },
+            { "label": "Donut" },
+            { "label": "Tire" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d154-p4",
+      "prompt": "Name an illness you can catch from another person",
+      "slug": "name-an-illness-you-can-catch-from-another-person",
+      "acceptedCount": 15,
+      "gemCount": 1,
+      "commonTrap": { "label": "Common Cold", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Trench Fever",
+        "note": "A louse-borne illness famously associated with World War I trenches."
+      },
+      "deepCutBackup": { "label": "Trachoma" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Common Cold / Flu / COVID plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · WWI-era fever spread by body lice."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Trench ·····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Trench Fever",
+              "note": "A louse-borne illness famously associated with World War I trenches."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Roundworm" },
+            { "label": "Trachoma" },
+            { "label": "Boils" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Dysentery" },
+            { "label": "Head Lice" },
+            { "label": "Leprosy" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Chickenpox" },
+            { "label": "Pink Eye" },
+            { "label": "Plague" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Common Cold" },
+            { "label": "COVID-19" },
+            { "label": "Flu" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d154-p5",
+      "prompt": "Name a video game where you can fish",
+      "slug": "name-a-video-game-where-you-can-fish",
+      "acceptedCount": 15,
+      "gemCount": 1,
+      "commonTrap": { "label": "Minecraft", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Final Fantasy VI",
+        "note": "The SNES JRPG includes fishing as a side activity."
+      },
+      "deepCutBackup": { "label": "Graveyard Keeper 2" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Minecraft / Stardew / Animal Crossing plankton. Featured 100-pt starts with “F”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · classic Final Fantasy numbered entry with fishing."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Final Fantasy ·· — Roman six."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Final Fantasy VI",
+              "note": "The SNES JRPG includes fishing as a side activity."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Graveyard Keeper 2" },
+            { "label": "Abyss Angler" },
+            { "label": "Bubble Fish" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Big Catch" },
+            { "label": "Club Penguin" },
+            { "label": "Deep Fishing" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Fortnite" },
+            { "label": "GTA VI" },
+            { "label": "The Sims" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Stardew Valley" },
+            { "label": "Minecraft" },
+            { "label": "Animal Crossing: New Horizons" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d154-p6",
+      "prompt": "Name something man-made built to fly or float in the air, excluding motorized vehicles that carry people",
+      "slug": "name-something-man-made-built-to-fly-or-float-in-the-air-excluding-motorized-vehicles-that-carry-people",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Balloon", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Tetrahedral Kite",
+        "note": "Alexander Graham Bell’s cellular kite design built from tetrahedron cells."
+      },
+      "deepCutBackup": { "label": "Bicopter" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Balloon / Parachute plankton. No motorized people-carriers. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Bell’s geometric kite made of tetrahedrons."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Tetrahedral ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Tetrahedral Kite",
+              "note": "Alexander Graham Bell’s cellular kite design built from tetrahedron cells."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Bicopter" },
+            { "label": "Fake Snow" },
+            { "label": "Kup" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Artificial Cloud" },
+            { "label": "Shuttlecock" },
+            { "label": "Windsock" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Blimp" },
+            { "label": "Glider" },
+            { "label": "Rocket" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Balloon" },
+            { "label": "Parachute" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d154-p7",
+      "prompt": "Name a sport whose main competitive format is one-on-one",
+      "slug": "name-a-sport-whose-main-competitive-format-is-one-on-one",
+      "acceptedCount": 15,
+      "gemCount": 1,
+      "commonTrap": { "label": "Boxing", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Lightsaber Duelling",
+        "note": "Organized one-vs-one competitive formats using lightsaber props/rulesets."
+      },
+      "deepCutBackup": { "label": "Para Judo" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Boxing / Tennis / Wrestling plankton. Featured 100-pt starts with “L”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Star Wars–inspired duel sport."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Lightsaber ········."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Lightsaber Duelling",
+              "note": "Organized one-vs-one competitive formats using lightsaber props/rulesets."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "2XKO" },
+            { "label": "Drone Combat" },
+            { "label": "Para Judo" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Dueling" },
+            { "label": "Marbles" },
+            { "label": "Snooker" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Air Hockey" },
+            { "label": "Chess" },
+            { "label": "Darts" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Boxing" },
+            { "label": "Tennis" },
+            { "label": "Wrestling" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 16, 2026?",
+      "answer": "Dive #154 gems are Egyptian Head Cone, Antigua and Barbuda, Rai Stone, Trench Fever, Final Fantasy VI, Tetrahedral Kite, and Lightsaber Duelling."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 16, 2026?",
+      "answer": "Something worn on your head; a country that starts and ends with a vowel (Y doesn’t count); something round with a hole through the middle; an illness you can catch from another person; a video game where you can fish; something man-made built to fly/float (excluding motorized people-carriers); and a one-on-one sport."
+    },
+    {
+      "question": "What is the One in a Krillion answer for something you wear on your head?",
+      "answer": "Egyptian Head Cone. Hat and cap are plankton; Jousting Helmet sits in Deep Cut."
+    },
+    {
+      "question": "What is the One in a Krillion country that starts and ends with a vowel?",
+      "answer": "Antigua and Barbuda. India and Australia are common shallow hits; Equatorial Guinea is a Deep Cut backup."
+    },
+    {
+      "question": "What is the One in a Krillion round object with a hole through the middle?",
+      "answer": "Rai Stone — Yap Island limestone money discs. Donut and bagel are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion fishing video game today?",
+      "answer": "Final Fantasy VI. Minecraft and Stardew Valley are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion one-on-one sport for Dive #154?",
+      "answer": "Lightsaber Duelling. Boxing and tennis are low-scoring; Para Judo and 2XKO are Deep Cut options."
+    }
+  ]
+}
