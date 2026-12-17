@@ -1,0 +1,604 @@
+{
+  "date": "2026-12-17",
+  "diveNumber": 155,
+  "updatedAt": "2026-12-17T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 98,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d155-p1",
+      "prompt": "Name a movie with aliens in it (1,000+ IMDb votes)",
+      "slug": "name-a-movie-with-aliens-in-it-1-000-imdb-votes",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Avatar", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Monty Python's Life of Brian",
+        "note": "The comedy classic features alien abductors in a famously unexpected mid-film cameo."
+      },
+      "deepCutBackup": { "label": "2036 Origin Unknown" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Avatar / Star Wars plankton. Featured 100-pt starts with “M”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4+ words · Monty Python biblical satire with a surprise UFO bit."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Monty Python’s Life of ·····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Monty Python's Life of Brian",
+              "note": "The comedy classic features alien abductors in a famously unexpected mid-film cameo."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "2036 Origin Unknown" },
+            { "label": "Alien from L.A." },
+            { "label": "Captive State" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "10 Cloverfield Lane" },
+            { "label": "Battleship" },
+            { "label": "District 9" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "A Quiet Place" },
+            { "label": "Lilo & Stitch" },
+            { "label": "The Empire Strikes Back" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Avatar" },
+            { "label": "Star Wars" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d155-p2",
+      "prompt": "Name something that’s naturally pink",
+      "slug": "name-something-thats-naturally-pink",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Flamingo", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Conch pearl",
+        "note": "A rare non-nacreous pearl from queen conch shells, often naturally pink."
+      },
+      "deepCutBackup": { "label": "Abajo fleabane" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Flamingo / Salmon plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · rare pink gem from a sea snail shell."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Conch ·····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Conch pearl",
+              "note": "A rare non-nacreous pearl from queen conch shells, often naturally pink."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Abajo fleabane" },
+            { "label": "Bedstraw hawk-moth" },
+            { "label": "Caribbean apple cactus" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Agate" },
+            { "label": "Blobfish" },
+            { "label": "Feldspar" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Blush" },
+            { "label": "Cherry blossom" },
+            { "label": "Grapefruit" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Flamingo" },
+            { "label": "Salmon" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d155-p3",
+      "prompt": "Name a city or town that starts with B",
+      "slug": "name-a-city-or-town-that-starts-with-b",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Berlin", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Baarle-Hertog",
+        "note": "Belgian municipality famous for its border enclaves inside the Netherlands."
+      },
+      "deepCutBackup": { "label": "B. B. D. Bagh" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Berlin / Bangkok plankton. Featured 100-pt starts with “B” and has a hyphen."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "Hyphenated place · Belgian enclave town on the Dutch border."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Baarle-······."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Baarle-Hertog",
+              "note": "Belgian municipality famous for its border enclaves inside the Netherlands."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "B. B. D. Bagh" },
+            { "label": "Backeberg" },
+            { "label": "Bambali" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Baalbek" },
+            { "label": "Back Bay" },
+            { "label": "Boonville" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Baltimore" },
+            { "label": "Brussels" },
+            { "label": "Buenos Aires" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Bangkok" },
+            { "label": "Berlin" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d155-p4",
+      "prompt": "Name something that gets shorter as you use it up (no food)",
+      "slug": "name-something-that-gets-shorter-as-you-use-it-up-no-food",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Candle", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Candle clock",
+        "note": "A marked candle used historically to measure time as it burns down."
+      },
+      "deepCutBackup": { "label": "Abrasive cord" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "No food. Skip Candle / Pencil plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · timed candle used as a clock."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Candle ·····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Candle clock",
+              "note": "A marked candle used historically to measure time as it burns down."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Abrasive cord" },
+            { "label": "Borax cone" },
+            { "label": "Camphor tablet" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "3D printer filament" },
+            { "label": "Calendar pad" },
+            { "label": "Deadline" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Chalk" },
+            { "label": "Deodorant" },
+            { "label": "Tape" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Candle" },
+            { "label": "Pencil" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d155-p5",
+      "prompt": "Name a one-word food or drink that ends in I",
+      "slug": "name-a-one-word-food-or-drink-that-ends-in-i",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Sushi", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Charqui",
+        "note": "Dried meat — the linguistic root behind English “jerky.”"
+      },
+      "deepCutBackup": { "label": "Abbracci" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "One word ending in I. Skip Sushi / Macaroni plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · dried-meat term related to jerky."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "C·····i — ancestor of “jerky.”"
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Charqui",
+              "note": "Dried meat — the linguistic root behind English “jerky.”"
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Abbracci" },
+            { "label": "Blinchiki" },
+            { "label": "Cherrytini" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Appletini" },
+            { "label": "Broccolini" },
+            { "label": "Enoki" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Biryani" },
+            { "label": "Fettuccini" },
+            { "label": "Rigatoni" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Macaroni" },
+            { "label": "Sushi" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d155-p6",
+      "prompt": "Name a type of artwork",
+      "slug": "name-a-type-of-artwork",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Painting", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Fore-edge painting",
+        "note": "A hidden painting on a book’s page edges, revealed when the pages are fanned."
+      },
+      "deepCutBackup": { "label": "Action origami" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Painting / Sculpture plankton. Featured 100-pt starts with “F”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · hidden art on a book’s outer page edges."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Fore-edge ········."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Fore-edge painting",
+              "note": "A hidden painting on a book’s page edges, revealed when the pages are fanned."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "11 o'clock number" },
+            { "label": "Action origami" },
+            { "label": "Bottle art" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Aboriginal art" },
+            { "label": "Brutalism" },
+            { "label": "Comic strip" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Acrylic painting" },
+            { "label": "Graffiti" },
+            { "label": "Pottery" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Painting" },
+            { "label": "Sculpture" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d155-p7",
+      "prompt": "Name a player statistic in soccer, basketball, cricket, baseball, rugby, or American football",
+      "slug": "name-a-player-statistic-in-soccer-basketball-cricket-baseball-rugby-or-american-football",
+      "acceptedCount": 14,
+      "gemCount": 1,
+      "commonTrap": { "label": "Assists", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Maddux",
+        "note": "Baseball slang for a complete-game shutout under 100 pitches, named after Greg Maddux."
+      },
+      "deepCutBackup": { "label": "Clean sheet percentage" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Assists / Touchdowns plankton. Featured 100-pt starts with “M”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · baseball complete-game shutout nickname."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "M····· — named for a Braves pitching legend."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Maddux",
+              "note": "Baseball slang for a complete-game shutout under 100 pitches, named after Greg Maddux."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "1,000-yard seasons" },
+            { "label": "Batting stance" },
+            { "label": "Clean sheet percentage" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Aerial duels won" },
+            { "label": "Days injured" },
+            { "label": "Fantasy points" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Batting average" },
+            { "label": "Receiving yards" },
+            { "label": "Three-pointers" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Assists" },
+            { "label": "Touchdowns" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 17, 2026?",
+      "answer": "Dive #155 gems are Monty Python's Life of Brian, Conch pearl, Baarle-Hertog, Candle clock, Charqui, Fore-edge painting, and Maddux."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 17, 2026?",
+      "answer": "A movie with aliens (1,000+ IMDb votes); something naturally pink; a city/town starting with B; something that gets shorter as you use it (no food); a one-word food/drink ending in I; a type of artwork; and a player statistic in major ball sports."
+    },
+    {
+      "question": "What is the One in a Krillion alien movie today?",
+      "answer": "Monty Python's Life of Brian. Avatar and Star Wars are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion naturally pink answer?",
+      "answer": "Conch pearl. Flamingo and salmon are shallow hits."
+    },
+    {
+      "question": "What is the One in a Krillion B-town today?",
+      "answer": "Baarle-Hertog — the Belgian enclave town. Berlin and Bangkok are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion thing that gets shorter as you use it?",
+      "answer": "Candle clock (no food). Candle and pencil are common low scores."
+    },
+    {
+      "question": "What is the One in a Krillion sports statistic for Dive #155?",
+      "answer": "Maddux — baseball’s complete-game shutout under 100 pitches. Assists and touchdowns are plankton."
+    }
+  ]
+}
