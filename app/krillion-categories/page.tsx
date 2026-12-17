@@ -211,6 +211,26 @@ export default function KrillionCategoriesPage() {
               </Link>
               .
             </p>
+            <p>
+              Categories are not just labels for SEO. Each group trains a different plankton shelf:
+              Places packs punish tourist capitals; Wildlife packs punish zoo posters; STEM packs
+              punish chapter titles; Sports packs punish household franchises; Fan themes punish the
+              first main character everyone names. Pick the group that matches the knowledge you
+              want to stretch.
+            </p>
+            <p>
+              Timers, streak bonuses, and top-tier names can differ by pack (ocean tiers vs Legend
+              labels), but the judgment pattern stays the same: curated bank, aliases welcome, wrong
+              answers score zero. Browse{' '}
+              <Link href="/krillion-archive" className="font-semibold text-cyan-300 hover:underline">
+                Krillion Archive
+              </Link>{' '}
+              for prompt-only strategy pages, or{' '}
+              <Link href="/how-to-play-krillion" className="font-semibold text-cyan-300 hover:underline">
+                How to play
+              </Link>{' '}
+              for the shared rules.
+            </p>
           </div>
 
           <h3 className={`${displayFont.className} mt-12 text-xl font-bold text-white`}>

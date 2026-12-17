@@ -10,7 +10,7 @@ const PAGE_PATH = '/guides/answers-today';
 export const metadata: Metadata = {
   title: 'Krillion Answers Today | Hints Only (No Spoilers) | KrillionPro',
   description:
-    'Looking for Krillion answers today, Krillion questions today, or one in a krillion answers today? We never publish spoilers. Fair-play hints, how Daily Dive scoring works, and links to play — no answer dump.',
+    'Fair-play hints for today’s Daily Dive — how scoring works, Too Clever traps, and when to use the full Answers Today index after you play. This guide never dumps live keys in the hero.',
   keywords: [
     'krillion answers today',
     'krillion answers',
@@ -26,9 +26,9 @@ export const metadata: Metadata = {
     type: 'website',
     url: `${SITE_CONFIG.url}${PAGE_PATH}`,
     siteName: SITE_CONFIG.name,
-    title: 'Krillion answers today — hints only, no spoilers',
+    title: 'Krillion answers today — hints first, play fair',
     description:
-      'Anti-spoiler guide for today’s Daily Dive. Hints and scoring help — never a dump of answers.',
+      'Anti-spoiler hints for today’s Daily Dive, plus a clear link to the ranked Answers Today index when you are ready for the full sheet.',
   },
   robots: {
     index: true,
@@ -39,19 +39,19 @@ export const metadata: Metadata = {
 const FAQS = [
   {
     q: 'Where can I find Krillion answers today?',
-    a: 'Not on KrillionPro. We never publish today’s answer list. Play Daily Dive and earn your own depth — that is the point of a shared daily set.',
+    a: 'Play Daily Dive first for a fair run. This guide stays hints-only. When you want the ranked sheet (gems, tiers, search), open /krillion-answers-today — that is the full Answers Today index, separate from this hints page.',
   },
   {
     q: 'Do you post Krillion questions today with answers?',
-    a: 'We show today’s prompts inside Daily Dive when you play. We do not publish a spoiler sheet of questions + answers for the current UTC day.',
+    a: 'Prompts appear when you play Daily Dive. This /guides/answers-today page never lists today’s keys in the guide body. The separate Answers Today product indexes accepted labels for the dive after you choose to open it.',
   },
   {
     q: 'What about “one in a krillion answers today”?',
-    a: 'That phrase usually means people want the rarest-tier hits for today’s board. We still will not list them. One in a Krillion is a rarity band you earn in-play — not a spoiler page.',
+    a: 'That usually means the rarest-tier hits. Earn them in-play when you can; the Answers Today index lists featured 100-pt gems for the dive if you are checking a finished board.',
   },
   {
-    q: 'Do you post spoilers or answer dumps?',
-    a: 'No. This page is hints and scoring help only. Full answer lists spoil the daily for everyone and we will not ship them.',
+    q: 'Is this the same as /krillion-answers-today?',
+    a: 'No. This page is the hints-only fair-play guide. /krillion-answers-today is the ranked answer index for the current (or dated) dive — use it when spoilers are acceptable for you.',
   },
   {
     q: 'How can I improve without spoilers?',
@@ -59,11 +59,11 @@ const FAQS = [
   },
   {
     q: 'Is the Krillion Archive a spoiler dump?',
-    a: 'No. The archive lists past dates and safe question browsing without dumping today’s live answers.',
+    a: 'No. Archive /q pages list prompts with strategy tips only — no answer banks.',
   },
   {
     q: 'Where else should I look for Krillion answers?',
-    a: 'Start at our Krillion answers hub for the broader anti-spoiler policy, then come back here for today’s daily framing — still no spoilers on either page.',
+    a: 'Anti-spoiler policy and hubs: /krillion-answers. Hints guide: this page. Full ranked sheet: /krillion-answers-today.',
   },
 ] as const;
 
@@ -91,20 +91,60 @@ export default function AnswersTodayGuidePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <GuideShell
-        eyebrow="Answers today · Anti-spoiler"
-        title="Krillion answers today — hints only"
-        lead="If you searched for today’s answers, Krillion questions today, or one in a krillion answers today, here is the honest page: no spoilers, no dump — just how the daily works and how to play fair."
+        eyebrow="Answers today · Hints guide"
+        title="Krillion answers today — hints first"
+        lead="If you searched for today’s answers, Krillion questions today, or one in a krillion answers today: play fair first. This page is strategy and scoring help — not the ranked dump."
       >
         <section className="rounded-2xl border border-amber-400/35 bg-amber-500/10 p-5">
           <p className={`${pixelFont.className} text-[8px] tracking-wider text-amber-300`}>
-            ANTI-SPOILER
+            HINTS GUIDE · {today} UTC
           </p>
           <p className="mt-2 text-sm sm:text-base">
-            <strong className="text-white">
-              We do not publish Krillion answers for {today} (UTC)
-            </strong>{' '}
-            — or any other live day. This guide never lists today’s correct answers. Spoilers ruin
-            the shared daily for everyone.
+            <strong className="text-white">This page never lists today’s keys in the guide.</strong>{' '}
+            Play{' '}
+            <Link href="/daily-challenge" className="font-semibold text-cyan-300 hover:underline">
+              Daily Dive
+            </Link>{' '}
+            for a clean run. When you want the full ranked sheet (gems, tiers, search), open the
+            separate{' '}
+            <Link
+              href="/krillion-answers-today"
+              className="font-semibold text-cyan-300 hover:underline"
+            >
+              Answers Today index
+            </Link>
+            .
+          </p>
+        </section>
+
+        <section>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            Hints guide vs Answers Today index
+          </h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5">
+            <li>
+              <strong className="text-white">This page (/guides/answers-today)</strong> — fair-play
+              hints, scoring ladder, Too Clever warnings. No live answer list in the article.
+            </li>
+            <li>
+              <strong className="text-white">Answers Today (/krillion-answers-today)</strong> — the
+              ranked index for the dive: 100-pt gems, tier lists, progressive hints, and search.
+              Use it after you have played or when spoilers are fine for you.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            Too Clever vs deep hit (no live spoilers)
+          </h2>
+          <p className="mt-3">
+            Example shape only: prompt says a country must start and end with a vowel, and Y does
+            not count. <strong className="text-white">India</strong> feels smart and still sits
+            shallow (Plankton). A deeper pass hunts vowel-bookended names most players never say —
+            that is the gap between Too Clever/Plankton and One in a Krillion. Same pattern on
+            “round thing with a hole” (donut vs Yap stone money) or “wear on your head” (hat vs
+            ritual headgear): discard the tourist answer, then dig.
           </p>
         </section>
 
@@ -114,16 +154,16 @@ export default function AnswersTodayGuidePage() {
           </h2>
           <ul className="mt-3 list-disc space-y-2 pl-5">
             <li>
-              <strong className="text-white">Krillion answers today</strong> — a dump of today’s
-              Daily Dive keys. We refuse that.
+              <strong className="text-white">Krillion answers today</strong> — often a request for
+              today’s keys. Play first; then use the Answers Today index if you want the sheet.
             </li>
             <li>
               <strong className="text-white">Krillion questions today</strong> — the prompts
-              themselves. You see them when you play; we do not publish a spoiler sheet.
+              themselves. You see them in Daily Dive when you play.
             </li>
             <li>
               <strong className="text-white">One in a krillion answers today</strong> — the rarest
-              tier hits. Still no list. Earn that band in-game.
+              tier hits. Earn them in-game when you can; the index lists featured gems per dive.
             </li>
           </ul>
         </section>
@@ -210,10 +250,10 @@ export default function AnswersTodayGuidePage() {
               Practice Unlimited
             </Link>
             <Link
-              href="/krillion-answers"
+              href="/krillion-answers-today"
               className={`${bodyFont.className} inline-flex min-h-11 items-center justify-center rounded-2xl border border-white/20 bg-black/40 px-6 py-2.5 text-sm font-semibold text-slate-100`}
             >
-              Krillion answers hub
+              Full Answers Today index
             </Link>
           </div>
         </section>

@@ -212,16 +212,37 @@ export default function StrangerThingsSeoArticle() {
           />
         </section>
 
+        <section className="mt-12" aria-labelledby="hawkins-heading">
+          <h3 id="hawkins-heading" className={`${displayFont.className} text-2xl font-bold text-white`}>
+            Hawkins deep cuts (not just the Party)
+          </h3>
+          <div
+            className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}
+          >
+            <p>
+              Main-cast names and “Demogorgon” sit in the shallow band for most prompts. Deeper hits
+              usually come from side locations, one-episode props, lab jargon, campaign Easter eggs,
+              or season-specific details that casual viewers skip.
+            </p>
+            <p>
+              Match the medium the prompt asks for — character vs place vs object vs song. A clever
+              crossover still misses if the bank is scoped to Hawkins lore. This pack is fan-made
+              trivia on KrillionPro and is not affiliated with Netflix or the Stranger Things rights
+              holders.
+            </p>
+          </div>
+        </section>
+
         <section className="mt-12" aria-labelledby="tips-heading">
           <h3 id="tips-heading" className={`${displayFont.className} text-2xl font-bold text-white`}>
             Tips to get rare answers
           </h3>
           <ul className={`${bodyFont.className} mt-4 list-disc space-y-2 pl-5 text-base text-slate-300`}>
-            <li>Don&apos;t choose the first obvious answer.</li>
-            <li>Think about unusual details.</li>
-            <li>Try specific rather than generic answers.</li>
-            <li>Explore less obvious possibilities.</li>
-            <li>Make sure every answer matches the question.</li>
+            <li>Don&apos;t choose the first Party member or monster everyone types.</li>
+            <li>Think season-specific sets, props, and side characters.</li>
+            <li>Prefer precise labels (full place names, exact props) over vague “Upside Down.”</li>
+            <li>Re-read whether the prompt wants a person, place, creature, or object.</li>
+            <li>Make sure every answer matches the question — rare and wrong still scores zero.</li>
           </ul>
         </section>
 

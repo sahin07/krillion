@@ -4,7 +4,8 @@ import AnswersPromptModule from '@/components/krillion-answers-seo/AnswersPrompt
 import AnswersScoringTable from '@/components/krillion-answers-seo/AnswersScoringTable';
 import AnswersCountdown from '@/components/krillion-answers-seo/AnswersCountdown';
 import AnswersArcadeBand from '@/components/krillion-answers-seo/AnswersArcadeBand';
-import { bodyFont, pixelFont } from '@/lib/fonts';
+import { bodyFont, displayFont, pixelFont } from '@/lib/fonts';
+import { buildPromptEditorial } from '@/lib/krillion-answers-seo/day-brief';
 import type { AnswersDiveDay, AnswersPrompt } from '@/lib/krillion-answers-seo/types';
 import {
   formatLongDate,
@@ -24,6 +25,7 @@ export default function AnswersPromptChildView({
   prompt: AnswersPrompt;
 }) {
   const longDate = formatLongDate(day.date);
+  const editorial = buildPromptEditorial(day, prompt);
 
   return (
     <main className="min-w-0 flex-1 overflow-x-hidden bg-[#040816] text-slate-200">
@@ -98,6 +100,25 @@ export default function AnswersPromptChildView({
         </header>
 
         <section className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6">
+          <section
+            aria-labelledby="prompt-editorial-heading"
+            className="mb-10 max-w-3xl"
+          >
+            <h2
+              id="prompt-editorial-heading"
+              className={`${displayFont.className} text-xl font-bold text-white sm:text-2xl`}
+            >
+              {editorial.headline}
+            </h2>
+            <div
+              className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}
+            >
+              {editorial.paragraphs.map((p) => (
+                <p key={p.slice(0, 56)}>{p}</p>
+              ))}
+            </div>
+          </section>
+
           <AnswersPromptModule
             prompt={prompt}
             date={day.date}

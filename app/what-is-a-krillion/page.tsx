@@ -127,6 +127,12 @@ export default function WhatIsAKrillionPage() {
             billion / trillion, so it feels numerical, but nobody agreed on how many zeros it has.
           </p>
           <p className="mt-3">
+            On KrillionPro the word does double duty: slang for “impossibly many,” and a brand for
+            rare-answer play where standing out from the swarm is the whole point. That is why the
+            top tier is called One in a Krillion — not because we measured a literal count of zeros,
+            but because the answer should feel that scarce.
+          </p>
+          <p className="mt-3">
             That vagueness is the point. Real number names are for ledgers and textbooks. Informal
             -illion words are for emphasis. When someone says “a krillion,” they are not claiming a
             scientific constant — they are stacking the joke higher than “a million” can reach.
@@ -284,6 +290,13 @@ export default function WhatIsAKrillionPage() {
               homepage guide
             </Link>
             .
+          </p>
+          <p className="mt-3">
+            Recent Daily Dive gems that sat on that top shelf include Egyptian Head Cone (not
+            “hat”), Antigua and Barbuda on a vowel-bookend country prompt, Conch pearl for something
+            naturally pink, and Maddux as a niche sports statistic. Each is valid for its prompt —
+            and far from the first word most players type. That gap is what “a krillion” means in
+            play: not a count of zeros, a feeling of scarcity.
           </p>
         </section>
 

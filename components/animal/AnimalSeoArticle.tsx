@@ -221,17 +221,73 @@ export default function AnimalSeoArticle() {
           />
         </section>
 
+        <section className="mt-12" aria-labelledby="taxonomy-heading">
+          <h3
+            id="taxonomy-heading"
+            className={`${displayFont.className} text-2xl font-bold text-white`}
+          >
+            Taxonomy and habitat thinking
+          </h3>
+          <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
+            <p>
+              Zoo posters and safari checklists fill the Plankton band. Deeper hits usually come
+              from asking where the animal lives and what clade it belongs to: desert antelopes,
+              abyssal fish, island endemics, and obscure invertebrates beat “lion” and “dolphin”
+              when the prompt allows them.
+            </p>
+            <p>
+              Scientific or regional names can land when the bank lists them. Common pets and farm
+              animals almost always sit shallow. If the prompt mentions spots, stripes, limbs, or
+              habitats, treat those as hard filters — a famous animal that fails the filter still
+              scores zero.
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-12" aria-labelledby="pack-contrast-heading">
+          <h3
+            id="pack-contrast-heading"
+            className={`${displayFont.className} text-2xl font-bold text-white`}
+          >
+            Animal vs Great Ape vs Zebra packs
+          </h3>
+          <ul className={`${bodyFont.className} mt-4 list-disc space-y-2 pl-5 text-base text-slate-300`}>
+            <li>
+              <Link href="/krillion-animal" className="font-semibold text-lime-300 hover:underline">
+                Animal Krillion
+              </Link>{' '}
+              — broad wildlife bank across habitats and taxa.
+            </li>
+            <li>
+              <Link
+                href="/great-ape-krillion"
+                className="font-semibold text-lime-300 hover:underline"
+              >
+                Great Ape Krillion
+              </Link>{' '}
+              — primate-focused prompts; ape trivia will not always transfer to general Animal.
+            </li>
+            <li>
+              <Link href="/zebra-krillion" className="font-semibold text-lime-300 hover:underline">
+                Zebra Krillion
+              </Link>{' '}
+              — zebra-themed spin on the same rarity ladder; play it for that flavor, not as a
+              substitute for the full animal bank.
+            </li>
+          </ul>
+        </section>
+
         <section className="mt-12" aria-labelledby="tips-heading">
           <h3 id="tips-heading" className={`${displayFont.className} text-2xl font-bold text-white`}>
             Tips for finding rare animals
           </h3>
           <ul className={`${bodyFont.className} mt-4 list-disc space-y-2 pl-5 text-base text-slate-300`}>
             <li>Don&apos;t always choose familiar zoo animals.</li>
-            <li>Think about unusual habitats.</li>
-            <li>Explore deep-sea creatures.</li>
-            <li>Consider rare insects and amphibians.</li>
-            <li>Try lesser-known species.</li>
-            <li>Make sure the animal actually matches the question.</li>
+            <li>Think habitat first (desert, deep sea, canopy, island), then species.</li>
+            <li>Explore deep-sea creatures and lesser-known invertebrates.</li>
+            <li>Consider rare insects, amphibians, and subspecies when the bank allows.</li>
+            <li>Try scientific or regional names if you know the common one is plankton.</li>
+            <li>Make sure the animal actually matches every constraint in the question.</li>
           </ul>
         </section>
 

@@ -65,6 +65,18 @@ export default function TermsPage() {
               when these rules are broken.
             </p>
 
+            <h2 className={`${displayFont.className} text-xl font-bold text-white`}>
+              Scores, Answers Today, and spoilers
+            </h2>
+            <p>
+              Depth meters, rarity ranks, and local streaks are entertainment only — not prizes or
+              transferable value. The shared Daily Dive is designed so friends can compare fair runs
+              on the same UTC board. Spoiler sheets and answer indexes on KrillionPro (including
+              Answers Today) are optional: use them after you have played if you want a ranked
+              rundown. Automated harvesting of banks for republication still violates the fair-play
+              rules above.
+            </p>
+
             <h2 className={`${displayFont.className} text-xl font-bold text-white`}>What you submit</h2>
             <p>
               Answers you type are checked against curated answer lists so the game can return a

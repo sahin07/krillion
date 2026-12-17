@@ -65,6 +65,30 @@ export default function SportsHubSeoArticle() {
           </ol>
         </section>
 
+        <section className="mt-12" aria-labelledby="sports-depth-heading">
+          <h3
+            id="sports-depth-heading"
+            className={`${displayFont.className} text-2xl font-bold text-white`}
+          >
+            How sports rarity differs by pack
+          </h3>
+          <div
+            className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}
+          >
+            <p>
+              Basketball packs bury Lakers / LeBron-style plankton; soccer and league packs bury
+              Real Madrid and Messi reflexes; gridiron / NFL packs bury the first Super Bowl winner
+              everyone names. The “rare” hit is usually a short-lived club, niche arena, counting
+              statistic, or tournament format that still fits the wording.
+            </p>
+            <p>
+              Read the noun carefully: player ≠ team ≠ arena ≠ award. A clever franchise name still
+              misses if the prompt asked for a venue. Across this hub, every listed game is
+              fan-made trivia on KrillionPro — not an official league product.
+            </p>
+          </div>
+        </section>
+
         <section className="mt-12" aria-labelledby="hub-related-heading">
           <h3
             id="hub-related-heading"

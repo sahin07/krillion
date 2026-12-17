@@ -9,6 +9,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Handlebar steering, charity singles, and double-letter animals",
+    "paragraphs": [
+      "Dive #152 covers vehicles without steering wheels (Congo chukudu), songs tied to a shortlist of megastars (including a Band Aid-style charity cut), cheese/yogurt types (Brouere), Central European towns (Herzogenaurach), glove jobs (platform pusher), double-letter animals (sparklemuffin peacock spider), and man-made objects with legs (mortar).",
+      "Bicycle, Umbrella, cheddar, Paris, doctor, sheep, and chair are the reflex band. The double-letter animal prompt rewards zoology deep cuts over farm animals with repeated letters.",
+      "Music and city prompts look broad but are actually shortlists — stay inside the named artists and the named countries."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -17,12 +25,18 @@
       "slug": "name-a-vehicle-you-steer-without-a-steering-wheel",
       "acceptedCount": 16,
       "gemCount": 1,
-      "commonTrap": { "label": "Bicycle", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Bicycle",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Chukudu",
         "note": "A wooden scooter-bike used as a cargo vehicle in parts of the Democratic Republic of the Congo."
       },
-      "deepCutBackup": { "label": "Buckboard" },
+      "deepCutBackup": {
+        "label": "Buckboard"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -54,9 +68,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Buckboard" },
-            { "label": "Hovershoes" },
-            { "label": "Kolek" }
+            {
+              "label": "Buckboard"
+            },
+            {
+              "label": "Hovershoes"
+            },
+            {
+              "label": "Kolek"
+            }
           ]
         },
         {
@@ -64,9 +84,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Crane" },
-            { "label": "Glider" },
-            { "label": "Locomotive" }
+            {
+              "label": "Crane"
+            },
+            {
+              "label": "Glider"
+            },
+            {
+              "label": "Locomotive"
+            }
           ]
         },
         {
@@ -74,9 +100,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Airplane" },
-            { "label": "Boat" },
-            { "label": "Segway" }
+            {
+              "label": "Airplane"
+            },
+            {
+              "label": "Boat"
+            },
+            {
+              "label": "Segway"
+            }
           ]
         },
         {
@@ -84,9 +116,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Bicycle" },
-            { "label": "Kick Scooter" },
-            { "label": "Motorcycle" }
+            {
+              "label": "Bicycle"
+            },
+            {
+              "label": "Kick Scooter"
+            },
+            {
+              "label": "Motorcycle"
+            }
           ]
         }
       ]
@@ -98,12 +136,18 @@
       "slug": "name-a-song-by-rihanna-bruno-mars-adele-beyonce-ed-sheeran-or-the-weeknd",
       "acceptedCount": 16,
       "gemCount": 1,
-      "commonTrap": { "label": "Umbrella", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Umbrella",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Sausage Rolls for Everyone",
         "note": "A charity Christmas single featuring Ed Sheeran with LadBaby."
       },
-      "deepCutBackup": { "label": "My Man" },
+      "deepCutBackup": {
+        "label": "My Man"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -135,9 +179,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "My Man" },
-            { "label": "Nobody" },
-            { "label": "Signs" }
+            {
+              "label": "My Man"
+            },
+            {
+              "label": "Nobody"
+            },
+            {
+              "label": "Signs"
+            }
           ]
         },
         {
@@ -145,9 +195,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Cozy" },
-            { "label": "Drive" },
-            { "label": "Heaven" }
+            {
+              "label": "Cozy"
+            },
+            {
+              "label": "Drive"
+            },
+            {
+              "label": "Heaven"
+            }
           ]
         },
         {
@@ -155,9 +211,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Bad Habits" },
-            { "label": "Grenade" },
-            { "label": "Marry You" }
+            {
+              "label": "Bad Habits"
+            },
+            {
+              "label": "Grenade"
+            },
+            {
+              "label": "Marry You"
+            }
           ]
         },
         {
@@ -165,9 +227,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Halo" },
-            { "label": "Perfect" },
-            { "label": "Umbrella" }
+            {
+              "label": "Halo"
+            },
+            {
+              "label": "Perfect"
+            },
+            {
+              "label": "Umbrella"
+            }
           ]
         }
       ]
@@ -179,12 +247,18 @@
       "slug": "name-a-type-of-cheese-or-a-type-of-yogurt-flavors-dont-count",
       "acceptedCount": 16,
       "gemCount": 1,
-      "commonTrap": { "label": "Cheddar", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Cheddar",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Brouere",
         "note": "A French Alpine-style cheese with a name that looks like a Brie/Gruyère mashup."
       },
-      "deepCutBackup": { "label": "Capron" },
+      "deepCutBackup": {
+        "label": "Capron"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -216,9 +290,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "1608" },
-            { "label": "Capron" },
-            { "label": "Hayloft" }
+            {
+              "label": "1608"
+            },
+            {
+              "label": "Capron"
+            },
+            {
+              "label": "Hayloft"
+            }
           ]
         },
         {
@@ -226,9 +306,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Edam" },
-            { "label": "Muller Corner" },
-            { "label": "Sheep Cheese" }
+            {
+              "label": "Edam"
+            },
+            {
+              "label": "Muller Corner"
+            },
+            {
+              "label": "Sheep Cheese"
+            }
           ]
         },
         {
@@ -236,9 +322,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Feta" },
-            { "label": "Brie" },
-            { "label": "Ricotta" }
+            {
+              "label": "Feta"
+            },
+            {
+              "label": "Brie"
+            },
+            {
+              "label": "Ricotta"
+            }
           ]
         },
         {
@@ -246,9 +338,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Cheddar" },
-            { "label": "Greek Yoghurt" },
-            { "label": "Parmesan" }
+            {
+              "label": "Cheddar"
+            },
+            {
+              "label": "Greek Yoghurt"
+            },
+            {
+              "label": "Parmesan"
+            }
           ]
         }
       ]
@@ -260,12 +358,18 @@
       "slug": "name-a-city-or-town-in-france-spain-germany-switzerland-or-austria",
       "acceptedCount": 16,
       "gemCount": 1,
-      "commonTrap": { "label": "Paris", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Paris",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Herzogenaurach",
         "note": "Bavarian town home to both Adidas and Puma headquarters."
       },
-      "deepCutBackup": { "label": "Flensburg" },
+      "deepCutBackup": {
+        "label": "Flensburg"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -297,9 +401,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Flensburg" },
-            { "label": "Bun" },
-            { "label": "Alcaraz" }
+            {
+              "label": "Flensburg"
+            },
+            {
+              "label": "Bun"
+            },
+            {
+              "label": "Alcaraz"
+            }
           ]
         },
         {
@@ -307,9 +417,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Aachen" },
-            { "label": "Girona" },
-            { "label": "Grenoble" }
+            {
+              "label": "Aachen"
+            },
+            {
+              "label": "Girona"
+            },
+            {
+              "label": "Grenoble"
+            }
           ]
         },
         {
@@ -317,9 +433,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Dortmund" },
-            { "label": "Ibiza" },
-            { "label": "Lyon" }
+            {
+              "label": "Dortmund"
+            },
+            {
+              "label": "Ibiza"
+            },
+            {
+              "label": "Lyon"
+            }
           ]
         },
         {
@@ -327,9 +449,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Barcelona" },
-            { "label": "Berlin" },
-            { "label": "Paris" }
+            {
+              "label": "Barcelona"
+            },
+            {
+              "label": "Berlin"
+            },
+            {
+              "label": "Paris"
+            }
           ]
         }
       ]
@@ -341,12 +469,18 @@
       "slug": "name-a-job-where-you-wear-gloves",
       "acceptedCount": 16,
       "gemCount": 1,
-      "commonTrap": { "label": "Doctor", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Doctor",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Platform Pusher",
         "note": "Transit staff who help pack trains and keep platforms moving safely."
       },
-      "deepCutBackup": { "label": "Billiards Referee" },
+      "deepCutBackup": {
+        "label": "Billiards Referee"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -378,9 +512,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Billiards Referee" },
-            { "label": "Food Scientist" },
-            { "label": "Tanner" }
+            {
+              "label": "Billiards Referee"
+            },
+            {
+              "label": "Food Scientist"
+            },
+            {
+              "label": "Tanner"
+            }
           ]
         },
         {
@@ -388,9 +528,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Cyclist" },
-            { "label": "Falconer" },
-            { "label": "Knight" }
+            {
+              "label": "Cyclist"
+            },
+            {
+              "label": "Falconer"
+            },
+            {
+              "label": "Knight"
+            }
           ]
         },
         {
@@ -398,9 +544,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Boxer" },
-            { "label": "Cleaner" },
-            { "label": "Chef" }
+            {
+              "label": "Boxer"
+            },
+            {
+              "label": "Cleaner"
+            },
+            {
+              "label": "Chef"
+            }
           ]
         },
         {
@@ -408,9 +560,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Dentist" },
-            { "label": "Doctor" },
-            { "label": "Nurse" }
+            {
+              "label": "Dentist"
+            },
+            {
+              "label": "Doctor"
+            },
+            {
+              "label": "Nurse"
+            }
           ]
         }
       ]
@@ -422,12 +580,18 @@
       "slug": "name-a-one-word-animal-with-a-double-letter-like-rabbit",
       "acceptedCount": 16,
       "gemCount": 1,
-      "commonTrap": { "label": "Sheep", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Sheep",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Sparklemuffin",
         "note": "A peacock spider with a sparkling courtship display — and a double letter in the name."
       },
-      "deepCutBackup": { "label": "Hogshell" },
+      "deepCutBackup": {
+        "label": "Hogshell"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -459,9 +623,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Darr" },
-            { "label": "Fell" },
-            { "label": "Hogshell" }
+            {
+              "label": "Darr"
+            },
+            {
+              "label": "Fell"
+            },
+            {
+              "label": "Hogshell"
+            }
           ]
         },
         {
@@ -469,9 +639,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Chimpanzee" },
-            { "label": "Grasshopper" },
-            { "label": "Leech" }
+            {
+              "label": "Chimpanzee"
+            },
+            {
+              "label": "Grasshopper"
+            },
+            {
+              "label": "Leech"
+            }
           ]
         },
         {
@@ -479,9 +655,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Aardvark" },
-            { "label": "Hippopotamus" },
-            { "label": "Krill" }
+            {
+              "label": "Aardvark"
+            },
+            {
+              "label": "Hippopotamus"
+            },
+            {
+              "label": "Krill"
+            }
           ]
         },
         {
@@ -489,9 +671,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Bee" },
-            { "label": "Llama" },
-            { "label": "Sheep" }
+            {
+              "label": "Bee"
+            },
+            {
+              "label": "Llama"
+            },
+            {
+              "label": "Sheep"
+            }
           ]
         }
       ]
@@ -503,12 +691,18 @@
       "slug": "name-a-man-made-object-with-legs",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Chair", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Chair",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Mortar",
         "note": "Some field mortars sit on bipod or tripod legs for stability."
       },
-      "deepCutBackup": { "label": "Band Saw" },
+      "deepCutBackup": {
+        "label": "Band Saw"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -540,8 +734,12 @@
           "points": 85,
           "count": 2,
           "answers": [
-            { "label": "Band Saw" },
-            { "label": "Gargoyle" }
+            {
+              "label": "Band Saw"
+            },
+            {
+              "label": "Gargoyle"
+            }
           ]
         },
         {
@@ -549,9 +747,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Cradle" },
-            { "label": "LEGO Minifigure" },
-            { "label": "Xylophone" }
+            {
+              "label": "Cradle"
+            },
+            {
+              "label": "LEGO Minifigure"
+            },
+            {
+              "label": "Xylophone"
+            }
           ]
         },
         {
@@ -559,9 +763,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Armchair" },
-            { "label": "Doll" },
-            { "label": "Ladder" }
+            {
+              "label": "Armchair"
+            },
+            {
+              "label": "Doll"
+            },
+            {
+              "label": "Ladder"
+            }
           ]
         },
         {
@@ -569,8 +779,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Chair" },
-            { "label": "Table" }
+            {
+              "label": "Chair"
+            },
+            {
+              "label": "Table"
+            }
           ]
         }
       ]

@@ -9,6 +9,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Maps, table service, and suits you would not wear to work",
+    "paragraphs": [
+      "Dive #150 moves from mapping apps (Falling Fruit vs Google Maps) to waiter props (a saddle!), hand-swung objects (slapstick), countries entirely south of the equator (Burundi), wearable “suits” including jade burial suits, fruits with usually discarded cores (pequi), and ultra-low-budget action cinema.",
+      "Die Hard, Australia, business suit, apple, napkin, and bat are the plankton shelf. Who Killed Captain Alex? is the gem that proves IMDb-vote thresholds still leave room for cult obscurity.",
+      "Read suit and fruit prompts literally — fashion and produce both hide non-obvious category members that still satisfy the wording."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -17,12 +25,18 @@
       "slug": "name-an-app-that-shows-your-location-on-a-map",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Google Maps", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Google Maps",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Falling Fruit",
         "note": "Crowdsourced map of public fruit trees and forage spots — not a navigation app."
       },
-      "deepCutBackup": { "label": "Organic Maps" },
+      "deepCutBackup": {
+        "label": "Organic Maps"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -54,10 +68,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Organic Maps" },
-            { "label": "OsmAnd" },
-            { "label": "Guru Maps" },
-            { "label": "Citymapper" }
+            {
+              "label": "Organic Maps"
+            },
+            {
+              "label": "OsmAnd"
+            },
+            {
+              "label": "Guru Maps"
+            },
+            {
+              "label": "Citymapper"
+            }
           ]
         },
         {
@@ -65,9 +87,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Waze" },
-            { "label": "MapMyRun" },
-            { "label": "Strava" }
+            {
+              "label": "Waze"
+            },
+            {
+              "label": "MapMyRun"
+            },
+            {
+              "label": "Strava"
+            }
           ]
         },
         {
@@ -75,8 +103,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Find My" },
-            { "label": "Uber" }
+            {
+              "label": "Find My"
+            },
+            {
+              "label": "Uber"
+            }
           ]
         },
         {
@@ -84,9 +116,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Google Maps" },
-            { "label": "Apple Maps" },
-            { "label": "Maps" }
+            {
+              "label": "Google Maps"
+            },
+            {
+              "label": "Apple Maps"
+            },
+            {
+              "label": "Maps"
+            }
           ]
         }
       ]
@@ -98,12 +136,18 @@
       "slug": "name-something-a-waiter-brings-to-your-table-other-than-food-or-drinks",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Napkin", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Napkin",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Saddle",
         "note": "Ultra-rare table prop / cut presentation hit — not napkin, menu, or check plankton."
       },
-      "deepCutBackup": { "label": "Finger bowl" },
+      "deepCutBackup": {
+        "label": "Finger bowl"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -135,10 +179,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Finger bowl" },
-            { "label": "Crumb scraper" },
-            { "label": "Wine cradle" },
-            { "label": "High chair" }
+            {
+              "label": "Finger bowl"
+            },
+            {
+              "label": "Crumb scraper"
+            },
+            {
+              "label": "Wine cradle"
+            },
+            {
+              "label": "High chair"
+            }
           ]
         },
         {
@@ -146,9 +198,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Corkscrew" },
-            { "label": "Pepper mill" },
-            { "label": "Candle" }
+            {
+              "label": "Corkscrew"
+            },
+            {
+              "label": "Pepper mill"
+            },
+            {
+              "label": "Candle"
+            }
           ]
         },
         {
@@ -156,8 +214,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Silverware" },
-            { "label": "Plate" }
+            {
+              "label": "Silverware"
+            },
+            {
+              "label": "Plate"
+            }
           ]
         },
         {
@@ -165,9 +227,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Napkin" },
-            { "label": "Menu" },
-            { "label": "Bill" }
+            {
+              "label": "Napkin"
+            },
+            {
+              "label": "Menu"
+            },
+            {
+              "label": "Bill"
+            }
           ]
         }
       ]
@@ -179,12 +247,18 @@
       "slug": "name-something-designed-to-be-swung-by-hand",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Bat", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Bat",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Slapstick",
         "note": "Comedy percussion paddle built to be swung for a loud “slap” sound effect."
       },
-      "deepCutBackup": { "label": "Nunchaku" },
+      "deepCutBackup": {
+        "label": "Nunchaku"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -216,10 +290,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Nunchaku" },
-            { "label": "Flail" },
-            { "label": "Boomerang" },
-            { "label": "Lasso" }
+            {
+              "label": "Nunchaku"
+            },
+            {
+              "label": "Flail"
+            },
+            {
+              "label": "Boomerang"
+            },
+            {
+              "label": "Lasso"
+            }
           ]
         },
         {
@@ -227,9 +309,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Golf club" },
-            { "label": "Tennis racket" },
-            { "label": "Mace" }
+            {
+              "label": "Golf club"
+            },
+            {
+              "label": "Tennis racket"
+            },
+            {
+              "label": "Mace"
+            }
           ]
         },
         {
@@ -237,8 +325,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Sword" },
-            { "label": "Club" }
+            {
+              "label": "Sword"
+            },
+            {
+              "label": "Club"
+            }
           ]
         },
         {
@@ -246,9 +338,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Bat" },
-            { "label": "Hammer" },
-            { "label": "Axe" }
+            {
+              "label": "Bat"
+            },
+            {
+              "label": "Hammer"
+            },
+            {
+              "label": "Axe"
+            }
           ]
         }
       ]
@@ -260,12 +358,18 @@
       "slug": "name-a-country-entirely-south-of-the-equator",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Australia", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Australia",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Burundi",
         "note": "East African republic that sits entirely south of the equator — smaller than the usual Australia hit."
       },
-      "deepCutBackup": { "label": "Lesotho" },
+      "deepCutBackup": {
+        "label": "Lesotho"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -297,10 +401,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Lesotho" },
-            { "label": "Eswatini" },
-            { "label": "Rwanda" },
-            { "label": "Botswana" }
+            {
+              "label": "Lesotho"
+            },
+            {
+              "label": "Eswatini"
+            },
+            {
+              "label": "Rwanda"
+            },
+            {
+              "label": "Botswana"
+            }
           ]
         },
         {
@@ -308,9 +420,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "New Zealand" },
-            { "label": "Chile" },
-            { "label": "Argentina" }
+            {
+              "label": "New Zealand"
+            },
+            {
+              "label": "Chile"
+            },
+            {
+              "label": "Argentina"
+            }
           ]
         },
         {
@@ -318,8 +436,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "South Africa" },
-            { "label": "Uruguay" }
+            {
+              "label": "South Africa"
+            },
+            {
+              "label": "Uruguay"
+            }
           ]
         },
         {
@@ -327,9 +449,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Australia" },
-            { "label": "Brazil" },
-            { "label": "Africa" }
+            {
+              "label": "Australia"
+            },
+            {
+              "label": "Brazil"
+            },
+            {
+              "label": "Africa"
+            }
           ]
         }
       ]
@@ -341,12 +469,18 @@
       "slug": "name-a-kind-of-suit-you-can-wear",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Business suit", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Business suit",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Jade burial suit",
         "note": "Han-dynasty ceremonial armor of jade plaques — worn (or fitted) for the afterlife."
       },
-      "deepCutBackup": { "label": "Ghillie suit" },
+      "deepCutBackup": {
+        "label": "Ghillie suit"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -378,10 +512,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Ghillie suit" },
-            { "label": "Zoot suit" },
-            { "label": "Boilersuit" },
-            { "label": "Union suit" }
+            {
+              "label": "Ghillie suit"
+            },
+            {
+              "label": "Zoot suit"
+            },
+            {
+              "label": "Boilersuit"
+            },
+            {
+              "label": "Union suit"
+            }
           ]
         },
         {
@@ -389,9 +531,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Wetsuit" },
-            { "label": "Hazmat suit" },
-            { "label": "Tracksuit" }
+            {
+              "label": "Wetsuit"
+            },
+            {
+              "label": "Hazmat suit"
+            },
+            {
+              "label": "Tracksuit"
+            }
           ]
         },
         {
@@ -399,8 +547,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Spacesuit" },
-            { "label": "Tuxedo" }
+            {
+              "label": "Spacesuit"
+            },
+            {
+              "label": "Tuxedo"
+            }
           ]
         },
         {
@@ -408,9 +560,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Business suit" },
-            { "label": "Swimsuit" },
-            { "label": "Suit" }
+            {
+              "label": "Business suit"
+            },
+            {
+              "label": "Swimsuit"
+            },
+            {
+              "label": "Suit"
+            }
           ]
         }
       ]
@@ -422,12 +580,18 @@
       "slug": "name-a-fruit-with-a-part-inside-that-people-usually-dont-eat-or-eat-separately-from-the-flesh",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Apple", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Apple",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Pequi",
         "note": "Brazilian cerrado fruit with sharp internal spines — flesh is eaten carefully around them."
       },
-      "deepCutBackup": { "label": "Rambutan" },
+      "deepCutBackup": {
+        "label": "Rambutan"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -459,10 +623,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Rambutan" },
-            { "label": "Durian" },
-            { "label": "Lychee" },
-            { "label": "Jackfruit" }
+            {
+              "label": "Rambutan"
+            },
+            {
+              "label": "Durian"
+            },
+            {
+              "label": "Lychee"
+            },
+            {
+              "label": "Jackfruit"
+            }
           ]
         },
         {
@@ -470,9 +642,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Pomegranate" },
-            { "label": "Mango" },
-            { "label": "Papaya" }
+            {
+              "label": "Pomegranate"
+            },
+            {
+              "label": "Mango"
+            },
+            {
+              "label": "Papaya"
+            }
           ]
         },
         {
@@ -480,8 +658,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Peach" },
-            { "label": "Cherry" }
+            {
+              "label": "Peach"
+            },
+            {
+              "label": "Cherry"
+            }
           ]
         },
         {
@@ -489,9 +671,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Apple" },
-            { "label": "Orange" },
-            { "label": "Banana" }
+            {
+              "label": "Apple"
+            },
+            {
+              "label": "Orange"
+            },
+            {
+              "label": "Banana"
+            }
           ]
         }
       ]
@@ -503,12 +691,18 @@
       "slug": "name-an-action-movie-1000-imdb-votes",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Die Hard", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Die Hard",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Who Killed Captain Alex?",
         "note": "Ugandan micro-budget action film that still clears the 1,000-vote IMDb bar."
       },
-      "deepCutBackup": { "label": "The Raid" },
+      "deepCutBackup": {
+        "label": "The Raid"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -540,10 +734,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "The Raid" },
-            { "label": "Hard Boiled" },
-            { "label": "Police Story" },
-            { "label": "Ip Man" }
+            {
+              "label": "The Raid"
+            },
+            {
+              "label": "Hard Boiled"
+            },
+            {
+              "label": "Police Story"
+            },
+            {
+              "label": "Ip Man"
+            }
           ]
         },
         {
@@ -551,9 +753,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Kill Bill" },
-            { "label": "Mad Max: Fury Road" },
-            { "label": "The Matrix" }
+            {
+              "label": "Kill Bill"
+            },
+            {
+              "label": "Mad Max: Fury Road"
+            },
+            {
+              "label": "The Matrix"
+            }
           ]
         },
         {
@@ -561,8 +769,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Mission: Impossible" },
-            { "label": "Terminator" }
+            {
+              "label": "Mission: Impossible"
+            },
+            {
+              "label": "Terminator"
+            }
           ]
         },
         {
@@ -570,9 +782,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Die Hard" },
-            { "label": "John Wick" },
-            { "label": "Avengers" }
+            {
+              "label": "Die Hard"
+            },
+            {
+              "label": "John Wick"
+            },
+            {
+              "label": "Avengers"
+            }
           ]
         }
       ]

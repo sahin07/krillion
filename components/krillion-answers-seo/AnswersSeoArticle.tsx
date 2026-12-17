@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { bodyFont, displayFont, pixelFont } from '@/lib/fonts';
+import { resolveDayBrief } from '@/lib/krillion-answers-seo/day-brief';
 import { formatLongDate } from '@/lib/krillion-answers-seo/format';
 import type { AnswersDiveDay } from '@/lib/krillion-answers-seo/types';
 import {
@@ -67,6 +68,7 @@ const RELATED = [
 
 export default function AnswersSeoArticle({ day }: { day: AnswersDiveDay }) {
   const longDate = formatLongDate(day.date);
+  const brief = resolveDayBrief(day);
 
   return (
     <article
@@ -93,6 +95,22 @@ export default function AnswersSeoArticle({ day }: { day: AnswersDiveDay }) {
             playable modes — not a random farm that only exists to rank for spoilers.
           </p>
         </header>
+
+        <section className="mt-12 max-w-3xl" aria-labelledby="day-brief-heading">
+          <h3
+            id="day-brief-heading"
+            className={`${displayFont.className} text-xl font-bold text-white sm:text-2xl`}
+          >
+            {brief.headline}
+          </h3>
+          <div
+            className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}
+          >
+            {brief.paragraphs.map((p) => (
+              <p key={p.slice(0, 56)}>{p}</p>
+            ))}
+          </div>
+        </section>
 
         <section className="mt-12 max-w-3xl">
           <h3

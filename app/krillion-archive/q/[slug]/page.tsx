@@ -7,6 +7,7 @@ import {
   getArchiveQuestionBySlug,
   listArchiveQuestions,
 } from '@/lib/archive/catalog';
+import { buildArchiveQuestionGuide } from '@/lib/archive/question-guide';
 import { bodyFont, displayFont, pixelFont } from '@/lib/fonts';
 import { SITE_CONFIG } from '@/lib/site-data';
 
@@ -24,17 +25,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!q) {
     return { title: 'Question not found | Krillion Archive' };
   }
+  const guide = buildArchiveQuestionGuide(q);
   const title = `${q.prompt} | Krillion Archive`;
-  const description = `Archive entry for “${q.prompt}” from ${q.packTitle}. Play the mode to discover rarity — no answer spoilers on this page.`;
   return {
     title,
-    description,
+    description: guide.metaDescription,
     keywords: [
       'Krillion Archive',
       'Krillion Questions',
       q.categoryLabel,
       q.packTitle,
       'Rare Answer Game',
+      q.prompt,
     ],
     alternates: { canonical: `/krillion-archive/q/${q.slug}` },
     openGraph: {
@@ -42,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       url: `${SITE_CONFIG.url}/krillion-archive/q/${q.slug}`,
       siteName: SITE_CONFIG.name,
       title,
-      description,
+      description: guide.metaDescription,
     },
   };
 }
@@ -52,14 +54,32 @@ export default async function ArchiveQuestionDetailPage({ params }: Props) {
   const q = getArchiveQuestionBySlug(slug);
   if (!q) notFound();
 
+  const guide = buildArchiveQuestionGuide(q);
   const related = listArchiveQuestions()
     .filter((item) => item.category === q.category && item.slug !== q.slug)
     .slice(0, 6);
+
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: guide.faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  };
 
   return (
     <div className="flex min-h-screen flex-col">
       <Header />
       <main className="flex-1 bg-[#040816] text-slate-200">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
         <article className="mx-auto w-full max-w-3xl px-4 py-14 sm:px-6 lg:px-8">
           <nav aria-label="Breadcrumb" className={`${bodyFont.className} text-sm text-slate-400`}>
             <ol className="flex flex-wrap items-center gap-2">
@@ -96,6 +116,7 @@ export default async function ArchiveQuestionDetailPage({ params }: Props) {
           <p className={`${bodyFont.className} mt-4 text-base leading-relaxed text-slate-300`}>
             This Krillion Archive entry lists the question only. Curated answers, points, and rarity
             tiers are <strong className="text-white">not published</strong> here so play stays fair.
+            Below is a prompt-specific strategy guide — still spoiler-free.
           </p>
 
           <section className="mt-8 rounded-2xl border border-amber-400/35 bg-amber-500/10 p-5">
@@ -123,6 +144,67 @@ export default async function ArchiveQuestionDetailPage({ params }: Props) {
             </Link>
           </div>
 
+          <section aria-labelledby="approach-heading" className="mt-14">
+            <h2
+              id="approach-heading"
+              className={`${displayFont.className} text-2xl font-bold text-white`}
+            >
+              {guide.approachHeading}
+            </h2>
+            <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
+              {guide.approachParagraphs.map((p) => (
+                <p key={p.slice(0, 48)}>{p}</p>
+              ))}
+            </div>
+          </section>
+
+          <section aria-labelledby="playbook-heading" className="mt-12">
+            <h2
+              id="playbook-heading"
+              className={`${displayFont.className} text-2xl font-bold text-white`}
+            >
+              {guide.playbookHeading}
+            </h2>
+            <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
+              {guide.playbookParagraphs.map((p) => (
+                <p key={p.slice(0, 48)}>{p}</p>
+              ))}
+            </div>
+          </section>
+
+          <section aria-labelledby="rarity-heading" className="mt-12">
+            <h2
+              id="rarity-heading"
+              className={`${displayFont.className} text-2xl font-bold text-white`}
+            >
+              {guide.rarityHeading}
+            </h2>
+            <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
+              {guide.rarityParagraphs.map((p) => (
+                <p key={p.slice(0, 48)}>{p}</p>
+              ))}
+            </div>
+          </section>
+
+          <section aria-labelledby="faq-heading" className="mt-12">
+            <h2
+              id="faq-heading"
+              className={`${displayFont.className} text-2xl font-bold text-white`}
+            >
+              FAQ for this prompt
+            </h2>
+            <dl className={`${bodyFont.className} mt-6 space-y-6`}>
+              {guide.faqs.map((item) => (
+                <div key={item.question}>
+                  <dt className="text-lg font-semibold text-white">{item.question}</dt>
+                  <dd className="mt-2 text-base leading-relaxed text-slate-300">
+                    {item.answer}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+
           {related.length > 0 ? (
             <section aria-labelledby="related-heading" className="mt-14">
               <h2
@@ -131,6 +213,10 @@ export default async function ArchiveQuestionDetailPage({ params }: Props) {
               >
                 Related questions
               </h2>
+              <p className={`${bodyFont.className} mt-2 text-sm text-slate-400`}>
+                Nearby {q.categoryLabel.toLowerCase()} prompts — wording differs, so strategy
+                shifts even when the pack is the same.
+              </p>
               <ul className="mt-4 space-y-2">
                 {related.map((item) => (
                   <li key={item.slug}>

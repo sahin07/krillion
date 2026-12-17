@@ -9,6 +9,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Holy water sprinklers, Czech New Wave, and retractable gear",
+    "paragraphs": [
+      "Dive #153 opens with aspergillum (liturgical water sprinkler), the Czech film Daisies, idiomatic foot travel (shanks’s pony), Australian Aboriginal Guugu Yimithirr, striped dumpling squid, a Star Wars cantina rib house, and James Bond’s disappearing gun.",
+      "Garden hose, Barbie, walk, French, leopard, Central Perk, and cat claws are the shallow shelf. Language and animal prompts especially punish European defaults.",
+      "Fictional restaurants and retractable devices reward franchise literacy — but only labels that match the curated bank."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -17,12 +25,18 @@
       "slug": "name-something-designed-to-spray-water",
       "acceptedCount": 20,
       "gemCount": 2,
-      "commonTrap": { "label": "Garden hose", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Garden hose",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Aspergillum",
         "note": "A liturgical sprinkler used to scatter holy water."
       },
-      "deepCutBackup": { "label": "Hydraulophone" },
+      "deepCutBackup": {
+        "label": "Hydraulophone"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -47,7 +61,9 @@
               "label": "Aspergillum",
               "note": "A liturgical sprinkler used to scatter holy water."
             },
-            { "label": "Hydraulophone" }
+            {
+              "label": "Hydraulophone"
+            }
           ]
         },
         {
@@ -55,10 +71,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Air shooter" },
-            { "label": "Cage washer" },
-            { "label": "Garden engine" },
-            { "label": "Mushroom shower" }
+            {
+              "label": "Air shooter"
+            },
+            {
+              "label": "Cage washer"
+            },
+            {
+              "label": "Garden engine"
+            },
+            {
+              "label": "Mushroom shower"
+            }
           ]
         },
         {
@@ -66,10 +90,18 @@
           "points": 60,
           "count": 4,
           "answers": [
-            { "label": "Bidet sprayer" },
-            { "label": "Fireboat" },
-            { "label": "Spray mop" },
-            { "label": "Water jetpack" }
+            {
+              "label": "Bidet sprayer"
+            },
+            {
+              "label": "Fireboat"
+            },
+            {
+              "label": "Spray mop"
+            },
+            {
+              "label": "Water jetpack"
+            }
           ]
         },
         {
@@ -77,10 +109,18 @@
           "points": 30,
           "count": 4,
           "answers": [
-            { "label": "Car wash" },
-            { "label": "Elephant trunk" },
-            { "label": "Fire hose" },
-            { "label": "Spray nozzle" }
+            {
+              "label": "Car wash"
+            },
+            {
+              "label": "Elephant trunk"
+            },
+            {
+              "label": "Fire hose"
+            },
+            {
+              "label": "Spray nozzle"
+            }
           ]
         },
         {
@@ -88,10 +128,18 @@
           "points": 10,
           "count": 4,
           "answers": [
-            { "label": "Garden hose" },
-            { "label": "Shower" },
-            { "label": "Sprinkler" },
-            { "label": "Water gun" }
+            {
+              "label": "Garden hose"
+            },
+            {
+              "label": "Shower"
+            },
+            {
+              "label": "Sprinkler"
+            },
+            {
+              "label": "Water gun"
+            }
           ]
         }
       ]
@@ -103,12 +151,18 @@
       "slug": "name-a-movie-where-the-main-character-is-female-1-000-imdb-votes",
       "acceptedCount": 20,
       "gemCount": 2,
-      "commonTrap": { "label": "Barbie", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Barbie",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Daisies",
         "note": "1966 Czech New Wave film centered on two rebellious young women."
       },
-      "deepCutBackup": { "label": "Ninotchka" },
+      "deepCutBackup": {
+        "label": "Ninotchka"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -133,7 +187,9 @@
               "label": "Daisies",
               "note": "1966 Czech New Wave film centered on two rebellious young women."
             },
-            { "label": "Ninotchka" }
+            {
+              "label": "Ninotchka"
+            }
           ]
         },
         {
@@ -141,10 +197,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "…First Do No Harm" },
-            { "label": "10 Days Before the Wedding" },
-            { "label": "A Country Wedding" },
-            { "label": "'Tis the Season for Love" }
+            {
+              "label": "…First Do No Harm"
+            },
+            {
+              "label": "10 Days Before the Wedding"
+            },
+            {
+              "label": "A Country Wedding"
+            },
+            {
+              "label": "'Tis the Season for Love"
+            }
           ]
         },
         {
@@ -152,10 +216,18 @@
           "points": 60,
           "count": 4,
           "answers": [
-            { "label": "10 Cloverfield Lane" },
-            { "label": "Abigail" },
-            { "label": "Book Club" },
-            { "label": "Emma." }
+            {
+              "label": "10 Cloverfield Lane"
+            },
+            {
+              "label": "Abigail"
+            },
+            {
+              "label": "Book Club"
+            },
+            {
+              "label": "Emma."
+            }
           ]
         },
         {
@@ -163,10 +235,18 @@
           "points": 30,
           "count": 4,
           "answers": [
-            { "label": "10 Things I Hate About You" },
-            { "label": "13 Going on 30" },
-            { "label": "27 Dresses" },
-            { "label": "Gone Girl" }
+            {
+              "label": "10 Things I Hate About You"
+            },
+            {
+              "label": "13 Going on 30"
+            },
+            {
+              "label": "27 Dresses"
+            },
+            {
+              "label": "Gone Girl"
+            }
           ]
         },
         {
@@ -174,10 +254,18 @@
           "points": 10,
           "count": 4,
           "answers": [
-            { "label": "Barbie" },
-            { "label": "Frozen" },
-            { "label": "Legally Blonde" },
-            { "label": "Mean Girls" }
+            {
+              "label": "Barbie"
+            },
+            {
+              "label": "Frozen"
+            },
+            {
+              "label": "Legally Blonde"
+            },
+            {
+              "label": "Mean Girls"
+            }
           ]
         }
       ]
@@ -189,12 +277,18 @@
       "slug": "name-a-way-to-move-on-foot",
       "acceptedCount": 18,
       "gemCount": 2,
-      "commonTrap": { "label": "Walk", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Walk",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Shanks's pony",
         "note": "Old idiom for traveling on your own two feet."
       },
-      "deepCutBackup": { "label": "Yomp" },
+      "deepCutBackup": {
+        "label": "Yomp"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -219,7 +313,9 @@
               "label": "Shanks's pony",
               "note": "Old idiom for traveling on your own two feet."
             },
-            { "label": "Yomp" }
+            {
+              "label": "Yomp"
+            }
           ]
         },
         {
@@ -227,10 +323,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Advance" },
-            { "label": "Barge" },
-            { "label": "Flap" },
-            { "label": "Gorilla walk" }
+            {
+              "label": "Advance"
+            },
+            {
+              "label": "Barge"
+            },
+            {
+              "label": "Flap"
+            },
+            {
+              "label": "Gorilla walk"
+            }
           ]
         },
         {
@@ -238,10 +342,18 @@
           "points": 60,
           "count": 4,
           "answers": [
-            { "label": "Base running" },
-            { "label": "Dodge" },
-            { "label": "Hobble" },
-            { "label": "Pounce" }
+            {
+              "label": "Base running"
+            },
+            {
+              "label": "Dodge"
+            },
+            {
+              "label": "Hobble"
+            },
+            {
+              "label": "Pounce"
+            }
           ]
         },
         {
@@ -249,10 +361,18 @@
           "points": 30,
           "count": 4,
           "answers": [
-            { "label": "Climb" },
-            { "label": "Gallop" },
-            { "label": "Hop" },
-            { "label": "Leap" }
+            {
+              "label": "Climb"
+            },
+            {
+              "label": "Gallop"
+            },
+            {
+              "label": "Hop"
+            },
+            {
+              "label": "Leap"
+            }
           ]
         },
         {
@@ -260,10 +380,18 @@
           "points": 10,
           "count": 4,
           "answers": [
-            { "label": "Jog" },
-            { "label": "Run" },
-            { "label": "Skip" },
-            { "label": "Walk" }
+            {
+              "label": "Jog"
+            },
+            {
+              "label": "Run"
+            },
+            {
+              "label": "Skip"
+            },
+            {
+              "label": "Walk"
+            }
           ]
         }
       ]
@@ -275,12 +403,18 @@
       "slug": "name-a-real-spoken-language-that-doesnt-end-in-an-ish-or-ese",
       "acceptedCount": 20,
       "gemCount": 2,
-      "commonTrap": { "label": "French", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "French",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Guugu Yimithirr",
         "note": "An Australian Aboriginal language from Far North Queensland."
       },
-      "deepCutBackup": { "label": "Taíno" },
+      "deepCutBackup": {
+        "label": "Taíno"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -305,7 +439,9 @@
               "label": "Guugu Yimithirr",
               "note": "An Australian Aboriginal language from Far North Queensland."
             },
-            { "label": "Taíno" }
+            {
+              "label": "Taíno"
+            }
           ]
         },
         {
@@ -313,10 +449,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Abaga" },
-            { "label": "Caka" },
-            { "label": "Datooga" },
-            { "label": "Fayu" }
+            {
+              "label": "Abaga"
+            },
+            {
+              "label": "Caka"
+            },
+            {
+              "label": "Datooga"
+            },
+            {
+              "label": "Fayu"
+            }
           ]
         },
         {
@@ -324,10 +468,18 @@
           "points": 60,
           "count": 4,
           "answers": [
-            { "label": "Algerian Arabic" },
-            { "label": "Bhojpuri" },
-            { "label": "Cheyenne" },
-            { "label": "Delaware" }
+            {
+              "label": "Algerian Arabic"
+            },
+            {
+              "label": "Bhojpuri"
+            },
+            {
+              "label": "Cheyenne"
+            },
+            {
+              "label": "Delaware"
+            }
           ]
         },
         {
@@ -335,10 +487,18 @@
           "points": 30,
           "count": 4,
           "answers": [
-            { "label": "Afrikaans" },
-            { "label": "Czech" },
-            { "label": "Farsi" },
-            { "label": "Slovak" }
+            {
+              "label": "Afrikaans"
+            },
+            {
+              "label": "Czech"
+            },
+            {
+              "label": "Farsi"
+            },
+            {
+              "label": "Slovak"
+            }
           ]
         },
         {
@@ -346,10 +506,18 @@
           "points": 10,
           "count": 4,
           "answers": [
-            { "label": "Arabic" },
-            { "label": "French" },
-            { "label": "Hindi" },
-            { "label": "Latin" }
+            {
+              "label": "Arabic"
+            },
+            {
+              "label": "French"
+            },
+            {
+              "label": "Hindi"
+            },
+            {
+              "label": "Latin"
+            }
           ]
         }
       ]
@@ -361,12 +529,18 @@
       "slug": "name-an-animal-with-spots-or-stripes",
       "acceptedCount": 19,
       "gemCount": 2,
-      "commonTrap": { "label": "Leopard", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Leopard",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Striped dumpling squid",
         "note": "A small cephalopod with a banded, dumpling-like look."
       },
-      "deepCutBackup": { "label": "Wedgetail triggerfish" },
+      "deepCutBackup": {
+        "label": "Wedgetail triggerfish"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -391,7 +565,9 @@
               "label": "Striped dumpling squid",
               "note": "A small cephalopod with a banded, dumpling-like look."
             },
-            { "label": "Wedgetail triggerfish" }
+            {
+              "label": "Wedgetail triggerfish"
+            }
           ]
         },
         {
@@ -399,10 +575,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "12-spot ladybird" },
-            { "label": "Aidi" },
-            { "label": "Caribbean Banner" },
-            { "label": "Martial eagle" }
+            {
+              "label": "12-spot ladybird"
+            },
+            {
+              "label": "Aidi"
+            },
+            {
+              "label": "Caribbean Banner"
+            },
+            {
+              "label": "Martial eagle"
+            }
           ]
         },
         {
@@ -410,10 +594,18 @@
           "points": 60,
           "count": 4,
           "answers": [
-            { "label": "Aardwolf" },
-            { "label": "Armadillo" },
-            { "label": "Boxer" },
-            { "label": "Eel" }
+            {
+              "label": "Aardwolf"
+            },
+            {
+              "label": "Armadillo"
+            },
+            {
+              "label": "Boxer"
+            },
+            {
+              "label": "Eel"
+            }
           ]
         },
         {
@@ -421,10 +613,18 @@
           "points": 30,
           "count": 4,
           "answers": [
-            { "label": "Bee" },
-            { "label": "Okapi" },
-            { "label": "Wasp" },
-            { "label": "Yellow jacket" }
+            {
+              "label": "Bee"
+            },
+            {
+              "label": "Okapi"
+            },
+            {
+              "label": "Wasp"
+            },
+            {
+              "label": "Yellow jacket"
+            }
           ]
         },
         {
@@ -432,10 +632,18 @@
           "points": 10,
           "count": 4,
           "answers": [
-            { "label": "Cheetah" },
-            { "label": "Cow" },
-            { "label": "Leopard" },
-            { "label": "Ladybug" }
+            {
+              "label": "Cheetah"
+            },
+            {
+              "label": "Cow"
+            },
+            {
+              "label": "Leopard"
+            },
+            {
+              "label": "Ladybug"
+            }
           ]
         }
       ]
@@ -447,12 +655,18 @@
       "slug": "name-a-fictional-restaurant-cafe-or-bar",
       "acceptedCount": 19,
       "gemCount": 2,
-      "commonTrap": { "label": "Central Perk", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Central Perk",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Harga's House of Ribs",
         "note": "Fictional ribs joint from the Dune universe."
       },
-      "deepCutBackup": { "label": "Sisko's Creole Kitchen" },
+      "deepCutBackup": {
+        "label": "Sisko's Creole Kitchen"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -477,7 +691,9 @@
               "label": "Harga's House of Ribs",
               "note": "Fictional ribs joint from the Dune universe."
             },
-            { "label": "Sisko's Creole Kitchen" }
+            {
+              "label": "Sisko's Creole Kitchen"
+            }
           ]
         },
         {
@@ -485,10 +701,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "10 Donuts" },
-            { "label": "B.B.Q." },
-            { "label": "Lighthouse Lounge" },
-            { "label": "Pirates’ Haul" }
+            {
+              "label": "10 Donuts"
+            },
+            {
+              "label": "B.B.Q."
+            },
+            {
+              "label": "Lighthouse Lounge"
+            },
+            {
+              "label": "Pirates’ Haul"
+            }
           ]
         },
         {
@@ -496,10 +720,18 @@
           "points": 60,
           "count": 4,
           "answers": [
-            { "label": "Afterlife" },
-            { "label": "Castle Burger" },
-            { "label": "Coco Bongo" },
-            { "label": "Frosty Palace" }
+            {
+              "label": "Afterlife"
+            },
+            {
+              "label": "Castle Burger"
+            },
+            {
+              "label": "Coco Bongo"
+            },
+            {
+              "label": "Frosty Palace"
+            }
           ]
         },
         {
@@ -507,10 +739,18 @@
           "points": 30,
           "count": 4,
           "answers": [
-            { "label": "Bada Bing!" },
-            { "label": "Monk’s Café" },
-            { "label": "The Max" },
-            { "label": "The Winchester" }
+            {
+              "label": "Bada Bing!"
+            },
+            {
+              "label": "Monk’s Café"
+            },
+            {
+              "label": "The Max"
+            },
+            {
+              "label": "The Winchester"
+            }
           ]
         },
         {
@@ -518,10 +758,18 @@
           "points": 10,
           "count": 4,
           "answers": [
-            { "label": "Bob’s Burgers" },
-            { "label": "Central Perk" },
-            { "label": "Krusty Krab" },
-            { "label": "Moe’s Tavern" }
+            {
+              "label": "Bob’s Burgers"
+            },
+            {
+              "label": "Central Perk"
+            },
+            {
+              "label": "Krusty Krab"
+            },
+            {
+              "label": "Moe’s Tavern"
+            }
           ]
         }
       ]
@@ -533,12 +781,18 @@
       "slug": "name-something-that-retracts",
       "acceptedCount": 17,
       "gemCount": 2,
-      "commonTrap": { "label": "Cat claws", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Cat claws",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Disappearing gun",
         "note": "Stage/prop firearm that appears to vanish or pull back into itself."
       },
-      "deepCutBackup": { "label": "Goblin shark jaws" },
+      "deepCutBackup": {
+        "label": "Goblin shark jaws"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -563,7 +817,9 @@
               "label": "Disappearing gun",
               "note": "Stage/prop firearm that appears to vanish or pull back into itself."
             },
-            { "label": "Goblin shark jaws" }
+            {
+              "label": "Goblin shark jaws"
+            }
           ]
         },
         {
@@ -571,10 +827,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Aerial refueling probe" },
-            { "label": "Cone snail" },
-            { "label": "Pseudopod" },
-            { "label": "White cane" }
+            {
+              "label": "Aerial refueling probe"
+            },
+            {
+              "label": "Cone snail"
+            },
+            {
+              "label": "Pseudopod"
+            },
+            {
+              "label": "White cane"
+            }
           ]
         },
         {
@@ -582,10 +846,18 @@
           "points": 60,
           "count": 4,
           "answers": [
-            { "label": "Anchor" },
-            { "label": "Foreskin" },
-            { "label": "Tripod leg" },
-            { "label": "Wing flaps" }
+            {
+              "label": "Anchor"
+            },
+            {
+              "label": "Foreskin"
+            },
+            {
+              "label": "Tripod leg"
+            },
+            {
+              "label": "Wing flaps"
+            }
           ]
         },
         {
@@ -593,10 +865,18 @@
           "points": 30,
           "count": 4,
           "answers": [
-            { "label": "Antenna" },
-            { "label": "Lipstick" },
-            { "label": "Retractable cord" },
-            { "label": "Snail" }
+            {
+              "label": "Antenna"
+            },
+            {
+              "label": "Lipstick"
+            },
+            {
+              "label": "Retractable cord"
+            },
+            {
+              "label": "Snail"
+            }
           ]
         },
         {
@@ -604,10 +884,18 @@
           "points": 10,
           "count": 4,
           "answers": [
-            { "label": "Cat claws" },
-            { "label": "Retractable leash" },
-            { "label": "Tape measure" },
-            { "label": "Turtle" }
+            {
+              "label": "Cat claws"
+            },
+            {
+              "label": "Retractable leash"
+            },
+            {
+              "label": "Tape measure"
+            },
+            {
+              "label": "Turtle"
+            }
           ]
         }
       ]

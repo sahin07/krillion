@@ -8,6 +8,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Peppers, championships, and a Christmas kids channel",
+    "paragraphs": [
+      "Dive #146 mixes kitchen heat with league winners, kids TV, letter-constrained elements, card games, languages, and Mediterranean-or-Caribbean coastlines. The board rewards leaving textbook answers behind — Española Improved (an ISS-grown pepper) and seasonal French Christmas TV sit far from jalapeño or Cartoon Network.",
+      "Watch the Too Clever pepper trap (Dr Pepper) and plankton sports/cities reflexes. Tennessine satisfies the N/R/E ending rule while Oxygen does not dig deep; Ptydepe and Eleusis show how constructed languages and inductive card games outrank Python and Poker.",
+      "Netherlands as a Caribbean-coast gem is the classic constraint twist: overseas territories can make an unexpected country valid when the prompt is about coastlines, not mainland stereotypes."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -16,12 +24,18 @@
       "slug": "name-a-type-of-pepper",
       "acceptedCount": 16,
       "gemCount": 1,
-      "commonTrap": { "label": "Dr Pepper", "points": 15, "tier": "too_clever" },
+      "commonTrap": {
+        "label": "Dr Pepper",
+        "points": 15,
+        "tier": "too_clever"
+      },
       "gem": {
         "label": "Española Improved",
         "note": "Astronauts grew and ate it aboard the International Space Station."
       },
-      "deepCutBackup": { "label": "007 Pot" },
+      "deepCutBackup": {
+        "label": "007 Pot"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -53,11 +67,21 @@
           "points": 85,
           "count": 5,
           "answers": [
-            { "label": "007 Pot" },
-            { "label": "7 Pot Brain Strain" },
-            { "label": "7 Pot Douglah" },
-            { "label": "Bhut Jolokia" },
-            { "label": "Trinidad Moruga Scorpion" }
+            {
+              "label": "007 Pot"
+            },
+            {
+              "label": "7 Pot Brain Strain"
+            },
+            {
+              "label": "7 Pot Douglah"
+            },
+            {
+              "label": "Bhut Jolokia"
+            },
+            {
+              "label": "Trinidad Moruga Scorpion"
+            }
           ]
         },
         {
@@ -65,9 +89,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "7 Pot" },
-            { "label": "Ghost pepper" },
-            { "label": "Habanero" }
+            {
+              "label": "7 Pot"
+            },
+            {
+              "label": "Ghost pepper"
+            },
+            {
+              "label": "Habanero"
+            }
           ]
         },
         {
@@ -75,9 +105,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Serrano" },
-            { "label": "Cayenne" },
-            { "label": "Poblano" }
+            {
+              "label": "Serrano"
+            },
+            {
+              "label": "Cayenne"
+            },
+            {
+              "label": "Poblano"
+            }
           ]
         },
         {
@@ -85,9 +121,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Jalapeño" },
-            { "label": "Bell pepper" },
-            { "label": "Black pepper" }
+            {
+              "label": "Jalapeño"
+            },
+            {
+              "label": "Bell pepper"
+            },
+            {
+              "label": "Black pepper"
+            }
           ]
         }
       ]
@@ -99,12 +141,18 @@
       "slug": "name-a-pro-sports-team-that-has-won-its-league-championship-since-2000",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Boston Celtics", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Boston Celtics",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Brawn GP",
         "note": "Won both Formula One titles in 2009, its only season."
       },
-      "deepCutBackup": { "label": "1. FC Magdeburg" },
+      "deepCutBackup": {
+        "label": "1. FC Magdeburg"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -136,10 +184,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "1. FC Magdeburg" },
-            { "label": "1. FC Nürnberg" },
-            { "label": "100 Thieves" },
-            { "label": "Ajax" }
+            {
+              "label": "1. FC Magdeburg"
+            },
+            {
+              "label": "1. FC Nürnberg"
+            },
+            {
+              "label": "100 Thieves"
+            },
+            {
+              "label": "Ajax"
+            }
           ]
         },
         {
@@ -147,9 +203,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Leicester City" },
-            { "label": "Golden State Warriors" },
-            { "label": "Tampa Bay Lightning" }
+            {
+              "label": "Leicester City"
+            },
+            {
+              "label": "Golden State Warriors"
+            },
+            {
+              "label": "Tampa Bay Lightning"
+            }
           ]
         },
         {
@@ -157,9 +219,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Los Angeles Lakers" },
-            { "label": "New England Patriots" },
-            { "label": "Manchester City" }
+            {
+              "label": "Los Angeles Lakers"
+            },
+            {
+              "label": "New England Patriots"
+            },
+            {
+              "label": "Manchester City"
+            }
           ]
         },
         {
@@ -167,9 +235,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Boston Celtics" },
-            { "label": "New York Yankees" },
-            { "label": "Real Madrid" }
+            {
+              "label": "Boston Celtics"
+            },
+            {
+              "label": "New York Yankees"
+            },
+            {
+              "label": "Real Madrid"
+            }
           ]
         }
       ]
@@ -181,12 +255,18 @@
       "slug": "name-a-tv-channel-for-kids",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Cartoon Network", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Cartoon Network",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "La Chaîne du Père Noël",
         "note": "Aired only from late November to early January each year."
       },
-      "deepCutBackup": { "label": "4Kids" },
+      "deepCutBackup": {
+        "label": "4Kids"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -218,10 +298,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "4Kids" },
-            { "label": "3ABN Kids Network" },
-            { "label": "9Go!" },
-            { "label": "PBS Kids" }
+            {
+              "label": "4Kids"
+            },
+            {
+              "label": "3ABN Kids Network"
+            },
+            {
+              "label": "9Go!"
+            },
+            {
+              "label": "PBS Kids"
+            }
           ]
         },
         {
@@ -229,9 +317,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Disney XD" },
-            { "label": "Boomerang" },
-            { "label": "Nick Jr." }
+            {
+              "label": "Disney XD"
+            },
+            {
+              "label": "Boomerang"
+            },
+            {
+              "label": "Nick Jr."
+            }
           ]
         },
         {
@@ -239,8 +333,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Disney Channel" },
-            { "label": "Nickelodeon" }
+            {
+              "label": "Disney Channel"
+            },
+            {
+              "label": "Nickelodeon"
+            }
           ]
         },
         {
@@ -248,9 +346,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Cartoon Network" },
-            { "label": "Disney Junior" },
-            { "label": "CBBC" }
+            {
+              "label": "Cartoon Network"
+            },
+            {
+              "label": "Disney Junior"
+            },
+            {
+              "label": "CBBC"
+            }
           ]
         }
       ]
@@ -262,12 +366,18 @@
       "slug": "name-a-chemical-element-whose-name-ends-in-n-r-or-e",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Oxygen", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Oxygen",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Tennessine",
         "note": "Synthetic halogen named for Tennessee; ends in -ine like other halogens."
       },
-      "deepCutBackup": { "label": "Oganesson" },
+      "deepCutBackup": {
+        "label": "Oganesson"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -299,9 +409,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Oganesson" },
-            { "label": "Livermorium" },
-            { "label": "Moscovium" }
+            {
+              "label": "Oganesson"
+            },
+            {
+              "label": "Livermorium"
+            },
+            {
+              "label": "Moscovium"
+            }
           ]
         },
         {
@@ -309,9 +425,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Iodine" },
-            { "label": "Tungsten" },
-            { "label": "Argon" }
+            {
+              "label": "Iodine"
+            },
+            {
+              "label": "Tungsten"
+            },
+            {
+              "label": "Argon"
+            }
           ]
         },
         {
@@ -319,8 +441,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Nitrogen" },
-            { "label": "Chlorine" }
+            {
+              "label": "Nitrogen"
+            },
+            {
+              "label": "Chlorine"
+            }
           ]
         },
         {
@@ -328,9 +454,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Oxygen" },
-            { "label": "Hydrogen" },
-            { "label": "Copper" }
+            {
+              "label": "Oxygen"
+            },
+            {
+              "label": "Hydrogen"
+            },
+            {
+              "label": "Copper"
+            }
           ]
         }
       ]
@@ -342,12 +474,18 @@
       "slug": "name-a-game-you-can-play-with-a-standard-deck-of-cards",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Poker", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Poker",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Eleusis",
         "note": "Inductive card game where players invent secret rules for others to discover."
       },
-      "deepCutBackup": { "label": "Canasta" },
+      "deepCutBackup": {
+        "label": "Canasta"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -379,9 +517,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Canasta" },
-            { "label": "Cribbage" },
-            { "label": "Euchre" }
+            {
+              "label": "Canasta"
+            },
+            {
+              "label": "Cribbage"
+            },
+            {
+              "label": "Euchre"
+            }
           ]
         },
         {
@@ -389,9 +533,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Bridge" },
-            { "label": "Rummy" },
-            { "label": "Spades" }
+            {
+              "label": "Bridge"
+            },
+            {
+              "label": "Rummy"
+            },
+            {
+              "label": "Spades"
+            }
           ]
         },
         {
@@ -399,8 +549,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Blackjack" },
-            { "label": "Hearts" }
+            {
+              "label": "Blackjack"
+            },
+            {
+              "label": "Hearts"
+            }
           ]
         },
         {
@@ -408,9 +562,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Poker" },
-            { "label": "Go Fish" },
-            { "label": "War" }
+            {
+              "label": "Poker"
+            },
+            {
+              "label": "Go Fish"
+            },
+            {
+              "label": "War"
+            }
           ]
         }
       ]
@@ -422,12 +582,18 @@
       "slug": "name-a-programming-language-or-a-fictional-language",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Python", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Python",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Ptydepe",
         "note": "Artificial language from Václav Havel’s play The Memorandum."
       },
-      "deepCutBackup": { "label": "Klingon" },
+      "deepCutBackup": {
+        "label": "Klingon"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -459,9 +625,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Klingon" },
-            { "label": "Quenya" },
-            { "label": "Haskell" }
+            {
+              "label": "Klingon"
+            },
+            {
+              "label": "Quenya"
+            },
+            {
+              "label": "Haskell"
+            }
           ]
         },
         {
@@ -469,9 +641,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Esperanto" },
-            { "label": "Rust" },
-            { "label": "Swift" }
+            {
+              "label": "Esperanto"
+            },
+            {
+              "label": "Rust"
+            },
+            {
+              "label": "Swift"
+            }
           ]
         },
         {
@@ -479,8 +657,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Java" },
-            { "label": "JavaScript" }
+            {
+              "label": "Java"
+            },
+            {
+              "label": "JavaScript"
+            }
           ]
         },
         {
@@ -488,9 +670,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Python" },
-            { "label": "English" },
-            { "label": "C++" }
+            {
+              "label": "Python"
+            },
+            {
+              "label": "English"
+            },
+            {
+              "label": "C++"
+            }
           ]
         }
       ]
@@ -502,12 +690,18 @@
       "slug": "name-a-country-with-a-coastline-on-the-mediterranean-sea-or-the-caribbean-sea",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Italy", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Italy",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Netherlands",
         "note": "Its highest peak, Mount Scenery, stands on Caribbean Saba."
       },
-      "deepCutBackup": { "label": "Montenegro" },
+      "deepCutBackup": {
+        "label": "Montenegro"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -539,9 +733,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Montenegro" },
-            { "label": "Saint Kitts and Nevis" },
-            { "label": "Dominica" }
+            {
+              "label": "Montenegro"
+            },
+            {
+              "label": "Saint Kitts and Nevis"
+            },
+            {
+              "label": "Dominica"
+            }
           ]
         },
         {
@@ -549,9 +749,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Croatia" },
-            { "label": "Jamaica" },
-            { "label": "Tunisia" }
+            {
+              "label": "Croatia"
+            },
+            {
+              "label": "Jamaica"
+            },
+            {
+              "label": "Tunisia"
+            }
           ]
         },
         {
@@ -559,8 +765,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Spain" },
-            { "label": "Greece" }
+            {
+              "label": "Spain"
+            },
+            {
+              "label": "Greece"
+            }
           ]
         },
         {
@@ -568,9 +778,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Italy" },
-            { "label": "France" },
-            { "label": "Cuba" }
+            {
+              "label": "Italy"
+            },
+            {
+              "label": "France"
+            },
+            {
+              "label": "Cuba"
+            }
           ]
         }
       ]

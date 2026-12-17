@@ -77,6 +77,12 @@ export type AnswersSeoFaqItem = {
   answer: string;
 };
 
+/** Editorial board intro — hand-written preferred; fallback builder when absent. */
+export type AnswersDayBrief = {
+  headline: string;
+  paragraphs: string[];
+};
+
 export type AnswersDiveDay = {
   /** YYYY-MM-DD (UTC day key) */
   date: string;
@@ -93,6 +99,8 @@ export type AnswersDiveDay = {
   };
   /** Optional Gemini-enriched FAQ copy; falls back to generated FAQs when absent */
   seoFaqs?: AnswersSeoFaqItem[];
+  /** Optional unique board editorial; synthesized when missing */
+  dayBrief?: AnswersDayBrief;
   /**
    * Optional provenance. `gemini-fallback` means cron auto-created the pack
    * to keep daily pages live; replace with real Dive data when available.

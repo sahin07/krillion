@@ -37,6 +37,10 @@ const TIPS = [
     title: 'Stay valid',
     body: 'Rare and wrong still scores zero. Fit the question, then go obscure. Streaks only grow on accepted hits.',
   },
+  {
+    title: 'Protect the streak for depth',
+    body: 'Misses and Pass reset the streak bonus. A mid-tier hit that keeps the chain alive often beats a risky blank when the clock is nearly gone.',
+  },
 ] as const;
 
 const FAQS = [
@@ -125,6 +129,18 @@ export default function OneInAKrillionSeoArticle() {
             <p>
               Unusual accepted answers earn higher scores. Stack rare hits, protect streaks, and chase the
               highest <strong className="text-white">rarity rank</strong> at the end of seven rounds.
+            </p>
+            <p>
+              The mode name is also the top tier label (100 pts). That double meaning is intentional:
+              every signal is a chance to land the line{' '}
+              <Link
+                href="/i-am-one-in-a-krillion"
+                className="font-semibold text-cyan-300 hover:underline"
+              >
+                I am one in a krillion
+              </Link>
+              . Unlike Daily Dive’s shared UTC board, this pack is play-anytime practice for the same
+              rarity mindset.
             </p>
           </div>
         </section>

@@ -9,6 +9,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Digestive anatomy, talking animals, and hinged oddities",
+    "paragraphs": [
+      "Dive #151 pairs anatomy (tubarial salivary glands), animated talking animals (arowana), brown/black condiments (monkey gland sauce), consonant-bookended countries (Turkmenistan), hinged objects (misericord), accuracy sports (tejo), and chat-message actions including Morse code.",
+      "Stomach, lion, soy sauce, France, door, archery, and delete are the easy shallow hits. The Lion King / Finding Nemo / Kung Fu Panda constraint is a franchise filter — not every talking animal qualifies.",
+      "This is a strong “read the parentheses” dive: scoring zones, Y counting as a consonant, and before/after-send chat actions all change what counts."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -17,12 +25,18 @@
       "slug": "name-a-body-part-in-the-human-digestive-system",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Stomach", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Stomach",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Tubarial salivary gland",
         "note": "Recently described salivary glands near the torus tubarius — far past stomach/intestine plankton."
       },
-      "deepCutBackup": { "label": "Ileum" },
+      "deepCutBackup": {
+        "label": "Ileum"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -54,10 +68,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Ileum" },
-            { "label": "Jejunum" },
-            { "label": "Duodenum" },
-            { "label": "Cecum" }
+            {
+              "label": "Ileum"
+            },
+            {
+              "label": "Jejunum"
+            },
+            {
+              "label": "Duodenum"
+            },
+            {
+              "label": "Cecum"
+            }
           ]
         },
         {
@@ -65,9 +87,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Pancreas" },
-            { "label": "Gallbladder" },
-            { "label": "Esophagus" }
+            {
+              "label": "Pancreas"
+            },
+            {
+              "label": "Gallbladder"
+            },
+            {
+              "label": "Esophagus"
+            }
           ]
         },
         {
@@ -75,8 +103,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Colon" },
-            { "label": "Mouth" }
+            {
+              "label": "Colon"
+            },
+            {
+              "label": "Mouth"
+            }
           ]
         },
         {
@@ -84,9 +116,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Stomach" },
-            { "label": "Intestine" },
-            { "label": "Liver" }
+            {
+              "label": "Stomach"
+            },
+            {
+              "label": "Intestine"
+            },
+            {
+              "label": "Liver"
+            }
           ]
         }
       ]
@@ -98,12 +136,18 @@
       "slug": "name-a-type-of-animal-that-talks-in-the-lion-king-finding-nemo-or-kung-fu-panda",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Lion", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Lion",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Arowana",
         "note": "Silver arowana (Bubbles) in Finding Nemo — a deep aquarium cut past fish/lion plankton."
       },
-      "deepCutBackup": { "label": "Mandrill" },
+      "deepCutBackup": {
+        "label": "Mandrill"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -135,10 +179,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Mandrill" },
-            { "label": "Hornbill" },
-            { "label": "Warthog" },
-            { "label": "Red panda" }
+            {
+              "label": "Mandrill"
+            },
+            {
+              "label": "Hornbill"
+            },
+            {
+              "label": "Warthog"
+            },
+            {
+              "label": "Red panda"
+            }
           ]
         },
         {
@@ -146,9 +198,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Meerkat" },
-            { "label": "Clownfish" },
-            { "label": "Turtle" }
+            {
+              "label": "Meerkat"
+            },
+            {
+              "label": "Clownfish"
+            },
+            {
+              "label": "Turtle"
+            }
           ]
         },
         {
@@ -156,8 +214,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Tiger" },
-            { "label": "Shark" }
+            {
+              "label": "Tiger"
+            },
+            {
+              "label": "Shark"
+            }
           ]
         },
         {
@@ -165,9 +227,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Lion" },
-            { "label": "Fish" },
-            { "label": "Panda" }
+            {
+              "label": "Lion"
+            },
+            {
+              "label": "Fish"
+            },
+            {
+              "label": "Panda"
+            }
           ]
         }
       ]
@@ -179,12 +247,18 @@
       "slug": "name-a-brown-or-black-sauce-dip-or-condiment",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Soy sauce", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Soy sauce",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Monkey gland sauce",
         "note": "South African steakhouse sauce — fruit, chutney, and vinegar energy, not soy plankton."
       },
-      "deepCutBackup": { "label": "XO sauce" },
+      "deepCutBackup": {
+        "label": "XO sauce"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -216,10 +290,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "XO sauce" },
-            { "label": "Mole negro" },
-            { "label": "HP Sauce" },
-            { "label": "Black bean sauce" }
+            {
+              "label": "XO sauce"
+            },
+            {
+              "label": "Mole negro"
+            },
+            {
+              "label": "HP Sauce"
+            },
+            {
+              "label": "Black bean sauce"
+            }
           ]
         },
         {
@@ -227,9 +309,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Worcestershire sauce" },
-            { "label": "Balsamic vinegar" },
-            { "label": "Oyster sauce" }
+            {
+              "label": "Worcestershire sauce"
+            },
+            {
+              "label": "Balsamic vinegar"
+            },
+            {
+              "label": "Oyster sauce"
+            }
           ]
         },
         {
@@ -237,8 +325,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Gravy" },
-            { "label": "Steak sauce" }
+            {
+              "label": "Gravy"
+            },
+            {
+              "label": "Steak sauce"
+            }
           ]
         },
         {
@@ -246,9 +338,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Soy sauce" },
-            { "label": "BBQ sauce" },
-            { "label": "Ketchup" }
+            {
+              "label": "Soy sauce"
+            },
+            {
+              "label": "BBQ sauce"
+            },
+            {
+              "label": "Ketchup"
+            }
           ]
         }
       ]
@@ -260,12 +358,18 @@
       "slug": "name-a-country-that-starts-and-ends-with-a-consonant-y-counts",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "France", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "France",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Turkmenistan",
         "note": "Central Asian -stan that opens on T and closes on N — both consonants."
       },
-      "deepCutBackup": { "label": "Kyrgyzstan" },
+      "deepCutBackup": {
+        "label": "Kyrgyzstan"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -297,10 +401,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Kyrgyzstan" },
-            { "label": "Tajikistan" },
-            { "label": "Luxembourg" },
-            { "label": "Bangladesh" }
+            {
+              "label": "Kyrgyzstan"
+            },
+            {
+              "label": "Tajikistan"
+            },
+            {
+              "label": "Luxembourg"
+            },
+            {
+              "label": "Bangladesh"
+            }
           ]
         },
         {
@@ -308,9 +420,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Thailand" },
-            { "label": "Portugal" },
-            { "label": "Denmark" }
+            {
+              "label": "Thailand"
+            },
+            {
+              "label": "Portugal"
+            },
+            {
+              "label": "Denmark"
+            }
           ]
         },
         {
@@ -318,8 +436,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Germany" },
-            { "label": "Egypt" }
+            {
+              "label": "Germany"
+            },
+            {
+              "label": "Egypt"
+            }
           ]
         },
         {
@@ -327,9 +449,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "France" },
-            { "label": "Brazil" },
-            { "label": "Spain" }
+            {
+              "label": "France"
+            },
+            {
+              "label": "Brazil"
+            },
+            {
+              "label": "Spain"
+            }
           ]
         }
       ]
@@ -341,12 +469,18 @@
       "slug": "name-an-object-with-a-hinge",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Door", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Door",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Misericord",
         "note": "Medieval choir stall seat that hinges up for a discreet lean during long services."
       },
-      "deepCutBackup": { "label": "Clamshell phone" },
+      "deepCutBackup": {
+        "label": "Clamshell phone"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -378,10 +512,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Clamshell phone" },
-            { "label": "Spectacles" },
-            { "label": "Trapdoor" },
-            { "label": "Jewelry box" }
+            {
+              "label": "Clamshell phone"
+            },
+            {
+              "label": "Spectacles"
+            },
+            {
+              "label": "Trapdoor"
+            },
+            {
+              "label": "Jewelry box"
+            }
           ]
         },
         {
@@ -389,9 +531,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Laptop" },
-            { "label": "Suitcase" },
-            { "label": "Piano lid" }
+            {
+              "label": "Laptop"
+            },
+            {
+              "label": "Suitcase"
+            },
+            {
+              "label": "Piano lid"
+            }
           ]
         },
         {
@@ -399,8 +547,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Window" },
-            { "label": "Cabinet" }
+            {
+              "label": "Window"
+            },
+            {
+              "label": "Cabinet"
+            }
           ]
         },
         {
@@ -408,9 +560,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Door" },
-            { "label": "Gate" },
-            { "label": "Box" }
+            {
+              "label": "Door"
+            },
+            {
+              "label": "Gate"
+            },
+            {
+              "label": "Box"
+            }
           ]
         }
       ]
@@ -422,12 +580,18 @@
       "slug": "name-a-sport-or-event-scored-by-height-distance-or-accuracy-scoring-zones-or-closest-to-a-target",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Archery", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Archery",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Tejo",
         "note": "Colombian target sport: toss a metal disc at a clay board with an exploding mecha in the center."
       },
-      "deepCutBackup": { "label": "Petanque" },
+      "deepCutBackup": {
+        "label": "Petanque"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -459,10 +623,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Petanque" },
-            { "label": "Bocce" },
-            { "label": "Curling" },
-            { "label": "Javelin" }
+            {
+              "label": "Petanque"
+            },
+            {
+              "label": "Bocce"
+            },
+            {
+              "label": "Curling"
+            },
+            {
+              "label": "Javelin"
+            }
           ]
         },
         {
@@ -470,9 +642,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Pole vault" },
-            { "label": "Long jump" },
-            { "label": "Discus" }
+            {
+              "label": "Pole vault"
+            },
+            {
+              "label": "Long jump"
+            },
+            {
+              "label": "Discus"
+            }
           ]
         },
         {
@@ -480,8 +658,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Golf" },
-            { "label": "Darts" }
+            {
+              "label": "Golf"
+            },
+            {
+              "label": "Darts"
+            }
           ]
         },
         {
@@ -489,9 +671,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Archery" },
-            { "label": "High jump" },
-            { "label": "Bowling" }
+            {
+              "label": "Archery"
+            },
+            {
+              "label": "High jump"
+            },
+            {
+              "label": "Bowling"
+            }
           ]
         }
       ]
@@ -503,12 +691,18 @@
       "slug": "name-something-a-chat-app-lets-you-do-to-a-message-before-or-after-its-sent",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Delete", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Delete",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Write in Morse code",
         "note": "Niche chat input / formatting trick — far past delete/edit/react plankton."
       },
-      "deepCutBackup": { "label": "Schedule send" },
+      "deepCutBackup": {
+        "label": "Schedule send"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -540,10 +734,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Schedule send" },
-            { "label": "Disappearing message" },
-            { "label": "Star / bookmark" },
-            { "label": "Forward privately" }
+            {
+              "label": "Schedule send"
+            },
+            {
+              "label": "Disappearing message"
+            },
+            {
+              "label": "Star / bookmark"
+            },
+            {
+              "label": "Forward privately"
+            }
           ]
         },
         {
@@ -551,9 +753,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Pin" },
-            { "label": "Reply" },
-            { "label": "Encrypt" }
+            {
+              "label": "Pin"
+            },
+            {
+              "label": "Reply"
+            },
+            {
+              "label": "Encrypt"
+            }
           ]
         },
         {
@@ -561,8 +769,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Edit" },
-            { "label": "React" }
+            {
+              "label": "Edit"
+            },
+            {
+              "label": "React"
+            }
           ]
         },
         {
@@ -570,9 +782,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Delete" },
-            { "label": "Send" },
-            { "label": "Copy" }
+            {
+              "label": "Delete"
+            },
+            {
+              "label": "Send"
+            },
+            {
+              "label": "Copy"
+            }
           ]
         }
       ]

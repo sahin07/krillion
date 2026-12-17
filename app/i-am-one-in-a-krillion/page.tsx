@@ -133,6 +133,45 @@ export default function IAmOneInAKrillionPage() {
 
         <section>
           <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            Real gems that earned the line
+          </h2>
+          <p className="mt-3">
+            On recent Daily Dive sheets, One in a Krillion labels have included Egyptian Head Cone
+            (ritual headwear, not “hat”), Antigua and Barbuda (vowel-bookended country with Y
+            excluded), Rai Stone (Yap Island money discs), Conch pearl (naturally pink), and Maddux
+            (a niche baseball counting stat). Each one is valid for its prompt — and far from the
+            first word most players type.
+          </p>
+          <p className="mt-3 text-sm text-slate-400">
+            Browse dated sheets on{' '}
+            <Link
+              href="/krillion-answers-today"
+              className="font-semibold text-cyan-300 hover:underline"
+            >
+              Answers Today
+            </Link>{' '}
+            after you have played, or chase the line live in the{' '}
+            <Link href="/one-in-a-krillion" className="font-semibold text-cyan-300 hover:underline">
+              One in a Krillion
+            </Link>{' '}
+            mode.
+          </p>
+        </section>
+
+        <section>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            Brand line vs film gag
+          </h2>
+          <p className="mt-3">
+            Happy Feet Two popularized a krill saying “one in a krillion” as a joke about standing
+            out in a swarm. KrillionPro borrows that energy for rare-answer scoring — we are not
+            affiliated with the film, its studios, or any Happy Feet merchandise. On this site the
+            phrase means a curated top-tier hit, a catchphrase, and a playable mode name.
+          </p>
+        </section>
+
+        <section>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
             How to earn the line
           </h2>
           <ul className="mt-3 list-disc space-y-2 pl-5">

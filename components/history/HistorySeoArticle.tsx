@@ -222,15 +222,61 @@ export default function HistorySeoArticle() {
           />
         </section>
 
+        <section className="mt-12" aria-labelledby="era-heading">
+          <h3 id="era-heading" className={`${displayFont.className} text-2xl font-bold text-white`}>
+            How to think in eras (not headlines)
+          </h3>
+          <div className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
+            <p>
+              Textbook boards favor Rome, WWII, and a short list of presidents. History Krillion
+              rewards the next shelf: successor states, regional dynasties, and conflicts that
+              rarely headline pop quizzes. When a prompt names an era, brainstorm inside that
+              window first — a famous later figure will miss even if it “feels” historical.
+            </p>
+            <p>
+              Naming aliases matter. The bank often accepts common English exonyms and alternate
+              spellings (for example older romanizations), but not every nickname. Prefer the
+              standard chronicle label you would see in a serious atlas or encyclopedia entry.
+            </p>
+          </div>
+        </section>
+
+        <section className="mt-12" aria-labelledby="prompt-shapes-heading">
+          <h3
+            id="prompt-shapes-heading"
+            className={`${displayFont.className} text-2xl font-bold text-white`}
+          >
+            Annotated prompt shapes
+          </h3>
+          <ul className={`${bodyFont.className} mt-4 space-y-4 text-base leading-relaxed text-slate-300`}>
+            <li>
+              <strong className="text-amber-100">“Name an empire / dynasty”</strong> — skip the
+              first three classroom empires. Quiet polities and short-lived successor states dig
+              deeper when they are in the bank.
+            </li>
+            <li>
+              <strong className="text-amber-100">“Name a battle / siege”</strong> — tourist
+              battlegrounds sit shallow. Look for theater-specific clashes or campaigns with less
+              meme coverage.
+            </li>
+            <li>
+              <strong className="text-amber-100">“Name a person who lived before year X”</strong> —
+              famous rulers still count, but pre-threshold athletes, artisans, and regional leaders
+              often outrank the celebrity everyone types first.
+            </li>
+          </ul>
+        </section>
+
         <section className="mt-12" aria-labelledby="tips-heading">
           <h3 id="tips-heading" className={`${displayFont.className} text-2xl font-bold text-white`}>
             Tips for finding rare history answers
           </h3>
           <ul className={`${bodyFont.className} mt-4 list-disc space-y-2 pl-5 text-base text-slate-300`}>
             <li>Skip the first textbook name everyone knows.</li>
-            <li>Remember quieter empires, battles, and eras.</li>
-            <li>Use accepted English names and well-known aliases.</li>
-            <li>Make sure your answer actually fits the prompt.</li>
+            <li>Map the prompt to a region + century before naming a person or place.</li>
+            <li>Prefer quieter empires, battles, and eras over meme history.</li>
+            <li>Use accepted English names and well-known aliases — not invented titles.</li>
+            <li>Make sure your answer actually fits the era or geography filter.</li>
             <li>Protect your streak — consecutive hits add bonus points.</li>
           </ul>
         </section>

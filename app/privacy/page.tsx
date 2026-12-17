@@ -88,6 +88,22 @@ export default function PrivacyPage() {
               <li>To respond to support or privacy requests you send us</li>
             </ul>
 
+            <h2 className={`${displayFont.className} text-xl font-bold text-white`}>
+              What we do not do with your answers
+            </h2>
+            <p>
+              Submitting “flamingo” or “Maddux” on a Daily Dive prompt is not used to build a public
+              profile, sell advertising audiences, or invent live crowd-percentage rarity. Rarity
+              tiers come from curated banks written for each pack. Unrecognised guesses may be
+              reviewed later when we expand coverage — they are not streamed into a social feed.
+            </p>
+            <p>
+              Optional Answers Today and archive pages are editorial/index products on this site.
+              Playing a dive does not require visiting those pages, and clearing local storage on
+              your device does not delete our curated banks (those are site content, not your
+              personal data).
+            </p>
+
             <h2 className={`${displayFont.className} text-xl font-bold text-white`}>Contact messages</h2>
             <p>
               If you email us, we receive the address and message you send (and any details you

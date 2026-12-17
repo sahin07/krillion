@@ -8,6 +8,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Fizzy drinks, wearable tech, and East Asian deep cuts",
+    "paragraphs": [
+      "Dive #148 spans Selters mineral water, cities ending in O (including the surprising Tuxedo), a tongue vision wearable, Chinese nü’er hong wine, Himba otjize paste, garbology as a science field, and the old playground game prisoner’s base.",
+      "Coca-Cola, Chicago, earbuds, dumplings, shampoo, biology, and charades fill the shallow shelf. The East Asian food/drink and field-of-science prompts especially punish first-textbook answers.",
+      "If you came from a spoiler farm looking only for those two prompts, the full sheet shows how the same rarity ladder applies to soda, cities, wearables, cleaning rituals, and equipment-free games."
+    ]
+  },
   "prompts": [
     {
       "index": 1,

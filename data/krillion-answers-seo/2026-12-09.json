@@ -8,6 +8,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Winter sports, pasta shapes, and desert specialists",
+    "paragraphs": [
+      "Dive #147 is a classic everyday-object board with deep cuts hiding in plain sight: Yukigassen (snowball combat), Sardinian malloreddus pasta, the addax antelope, Iran’s Khaju Bridge, the mezzaluna blade, faint constellation Caelum, and ancient Egyptian Senet.",
+      "Skiing, spaghetti, camel, Golden Gate, knife, Orion, and Monopoly are the reflex shallow band. This dive teaches the same lesson seven times — name the category, then name what only specialists mention.",
+      "Use progressive hints when you stall: each gem sits one domain hop away from the tourist answer (winter sport → snow warfare; pasta → regional Sardinian; board game → antiquity)."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -16,12 +24,18 @@
       "slug": "name-a-winter-sport",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Skiing", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Skiing",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Yukigassen",
         "note": "Japanese organized snowball-fighting sport with flags and foam shields."
       },
-      "deepCutBackup": { "label": "Skijoring" },
+      "deepCutBackup": {
+        "label": "Skijoring"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -53,10 +67,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Skijoring" },
-            { "label": "Bandy" },
-            { "label": "Skeleton" },
-            { "label": "Luge" }
+            {
+              "label": "Skijoring"
+            },
+            {
+              "label": "Bandy"
+            },
+            {
+              "label": "Skeleton"
+            },
+            {
+              "label": "Luge"
+            }
           ]
         },
         {
@@ -64,9 +86,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Curling" },
-            { "label": "Biathlon" },
-            { "label": "Snowboarding" }
+            {
+              "label": "Curling"
+            },
+            {
+              "label": "Biathlon"
+            },
+            {
+              "label": "Snowboarding"
+            }
           ]
         },
         {
@@ -74,9 +102,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Ice hockey" },
-            { "label": "Figure skating" },
-            { "label": "Sledding" }
+            {
+              "label": "Ice hockey"
+            },
+            {
+              "label": "Figure skating"
+            },
+            {
+              "label": "Sledding"
+            }
           ]
         },
         {
@@ -84,9 +118,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Skiing" },
-            { "label": "Skating" },
-            { "label": "Hockey" }
+            {
+              "label": "Skiing"
+            },
+            {
+              "label": "Skating"
+            },
+            {
+              "label": "Hockey"
+            }
           ]
         }
       ]
@@ -98,12 +138,18 @@
       "slug": "name-a-type-of-pasta",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Spaghetti", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Spaghetti",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Malloreddus",
         "note": "Sardinian saffron gnocchetti — little striped shells."
       },
-      "deepCutBackup": { "label": "Trofie" },
+      "deepCutBackup": {
+        "label": "Trofie"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -135,9 +181,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Trofie" },
-            { "label": "Orecchiette" },
-            { "label": "Cavatelli" }
+            {
+              "label": "Trofie"
+            },
+            {
+              "label": "Orecchiette"
+            },
+            {
+              "label": "Cavatelli"
+            }
           ]
         },
         {
@@ -145,9 +197,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Farfalle" },
-            { "label": "Rigatoni" },
-            { "label": "Penne" }
+            {
+              "label": "Farfalle"
+            },
+            {
+              "label": "Rigatoni"
+            },
+            {
+              "label": "Penne"
+            }
           ]
         },
         {
@@ -155,16 +213,29 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Macaroni" },
-            { "label": "Fettuccine" },
-            { "label": "Lasagna" }
+            {
+              "label": "Macaroni"
+            },
+            {
+              "label": "Fettuccine"
+            },
+            {
+              "label": "Lasagna"
+            }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
           "count": 2,
-          "answers": [{ "label": "Spaghetti" }, { "label": "Noodles" }]
+          "answers": [
+            {
+              "label": "Spaghetti"
+            },
+            {
+              "label": "Noodles"
+            }
+          ]
         }
       ]
     },
@@ -175,12 +246,18 @@
       "slug": "name-a-desert-animal",
       "acceptedCount": 11,
       "gemCount": 1,
-      "commonTrap": { "label": "Camel", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Camel",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Addax",
         "note": "A spiral-horned antelope that can go years without drinking free water."
       },
-      "deepCutBackup": { "label": "Fennec fox" },
+      "deepCutBackup": {
+        "label": "Fennec fox"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -212,9 +289,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Fennec fox" },
-            { "label": "Jerboa" },
-            { "label": "Dromedary" }
+            {
+              "label": "Fennec fox"
+            },
+            {
+              "label": "Jerboa"
+            },
+            {
+              "label": "Dromedary"
+            }
           ]
         },
         {
@@ -222,22 +305,42 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Scorpion" },
-            { "label": "Rattlesnake" },
-            { "label": "Coyote" }
+            {
+              "label": "Scorpion"
+            },
+            {
+              "label": "Rattlesnake"
+            },
+            {
+              "label": "Coyote"
+            }
           ]
         },
         {
           "tier": "schooler",
           "points": 30,
           "count": 2,
-          "answers": [{ "label": "Lizard" }, { "label": "Snake" }]
+          "answers": [
+            {
+              "label": "Lizard"
+            },
+            {
+              "label": "Snake"
+            }
+          ]
         },
         {
           "tier": "plankton",
           "points": 10,
           "count": 2,
-          "answers": [{ "label": "Camel" }, { "label": "Cactus" }]
+          "answers": [
+            {
+              "label": "Camel"
+            },
+            {
+              "label": "Cactus"
+            }
+          ]
         }
       ]
     },
@@ -248,12 +351,18 @@
       "slug": "name-a-famous-bridge",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Golden Gate", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Golden Gate",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Khaju Bridge",
         "note": "Isfahan’s 17th-century bridge doubles as a dam and tea-house promenade."
       },
-      "deepCutBackup": { "label": "Ponte Vecchio" },
+      "deepCutBackup": {
+        "label": "Ponte Vecchio"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -285,9 +394,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Ponte Vecchio" },
-            { "label": "Charles Bridge" },
-            { "label": "Tower Bridge" }
+            {
+              "label": "Ponte Vecchio"
+            },
+            {
+              "label": "Charles Bridge"
+            },
+            {
+              "label": "Tower Bridge"
+            }
           ]
         },
         {
@@ -295,25 +410,44 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Brooklyn Bridge" },
-            { "label": "London Bridge" },
-            { "label": "Sydney Harbour Bridge" }
+            {
+              "label": "Brooklyn Bridge"
+            },
+            {
+              "label": "London Bridge"
+            },
+            {
+              "label": "Sydney Harbour Bridge"
+            }
           ]
         },
         {
           "tier": "schooler",
           "points": 30,
           "count": 2,
-          "answers": [{ "label": "Golden Gate Bridge" }, { "label": "Drawbridge" }]
+          "answers": [
+            {
+              "label": "Golden Gate Bridge"
+            },
+            {
+              "label": "Drawbridge"
+            }
+          ]
         },
         {
           "tier": "plankton",
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Golden Gate" },
-            { "label": "Bridge" },
-            { "label": "London" }
+            {
+              "label": "Golden Gate"
+            },
+            {
+              "label": "Bridge"
+            },
+            {
+              "label": "London"
+            }
           ]
         }
       ]
@@ -325,12 +459,18 @@
       "slug": "name-a-kitchen-tool",
       "acceptedCount": 11,
       "gemCount": 1,
-      "commonTrap": { "label": "Knife", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Knife",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Mezzaluna",
         "note": "Half-moon blade rocked to mince herbs without bruising them."
       },
-      "deepCutBackup": { "label": "Mandoline" },
+      "deepCutBackup": {
+        "label": "Mandoline"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -362,9 +502,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Mandoline" },
-            { "label": "Microplane" },
-            { "label": "Spider strainer" }
+            {
+              "label": "Mandoline"
+            },
+            {
+              "label": "Microplane"
+            },
+            {
+              "label": "Spider strainer"
+            }
           ]
         },
         {
@@ -372,22 +518,42 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Whisk" },
-            { "label": "Peeler" },
-            { "label": "Tongs" }
+            {
+              "label": "Whisk"
+            },
+            {
+              "label": "Peeler"
+            },
+            {
+              "label": "Tongs"
+            }
           ]
         },
         {
           "tier": "schooler",
           "points": 30,
           "count": 2,
-          "answers": [{ "label": "Spatula" }, { "label": "Spoon" }]
+          "answers": [
+            {
+              "label": "Spatula"
+            },
+            {
+              "label": "Spoon"
+            }
+          ]
         },
         {
           "tier": "plankton",
           "points": 10,
           "count": 2,
-          "answers": [{ "label": "Knife" }, { "label": "Fork" }]
+          "answers": [
+            {
+              "label": "Knife"
+            },
+            {
+              "label": "Fork"
+            }
+          ]
         }
       ]
     },
@@ -398,12 +564,18 @@
       "slug": "name-a-constellation",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Orion", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Orion",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Caelum",
         "note": "The Chisel — a faint southern constellation introduced in the 1750s."
       },
-      "deepCutBackup": { "label": "Corvus" },
+      "deepCutBackup": {
+        "label": "Corvus"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -435,9 +607,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Corvus" },
-            { "label": "Lyra" },
-            { "label": "Cassiopeia" }
+            {
+              "label": "Corvus"
+            },
+            {
+              "label": "Lyra"
+            },
+            {
+              "label": "Cassiopeia"
+            }
           ]
         },
         {
@@ -445,25 +623,44 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Ursa Major" },
-            { "label": "Scorpius" },
-            { "label": "Leo" }
+            {
+              "label": "Ursa Major"
+            },
+            {
+              "label": "Scorpius"
+            },
+            {
+              "label": "Leo"
+            }
           ]
         },
         {
           "tier": "schooler",
           "points": 30,
           "count": 2,
-          "answers": [{ "label": "Big Dipper" }, { "label": "Southern Cross" }]
+          "answers": [
+            {
+              "label": "Big Dipper"
+            },
+            {
+              "label": "Southern Cross"
+            }
+          ]
         },
         {
           "tier": "plankton",
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Orion" },
-            { "label": "Stars" },
-            { "label": "Dipper" }
+            {
+              "label": "Orion"
+            },
+            {
+              "label": "Stars"
+            },
+            {
+              "label": "Dipper"
+            }
           ]
         }
       ]
@@ -475,12 +672,18 @@
       "slug": "name-a-board-game",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Monopoly", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Monopoly",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Senet",
         "note": "Ancient Egyptian race game found in Tutankhamun’s tomb."
       },
-      "deepCutBackup": { "label": "Go" },
+      "deepCutBackup": {
+        "label": "Go"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -512,9 +715,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Go" },
-            { "label": "Catan" },
-            { "label": "Carcassonne" }
+            {
+              "label": "Go"
+            },
+            {
+              "label": "Catan"
+            },
+            {
+              "label": "Carcassonne"
+            }
           ]
         },
         {
@@ -522,9 +731,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Scrabble" },
-            { "label": "Chess" },
-            { "label": "Risk" }
+            {
+              "label": "Scrabble"
+            },
+            {
+              "label": "Chess"
+            },
+            {
+              "label": "Risk"
+            }
           ]
         },
         {
@@ -532,16 +747,29 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Checkers" },
-            { "label": "Clue" },
-            { "label": "Uno" }
+            {
+              "label": "Checkers"
+            },
+            {
+              "label": "Clue"
+            },
+            {
+              "label": "Uno"
+            }
           ]
         },
         {
           "tier": "plankton",
           "points": 10,
           "count": 2,
-          "answers": [{ "label": "Monopoly" }, { "label": "Cards" }]
+          "answers": [
+            {
+              "label": "Monopoly"
+            },
+            {
+              "label": "Cards"
+            }
+          ]
         }
       ]
     }

@@ -9,6 +9,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Ancient athletes, letter-scarce countries, and yellow blooms",
+    "paragraphs": [
+      "Dive #149 asks for pre-1 AD people (Arrhichion over Cleopatra), countries with J/Q/X/Z, built-in drains (piscina), many-limbed animals beyond octopus, bee queen-marking paint, a North Korean flagpole taller than 150 m, and a flower that can bloom yellow or white — including potato.",
+      "The board is constraint-heavy: letter filters, limb counts, height thresholds, and “colors don’t count” paint wording all eliminate clever near-misses.",
+      "Pink Floyd pistol shrimp and Kijong-dong Flagpole show how meme-adjacent or geopolitically specific labels can still be the 100-pt line when the bank is curated that way."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -17,12 +25,18 @@
       "slug": "name-a-person-who-lived-before-the-year-1-ad",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Cleopatra", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Cleopatra",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Arrhichion",
         "note": "Pankration champion who won an Olympic crown even after dying in the bout."
       },
-      "deepCutBackup": { "label": "Hypatia" },
+      "deepCutBackup": {
+        "label": "Hypatia"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -54,10 +68,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Hypatia" },
-            { "label": "Enheduanna" },
-            { "label": "Ashurbanipal" },
-            { "label": "Hannibal" }
+            {
+              "label": "Hypatia"
+            },
+            {
+              "label": "Enheduanna"
+            },
+            {
+              "label": "Ashurbanipal"
+            },
+            {
+              "label": "Hannibal"
+            }
           ]
         },
         {
@@ -65,9 +87,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Socrates" },
-            { "label": "Aristotle" },
-            { "label": "Alexander the Great" }
+            {
+              "label": "Socrates"
+            },
+            {
+              "label": "Aristotle"
+            },
+            {
+              "label": "Alexander the Great"
+            }
           ]
         },
         {
@@ -75,9 +103,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Julius Caesar" },
-            { "label": "Plato" },
-            { "label": "Homer" }
+            {
+              "label": "Julius Caesar"
+            },
+            {
+              "label": "Plato"
+            },
+            {
+              "label": "Homer"
+            }
           ]
         },
         {
@@ -85,9 +119,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Cleopatra" },
-            { "label": "Jesus" },
-            { "label": "Caesar" }
+            {
+              "label": "Cleopatra"
+            },
+            {
+              "label": "Jesus"
+            },
+            {
+              "label": "Caesar"
+            }
           ]
         }
       ]
@@ -99,12 +139,18 @@
       "slug": "name-a-country-with-a-j-q-x-or-z-in-its-name",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Japan", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Japan",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Tajikistan",
         "note": "Central Asian republic whose English name packs both a J and a Z."
       },
-      "deepCutBackup": { "label": "Mozambique" },
+      "deepCutBackup": {
+        "label": "Mozambique"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -136,10 +182,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Mozambique" },
-            { "label": "Azerbaijan" },
-            { "label": "Kazakhstan" },
-            { "label": "Uzbekistan" }
+            {
+              "label": "Mozambique"
+            },
+            {
+              "label": "Azerbaijan"
+            },
+            {
+              "label": "Kazakhstan"
+            },
+            {
+              "label": "Uzbekistan"
+            }
           ]
         },
         {
@@ -147,9 +201,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Mexico" },
-            { "label": "New Zealand" },
-            { "label": "Switzerland" }
+            {
+              "label": "Mexico"
+            },
+            {
+              "label": "New Zealand"
+            },
+            {
+              "label": "Switzerland"
+            }
           ]
         },
         {
@@ -157,8 +217,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Brazil" },
-            { "label": "Spain" }
+            {
+              "label": "Brazil"
+            },
+            {
+              "label": "Spain"
+            }
           ]
         },
         {
@@ -166,9 +230,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Japan" },
-            { "label": "China" },
-            { "label": "Egypt" }
+            {
+              "label": "Japan"
+            },
+            {
+              "label": "China"
+            },
+            {
+              "label": "Egypt"
+            }
           ]
         }
       ]
@@ -180,12 +250,18 @@
       "slug": "name-something-with-a-built-in-drain",
       "acceptedCount": 12,
       "gemCount": 1,
-      "commonTrap": { "label": "Sink", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Sink",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Piscina",
         "note": "In church architecture, a basin with a drain for disposing of sacred water."
       },
-      "deepCutBackup": { "label": "Bidet" },
+      "deepCutBackup": {
+        "label": "Bidet"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -217,9 +293,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Bidet" },
-            { "label": "Floor drain" },
-            { "label": "Urinal" }
+            {
+              "label": "Bidet"
+            },
+            {
+              "label": "Floor drain"
+            },
+            {
+              "label": "Urinal"
+            }
           ]
         },
         {
@@ -227,9 +309,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Shower" },
-            { "label": "Washing machine" },
-            { "label": "Dishwasher" }
+            {
+              "label": "Shower"
+            },
+            {
+              "label": "Washing machine"
+            },
+            {
+              "label": "Dishwasher"
+            }
           ]
         },
         {
@@ -237,8 +325,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Bathtub" },
-            { "label": "Toilet" }
+            {
+              "label": "Bathtub"
+            },
+            {
+              "label": "Toilet"
+            }
           ]
         },
         {
@@ -246,9 +338,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Sink" },
-            { "label": "Drain" },
-            { "label": "Pool" }
+            {
+              "label": "Sink"
+            },
+            {
+              "label": "Drain"
+            },
+            {
+              "label": "Pool"
+            }
           ]
         }
       ]
@@ -260,12 +358,18 @@
       "slug": "name-an-animal-with-at-least-8-arms-legs-or-tentacles-in-total",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Octopus", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Octopus",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Pink Floyd pistol shrimp",
         "note": "Snapping shrimp named for the band — small body, big asymmetric claw."
       },
-      "deepCutBackup": { "label": "Nautilus" },
+      "deepCutBackup": {
+        "label": "Nautilus"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -297,10 +401,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Nautilus" },
-            { "label": "Cuttlefish" },
-            { "label": "Horseshoe crab" },
-            { "label": "Centipede" }
+            {
+              "label": "Nautilus"
+            },
+            {
+              "label": "Cuttlefish"
+            },
+            {
+              "label": "Horseshoe crab"
+            },
+            {
+              "label": "Centipede"
+            }
           ]
         },
         {
@@ -308,9 +420,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Spider" },
-            { "label": "Scorpion" },
-            { "label": "Squid" }
+            {
+              "label": "Spider"
+            },
+            {
+              "label": "Scorpion"
+            },
+            {
+              "label": "Squid"
+            }
           ]
         },
         {
@@ -318,8 +436,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Crab" },
-            { "label": "Lobster" }
+            {
+              "label": "Crab"
+            },
+            {
+              "label": "Lobster"
+            }
           ]
         },
         {
@@ -327,9 +449,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Octopus" },
-            { "label": "Spider" },
-            { "label": "Ant" }
+            {
+              "label": "Octopus"
+            },
+            {
+              "label": "Spider"
+            },
+            {
+              "label": "Ant"
+            }
           ]
         }
       ]
@@ -341,12 +469,18 @@
       "slug": "name-a-type-of-paint-colors-dont-count",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Oil paint", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Oil paint",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Queen marking paint",
         "note": "Beekeepers dab this on a queen so she’s easy to spot in the hive."
       },
-      "deepCutBackup": { "label": "Tempera" },
+      "deepCutBackup": {
+        "label": "Tempera"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -378,10 +512,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Tempera" },
-            { "label": "Encaustic" },
-            { "label": "Gouache" },
-            { "label": "Casein" }
+            {
+              "label": "Tempera"
+            },
+            {
+              "label": "Encaustic"
+            },
+            {
+              "label": "Gouache"
+            },
+            {
+              "label": "Casein"
+            }
           ]
         },
         {
@@ -389,9 +531,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Watercolor" },
-            { "label": "Enamel" },
-            { "label": "Spray paint" }
+            {
+              "label": "Watercolor"
+            },
+            {
+              "label": "Enamel"
+            },
+            {
+              "label": "Spray paint"
+            }
           ]
         },
         {
@@ -399,8 +547,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Acrylic" },
-            { "label": "Latex" }
+            {
+              "label": "Acrylic"
+            },
+            {
+              "label": "Latex"
+            }
           ]
         },
         {
@@ -408,9 +560,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Oil paint" },
-            { "label": "House paint" },
-            { "label": "Paint" }
+            {
+              "label": "Oil paint"
+            },
+            {
+              "label": "House paint"
+            },
+            {
+              "label": "Paint"
+            }
           ]
         }
       ]
@@ -422,12 +580,18 @@
       "slug": "name-a-man-made-structure-over-150-metres-about-492-feet-tall",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Eiffel Tower", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Eiffel Tower",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Kijong-dong Flagpole",
         "note": "Propaganda village flagpole in the Korean DMZ — built to dwarf the South’s pole."
       },
-      "deepCutBackup": { "label": "CN Tower" },
+      "deepCutBackup": {
+        "label": "CN Tower"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -459,10 +623,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "CN Tower" },
-            { "label": "Tokyo Skytree" },
-            { "label": "Shanghai Tower" },
-            { "label": "Ostankino Tower" }
+            {
+              "label": "CN Tower"
+            },
+            {
+              "label": "Tokyo Skytree"
+            },
+            {
+              "label": "Shanghai Tower"
+            },
+            {
+              "label": "Ostankino Tower"
+            }
           ]
         },
         {
@@ -470,9 +642,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Burj Khalifa" },
-            { "label": "Empire State Building" },
-            { "label": "Space Needle" }
+            {
+              "label": "Burj Khalifa"
+            },
+            {
+              "label": "Empire State Building"
+            },
+            {
+              "label": "Space Needle"
+            }
           ]
         },
         {
@@ -480,8 +658,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Skyscraper" },
-            { "label": "Radio tower" }
+            {
+              "label": "Skyscraper"
+            },
+            {
+              "label": "Radio tower"
+            }
           ]
         },
         {
@@ -489,9 +671,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Eiffel Tower" },
-            { "label": "Statue of Liberty" },
-            { "label": "Tower" }
+            {
+              "label": "Eiffel Tower"
+            },
+            {
+              "label": "Statue of Liberty"
+            },
+            {
+              "label": "Tower"
+            }
           ]
         }
       ]
@@ -503,12 +691,18 @@
       "slug": "name-a-flower-that-naturally-blooms-yellow-or-white",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Daisy", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Daisy",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Potato",
         "note": "Potato plants flower in white or pale yellow before the tubers form."
       },
-      "deepCutBackup": { "label": "Narcissus" },
+      "deepCutBackup": {
+        "label": "Narcissus"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -540,10 +734,18 @@
           "points": 85,
           "count": 4,
           "answers": [
-            { "label": "Narcissus" },
-            { "label": "Primrose" },
-            { "label": "Jasmine" },
-            { "label": "Magnolia" }
+            {
+              "label": "Narcissus"
+            },
+            {
+              "label": "Primrose"
+            },
+            {
+              "label": "Jasmine"
+            },
+            {
+              "label": "Magnolia"
+            }
           ]
         },
         {
@@ -551,9 +753,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Daffodil" },
-            { "label": "Lily" },
-            { "label": "Chrysanthemum" }
+            {
+              "label": "Daffodil"
+            },
+            {
+              "label": "Lily"
+            },
+            {
+              "label": "Chrysanthemum"
+            }
           ]
         },
         {
@@ -561,8 +769,12 @@
           "points": 30,
           "count": 2,
           "answers": [
-            { "label": "Sunflower" },
-            { "label": "Tulip" }
+            {
+              "label": "Sunflower"
+            },
+            {
+              "label": "Tulip"
+            }
           ]
         },
         {
@@ -570,9 +782,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Daisy" },
-            { "label": "Rose" },
-            { "label": "Flower" }
+            {
+              "label": "Daisy"
+            },
+            {
+              "label": "Rose"
+            },
+            {
+              "label": "Flower"
+            }
           ]
         }
       ]

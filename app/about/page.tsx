@@ -85,6 +85,12 @@ export default function AboutPage() {
                 reference other franchises are fan-made trivia — not official products of those
                 trademark owners.
               </p>
+              <p className="mt-3">
+                The site exists because rare-answer play is more interesting than multiple-choice
+                trivia: two players can both be “right,” and the deeper one still feels like a find.
+                We ship playable boards first, then write human guides that explain the ladder —
+                not thin keyword pages that only exist for search.
+              </p>
             </section>
 
             <section>
@@ -98,7 +104,7 @@ export default function AboutPage() {
                 <Link href="/contact" className="text-cyan-300 hover:underline">
                   contact page
                 </Link>{' '}
-                — we review misses by hand when expanding packs.                 For the word itself, see{' '}
+                — we review misses by hand when expanding packs. For the word itself, see{' '}
                 <Link href="/what-is-a-krillion" className="text-cyan-300 hover:underline">
                   What is a Krillion?
                 </Link>
@@ -107,6 +113,24 @@ export default function AboutPage() {
                   Is Krillion AI?
                 </Link>
                 .
+              </p>
+            </section>
+
+            <section>
+              <h2 className={`${displayFont.className} text-xl font-bold text-white`}>
+                How rarity banks get curated
+              </h2>
+              <p className="mt-3">
+                For every prompt we seed a wide set of valid labels, then sort them by how likely a
+                typical player is to type them under time pressure. Household names and textbook
+                chapter titles land in Plankton or Too Clever. Regional, short-lived, technical, or
+                constraint-satisfying outliers move into Rare, Deep Cut, and One in a Krillion.
+              </p>
+              <p className="mt-3">
+                Banks are pack-specific: Animal Krillion does not reuse Daily Dive tiers, and a
+                letter-constrained country prompt is not scored like an open “name a country.” When
+                we expand a bank, we check aliases, trademark-safe wording on themed packs, and
+                whether a clever near-miss actually fits the prompt’s filters.
               </p>
             </section>
 

@@ -9,6 +9,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Alien cameos, pink pearls, and a Belgian border town",
+    "paragraphs": [
+      "Dive #155 mixes alien movies (Monty Python’s Life of Brian over Avatar), naturally pink things (conch pearl), B-towns (Baarle-Hertog), non-food shortenables (candle clock), one-word foods ending in I (charqui), artwork types (fore-edge painting), and sports stats (Maddux).",
+      "Avatar, flamingo, Berlin, candle, sushi, painting, and assists are the first-reflex shelf. Letter and “no food” constraints on the middle prompts wipe out many clever near-misses.",
+      "The sports-stat gem Maddux (a complete-game shutout under 100 pitches) shows how niche counting stats outrank generic assists and touchdowns."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -17,12 +25,18 @@
       "slug": "name-a-movie-with-aliens-in-it-1-000-imdb-votes",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Avatar", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Avatar",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Monty Python's Life of Brian",
         "note": "The comedy classic features alien abductors in a famously unexpected mid-film cameo."
       },
-      "deepCutBackup": { "label": "2036 Origin Unknown" },
+      "deepCutBackup": {
+        "label": "2036 Origin Unknown"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -54,9 +68,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "2036 Origin Unknown" },
-            { "label": "Alien from L.A." },
-            { "label": "Captive State" }
+            {
+              "label": "2036 Origin Unknown"
+            },
+            {
+              "label": "Alien from L.A."
+            },
+            {
+              "label": "Captive State"
+            }
           ]
         },
         {
@@ -64,9 +84,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "10 Cloverfield Lane" },
-            { "label": "Battleship" },
-            { "label": "District 9" }
+            {
+              "label": "10 Cloverfield Lane"
+            },
+            {
+              "label": "Battleship"
+            },
+            {
+              "label": "District 9"
+            }
           ]
         },
         {
@@ -74,9 +100,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "A Quiet Place" },
-            { "label": "Lilo & Stitch" },
-            { "label": "The Empire Strikes Back" }
+            {
+              "label": "A Quiet Place"
+            },
+            {
+              "label": "Lilo & Stitch"
+            },
+            {
+              "label": "The Empire Strikes Back"
+            }
           ]
         },
         {
@@ -84,8 +116,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Avatar" },
-            { "label": "Star Wars" }
+            {
+              "label": "Avatar"
+            },
+            {
+              "label": "Star Wars"
+            }
           ]
         }
       ]
@@ -97,12 +133,18 @@
       "slug": "name-something-thats-naturally-pink",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Flamingo", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Flamingo",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Conch pearl",
         "note": "A rare non-nacreous pearl from queen conch shells, often naturally pink."
       },
-      "deepCutBackup": { "label": "Abajo fleabane" },
+      "deepCutBackup": {
+        "label": "Abajo fleabane"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -134,9 +176,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Abajo fleabane" },
-            { "label": "Bedstraw hawk-moth" },
-            { "label": "Caribbean apple cactus" }
+            {
+              "label": "Abajo fleabane"
+            },
+            {
+              "label": "Bedstraw hawk-moth"
+            },
+            {
+              "label": "Caribbean apple cactus"
+            }
           ]
         },
         {
@@ -144,9 +192,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Agate" },
-            { "label": "Blobfish" },
-            { "label": "Feldspar" }
+            {
+              "label": "Agate"
+            },
+            {
+              "label": "Blobfish"
+            },
+            {
+              "label": "Feldspar"
+            }
           ]
         },
         {
@@ -154,9 +208,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Blush" },
-            { "label": "Cherry blossom" },
-            { "label": "Grapefruit" }
+            {
+              "label": "Blush"
+            },
+            {
+              "label": "Cherry blossom"
+            },
+            {
+              "label": "Grapefruit"
+            }
           ]
         },
         {
@@ -164,8 +224,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Flamingo" },
-            { "label": "Salmon" }
+            {
+              "label": "Flamingo"
+            },
+            {
+              "label": "Salmon"
+            }
           ]
         }
       ]
@@ -177,12 +241,18 @@
       "slug": "name-a-city-or-town-that-starts-with-b",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Berlin", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Berlin",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Baarle-Hertog",
         "note": "Belgian municipality famous for its border enclaves inside the Netherlands."
       },
-      "deepCutBackup": { "label": "B. B. D. Bagh" },
+      "deepCutBackup": {
+        "label": "B. B. D. Bagh"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -214,9 +284,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "B. B. D. Bagh" },
-            { "label": "Backeberg" },
-            { "label": "Bambali" }
+            {
+              "label": "B. B. D. Bagh"
+            },
+            {
+              "label": "Backeberg"
+            },
+            {
+              "label": "Bambali"
+            }
           ]
         },
         {
@@ -224,9 +300,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Baalbek" },
-            { "label": "Back Bay" },
-            { "label": "Boonville" }
+            {
+              "label": "Baalbek"
+            },
+            {
+              "label": "Back Bay"
+            },
+            {
+              "label": "Boonville"
+            }
           ]
         },
         {
@@ -234,9 +316,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Baltimore" },
-            { "label": "Brussels" },
-            { "label": "Buenos Aires" }
+            {
+              "label": "Baltimore"
+            },
+            {
+              "label": "Brussels"
+            },
+            {
+              "label": "Buenos Aires"
+            }
           ]
         },
         {
@@ -244,8 +332,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Bangkok" },
-            { "label": "Berlin" }
+            {
+              "label": "Bangkok"
+            },
+            {
+              "label": "Berlin"
+            }
           ]
         }
       ]
@@ -257,12 +349,18 @@
       "slug": "name-something-that-gets-shorter-as-you-use-it-up-no-food",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Candle", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Candle",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Candle clock",
         "note": "A marked candle used historically to measure time as it burns down."
       },
-      "deepCutBackup": { "label": "Abrasive cord" },
+      "deepCutBackup": {
+        "label": "Abrasive cord"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -294,9 +392,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Abrasive cord" },
-            { "label": "Borax cone" },
-            { "label": "Camphor tablet" }
+            {
+              "label": "Abrasive cord"
+            },
+            {
+              "label": "Borax cone"
+            },
+            {
+              "label": "Camphor tablet"
+            }
           ]
         },
         {
@@ -304,9 +408,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "3D printer filament" },
-            { "label": "Calendar pad" },
-            { "label": "Deadline" }
+            {
+              "label": "3D printer filament"
+            },
+            {
+              "label": "Calendar pad"
+            },
+            {
+              "label": "Deadline"
+            }
           ]
         },
         {
@@ -314,9 +424,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Chalk" },
-            { "label": "Deodorant" },
-            { "label": "Tape" }
+            {
+              "label": "Chalk"
+            },
+            {
+              "label": "Deodorant"
+            },
+            {
+              "label": "Tape"
+            }
           ]
         },
         {
@@ -324,8 +440,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Candle" },
-            { "label": "Pencil" }
+            {
+              "label": "Candle"
+            },
+            {
+              "label": "Pencil"
+            }
           ]
         }
       ]
@@ -337,12 +457,18 @@
       "slug": "name-a-one-word-food-or-drink-that-ends-in-i",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Sushi", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Sushi",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Charqui",
         "note": "Dried meat — the linguistic root behind English “jerky.”"
       },
-      "deepCutBackup": { "label": "Abbracci" },
+      "deepCutBackup": {
+        "label": "Abbracci"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -374,9 +500,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Abbracci" },
-            { "label": "Blinchiki" },
-            { "label": "Cherrytini" }
+            {
+              "label": "Abbracci"
+            },
+            {
+              "label": "Blinchiki"
+            },
+            {
+              "label": "Cherrytini"
+            }
           ]
         },
         {
@@ -384,9 +516,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Appletini" },
-            { "label": "Broccolini" },
-            { "label": "Enoki" }
+            {
+              "label": "Appletini"
+            },
+            {
+              "label": "Broccolini"
+            },
+            {
+              "label": "Enoki"
+            }
           ]
         },
         {
@@ -394,9 +532,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Biryani" },
-            { "label": "Fettuccini" },
-            { "label": "Rigatoni" }
+            {
+              "label": "Biryani"
+            },
+            {
+              "label": "Fettuccini"
+            },
+            {
+              "label": "Rigatoni"
+            }
           ]
         },
         {
@@ -404,8 +548,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Macaroni" },
-            { "label": "Sushi" }
+            {
+              "label": "Macaroni"
+            },
+            {
+              "label": "Sushi"
+            }
           ]
         }
       ]
@@ -417,12 +565,18 @@
       "slug": "name-a-type-of-artwork",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Painting", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Painting",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Fore-edge painting",
         "note": "A hidden painting on a book’s page edges, revealed when the pages are fanned."
       },
-      "deepCutBackup": { "label": "Action origami" },
+      "deepCutBackup": {
+        "label": "Action origami"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -454,9 +608,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "11 o'clock number" },
-            { "label": "Action origami" },
-            { "label": "Bottle art" }
+            {
+              "label": "11 o'clock number"
+            },
+            {
+              "label": "Action origami"
+            },
+            {
+              "label": "Bottle art"
+            }
           ]
         },
         {
@@ -464,9 +624,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Aboriginal art" },
-            { "label": "Brutalism" },
-            { "label": "Comic strip" }
+            {
+              "label": "Aboriginal art"
+            },
+            {
+              "label": "Brutalism"
+            },
+            {
+              "label": "Comic strip"
+            }
           ]
         },
         {
@@ -474,9 +640,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Acrylic painting" },
-            { "label": "Graffiti" },
-            { "label": "Pottery" }
+            {
+              "label": "Acrylic painting"
+            },
+            {
+              "label": "Graffiti"
+            },
+            {
+              "label": "Pottery"
+            }
           ]
         },
         {
@@ -484,8 +656,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Painting" },
-            { "label": "Sculpture" }
+            {
+              "label": "Painting"
+            },
+            {
+              "label": "Sculpture"
+            }
           ]
         }
       ]
@@ -497,12 +673,18 @@
       "slug": "name-a-player-statistic-in-soccer-basketball-cricket-baseball-rugby-or-american-football",
       "acceptedCount": 14,
       "gemCount": 1,
-      "commonTrap": { "label": "Assists", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Assists",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Maddux",
         "note": "Baseball slang for a complete-game shutout under 100 pitches, named after Greg Maddux."
       },
-      "deepCutBackup": { "label": "Clean sheet percentage" },
+      "deepCutBackup": {
+        "label": "Clean sheet percentage"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -534,9 +716,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "1,000-yard seasons" },
-            { "label": "Batting stance" },
-            { "label": "Clean sheet percentage" }
+            {
+              "label": "1,000-yard seasons"
+            },
+            {
+              "label": "Batting stance"
+            },
+            {
+              "label": "Clean sheet percentage"
+            }
           ]
         },
         {
@@ -544,9 +732,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Aerial duels won" },
-            { "label": "Days injured" },
-            { "label": "Fantasy points" }
+            {
+              "label": "Aerial duels won"
+            },
+            {
+              "label": "Days injured"
+            },
+            {
+              "label": "Fantasy points"
+            }
           ]
         },
         {
@@ -554,9 +748,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Batting average" },
-            { "label": "Receiving yards" },
-            { "label": "Three-pointers" }
+            {
+              "label": "Batting average"
+            },
+            {
+              "label": "Receiving yards"
+            },
+            {
+              "label": "Three-pointers"
+            }
           ]
         },
         {
@@ -564,8 +764,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Assists" },
-            { "label": "Touchdowns" }
+            {
+              "label": "Assists"
+            },
+            {
+              "label": "Touchdowns"
+            }
           ]
         }
       ]

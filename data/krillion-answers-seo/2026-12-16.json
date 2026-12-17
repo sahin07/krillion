@@ -9,6 +9,14 @@
     "tiersInPlay": 5,
     "promptCount": 7
   },
+  "dayBrief": {
+    "headline": "Ritual headgear, vowel countries, and Yap Island money",
+    "paragraphs": [
+      "Dive #154 spans Egyptian head cones, Antigua and Barbuda (vowel bookends with Y excluded), Yap rai stones, WWI trench fever, Final Fantasy VI fishing, Bell tetrahedral kite, and organized lightsaber duelling.",
+      "Hat, India, donut, common cold, Minecraft, balloon, and boxing are the plankton traps. Several gems are constraint puzzles: vowel countries, non-motorized flight, and one-on-one sport formats.",
+      "This dive is a clean teaching board for Too Clever vs deep hit — many answers feel smart (India, balloon) yet sit shallow next to Antigua and tetrahedral kites."
+    ]
+  },
   "prompts": [
     {
       "index": 1,
@@ -17,12 +25,18 @@
       "slug": "name-something-you-wear-on-your-head",
       "acceptedCount": 15,
       "gemCount": 1,
-      "commonTrap": { "label": "Hat", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Hat",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Egyptian Head Cone",
         "note": "Cone-shaped headwear shown in ancient Egyptian art, sometimes linked to ritual or scent."
       },
-      "deepCutBackup": { "label": "Jousting Helmet" },
+      "deepCutBackup": {
+        "label": "Jousting Helmet"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -54,9 +68,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Jousting Helmet" },
-            { "label": "Flowerpot Hat" },
-            { "label": "Nose Clip" }
+            {
+              "label": "Jousting Helmet"
+            },
+            {
+              "label": "Flowerpot Hat"
+            },
+            {
+              "label": "Nose Clip"
+            }
           ]
         },
         {
@@ -64,9 +84,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Beard Net" },
-            { "label": "Earrings" },
-            { "label": "Paper Crown" }
+            {
+              "label": "Beard Net"
+            },
+            {
+              "label": "Earrings"
+            },
+            {
+              "label": "Paper Crown"
+            }
           ]
         },
         {
@@ -74,9 +100,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Beret" },
-            { "label": "Glasses" },
-            { "label": "Wig" }
+            {
+              "label": "Beret"
+            },
+            {
+              "label": "Glasses"
+            },
+            {
+              "label": "Wig"
+            }
           ]
         },
         {
@@ -84,9 +116,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Cap" },
-            { "label": "Headband" },
-            { "label": "Hat" }
+            {
+              "label": "Cap"
+            },
+            {
+              "label": "Headband"
+            },
+            {
+              "label": "Hat"
+            }
           ]
         }
       ]
@@ -98,12 +136,18 @@
       "slug": "name-a-country-that-starts-and-ends-with-a-vowel-y-doesnt-count",
       "acceptedCount": 15,
       "gemCount": 1,
-      "commonTrap": { "label": "India", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "India",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Antigua and Barbuda",
         "note": "Caribbean island nation — starts with A, ends with A (Y doesn’t count)."
       },
-      "deepCutBackup": { "label": "Equatorial Guinea" },
+      "deepCutBackup": {
+        "label": "Equatorial Guinea"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -135,9 +179,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Equatorial Guinea" },
-            { "label": "Eritrea" },
-            { "label": "Eswatini" }
+            {
+              "label": "Equatorial Guinea"
+            },
+            {
+              "label": "Eritrea"
+            },
+            {
+              "label": "Eswatini"
+            }
           ]
         },
         {
@@ -145,9 +195,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Angola" },
-            { "label": "Uganda" },
-            { "label": "Ukraine" }
+            {
+              "label": "Angola"
+            },
+            {
+              "label": "Uganda"
+            },
+            {
+              "label": "Ukraine"
+            }
           ]
         },
         {
@@ -155,9 +211,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Austria" },
-            { "label": "Ethiopia" },
-            { "label": "Indonesia" }
+            {
+              "label": "Austria"
+            },
+            {
+              "label": "Ethiopia"
+            },
+            {
+              "label": "Indonesia"
+            }
           ]
         },
         {
@@ -165,9 +227,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "India" },
-            { "label": "Australia" },
-            { "label": "USA" }
+            {
+              "label": "India"
+            },
+            {
+              "label": "Australia"
+            },
+            {
+              "label": "USA"
+            }
           ]
         }
       ]
@@ -179,12 +247,18 @@
       "slug": "name-something-round-with-a-hole-through-the-middle",
       "acceptedCount": 15,
       "gemCount": 1,
-      "commonTrap": { "label": "Donut", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Donut",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Rai Stone",
         "note": "Giant Yap Island limestone discs used as traditional money, each with a center hole."
       },
-      "deepCutBackup": { "label": "Charm Bead" },
+      "deepCutBackup": {
+        "label": "Charm Bead"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -216,9 +290,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Charm Bead" },
-            { "label": "Float Tube" },
-            { "label": "HD DVD" }
+            {
+              "label": "Charm Bead"
+            },
+            {
+              "label": "Float Tube"
+            },
+            {
+              "label": "HD DVD"
+            }
           ]
         },
         {
@@ -226,9 +306,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Engagement Ring" },
-            { "label": "Lock Washer" },
-            { "label": "Hose" }
+            {
+              "label": "Engagement Ring"
+            },
+            {
+              "label": "Lock Washer"
+            },
+            {
+              "label": "Hose"
+            }
           ]
         },
         {
@@ -236,9 +322,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Cheerios" },
-            { "label": "Disc" },
-            { "label": "Pipe" }
+            {
+              "label": "Cheerios"
+            },
+            {
+              "label": "Disc"
+            },
+            {
+              "label": "Pipe"
+            }
           ]
         },
         {
@@ -246,9 +338,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Bagel" },
-            { "label": "Donut" },
-            { "label": "Tire" }
+            {
+              "label": "Bagel"
+            },
+            {
+              "label": "Donut"
+            },
+            {
+              "label": "Tire"
+            }
           ]
         }
       ]
@@ -260,12 +358,18 @@
       "slug": "name-an-illness-you-can-catch-from-another-person",
       "acceptedCount": 15,
       "gemCount": 1,
-      "commonTrap": { "label": "Common Cold", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Common Cold",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Trench Fever",
         "note": "A louse-borne illness famously associated with World War I trenches."
       },
-      "deepCutBackup": { "label": "Trachoma" },
+      "deepCutBackup": {
+        "label": "Trachoma"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -297,9 +401,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Roundworm" },
-            { "label": "Trachoma" },
-            { "label": "Boils" }
+            {
+              "label": "Roundworm"
+            },
+            {
+              "label": "Trachoma"
+            },
+            {
+              "label": "Boils"
+            }
           ]
         },
         {
@@ -307,9 +417,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Dysentery" },
-            { "label": "Head Lice" },
-            { "label": "Leprosy" }
+            {
+              "label": "Dysentery"
+            },
+            {
+              "label": "Head Lice"
+            },
+            {
+              "label": "Leprosy"
+            }
           ]
         },
         {
@@ -317,9 +433,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Chickenpox" },
-            { "label": "Pink Eye" },
-            { "label": "Plague" }
+            {
+              "label": "Chickenpox"
+            },
+            {
+              "label": "Pink Eye"
+            },
+            {
+              "label": "Plague"
+            }
           ]
         },
         {
@@ -327,9 +449,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Common Cold" },
-            { "label": "COVID-19" },
-            { "label": "Flu" }
+            {
+              "label": "Common Cold"
+            },
+            {
+              "label": "COVID-19"
+            },
+            {
+              "label": "Flu"
+            }
           ]
         }
       ]
@@ -341,12 +469,18 @@
       "slug": "name-a-video-game-where-you-can-fish",
       "acceptedCount": 15,
       "gemCount": 1,
-      "commonTrap": { "label": "Minecraft", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Minecraft",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Final Fantasy VI",
         "note": "The SNES JRPG includes fishing as a side activity."
       },
-      "deepCutBackup": { "label": "Graveyard Keeper 2" },
+      "deepCutBackup": {
+        "label": "Graveyard Keeper 2"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -378,9 +512,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Graveyard Keeper 2" },
-            { "label": "Abyss Angler" },
-            { "label": "Bubble Fish" }
+            {
+              "label": "Graveyard Keeper 2"
+            },
+            {
+              "label": "Abyss Angler"
+            },
+            {
+              "label": "Bubble Fish"
+            }
           ]
         },
         {
@@ -388,9 +528,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Big Catch" },
-            { "label": "Club Penguin" },
-            { "label": "Deep Fishing" }
+            {
+              "label": "Big Catch"
+            },
+            {
+              "label": "Club Penguin"
+            },
+            {
+              "label": "Deep Fishing"
+            }
           ]
         },
         {
@@ -398,9 +544,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Fortnite" },
-            { "label": "GTA VI" },
-            { "label": "The Sims" }
+            {
+              "label": "Fortnite"
+            },
+            {
+              "label": "GTA VI"
+            },
+            {
+              "label": "The Sims"
+            }
           ]
         },
         {
@@ -408,9 +560,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Stardew Valley" },
-            { "label": "Minecraft" },
-            { "label": "Animal Crossing: New Horizons" }
+            {
+              "label": "Stardew Valley"
+            },
+            {
+              "label": "Minecraft"
+            },
+            {
+              "label": "Animal Crossing: New Horizons"
+            }
           ]
         }
       ]
@@ -422,12 +580,18 @@
       "slug": "name-something-man-made-built-to-fly-or-float-in-the-air-excluding-motorized-vehicles-that-carry-people",
       "acceptedCount": 13,
       "gemCount": 1,
-      "commonTrap": { "label": "Balloon", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Balloon",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Tetrahedral Kite",
         "note": "Alexander Graham Bell’s cellular kite design built from tetrahedron cells."
       },
-      "deepCutBackup": { "label": "Bicopter" },
+      "deepCutBackup": {
+        "label": "Bicopter"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -459,9 +623,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "Bicopter" },
-            { "label": "Fake Snow" },
-            { "label": "Kup" }
+            {
+              "label": "Bicopter"
+            },
+            {
+              "label": "Fake Snow"
+            },
+            {
+              "label": "Kup"
+            }
           ]
         },
         {
@@ -469,9 +639,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Artificial Cloud" },
-            { "label": "Shuttlecock" },
-            { "label": "Windsock" }
+            {
+              "label": "Artificial Cloud"
+            },
+            {
+              "label": "Shuttlecock"
+            },
+            {
+              "label": "Windsock"
+            }
           ]
         },
         {
@@ -479,9 +655,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Blimp" },
-            { "label": "Glider" },
-            { "label": "Rocket" }
+            {
+              "label": "Blimp"
+            },
+            {
+              "label": "Glider"
+            },
+            {
+              "label": "Rocket"
+            }
           ]
         },
         {
@@ -489,8 +671,12 @@
           "points": 10,
           "count": 2,
           "answers": [
-            { "label": "Balloon" },
-            { "label": "Parachute" }
+            {
+              "label": "Balloon"
+            },
+            {
+              "label": "Parachute"
+            }
           ]
         }
       ]
@@ -502,12 +688,18 @@
       "slug": "name-a-sport-whose-main-competitive-format-is-one-on-one",
       "acceptedCount": 15,
       "gemCount": 1,
-      "commonTrap": { "label": "Boxing", "points": 10, "tier": "plankton" },
+      "commonTrap": {
+        "label": "Boxing",
+        "points": 10,
+        "tier": "plankton"
+      },
       "gem": {
         "label": "Lightsaber Duelling",
         "note": "Organized one-vs-one competitive formats using lightsaber props/rulesets."
       },
-      "deepCutBackup": { "label": "Para Judo" },
+      "deepCutBackup": {
+        "label": "Para Judo"
+      },
       "hints": [
         {
           "title": "Trap check & first letter",
@@ -539,9 +731,15 @@
           "points": 85,
           "count": 3,
           "answers": [
-            { "label": "2XKO" },
-            { "label": "Drone Combat" },
-            { "label": "Para Judo" }
+            {
+              "label": "2XKO"
+            },
+            {
+              "label": "Drone Combat"
+            },
+            {
+              "label": "Para Judo"
+            }
           ]
         },
         {
@@ -549,9 +747,15 @@
           "points": 60,
           "count": 3,
           "answers": [
-            { "label": "Dueling" },
-            { "label": "Marbles" },
-            { "label": "Snooker" }
+            {
+              "label": "Dueling"
+            },
+            {
+              "label": "Marbles"
+            },
+            {
+              "label": "Snooker"
+            }
           ]
         },
         {
@@ -559,9 +763,15 @@
           "points": 30,
           "count": 3,
           "answers": [
-            { "label": "Air Hockey" },
-            { "label": "Chess" },
-            { "label": "Darts" }
+            {
+              "label": "Air Hockey"
+            },
+            {
+              "label": "Chess"
+            },
+            {
+              "label": "Darts"
+            }
           ]
         },
         {
@@ -569,9 +779,15 @@
           "points": 10,
           "count": 3,
           "answers": [
-            { "label": "Boxing" },
-            { "label": "Tennis" },
-            { "label": "Wrestling" }
+            {
+              "label": "Boxing"
+            },
+            {
+              "label": "Tennis"
+            },
+            {
+              "label": "Wrestling"
+            }
           ]
         }
       ]

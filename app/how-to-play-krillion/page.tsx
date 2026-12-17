@@ -106,7 +106,11 @@ const FAQS = [
   },
   {
     q: 'Do you publish today’s answers?',
-    a: 'No. KrillionPro never dumps Daily Dive answers. See the Answers today guide for fair-play hints only.',
+    a: 'During a live UTC day we push fair-play hints on the Answers today guide. After you have played (or when you want a full sheet), the Answers Today index at /krillion-answers-today lists ranked labels for that dive. Play first if you still want a clean run.',
+  },
+  {
+    q: 'How is Daily Dive different from themed packs?',
+    a: 'Daily Dive is one shared UTC board (typically eight prompts, twenty seconds each) for everyone. Themed packs like History or Animal are play-anytime banks with their own prompts, timers, and sometimes renamed top tiers (e.g. Legend) — same rarity idea, different content.',
   },
 ] as const;
 
@@ -247,6 +251,41 @@ export default function HowToPlayKrillionPage() {
 
         <section>
           <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            Daily Dive vs themed packs
+          </h2>
+          <p className="mt-3">
+            <strong className="text-white">Daily Dive</strong> is the shared UTC board — same
+            prompts for everyone that calendar day, short per-prompt timers, ocean depth scoring.
+            <strong className="text-white"> Unlimited</strong> and{' '}
+            <strong className="text-white">themed packs</strong> (History, Animal, Sports, Science,
+            and more) are play-anytime: their banks do not rotate with the daily, timers can differ,
+            and top tiers may use pack names like Legend while still meaning “almost nobody finds
+            this.”
+          </p>
+          <p className="mt-3">
+            Practical rule: treat Daily Dive as the comparable social score; treat themed packs as
+            training in a domain where the plankton answers are different (tourist capitals in
+            Geography, chart-toppers in Music, zoo posters in Animal).
+          </p>
+        </section>
+
+        <section>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
+            One round, walked through
+          </h2>
+          <p className="mt-3">
+            Imagine the prompt is “Name a country that starts and ends with a vowel (Y doesn’t
+            count).” Clock starts. The first brain-hit is often India or Australia — valid, but
+            shallow (Plankton). A clever-feeling dodge that still fails a filter wastes the
+            seconds. A deeper pass brainstorms vowel-bookended names you rarely say aloud — then
+            Submit. The reveal shows your tier and points; depth ticks up only for rarer accepted
+            labels. That loop — read filters, discard the crowd, submit once — is every Krillion
+            round.
+          </p>
+        </section>
+
+        <section>
+          <h2 className={`${pixelFont.className} text-sm text-white sm:text-base`}>
             Modes to try
           </h2>
           <ul className="mt-3 list-disc space-y-2 pl-5">
@@ -282,7 +321,7 @@ export default function HowToPlayKrillionPage() {
               <Link href="/krillion-archive" className="font-semibold text-cyan-300 hover:underline">
                 Krillion Archive
               </Link>{' '}
-              — browse dates and questions (no answer spoilers)
+              — browse dates and questions (no answer spoilers on archive /q pages)
             </li>
           </ul>
         </section>
