@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-19",
-  "diveNumber": 157,
-  "updatedAt": "2026-12-19T06:00:00.000Z",
+  "date": "2026-12-18",
+  "diveNumber": 156,
+  "updatedAt": "2026-12-18T06:00:00.000Z",
   "source": "manual",
   "totals": {
     "answersIndexed": 84,
@@ -12,7 +12,7 @@
   "dayBrief": {
     "headline": "Diving horses, a literary ape, and two A’s on the map",
     "paragraphs": [
-      "Dive #157 mixes live-audience jobs (Diving horse rider over Actor), fictional primates (Sir Oran Haut-ton over Curious George), Subway/Chipotle/Starbucks add-ins (Kokuto), countries with exactly two A’s (Burkina Faso), handbag or jewelry brands (Joseff of Hollywood), book/comic TV (The Flying Nun), and four- or five-letter fruit (Abiu).",
+      "Dive #156 mixes live-audience jobs (Diving horse rider over Actor), fictional primates (Sir Oran Haut-ton over Curious George), Subway/Chipotle/Starbucks add-ins (Kokuto), countries with exactly two A’s (Burkina Faso), handbag or jewelry brands (Joseff of Hollywood), book/comic TV (The Flying Nun), and four- or five-letter fruit (Abiu).",
       "Actor, Curious George, Cream, Argentina, Chanel, Sherlock, and Grape are the first-reflex shelf. Letter counts, brand rules, and “no manga” wipe out many clever near-misses.",
       "The primate gem Sir Oran Haut-ton is Thomas Love Peacock’s orangutan in Melincourt — a literary deep cut far from Donkey Kong. Kokuto (Okinawan black sugar) sits the same way next to guacamole."
     ]
@@ -20,7 +20,7 @@
   "prompts": [
     {
       "index": 1,
-      "id": "d157-p1",
+      "id": "d156-p1",
       "prompt": "Name a job where you perform for a live audience",
       "slug": "name-a-job-where-you-perform-for-a-live-audience",
       "acceptedCount": 12,
@@ -100,7 +100,7 @@
     },
     {
       "index": 2,
-      "id": "d157-p2",
+      "id": "d156-p2",
       "prompt": "Name a fictional monkey, ape, or other non-human primate",
       "slug": "name-a-fictional-monkey-ape-or-other-non-human-primate",
       "acceptedCount": 12,
@@ -180,7 +180,7 @@
     },
     {
       "index": 3,
-      "id": "d157-p3",
+      "id": "d156-p3",
       "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
       "slug": "name-an-ingredient-you-can-add-to-a-subway-sandwich-chipotle-bowl-or-starbucks-drink",
       "acceptedCount": 12,
@@ -260,7 +260,7 @@
     },
     {
       "index": 4,
-      "id": "d157-p4",
+      "id": "d156-p4",
       "prompt": "Name a country with exactly two A’s in its name",
       "slug": "name-a-country-with-exactly-two-as-in-its-name",
       "acceptedCount": 12,
@@ -340,7 +340,7 @@
     },
     {
       "index": 5,
-      "id": "d157-p5",
+      "id": "d156-p5",
       "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
       "slug": "name-a-handbag-or-jewelry-brand-watches-dont-count-as-jewelry",
       "acceptedCount": 12,
@@ -420,7 +420,7 @@
     },
     {
       "index": 6,
-      "id": "d157-p6",
+      "id": "d156-p6",
       "prompt": "Name a TV show based on a book or comic (no manga)",
       "slug": "name-a-tv-show-based-on-a-book-or-comic-no-manga",
       "acceptedCount": 12,
@@ -500,7 +500,7 @@
     },
     {
       "index": 7,
-      "id": "d157-p7",
+      "id": "d156-p7",
       "prompt": "Name a fruit with a four- or five-letter name",
       "slug": "name-a-fruit-with-a-four-or-five-letter-name",
       "acceptedCount": 12,
@@ -581,11 +581,11 @@
   ],
   "seoFaqs": [
     {
-      "question": "What are the Krillion One in a Krillion answers for December 19, 2026?",
-      "answer": "Dive #157 gems are Diving horse rider, Sir Oran Haut-ton, Kokuto, Burkina Faso, Joseff of Hollywood, The Flying Nun, and Abiu."
+      "question": "What are the Krillion One in a Krillion answers for December 18, 2026?",
+      "answer": "Dive #156 gems are Diving horse rider, Sir Oran Haut-ton, Kokuto, Burkina Faso, Joseff of Hollywood, The Flying Nun, and Abiu."
     },
     {
-      "question": "What are today’s Krillion prompts for December 19, 2026?",
+      "question": "What are today’s Krillion prompts for December 18, 2026?",
       "answer": "A live-audience performance job; a fictional primate; a Subway/Chipotle/Starbucks add-in; a country with exactly two A’s; a handbag or jewelry brand (no watches); a TV show based on a book or comic (no manga); and a four- or five-letter fruit."
     },
     {
@@ -605,7 +605,7 @@
       "answer": "Abiu. Grape and pear are plankton."
     },
     {
-      "question": "What is the One in a Krillion book-or-comic TV show for Dive #157?",
+      "question": "What is the One in a Krillion book-or-comic TV show for Dive #156?",
       "answer": "The Flying Nun. Sherlock and The Walking Dead are plankton; manga adaptations are excluded."
     }
   ]
