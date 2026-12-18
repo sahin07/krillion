@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-19",
+  "diveNumber": 157,
+  "updatedAt": "2026-12-19T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 84,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Diving horses, a literary ape, and two A’s on the map",
+    "paragraphs": [
+      "Dive #157 mixes live-audience jobs (Diving horse rider over Actor), fictional primates (Sir Oran Haut-ton over Curious George), Subway/Chipotle/Starbucks add-ins (Kokuto), countries with exactly two A’s (Burkina Faso), handbag or jewelry brands (Joseff of Hollywood), book/comic TV (The Flying Nun), and four- or five-letter fruit (Abiu).",
+      "Actor, Curious George, Cream, Argentina, Chanel, Sherlock, and Grape are the first-reflex shelf. Letter counts, brand rules, and “no manga” wipe out many clever near-misses.",
+      "The primate gem Sir Oran Haut-ton is Thomas Love Peacock’s orangutan in Melincourt — a literary deep cut far from Donkey Kong. Kokuto (Okinawan black sugar) sits the same way next to guacamole."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d157-p1",
+      "prompt": "Name a job where you perform for a live audience",
+      "slug": "name-a-job-where-you-perform-for-a-live-audience",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Actor", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Diving horse rider",
+        "note": "The Atlantic City boardwalk act where a rider and horse dove from a high platform into a pool."
+      },
+      "deepCutBackup": { "label": "Acrobatic dunker" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Actor / Musician plankton. Featured 100-pt starts with “D”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · historic boardwalk horse-diving act."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Diving ····· ·····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Diving horse rider",
+              "note": "The Atlantic City boardwalk act where a rider and horse dove from a high platform into a pool."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Acrobatic dunker" },
+            { "label": "Bolerista" },
+            { "label": "Freestyle skier" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Acting instructor" },
+            { "label": "Cabaret performer" },
+            { "label": "Esports player" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Acrobat" },
+            { "label": "Basketball player" },
+            { "label": "Opera singer" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Actor" },
+            { "label": "Musician" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d157-p2",
+      "prompt": "Name a fictional monkey, ape, or other non-human primate",
+      "slug": "name-a-fictional-monkey-ape-or-other-non-human-primate",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Curious George", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Sir Oran Haut-ton",
+        "note": "The civilized orangutan in Thomas Love Peacock’s 1817 novel Melincourt."
+      },
+      "deepCutBackup": { "label": "Abomasnow" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Curious George / Donkey Kong plankton. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · Regency novel orangutan with a title."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Sir Oran ········."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Sir Oran Haut-ton",
+              "note": "The civilized orangutan in Thomas Love Peacock’s 1817 novel Melincourt."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Abomasnow" },
+            { "label": "Buttons" },
+            { "label": "Fernando" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Arachnachimp" },
+            { "label": "Beast Titan" },
+            { "label": "Cornelius" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Boots" },
+            { "label": "King Louie" },
+            { "label": "Mojo Jojo" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Curious George" },
+            { "label": "Donkey Kong" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d157-p3",
+      "prompt": "Name an ingredient you can add to a Subway sandwich, Chipotle bowl, or Starbucks drink",
+      "slug": "name-an-ingredient-you-can-add-to-a-subway-sandwich-chipotle-bowl-or-starbucks-drink",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Cream", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Kokuto",
+        "note": "Okinawan black sugar — a regional sweetener that can appear as a specialty add-in."
+      },
+      "deepCutBackup": { "label": "Almond syrup" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Cream / Guacamole plankton. Featured 100-pt starts with “K”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Okinawan black sugar."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "K····o — dark cane sugar, not guacamole."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Kokuto",
+              "note": "Okinawan black sugar — a regional sweetener that can appear as a specialty add-in."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Almond syrup" },
+            { "label": "Chile mocha powder" },
+            { "label": "Fat-free honey mustard" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Adobo ranch" },
+            { "label": "Capicola" },
+            { "label": "Ghost pepper bread" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "American cheese" },
+            { "label": "Barbecue sauce" },
+            { "label": "Meatballs" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Cream" },
+            { "label": "Guacamole" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d157-p4",
+      "prompt": "Name a country with exactly two A’s in its name",
+      "slug": "name-a-country-with-exactly-two-as-in-its-name",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Argentina", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Burkina Faso",
+        "note": "West African country whose name carries exactly two A’s — one in each word."
+      },
+      "deepCutBackup": { "label": "Guinea-Bissau" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Exactly two A’s. Skip Argentina / Japan plankton. Featured 100-pt starts with “B”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Sahel country formerly called Upper Volta."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Burkina ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Burkina Faso",
+              "note": "West African country whose name carries exactly two A’s — one in each word."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Guinea-Bissau" },
+            { "label": "North Macedonia" },
+            { "label": "San Marino" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Bulgaria" },
+            { "label": "Cambodia" },
+            { "label": "Samoa" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Austria" },
+            { "label": "Ghana" },
+            { "label": "Qatar" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Argentina" },
+            { "label": "Japan" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d157-p5",
+      "prompt": "Name a handbag or jewelry brand (watches don’t count as jewelry)",
+      "slug": "name-a-handbag-or-jewelry-brand-watches-dont-count-as-jewelry",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Chanel", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Joseff of Hollywood",
+        "note": "Vintage costume-jewelry house that dressed classic Hollywood films."
+      },
+      "deepCutBackup": { "label": "Adina Reyter" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Watches don’t count. Skip Chanel / Louis Vuitton plankton. Featured 100-pt starts with “J”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · Hollywood costume-jewelry house."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Joseff of ··········."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Joseff of Hollywood",
+              "note": "Vintage costume-jewelry house that dressed classic Hollywood films."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "1.2.3 Paris" },
+            { "label": "Adina Reyter" },
+            { "label": "Bouissou" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "3.1 Phillip Lim" },
+            { "label": "Anya Hindmarch" },
+            { "label": "Ben Bridge Jeweler" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Burberry" },
+            { "label": "Claire's" },
+            { "label": "Pandora" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Chanel" },
+            { "label": "Louis Vuitton" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d157-p6",
+      "prompt": "Name a TV show based on a book or comic (no manga)",
+      "slug": "name-a-tv-show-based-on-a-book-or-comic-no-manga",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Sherlock", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "The Flying Nun",
+        "note": "1960s sitcom adapted from Tere Ríos’s novel The Fifteenth Pelican — not a comic-book smash."
+      },
+      "deepCutBackup": { "label": "101 Marriages" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "No manga. Skip Sherlock / The Walking Dead plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · 1960s sitcom from a short novel about a convent."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "The Flying ···."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "The Flying Nun",
+              "note": "1960s sitcom adapted from Tere Ríos’s novel The Fifteenth Pelican — not a comic-book smash."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "101 Marriages" },
+            { "label": "7th Time Loop" },
+            { "label": "A Girl Like Me" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "3 Body Problem" },
+            { "label": "Anne with an E" },
+            { "label": "Black Bird" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "A Series of Unfortunate Events" },
+            { "label": "Curious George" },
+            { "label": "Jack Ryan" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Sherlock" },
+            { "label": "The Walking Dead" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d157-p7",
+      "prompt": "Name a fruit with a four- or five-letter name",
+      "slug": "name-a-fruit-with-a-four-or-five-letter-name",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Grape", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Abiu",
+        "note": "Amazonian yellow fruit (Pouteria caimito) with a four-letter name."
+      },
+      "deepCutBackup": { "label": "Balba" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Four or five letters only. Skip Grape / Pear plankton. Featured 100-pt starts with “A”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Amazonian fruit, four letters."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "A··u — Pouteria caimito."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Abiu",
+              "note": "Amazonian yellow fruit (Pouteria caimito) with a four-letter name."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Ayten" },
+            { "label": "Balba" },
+            { "label": "Cubeb" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Acorn" },
+            { "label": "Coco" },
+            { "label": "Imli" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Guava" },
+            { "label": "Lime" },
+            { "label": "Olive" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Grape" },
+            { "label": "Pear" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 19, 2026?",
+      "answer": "Dive #157 gems are Diving horse rider, Sir Oran Haut-ton, Kokuto, Burkina Faso, Joseff of Hollywood, The Flying Nun, and Abiu."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 19, 2026?",
+      "answer": "A live-audience performance job; a fictional primate; a Subway/Chipotle/Starbucks add-in; a country with exactly two A’s; a handbag or jewelry brand (no watches); a TV show based on a book or comic (no manga); and a four- or five-letter fruit."
+    },
+    {
+      "question": "What is the One in a Krillion live-audience job today?",
+      "answer": "Diving horse rider. Actor and musician are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion fictional primate?",
+      "answer": "Sir Oran Haut-ton from Peacock’s Melincourt. Curious George and Donkey Kong are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion two-A country today?",
+      "answer": "Burkina Faso. Argentina and Japan are common shallow hits that also have two A’s."
+    },
+    {
+      "question": "What is the One in a Krillion four- or five-letter fruit?",
+      "answer": "Abiu. Grape and pear are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion book-or-comic TV show for Dive #157?",
+      "answer": "The Flying Nun. Sherlock and The Walking Dead are plankton; manga adaptations are excluded."
+    }
+  ]
+}
