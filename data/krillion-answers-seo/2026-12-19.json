@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-19",
+  "diveNumber": 157,
+  "updatedAt": "2026-12-19T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 84,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Talking drums, farthing keys, and a DiCaprio deep cut",
+    "paragraphs": [
+      "Dive #157 mixes squeeze-to-use objects (Talking drum over Ketchup), calculator buttons (Farthing key), ink users (Gyotaku), food salt or sugar (Asin tibuok), small non-island countries (Benin), two-syllable animal names (Turnspit), and a film starring DiCaprio, Pitt, Hanks, Hathaway, Jolie, or Stone (Mazes and Monsters).",
+      "Ketchup, Divide, Printer, Table salt, Monaco, Giraffe, and Inception are the first-reflex shelf. Letter counts, island-nation exclusions, and the named-star list wipe out many clever near-misses.",
+      "Gyotaku (Japanese fish printing) and Asin tibuok (Bohol pyramid salt) sit far from printer and table salt. Mazes and Monsters is an early Tom Hanks TV movie — not Inception."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d157-p1",
+      "prompt": "Name something you squeeze to use",
+      "slug": "name-something-you-squeeze-to-use",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Ketchup", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Talking drum",
+        "note": "West African hourglass drum whose pitch changes when the player squeezes the tension cords."
+      },
+      "deepCutBackup": { "label": "Activator gun" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Ketchup / Lemon plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · hourglass drum pitched by squeezing the cords."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Talking ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Talking drum",
+              "note": "West African hourglass drum whose pitch changes when the player squeezes the tension cords."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "2-stroke oil" },
+            { "label": "Activator gun" },
+            { "label": "Bib clip" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Accordion" },
+            { "label": "Bulb pump" },
+            { "label": "Eczema cream" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "BBQ sauce" },
+            { "label": "Dish soap" },
+            { "label": "Moisturizer" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Ketchup" },
+            { "label": "Lemon" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d157-p2",
+      "prompt": "Name a button on a calculator",
+      "slug": "name-a-button-on-a-calculator",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Divide", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Farthing key",
+        "note": "A pre-decimal British calculator key for farthings — quarter-pennies no longer in circulation."
+      },
+      "deepCutBackup": { "label": "Accumulate" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Divide / Percent plankton. Featured 100-pt starts with “F”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · old sterling currency key, not a digit."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Farthing ···."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Farthing key",
+              "note": "A pre-decimal British calculator key for farthings — quarter-pennies no longer in circulation."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "24 game" },
+            { "label": "Accumulate" },
+            { "label": "Breakeven" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "00" },
+            { "label": "Binary" },
+            { "label": "Distribution" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "All clear" },
+            { "label": "Decimal point" },
+            { "label": "Tangent" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Divide" },
+            { "label": "Percent" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d157-p3",
+      "prompt": "Name something that uses ink",
+      "slug": "name-something-that-uses-ink",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Printer", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Gyotaku",
+        "note": "Japanese fish printing — ink or pigment is applied to a fish and pressed onto paper or cloth."
+      },
+      "deepCutBackup": { "label": "Absorbent coloring tool" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Printer / Tattoo plankton. Featured 100-pt starts with “G”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Japanese fish-print art."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "G·····u — inked fish on paper."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Gyotaku",
+              "note": "Japanese fish printing — ink or pigment is applied to a fish and pressed onto paper or cloth."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Absorbent coloring tool" },
+            { "label": "Ballpoint pen knife" },
+            { "label": "Check printing" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Address stamp" },
+            { "label": "Cuttlefish" },
+            { "label": "Hand stamp" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Calligraphy" },
+            { "label": "Ink cartridge" },
+            { "label": "Marker" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Printer" },
+            { "label": "Tattoo" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d157-p4",
+      "prompt": "Name a type of salt or sugar used in food",
+      "slug": "name-a-type-of-salt-or-sugar-used-in-food",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Table salt", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Asin tibuok",
+        "note": "Traditional Bohol pyramid salt, filtered from coconut husks and hardened into a mound."
+      },
+      "deepCutBackup": { "label": "3-Fucosyllactose" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Table salt / Granulated sugar plankton. Featured 100-pt starts with “A”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Bohol artisanal salt mound."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Asin ······."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Asin tibuok",
+              "note": "Traditional Bohol pyramid salt, filtered from coconut husks and hardened into a mound."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "3-Fucosyllactose" },
+            { "label": "Aluminum nicotinate" },
+            { "label": "Coffee crystals" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Bacon salt" },
+            { "label": "Coarse sugar" },
+            { "label": "Galactose" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Cane sugar" },
+            { "label": "Garlic salt" },
+            { "label": "Iodized salt" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Granulated sugar" },
+            { "label": "Table salt" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d157-p5",
+      "prompt": "Name a country with under 20 million people that isn’t an island nation",
+      "slug": "name-a-country-with-under-20-million-people-that-isnt-an-island-nation",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Monaco", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Benin",
+        "note": "West African mainland country with a population under 20 million — not an island nation."
+      },
+      "deepCutBackup": { "label": "Equatorial Guinea" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Not an island. Skip Monaco / Sweden plankton. Featured 100-pt starts with “B”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · West African mainland country, five letters."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "B···n — former Dahomey."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Benin",
+              "note": "West African mainland country with a population under 20 million — not an island nation."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Equatorial Guinea" },
+            { "label": "Liberia" },
+            { "label": "Sierra Leone" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Azerbaijan" },
+            { "label": "Bolivia" },
+            { "label": "Ecuador" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Greece" },
+            { "label": "Latvia" },
+            { "label": "Uruguay" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Monaco" },
+            { "label": "Sweden" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d157-p6",
+      "prompt": "Name an animal with a two-syllable name",
+      "slug": "name-an-animal-with-a-two-syllable-name",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Giraffe", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Turnspit",
+        "note": "A short-legged dog breed historically used to turn roasting spits — two syllables."
+      },
+      "deepCutBackup": { "label": "Aardwolf" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Two syllables only. Skip Giraffe / Penguin plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · historic kitchen dog breed."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "T······t — spit-turning dog."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Turnspit",
+              "note": "A short-legged dog breed historically used to turn roasting spits — two syllables."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Aardwolf" },
+            { "label": "Bagworm" },
+            { "label": "Clubshell" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Angler" },
+            { "label": "Blobfish" },
+            { "label": "Dachshund" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Beaver" },
+            { "label": "Meerkat" },
+            { "label": "Raccoon" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Giraffe" },
+            { "label": "Penguin" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d157-p7",
+      "prompt": "Name a movie starring Leonardo DiCaprio, Brad Pitt, Tom Hanks, Anne Hathaway, Angelina Jolie, or Emma Stone",
+      "slug": "name-a-movie-starring-leonardo-dicaprio-brad-pitt-tom-hanks-anne-hathaway-angelina-jolie-or-emma-stone",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Inception", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Mazes and Monsters",
+        "note": "1982 TV movie with an early Tom Hanks role, loosely inspired by the Dungeons & Dragons panic."
+      },
+      "deepCutBackup": { "label": "A Hologram for the King" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Stay on the named stars. Skip Inception / Mr. & Mrs. Smith plankton. Featured 100-pt starts with “M”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · early Tom Hanks TV movie about a campus RPG scare."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Mazes and ········."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Mazes and Monsters",
+              "note": "1982 TV movie with an early Tom Hanks role, loosely inspired by the Dungeons & Dragons panic."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "A Hologram for the King" },
+            { "label": "Celebrity" },
+            { "label": "Happy Together" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "A League of Their Own" },
+            { "label": "Finch" },
+            { "label": "Girl, Interrupted" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Captain Phillips" },
+            { "label": "Moneyball" },
+            { "label": "Philadelphia" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Inception" },
+            { "label": "Mr. & Mrs. Smith" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 19, 2026?",
+      "answer": "Dive #157 gems are Talking drum, Farthing key, Gyotaku, Asin tibuok, Benin, Turnspit, and Mazes and Monsters."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 19, 2026?",
+      "answer": "Something you squeeze to use; a calculator button; something that uses ink; a food salt or sugar; a country under 20 million people that isn’t an island; a two-syllable animal name; and a movie starring DiCaprio, Pitt, Hanks, Hathaway, Jolie, or Stone."
+    },
+    {
+      "question": "What is the One in a Krillion squeeze-to-use answer?",
+      "answer": "Talking drum. Ketchup and lemon are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion calculator button today?",
+      "answer": "Farthing key. Divide and percent are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion ink answer?",
+      "answer": "Gyotaku — Japanese fish printing. Printer and tattoo are shallow hits."
+    },
+    {
+      "question": "What is the One in a Krillion small non-island country?",
+      "answer": "Benin. Monaco and Sweden are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion movie for Dive #157?",
+      "answer": "Mazes and Monsters (early Tom Hanks). Inception and Mr. & Mrs. Smith are plankton."
+    }
+  ]
+}
