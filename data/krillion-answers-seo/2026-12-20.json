@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-20",
+  "diveNumber": 158,
+  "updatedAt": "2026-12-20T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 91,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Christmas carp, Ha! Ha! towns, and a shuttle tank",
+    "paragraphs": [
+      "Dive #158 mixes seafood dishes (Christmas Carp over Crab Cake), green-icon apps (Ecosia), sports with a ball smaller than a soccer ball (Elephant Polo), Canada/Australia/NZ towns (Saint-Louis-du-Ha! Ha!), single-use throwaways (Space Shuttle External Tank), vowel-starting languages (Ubykh), and Google/Microsoft/Adobe products (ActiMates Barney).",
+      "Sushi, Spotify, Tennis, Sydney, Paper Plate, English, and Gmail are the first-reflex shelf. Country lists, ball-size rules, and brand filters wipe out many clever near-misses.",
+      "Ubykh is an extinct Northwest Caucasian language; ActiMates Barney was a Microsoft interactive toy — both sit far from Arabic and Photoshop."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d158-p1",
+      "prompt": "Name a seafood dish",
+      "slug": "name-a-seafood-dish",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Crab Cake", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Christmas Carp",
+        "note": "Central European Christmas Eve carp — a holiday seafood dish far from sushi or fish and chips."
+      },
+      "deepCutBackup": { "label": "Grinch Roll" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Crab Cake / Sushi / Fish and Chips plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Central European Christmas Eve fish."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Christmas ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Christmas Carp",
+              "note": "Central European Christmas Eve carp — a holiday seafood dish far from sushi or fish and chips."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Grinch Roll" },
+            { "label": "Hoisin Salmon" },
+            { "label": "Cajun Squid" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Baked Shrimp" },
+            { "label": "Gambas" },
+            { "label": "Octopus Stew" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Caviar" },
+            { "label": "Nigiri" },
+            { "label": "Paella" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Crab Cake" },
+            { "label": "Sushi" },
+            { "label": "Fish and Chips" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d158-p2",
+      "prompt": "Name an app with green in its icon",
+      "slug": "name-an-app-with-green-in-its-icon",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Spotify", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Ecosia",
+        "note": "The tree-planting search engine whose icon is a green tree mark."
+      },
+      "deepCutBackup": { "label": "Arcade Hunter" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Avoid Spotify / WhatsApp / Messages plankton. Featured 100-pt starts with “E”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · search app with a green tree icon."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "E··s·a — plant trees, not playlists."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Ecosia",
+              "note": "The tree-planting search engine whose icon is a green tree mark."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Airports" },
+            { "label": "Arcade Hunter" },
+            { "label": "GeoGo" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Asda" },
+            { "label": "Calculator" },
+            { "label": "Google Pay" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Duolingo" },
+            { "label": "Chess.com" },
+            { "label": "Gmail" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Spotify" },
+            { "label": "WhatsApp" },
+            { "label": "Messages" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d158-p3",
+      "prompt": "Name a sport played with a ball smaller than a soccer ball",
+      "slug": "name-a-sport-played-with-a-ball-smaller-than-a-soccer-ball",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Tennis", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Elephant Polo",
+        "note": "Polo played on elephants — the ball is still smaller than a soccer ball."
+      },
+      "deepCutBackup": { "label": "Fuzzball" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Ball must be smaller than a soccer ball. Skip Baseball / Golf / Tennis plankton. Featured 100-pt starts with “E”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · polo played from elephant-back."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Elephant ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Elephant Polo",
+              "note": "Polo played on elephants — the ball is still smaller than a soccer ball."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Ball Throw" },
+            { "label": "Fuzzball" },
+            { "label": "Roll Ball" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Padel" },
+            { "label": "Street Hockey" },
+            { "label": "Water Polo" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Lacrosse" },
+            { "label": "Pool" },
+            { "label": "Cricket" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Baseball" },
+            { "label": "Golf" },
+            { "label": "Tennis" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d158-p4",
+      "prompt": "Name a city or town in Canada, Australia, or New Zealand",
+      "slug": "name-a-city-or-town-in-canada-australia-or-new-zealand",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Sydney", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Saint-Louis-du-Ha! Ha!",
+        "note": "Quebec municipality famous for the double “Ha!” in its name."
+      },
+      "deepCutBackup": { "label": "Godmanchester" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Stay in Canada, Australia, or NZ. Skip Sydney / Toronto / Melbourne plankton. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "Hyphenated Quebec town with two “Ha!”s."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Saint-Louis-du-··! ··!"
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Saint-Louis-du-Ha! Ha!",
+              "note": "Quebec municipality famous for the double “Ha!” in its name."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Godmanchester" },
+            { "label": "Bright" },
+            { "label": "Walsh" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Ajax" },
+            { "label": "Cornwall" },
+            { "label": "Darwin" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Auckland" },
+            { "label": "Brisbane" },
+            { "label": "Quebec City" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Sydney" },
+            { "label": "Toronto" },
+            { "label": "Melbourne" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d158-p5",
+      "prompt": "Name something designed to be used once and thrown away",
+      "slug": "name-something-designed-to-be-used-once-and-thrown-away",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Paper Plate", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Space Shuttle External Tank",
+        "note": "The orange Shuttle fuel tank was discarded after each launch — single-use hardware, not a picnic plate."
+      },
+      "deepCutBackup": { "label": "Pizza Circle" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Paper Plate / Plastic Bag / Disposable Cup plankton. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4 words · orange Shuttle tank dumped after launch."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Space Shuttle ········ ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Space Shuttle External Tank",
+              "note": "The orange Shuttle fuel tank was discarded after each launch — single-use hardware, not a picnic plate."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Bread Bag" },
+            { "label": "Deli Box" },
+            { "label": "Pizza Circle" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Chewing Gum" },
+            { "label": "Envelope" },
+            { "label": "Makeup Wipe" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Cotton Ball" },
+            { "label": "Dental Floss" },
+            { "label": "Soda Can" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Paper Plate" },
+            { "label": "Plastic Bag" },
+            { "label": "Disposable Cup" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d158-p6",
+      "prompt": "Name a real-world spoken language that starts with a vowel",
+      "slug": "name-a-real-world-spoken-language-that-starts-with-a-vowel",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "English", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Ubykh",
+        "note": "An extinct Northwest Caucasian language once spoken around the eastern Black Sea."
+      },
+      "deepCutBackup": { "label": "Igala" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Must start with a vowel. Skip Arabic / English / Italian plankton. Featured 100-pt starts with “U”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · extinct Caucasian language, five letters."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "U···h — last fluent speaker died in 1992."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Ubykh",
+              "note": "An extinct Northwest Caucasian language once spoken around the eastern Black Sea."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Enya" },
+            { "label": "Igala" },
+            { "label": "Old Welsh" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Afrikaans" },
+            { "label": "Occitan" },
+            { "label": "Uzbek" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Irish" },
+            { "label": "Ukrainian" },
+            { "label": "Egyptian" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Arabic" },
+            { "label": "English" },
+            { "label": "Italian" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d158-p7",
+      "prompt": "Name an app or product by Google, Microsoft or Adobe",
+      "slug": "name-an-app-or-product-by-google-microsoft-or-adobe",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Gmail", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "ActiMates Barney",
+        "note": "Microsoft’s late-1990s interactive talking Barney doll — a product, not a household app."
+      },
+      "deepCutBackup": { "label": "Acrophobia" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Must be Google, Microsoft, or Adobe. Skip Gmail / YouTube / Photoshop plankton. Featured 100-pt starts with “A”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Microsoft interactive kids’ toy from the 1990s."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "ActiMates ······."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "ActiMates Barney",
+              "note": "Microsoft’s late-1990s interactive talking Barney doll — a product, not a household app."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "3D Builder" },
+            { "label": "Acrophobia" },
+            { "label": "Adobe Debut" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Google Finance" },
+            { "label": "Mail" },
+            { "label": "MSN Games" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Adobe Flash" },
+            { "label": "Microsoft Paint" },
+            { "label": "Notepad" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Gmail" },
+            { "label": "YouTube" },
+            { "label": "Adobe Photoshop" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 20, 2026?",
+      "answer": "Dive #158 gems are Christmas Carp, Ecosia, Elephant Polo, Saint-Louis-du-Ha! Ha!, Space Shuttle External Tank, Ubykh, and ActiMates Barney."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 20, 2026?",
+      "answer": "A seafood dish; an app with green in its icon; a sport with a ball smaller than a soccer ball; a city or town in Canada, Australia, or New Zealand; something used once and thrown away; a real-world spoken language starting with a vowel; and an app or product by Google, Microsoft, or Adobe."
+    },
+    {
+      "question": "What is the One in a Krillion seafood dish today?",
+      "answer": "Christmas Carp. Crab cake, sushi, and fish and chips are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion green-icon app?",
+      "answer": "Ecosia. Spotify and WhatsApp are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion Canada/Australia/NZ town?",
+      "answer": "Saint-Louis-du-Ha! Ha! in Quebec. Sydney and Toronto are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion single-use object?",
+      "answer": "Space Shuttle External Tank. Paper plate and plastic bag are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion Google/Microsoft/Adobe product for Dive #158?",
+      "answer": "ActiMates Barney. Gmail, YouTube, and Adobe Photoshop are plankton."
+    }
+  ]
+}
