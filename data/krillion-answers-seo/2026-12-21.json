@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-21",
+  "diveNumber": 159,
+  "updatedAt": "2026-12-21T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 91,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Puzzle jugs, Kangri heaters, and a cricket nightwatchman",
+    "paragraphs": [
+      "Dive #159 mixes handled objects (Puzzle Jug over Mug), -ist jobs (Enigmatologist), heating devices (Kangri), continent top-5 populations (Fiji), pro sports positions (Nightwatchmen), water-filled gear (Furphy Water Cart), and title-name movies (Hercules in New York).",
+      "Mug, Artist, Oven, China, Goalkeeper, Bathtub, and Barbie are the first-reflex shelf. Continent ranking, playing-style exclusions, and IMDb vote floors wipe out many clever near-misses.",
+      "Kangri is a Kashmiri wicker fire-pot worn under a cloak; Furphy was the Australian army water cart. Both sit far from kettle and oven."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d159-p1",
+      "prompt": "Name something you pick up by its handle",
+      "slug": "name-something-you-pick-up-by-its-handle",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Mug", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Puzzle Jug",
+        "note": "A trick ceramic jug with a hollow handle and hidden holes — you pick it up, then try not to spill."
+      },
+      "deepCutBackup": { "label": "Chisel Brush" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Mug / Pan / Suitcase plankton. Featured 100-pt starts with “P”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · trick jug with a hollow handle."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Puzzle ···."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Puzzle Jug",
+              "note": "A trick ceramic jug with a hollow handle and hidden holes — you pick it up, then try not to spill."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Chisel Brush" },
+            { "label": "Hand Sander" },
+            { "label": "Lead Pliers" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Duster" },
+            { "label": "Fillet Knife" },
+            { "label": "Gavel" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Axe" },
+            { "label": "Broom" },
+            { "label": "Iron" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Mug" },
+            { "label": "Pan" },
+            { "label": "Suitcase" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d159-p2",
+      "prompt": "Name a job that ends in -ist",
+      "slug": "name-a-job-that-ends-in-ist",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Artist", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Enigmatologist",
+        "note": "A specialist who studies or constructs puzzles and codes — a rare -ist job title."
+      },
+      "deepCutBackup": { "label": "Astrochemist" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Must end in -ist. Skip Artist / Chemist / Scientist plankton. Featured 100-pt starts with “E”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · puzzle-and-cipher specialist."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "E············t — enigma + -ologist."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Enigmatologist",
+              "note": "A specialist who studies or constructs puzzles and codes — a rare -ist job title."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "3D Technologist" },
+            { "label": "Astrochemist" },
+            { "label": "Box Machinist" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Activist" },
+            { "label": "Environmentalist" },
+            { "label": "Hypnotist" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Botanist" },
+            { "label": "Geologist" },
+            { "label": "Stylist" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Artist" },
+            { "label": "Chemist" },
+            { "label": "Scientist" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d159-p3",
+      "prompt": "Name a device designed to heat something up",
+      "slug": "name-a-device-designed-to-heat-something-up",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Oven", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Kangri",
+        "note": "A Kashmiri portable fire-pot of clay in a wicker basket, worn under a cloak for warmth."
+      },
+      "deepCutBackup": { "label": "Fire Basket" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Heater / Oven / Toaster plankton. Featured 100-pt starts with “K”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Kashmiri personal fire-pot."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "K···r· — worn under a pheran."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Kangri",
+              "note": "A Kashmiri portable fire-pot of clay in a wicker basket, worn under a cloak for warmth."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Corn Steamer" },
+            { "label": "Fire Basket" },
+            { "label": "Heated Poncho" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "3D Printer" },
+            { "label": "Brick Kiln" },
+            { "label": "Hot Tub" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Air Fryer" },
+            { "label": "Kettle" },
+            { "label": "Match" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Heater" },
+            { "label": "Oven" },
+            { "label": "Toaster" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d159-p4",
+      "prompt": "Name a country that ranks in its continent's top 5 by population",
+      "slug": "name-a-country-that-ranks-in-its-continents-top-5-by-population",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "China", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Fiji",
+        "note": "Oceania’s population ranking puts Fiji in the continental top five — far from China or India."
+      },
+      "deepCutBackup": { "label": "Solomon Islands" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Top 5 on its continent, not the world. Skip China / United States / India plankton. Featured 100-pt starts with “F”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Pacific island country, four letters."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "F··i — Oceania, not Asia."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Fiji",
+              "note": "Oceania’s population ranking puts Fiji in the continental top five — far from China or India."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Tanzania" },
+            { "label": "Haiti" },
+            { "label": "Solomon Islands" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Peru" },
+            { "label": "Papua New Guinea" },
+            { "label": "Colombia" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "United Kingdom" },
+            { "label": "Mexico" },
+            { "label": "New Zealand" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "China" },
+            { "label": "United States" },
+            { "label": "India" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d159-p5",
+      "prompt": "Name a playing position in any professional sport (playing styles don't count)",
+      "slug": "name-a-playing-position-in-any-professional-sport-playing-styles-dont-count",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Goalkeeper", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Nightwatchmen",
+        "note": "Cricket’s nightwatchman — a lower-order batter sent in late to protect a set batter overnight."
+      },
+      "deepCutBackup": { "label": "Deep Square Leg" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Playing styles don’t count. Skip Center / Pitcher / Goalkeeper plankton. Featured 100-pt starts with “N”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · cricket role sent in at stumps."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "N··········n — overnight batting shield."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Nightwatchmen",
+              "note": "Cricket’s nightwatchman — a lower-order batter sent in late to protect a set batter overnight."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Deep Square Leg" },
+            { "label": "East" },
+            { "label": "Home" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Anchor" },
+            { "label": "Closer" },
+            { "label": "Jungler" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Batter" },
+            { "label": "Defender" },
+            { "label": "Kicker" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Center" },
+            { "label": "Pitcher" },
+            { "label": "Goalkeeper" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d159-p6",
+      "prompt": "Name something you fill with water before using it",
+      "slug": "name-something-you-fill-with-water-before-using-it",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Kettle", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Furphy Water Cart",
+        "note": "The Australian horse- or truck-drawn water cart associated with Furphy tanks and army slang."
+      },
+      "deepCutBackup": { "label": "Boot Dip" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Bathtub / Kettle / Cup plankton. Featured 100-pt starts with “F”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · Australian water cart / tank brand."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Furphy ····· ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Furphy Water Cart",
+              "note": "The Australian horse- or truck-drawn water cart associated with Furphy tanks and army slang."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Boot Dip" },
+            { "label": "Ice Tank" },
+            { "label": "Pankcake Shaker" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Boiler" },
+            { "label": "Canteen" },
+            { "label": "Water Tower" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Fish Tank" },
+            { "label": "Mug" },
+            { "label": "Vase" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Bathtub" },
+            { "label": "Kettle" },
+            { "label": "Cup" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d159-p7",
+      "prompt": "Name a movie where the main character's name is in the title (1000+ IMDb votes)",
+      "slug": "name-a-movie-where-the-main-characters-name-is-in-the-title-1000-imdb-votes",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Barbie", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Hercules in New York",
+        "note": "Arnold Schwarzenegger’s 1970 debut, billed then as Arnold Strong — Hercules is in the title."
+      },
+      "deepCutBackup": { "label": "Flicka 2" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "1,000+ IMDb votes. Skip Barbie / Shrek / Iron Man plankton. Featured 100-pt starts with “H”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4 words · early Schwarzenegger Hercules film."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Hercules in ··· ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Hercules in New York",
+              "note": "Arnold Schwarzenegger’s 1970 debut, billed then as Arnold Strong — Hercules is in the title."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Beckett" },
+            { "label": "Flicka 2" },
+            { "label": "George Washington" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Capone" },
+            { "label": "Churchill" },
+            { "label": "Hamlet" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Aladdin" },
+            { "label": "Finding Dory" },
+            { "label": "Jason Bourne" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Barbie" },
+            { "label": "Shrek" },
+            { "label": "Iron Man" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 21, 2026?",
+      "answer": "Dive #159 gems are Puzzle Jug, Enigmatologist, Kangri, Fiji, Nightwatchmen, Furphy Water Cart, and Hercules in New York."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 21, 2026?",
+      "answer": "Something picked up by its handle; a job ending in -ist; a heating device; a country in its continent’s top 5 by population; a pro sports playing position (not a style); something filled with water before use; and a 1,000+ IMDb-vote movie whose main character’s name is in the title."
+    },
+    {
+      "question": "What is the One in a Krillion handled object today?",
+      "answer": "Puzzle Jug. Mug, pan, and suitcase are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion -ist job?",
+      "answer": "Enigmatologist. Artist and scientist are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion heating device?",
+      "answer": "Kangri — the Kashmiri fire-pot. Oven and toaster are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion continent top-5 country?",
+      "answer": "Fiji. China, the United States, and India are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion title-name movie for Dive #159?",
+      "answer": "Hercules in New York. Barbie, Shrek, and Iron Man are plankton."
+    }
+  ]
+}
