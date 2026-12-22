@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-22",
+  "diveNumber": 160,
+  "updatedAt": "2026-12-22T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 91,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Chicken pudding, a cemetery ticker, and a club-winged bird",
+    "paragraphs": [
+      "Dive #160 mixes one-word desserts (Tavukgogsu over Brownie), fictional couples (Elsie the Cow and Elmer the Bull), publicly traded companies (Pinelawn Cemetery), living birds smaller than a chicken (Club-winged Manakin), teen-lead TV (Out of This World), layered things (Neutron Star), and UN top-100 cities (Kozhikode).",
+      "Cake, Barbie and Ken, Amazon, Pigeon, Stranger Things, Onion, and Tokyo are the first-reflex shelf. One-word, living-bird, vote-floor, and UN-list filters wipe out many clever near-misses.",
+      "Tavukgogsu is a Turkish milk pudding thickened with chicken breast; Pinelawn is a listed cemetery operator. Both sit far from pie and Disney."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d160-p1",
+      "prompt": "Name a dessert with a one-word name",
+      "slug": "name-a-dessert-with-a-one-word-name",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Brownie", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Tavukgogsu",
+        "note": "Turkish milk pudding thickened with finely shredded chicken breast — a one-word dessert name."
+      },
+      "deepCutBackup": { "label": "Freddo" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "One word only. Skip Brownie / Cake / Pie plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Turkish chicken-breast milk pudding."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "T····g··u — tavuk + göğsü."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Tavukgogsu",
+              "note": "Turkish milk pudding thickened with finely shredded chicken breast — a one-word dessert name."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Wobbly" },
+            { "label": "Freddo" },
+            { "label": "Redort" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Battenberg" },
+            { "label": "Fondant" },
+            { "label": "Mudcake" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Crepe" },
+            { "label": "Donut" },
+            { "label": "Jello" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Brownie" },
+            { "label": "Cake" },
+            { "label": "Pie" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d160-p2",
+      "prompt": "Name a fictional couple (like Romeo and Juliet)",
+      "slug": "name-a-fictional-couple-like-romeo-and-juliet",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Barbie and Ken", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Elsie the Cow and Elmer the Bull",
+        "note": "Borden dairy mascots — a fictional bovine couple far from Romeo and Juliet."
+      },
+      "deepCutBackup": { "label": "Tyrion and Tysha" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Barbie and Ken / Mickey and Minnie plankton. Featured 100-pt starts with “E”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "Dairy-mascot pair · cow and bull with first names."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Elsie the ··· and Elmer the ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Elsie the Cow and Elmer the Bull",
+              "note": "Borden dairy mascots — a fictional bovine couple far from Romeo and Juliet."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Percy and Penelope" },
+            { "label": "Tyrion and Tysha" },
+            { "label": "Teddie and Frodo" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Harry Potter and Cho Chang" },
+            { "label": "Donkey Kong and Candy Kong" },
+            { "label": "Henry and Hans Capon" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Clark Kent and Lois Lane" },
+            { "label": "Monica and Chandler" },
+            { "label": "Sheldon and Amy" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Barbie and Ken" },
+            { "label": "Mickey and Minnie" },
+            { "label": "Jack and Rose" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d160-p3",
+      "prompt": "Name a publicly traded company",
+      "slug": "name-a-publicly-traded-company",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Amazon", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Pinelawn Cemetery",
+        "note": "A listed cemetery operator — publicly traded, and far from mega-cap household names."
+      },
+      "deepCutBackup": { "label": "Toshiba Tec" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Amazon / Disney / Ford plankton. Featured 100-pt starts with “P”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · listed cemetery company."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Pinelawn ········."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Pinelawn Cemetery",
+              "note": "A listed cemetery operator — publicly traded, and far from mega-cap household names."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Toshiba Tec" },
+            { "label": "Spur" },
+            { "label": "Footshop" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Crocs" },
+            { "label": "Ferrari" },
+            { "label": "Gap" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "AMD" },
+            { "label": "BMW" },
+            { "label": "PayPal" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Amazon" },
+            { "label": "Disney" },
+            { "label": "Ford" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d160-p4",
+      "prompt": "Name a living bird smaller than a chicken",
+      "slug": "name-a-living-bird-smaller-than-a-chicken",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Pigeon", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Club-winged Manakin",
+        "note": "A small Neotropical bird whose males sing by rubbing specialized wing feathers."
+      },
+      "deepCutBackup": { "label": "Jack Snipe" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Living, and smaller than a chicken. Skip Blue Jay / Parrot / Pigeon plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "Hyphenated + manakin · wing-song bird."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Club-winged ·······."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Club-winged Manakin",
+              "note": "A small Neotropical bird whose males sing by rubbing specialized wing feathers."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Fruithunter" },
+            { "label": "Chestnut Bulbul" },
+            { "label": "Jack Snipe" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Bittern" },
+            { "label": "Grebe" },
+            { "label": "Kite" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Cardinal" },
+            { "label": "Hawk" },
+            { "label": "Owl" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Blue Jay" },
+            { "label": "Parrot" },
+            { "label": "Pigeon" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d160-p5",
+      "prompt": "Name a TV show where the main character is a teenager (1,000+ IMDb votes)",
+      "slug": "name-a-tv-show-where-the-main-character-is-a-teenager-1-000-imdb-votes",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Stranger Things", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Out of This World",
+        "note": "Late-1980s sitcom about a half-alien teen — clears the 1,000-vote floor without being a current hit."
+      },
+      "deepCutBackup": { "label": "Young Dracula" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "1,000+ IMDb votes. Skip Euphoria / Wednesday / Stranger Things plankton. Featured 100-pt starts with “O”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4 words · 1980s sitcom about a half-alien teen."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Out of ···· ·····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Out of This World",
+              "note": "Late-1980s sitcom about a half-alien teen — clears the 1,000-vote floor without being a current hit."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Young Dracula" },
+            { "label": "Corleone" },
+            { "label": "Eden" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Alex Rider" },
+            { "label": "Arcane" },
+            { "label": "Even Stevens" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Adolescence" },
+            { "label": "Cobra Kai" },
+            { "label": "Glee" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Euphoria" },
+            { "label": "Wednesday" },
+            { "label": "Stranger Things" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d160-p6",
+      "prompt": "Name something that has layers",
+      "slug": "name-something-that-has-layers",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Onion", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Neutron Star",
+        "note": "A collapsed stellar remnant with a crust, outer core, and inner core — layered, not kitchen-layered."
+      },
+      "deepCutBackup": { "label": "Pomelo" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Onion / Earth / Lasagna plankton. Featured 100-pt starts with “N”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · collapsed star with crust and cores."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Neutron ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Neutron Star",
+              "note": "A collapsed stellar remnant with a crust, outer core, and inner core — layered, not kitchen-layered."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Jasper" },
+            { "label": "Mango" },
+            { "label": "Pomelo" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Atom" },
+            { "label": "Egg" },
+            { "label": "Encryption" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Atmosphere" },
+            { "label": "Clothes" },
+            { "label": "Tree" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Onion" },
+            { "label": "Earth" },
+            { "label": "Lasagna" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d160-p7",
+      "prompt": "Name one of the world’s 100 most populous cities (by the UN)",
+      "slug": "name-one-of-the-worlds-100-most-populous-cities-by-the-un",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Tokyo", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Kozhikode",
+        "note": "Kerala coastal city on the UN’s 100 most populous list — not a megacity headline."
+      },
+      "deepCutBackup": { "label": "Pune" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Must be on the UN top-100 list. Skip Tokyo / Beijing / Los Angeles plankton. Featured 100-pt starts with “K”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Kerala coastal city, also called Calicut."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "K·······e — Malabar coast."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Kozhikode",
+              "note": "Kerala coastal city on the UN’s 100 most populous list — not a megacity headline."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Wuhan" },
+            { "label": "Alexandria" },
+            { "label": "Pune" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Seoul" },
+            { "label": "Lagos" },
+            { "label": "Istanbul" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Toronto" },
+            { "label": "Paris" },
+            { "label": "Delhi" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Tokyo" },
+            { "label": "Beijing" },
+            { "label": "Los Angeles" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 22, 2026?",
+      "answer": "Dive #160 gems are Tavukgogsu, Elsie the Cow and Elmer the Bull, Pinelawn Cemetery, Club-winged Manakin, Out of This World, Neutron Star, and Kozhikode."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 22, 2026?",
+      "answer": "A one-word dessert; a fictional couple; a publicly traded company; a living bird smaller than a chicken; a 1,000+ IMDb-vote TV show with a teen lead; something with layers; and a UN top-100 city by population."
+    },
+    {
+      "question": "What is the One in a Krillion one-word dessert today?",
+      "answer": "Tavukgogsu. Brownie, cake, and pie are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion fictional couple?",
+      "answer": "Elsie the Cow and Elmer the Bull. Barbie and Ken are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion publicly traded company?",
+      "answer": "Pinelawn Cemetery. Amazon and Disney are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion layered thing?",
+      "answer": "Neutron Star. Onion, Earth, and lasagna are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion UN top-100 city for Dive #160?",
+      "answer": "Kozhikode. Tokyo, Beijing, and Los Angeles are plankton."
+    }
+  ]
+}
