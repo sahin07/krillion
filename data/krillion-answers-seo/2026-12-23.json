@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-23",
+  "diveNumber": 161,
+  "updatedAt": "2026-12-23T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 91,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Pukeko carols, Idaho Spud, and being born pregnant",
+    "paragraphs": [
+      "Dive #161 mixes Christmas songs (A Pukeko in a Ponga Tree over Jingle Bells), things you trim (Giraffe's Hooves), coastal non-island countries (Gambia), kinds of bar (Idaho Spud), female-lead TV (Rosemary & Thyme), age-group words (Hobbledehoy), and animal abilities people lack (Be born pregnant).",
+      "Deck the Halls, Hair, Italy, Candy Bar, Wednesday, Baby, and Fly are the first-reflex shelf. Island-nation exclusions, vote floors, and “natural abilities” wording wipe out many clever near-misses.",
+      "A Pukeko in a Ponga Tree is the New Zealand Twelve Days parody; Idaho Spud is a candy bar. Both sit far from Jingle Bells and granola bars."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d161-p1",
+      "prompt": "Name a Christmas song or carol",
+      "slug": "name-a-christmas-song-or-carol",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Jingle Bells", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "A Pukeko in a Ponga Tree",
+        "note": "New Zealand parody of The Twelve Days of Christmas, swapping the pear tree for a ponga fern and a pukeko bird."
+      },
+      "deepCutBackup": { "label": "A Cradle in Bethlehem" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Deck the Halls / Jingle Bells / Last Christmas plankton. Featured 100-pt starts with “A”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "6 words · Kiwi Twelve Days parody."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "A Pukeko in a ····· ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "A Pukeko in a Ponga Tree",
+              "note": "New Zealand parody of The Twelve Days of Christmas, swapping the pear tree for a ponga fern and a pukeko bird."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "A Cradle in Bethlehem" },
+            { "label": "Heaven Is Here" },
+            { "label": "Aloha Santa" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "25 Days of Christmas" },
+            { "label": "Christmas in New York" },
+            { "label": "Santa Claus Lane" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Away in a Manger" },
+            { "label": "Blue Christmas" },
+            { "label": "Mistletoe" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Deck the Halls" },
+            { "label": "Jingle Bells" },
+            { "label": "Last Christmas" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d161-p2",
+      "prompt": "Name something you trim",
+      "slug": "name-something-you-trim",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Hair", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Giraffe's Hooves",
+        "note": "Zoo and wildlife care sometimes trims giraffe hooves — far from a haircut."
+      },
+      "deepCutBackup": { "label": "Bagpipe Reed" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Beard / Hair / Nails plankton. Featured 100-pt starts with “G”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · zoo hoof care, not a salon cut."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Giraffe's ······."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Giraffe's Hooves",
+              "note": "Zoo and wildlife care sometimes trims giraffe hooves — far from a haircut."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Bagpipe Reed" },
+            { "label": "Camel's Feet" },
+            { "label": "Gun Stock" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Celery" },
+            { "label": "Claws" },
+            { "label": "Essay" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Bangs" },
+            { "label": "Budget" },
+            { "label": "Eyebrows" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Beard" },
+            { "label": "Hair" },
+            { "label": "Nails" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d161-p3",
+      "prompt": "Name a country that has a coastline and isn't an island nation",
+      "slug": "name-a-country-that-has-a-coastline-and-isnt-an-island-nation",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Italy", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Gambia",
+        "note": "West African mainland country with an Atlantic coast, wrapped around the Gambia River — not an island nation."
+      },
+      "deepCutBackup": { "label": "Togo" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Coastline required; islands don’t count. Skip Italy / France / Canada plankton. Featured 100-pt starts with “G”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · West African river-and-coast country."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "G····a — smallest mainland African country."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Gambia",
+              "note": "West African mainland country with an Atlantic coast, wrapped around the Gambia River — not an island nation."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Togo" },
+            { "label": "Suriname" },
+            { "label": "Jordan" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Albania" },
+            { "label": "Ghana" },
+            { "label": "Poland" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "China" },
+            { "label": "Greece" },
+            { "label": "India" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Italy" },
+            { "label": "France" },
+            { "label": "Canada" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d161-p4",
+      "prompt": "Name a kind of bar (any meaning, like a chocolate bar or a salad bar)",
+      "slug": "name-a-kind-of-bar-any-meaning-like-a-chocolate-bar-or-a-salad-bar",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Candy Bar", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Idaho Spud",
+        "note": "A potato-shaped chocolate-and-coconut candy bar — a named confection, not a generic chocolate bar."
+      },
+      "deepCutBackup": { "label": "1918 Bar" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Any meaning of bar. Skip Candy Bar / Protein Bar / Granola Bar plankton. Featured 100-pt starts with “I”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · potato-shaped candy bar."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Idaho ····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Idaho Spud",
+              "note": "A potato-shaped chocolate-and-coconut candy bar — a named confection, not a generic chocolate bar."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "1918 Bar" },
+            { "label": "3D" },
+            { "label": "A Frost" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "80's Bar" },
+            { "label": "Darts Bar" },
+            { "label": "English Pub" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Crowbar" },
+            { "label": "Barbell" },
+            { "label": "Health Bar" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Candy Bar" },
+            { "label": "Protein Bar" },
+            { "label": "Granola Bar" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d161-p5",
+      "prompt": "Name a TV show where the main character is female (1,000+ IMDb votes)",
+      "slug": "name-a-tv-show-where-the-main-character-is-female-1-000-imdb-votes",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Wednesday", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Rosemary & Thyme",
+        "note": "British gardening-detective series led by Rosemary Boxer and Laura Thyme."
+      },
+      "deepCutBackup": { "label": "A Haunting" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "1,000+ IMDb votes. Skip Wednesday / Gilmore Girls / Hannah Montana plankton. Featured 100-pt starts with “R”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "Herb-named duo · UK garden-mystery series."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Rosemary & ·····."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Rosemary & Thyme",
+              "note": "British gardening-detective series led by Rosemary Boxer and Laura Thyme."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "'Till Death" },
+            { "label": "20/20" },
+            { "label": "A Haunting" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Sweetpea" },
+            { "label": "30 Rock" },
+            { "label": "A Different World" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Bridgerton" },
+            { "label": "Charmed" },
+            { "label": "Killing Eve" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Wednesday" },
+            { "label": "Gilmore Girls" },
+            { "label": "Hannah Montana" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d161-p6",
+      "prompt": "Name a word for someone in a particular age group (like toddler)",
+      "slug": "name-a-word-for-someone-in-a-particular-age-group-like-toddler",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Baby", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Hobbledehoy",
+        "note": "An old English word for an awkward adolescent boy — an age-group label far from toddler or teen."
+      },
+      "deepCutBackup": { "label": "Gaffer" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Baby / Adult / Kid plankton. Featured 100-pt starts with “H”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · archaic term for a gawky youth."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "H········y — neither child nor adult."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Hobbledehoy",
+              "note": "An old English word for an awkward adolescent boy — an age-group label far from toddler or teen."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Big man" },
+            { "label": "Elf" },
+            { "label": "Gaffer" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Geriatric" },
+            { "label": "Lad" },
+            { "label": "Neonate" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Adolescent" },
+            { "label": "Elder" },
+            { "label": "Gen Z" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Baby" },
+            { "label": "Adult" },
+            { "label": "Kid" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d161-p7",
+      "prompt": "Name something animals can do that people can’t (natural abilities, like breathing underwater)",
+      "slug": "name-something-animals-can-do-that-people-cant-natural-abilities-like-breathing-underwater",
+      "acceptedCount": 13,
+      "gemCount": 1,
+      "commonTrap": { "label": "Fly", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Be born pregnant",
+        "note": "Some aphids are born already carrying the next generation — a natural ability people do not have."
+      },
+      "deepCutBackup": { "label": "Live in beer" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Natural abilities only. Skip Fly / Hibernate / Echolocate plankton. Featured 100-pt starts with “B”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · aphid telescoping generations."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "Be born ········."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Be born pregnant",
+              "note": "Some aphids are born already carrying the next generation — a natural ability people do not have."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Absorb their own legs" },
+            { "label": "Clap their wings" },
+            { "label": "Live in beer" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Break out of a cocoon" },
+            { "label": "Digest cellulose" },
+            { "label": "Drop an arm" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Be poisonous" },
+            { "label": "Climb walls" },
+            { "label": "Change color" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 3,
+          "answers": [
+            { "label": "Fly" },
+            { "label": "Hibernate" },
+            { "label": "Echolocate" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 23, 2026?",
+      "answer": "Dive #161 gems are A Pukeko in a Ponga Tree, Giraffe's Hooves, Gambia, Idaho Spud, Rosemary & Thyme, Hobbledehoy, and Be born pregnant."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 23, 2026?",
+      "answer": "A Christmas song or carol; something you trim; a coastal non-island country; a kind of bar; a 1,000+ IMDb-vote TV show with a female lead; an age-group word; and a natural animal ability people lack."
+    },
+    {
+      "question": "What is the One in a Krillion Christmas song today?",
+      "answer": "A Pukeko in a Ponga Tree. Jingle Bells and Deck the Halls are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion thing you trim?",
+      "answer": "Giraffe's Hooves. Hair and nails are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion coastal non-island country?",
+      "answer": "Gambia. Italy, France, and Canada are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion age-group word?",
+      "answer": "Hobbledehoy. Baby, adult, and kid are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion animal ability for Dive #161?",
+      "answer": "Be born pregnant. Fly and hibernate are plankton."
+    }
+  ]
+}
