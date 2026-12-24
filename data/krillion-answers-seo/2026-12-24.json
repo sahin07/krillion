@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-24",
+  "diveNumber": 162,
+  "updatedAt": "2026-12-24T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 84,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Modjeska candy, worm charming, and a knocker-upper",
+    "paragraphs": [
+      "Dive #162 mixes chewy candy (Modjeska over Sour Patch Kids), -ing sports (Worm charming), hospital rooms (Operating amphitheater), pre-2020 movie deaths (Leland Turbo), things applied with a brush (Pollen), sacred-text places (Ono), and home-visit jobs (Knocker-upper).",
+      "Laffy Taffy, Swimming, Emergency room, Black Widow, Nail polish, Bethlehem, and Mail carrier are the first-reflex shelf. Vote floors, pre-2020 filters, and sacred-text wording wipe out many clever near-misses.",
+      "Modjeska is a Louisville marshmallow-caramel candy; a knocker-upper woke factory workers by tapping windows. Both sit far from taffy and delivery drivers."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d162-p1",
+      "prompt": "Name a chewy candy",
+      "slug": "name-a-chewy-candy",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Sour Patch Kids", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Modjeska",
+        "note": "Louisville confection: marshmallow dipped in caramel, named for the Polish actress Helena Modjeska."
+      },
+      "deepCutBackup": { "label": "1UP Mini Sour Worms" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Laffy Taffy / Sour Patch Kids plankton. Featured 100-pt starts with “M”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Louisville marshmallow-caramel candy named for an actress."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "M···e··a."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Modjeska",
+              "note": "Louisville confection: marshmallow dipped in caramel, named for the Polish actress Helena Modjeska."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "1UP Mini Sour Worms" },
+            { "label": "Apricot sweets" },
+            { "label": "Bongo bar" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Apple rings" },
+            { "label": "Caramello" },
+            { "label": "Feastables Sour Strikes" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Charleston Chew" },
+            { "label": "Jelly beans" },
+            { "label": "Saltwater taffy" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Laffy Taffy" },
+            { "label": "Sour Patch Kids" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d162-p2",
+      "prompt": "Name a sport that ends in -ing",
+      "slug": "name-a-sport-that-ends-in-ing",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Swimming", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Worm charming",
+        "note": "Sport of luring earthworms to the surface by vibration; Willaston, England, hosts a world championship."
+      },
+      "deepCutBackup": { "label": "24-hour rowing" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Must end in -ing. Skip Cycling / Swimming plankton. Featured 100-pt starts with “W”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · lure worms up by stomping or vibrating the soil."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "W··· c···m··g."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Worm charming",
+              "note": "Sport of luring earthworms to the surface by vibration; Willaston, England, hosts a world championship."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "24-hour rowing" },
+            { "label": "Bagel eating" },
+            { "label": "Camel hunting" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Air rifle shooting" },
+            { "label": "Bouldering" },
+            { "label": "Frisbee throwing" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Bobsledding" },
+            { "label": "Golfing" },
+            { "label": "Scuba diving" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Cycling" },
+            { "label": "Swimming" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d162-p3",
+      "prompt": "Name a room or area in a hospital",
+      "slug": "name-a-room-or-area-in-a-hospital",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Emergency room", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Operating amphitheater",
+        "note": "Historic surgical theater with tiered seating so students could watch operations."
+      },
+      "deepCutBackup": { "label": "72-hour observation ward" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Emergency room / Maternity ward plankton. Featured 100-pt starts with “O”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · surgical theater with gallery seating."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "O···a··n· a···i··e···r."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Operating amphitheater",
+              "note": "Historic surgical theater with tiered seating so students could watch operations."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "72-hour observation ward" },
+            { "label": "Aviary" },
+            { "label": "Card catalog area" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Accounting department" },
+            { "label": "Case management office" },
+            { "label": "Doctors' lounge" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Blood bank" },
+            { "label": "Nursery" },
+            { "label": "Surgical department" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Emergency room" },
+            { "label": "Maternity ward" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d162-p4",
+      "prompt": "Name a character who dies in a movie released before 2020 (1,000+ IMDb votes)",
+      "slug": "name-a-character-who-dies-in-a-movie-released-before-2020-1-000-imdb-votes",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Black Widow", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Leland Turbo",
+        "note": "British spy car in Cars 2 (2011) who is killed by the Lemon cars before Mater’s race."
+      },
+      "deepCutBackup": { "label": "Aaron Chase" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Pre-2020 movie, 1,000+ IMDb votes. Skip Black Widow / Severus Snape plankton. Featured 100-pt starts with “L”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · spy car killed in Cars 2."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "L···n· T··b·."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Leland Turbo",
+              "note": "British spy car in Cars 2 (2011) who is killed by the Lemon cars before Mater’s race."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Aaron Chase" },
+            { "label": "Braedon Keller" },
+            { "label": "Count Drago" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Abel Turner" },
+            { "label": "Chappie" },
+            { "label": "Dan Torrance" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Apollo Creed" },
+            { "label": "Freddy Krueger" },
+            { "label": "Jor-El" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Black Widow" },
+            { "label": "Severus Snape" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d162-p5",
+      "prompt": "Name something you apply with a brush",
+      "slug": "name-something-you-apply-with-a-brush",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Nail polish", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Pollen",
+        "note": "Gardeners hand-pollinate flowers by brushing pollen from one bloom onto another."
+      },
+      "deepCutBackup": { "label": "Achiote butter" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Nail polish / Toothpaste plankton. Featured 100-pt starts with “P”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · hand-pollination, not a makeup aisle staple."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "P···e·."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Pollen",
+              "note": "Gardeners hand-pollinate flowers by brushing pollen from one bloom onto another."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Achiote butter" },
+            { "label": "Beeswax polish" },
+            { "label": "Cabinet varnish" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Acrylic sealer" },
+            { "label": "Cream blush" },
+            { "label": "Fabric paint" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Barbecue sauce" },
+            { "label": "Foundation" },
+            { "label": "Varnish" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Nail polish" },
+            { "label": "Toothpaste" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d162-p6",
+      "prompt": "Name a place mentioned in Christian, Islamic, Jewish, or Hindu sacred texts",
+      "slug": "name-a-place-mentioned-in-christian-islamic-jewish-or-hindu-sacred-texts",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Bethlehem", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Ono",
+        "note": "Town in the Hebrew Bible (1 Chronicles, Ezra, Nehemiah) — the plain of Ono."
+      },
+      "deepCutBackup": { "label": "Berothah" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Must appear in Christian, Islamic, Jewish, or Hindu scripture. Skip Bethlehem / Nazareth plankton. Featured 100-pt starts with “O”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · biblical town on the plain of the same name."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "O··."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Ono",
+              "note": "Town in the Hebrew Bible (1 Chronicles, Ezra, Nehemiah) — the plain of Ono."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Academy of the Garden of Eden" },
+            { "label": "Adityakeshava Shrine" },
+            { "label": "Berothah" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Alexandria" },
+            { "label": "Baidyanath" },
+            { "label": "Philistia" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Dead Sea" },
+            { "label": "Medina" },
+            { "label": "Tower of Babel" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Bethlehem" },
+            { "label": "Nazareth" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d162-p7",
+      "prompt": "Name a job where you visit people's homes to provide a service",
+      "slug": "name-a-job-where-you-visit-peoples-homes-to-provide-a-service",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Mail carrier", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Knocker-upper",
+        "note": "Industrial-era job: waking shift workers by tapping bedroom windows with a long stick."
+      },
+      "deepCutBackup": { "label": "AAC specialist" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Home visits required. Skip Delivery driver / Mail carrier plankton. Featured 100-pt starts with “K”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "Hyphenated job · woke workers before alarm clocks were common."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "K···k··-u···r."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Knocker-upper",
+              "note": "Industrial-era job: waking shift workers by tapping bedroom windows with a long stick."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "AAC specialist" },
+            { "label": "Castellan" },
+            { "label": "Digital archivist" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Acupuncturist" },
+            { "label": "Bookmobile driver" },
+            { "label": "Child therapist" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Cable guy" },
+            { "label": "House sitter" },
+            { "label": "Physical therapist" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Delivery driver" },
+            { "label": "Mail carrier" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 24, 2026?",
+      "answer": "Dive #162 gems are Modjeska, Worm charming, Operating amphitheater, Leland Turbo, Pollen, Ono, and Knocker-upper."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 24, 2026?",
+      "answer": "A chewy candy; a sport that ends in -ing; a hospital room or area; a character who dies in a pre-2020 movie with 1,000+ IMDb votes; something you apply with a brush; a place in Christian, Islamic, Jewish, or Hindu sacred texts; and a job that visits people’s homes."
+    },
+    {
+      "question": "What is the One in a Krillion chewy candy today?",
+      "answer": "Modjeska. Laffy Taffy and Sour Patch Kids are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion -ing sport today?",
+      "answer": "Worm charming. Cycling and swimming are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion hospital room today?",
+      "answer": "Operating amphitheater. Emergency room and maternity ward are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion movie-death character for Dive #162?",
+      "answer": "Leland Turbo from Cars 2. Black Widow and Severus Snape are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion home-visit job today?",
+      "answer": "Knocker-upper. Delivery driver and mail carrier are plankton."
+    }
+  ]
+}
