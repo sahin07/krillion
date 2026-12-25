@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-25",
+  "diveNumber": 163,
+  "updatedAt": "2026-12-25T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 84,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Cinderella wishes, smoking bishop, and a penny hang",
+    "paragraphs": [
+      "Dive #163 mixes Christmas films (Three Wishes for Cinderella over Home Alone), red-icon apps (Churchill Solitaire), seas gulfs and bays (Useless Bay), traditional Christmas food and drink (Smoking bishop), paid overnight stays (Penny hang), doctor-or-dentist removals (Cervical rib), and countries with two letters from “snow” (Dominica).",
+      "A Christmas Story, Netflix, Gulf of Mexico, Christmas cookies, Campground, Gallbladder, and Norway are the first-reflex shelf. Cultural-tradition, no-external-object, and letter-count filters wipe out many clever near-misses.",
+      "Three Wishes for Cinderella is a Czech-German Christmas fairy-tale film; a penny hang was a Victorian lodging where sleepers leaned on a rope. Both sit far from Home Alone and a campground."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d163-p1",
+      "prompt": "Name a Christmas film",
+      "slug": "name-a-christmas-film",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Home Alone", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Three Wishes for Cinderella",
+        "note": "1973 Czech-German Christmas fairy-tale film (Tři oříšky pro Popelku), a holiday staple across much of Europe."
+      },
+      "deepCutBackup": { "label": "12 Wishes of Christmas" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip A Christmas Story / Home Alone plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "4 words · European Christmas Cinderella film, not a US mall classic."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "T···e W···e· f·· C···e···l·."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Three Wishes for Cinderella",
+              "note": "1973 Czech-German Christmas fairy-tale film (Tři oříšky pro Popelku), a holiday staple across much of Europe."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "12 Wishes of Christmas" },
+            { "label": "A Barba do Menino Jesus" },
+            { "label": "A Heart Full of Hope" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "8-Bit Christmas" },
+            { "label": "Annie" },
+            { "label": "Drummer Boy" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Bad Santa" },
+            { "label": "Miracle on 34th Street" },
+            { "label": "The Holiday" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "A Christmas Story" },
+            { "label": "Home Alone" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d163-p2",
+      "prompt": "Name an app with red in its icon",
+      "slug": "name-an-app-with-red-in-its-icon",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Netflix", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Churchill Solitaire",
+        "note": "Microsoft Solitaire Collection title themed on Winston Churchill, with red in the app icon."
+      },
+      "deepCutBackup": { "label": "1,000,000 Zombies" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Icon must include red. Skip Netflix / Pinterest plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Churchill-themed solitaire title."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "C···c···l S···t··r·."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Churchill Solitaire",
+              "note": "Microsoft Solitaire Collection title themed on Winston Churchill, with red in the app icon."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "1,000,000 Zombies" },
+            { "label": "Ace Candy Block" },
+            { "label": "AimScan" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "7-Eleven" },
+            { "label": "Angry Birds Star Wars" },
+            { "label": "Gardenscapes" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Apple News" },
+            { "label": "DoorDash" },
+            { "label": "Yelp" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Netflix" },
+            { "label": "Pinterest" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d163-p3",
+      "prompt": "Name a sea, gulf or bay",
+      "slug": "name-a-sea-gulf-or-bay",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Gulf of Mexico", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Useless Bay",
+        "note": "Bay on the south shore of Whidbey Island, Washington — named because it offered poor shelter to sailing ships."
+      },
+      "deepCutBackup": { "label": "Babina Bay" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip Gulf of Mexico / San Francisco Bay plankton. Featured 100-pt starts with “U”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Whidbey Island bay with an unhelpful sailing name."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "U···e·· B··."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Useless Bay",
+              "note": "Bay on the south shore of Whidbey Island, Washington — named because it offered poor shelter to sailing ships."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Aarrelahti" },
+            { "label": "Akalahti" },
+            { "label": "Babina Bay" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Alaska Bay" },
+            { "label": "Coral Sea" },
+            { "label": "Gulf of Finland" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Aegean Sea" },
+            { "label": "Montego Bay" },
+            { "label": "Tampa Bay" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Gulf of Mexico" },
+            { "label": "San Francisco Bay" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d163-p4",
+      "prompt": "Name a food or drink served at Christmas (as part of an established cultural tradition)",
+      "slug": "name-a-food-or-drink-served-at-christmas-as-part-of-an-established-cultural-tradition",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Gingerbread", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Smoking bishop",
+        "note": "Mulled port-and-wine punch named in Dickens’s A Christmas Carol as Scrooge’s Christmas drink."
+      },
+      "deepCutBackup": { "label": "Armenian coffee" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Must be an established Christmas tradition. Skip Christmas cookies / Gingerbread plankton. Featured 100-pt starts with “S”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · Victorian mulled punch from A Christmas Carol."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "S···i·· b···o·."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Smoking bishop",
+              "note": "Mulled port-and-wine punch named in Dickens’s A Christmas Carol as Scrooge’s Christmas drink."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Armenian coffee" },
+            { "label": "Beef satay" },
+            { "label": "Camarons" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "After Eight" },
+            { "label": "Bacon sandwich" },
+            { "label": "Cassava" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Apple pie" },
+            { "label": "Figgy pudding" },
+            { "label": "Mashed potatoes" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Christmas cookies" },
+            { "label": "Gingerbread" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d163-p5",
+      "prompt": "Name a type of place you pay to temporarily stay overnight",
+      "slug": "name-a-type-of-place-you-pay-to-temporarily-stay-overnight",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Campground", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Penny hang",
+        "note": "Victorian London lodging: pay a penny to sleep sitting, leaning on a rope stretched across the room."
+      },
+      "deepCutBackup": { "label": "Ballpark campout" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Paid overnight stay. Skip Campground / Resort plankton. Featured 100-pt starts with “P”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · cheap Victorian rope-sleep lodging."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "P···y h··g."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Penny hang",
+              "note": "Victorian London lodging: pay a penny to sleep sitting, leaning on a rope stretched across the room."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "3D-printed house" },
+            { "label": "Ballpark campout" },
+            { "label": "Campsite village" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Academic camp" },
+            { "label": "Beach house" },
+            { "label": "Cabana" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Cruise ship" },
+            { "label": "Hospital" },
+            { "label": "Tent" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Campground" },
+            { "label": "Resort" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d163-p6",
+      "prompt": "Name something people get removed by a doctor or dentist (no external objects)",
+      "slug": "name-something-people-get-removed-by-a-doctor-or-dentist-no-external-objects",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Tonsils", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Cervical rib",
+        "note": "Extra rib above the first thoracic rib; surgeons sometimes remove it when it compresses nerves or vessels."
+      },
+      "deepCutBackup": { "label": "Achilles paratenon" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Body tissue only — no stitches, braces, or implants. Skip Gallbladder / Tonsils plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · extra neck rib a surgeon may take out."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "C···i··l r··."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Cervical rib",
+              "note": "Extra rib above the first thoracic rib; surgeons sometimes remove it when it compresses nerves or vessels."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Achilles paratenon" },
+            { "label": "Burn blister" },
+            { "label": "Calcified hematoma" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Acne cyst" },
+            { "label": "Blood plasma" },
+            { "label": "Double chin" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Baby tooth" },
+            { "label": "Gallstones" },
+            { "label": "Spleen" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Gallbladder" },
+            { "label": "Tonsils" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d163-p7",
+      "prompt": "Name a country with at least two different letters from the word \"snow\" in its name",
+      "slug": "name-a-country-with-at-least-two-different-letters-from-the-word-snow-in-its-name",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Norway", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Dominica",
+        "note": "Caribbean island nation whose name uses O and N from “snow,” without the obvious Norway/snow letters."
+      },
+      "deepCutBackup": { "label": "Kyrgyzstan" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Need two different letters from S-N-O-W. Skip Norway / South Korea plankton. Featured 100-pt starts with “D”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · Caribbean country, not Dominica’s near-namesake."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "D···n··a."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Dominica",
+              "note": "Caribbean island nation whose name uses O and N from “snow,” without the obvious Norway/snow letters."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "Equatorial Guinea" },
+            { "label": "Kyrgyzstan" },
+            { "label": "Republic of the Congo" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "El Salvador" },
+            { "label": "Gabon" },
+            { "label": "Laos" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Somalia" },
+            { "label": "Taiwan" },
+            { "label": "Wales" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Norway" },
+            { "label": "South Korea" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 25, 2026?",
+      "answer": "Dive #163 gems are Three Wishes for Cinderella, Churchill Solitaire, Useless Bay, Smoking bishop, Penny hang, Cervical rib, and Dominica."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 25, 2026?",
+      "answer": "A Christmas film; an app with red in its icon; a sea, gulf, or bay; a traditional Christmas food or drink; a paid overnight stay; something a doctor or dentist removes from the body; and a country with at least two different letters from “snow.”"
+    },
+    {
+      "question": "What is the One in a Krillion Christmas film today?",
+      "answer": "Three Wishes for Cinderella. A Christmas Story and Home Alone are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion red-icon app today?",
+      "answer": "Churchill Solitaire. Netflix and Pinterest are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion sea, gulf, or bay today?",
+      "answer": "Useless Bay. Gulf of Mexico and San Francisco Bay are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion Christmas food or drink for Dive #163?",
+      "answer": "Smoking bishop. Christmas cookies and gingerbread are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion overnight stay today?",
+      "answer": "Penny hang. Campground and resort are plankton."
+    }
+  ]
+}
