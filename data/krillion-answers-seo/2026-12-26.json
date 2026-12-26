@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-26",
+  "diveNumber": 164,
+  "updatedAt": "2026-12-26T06:00:00.000Z",
+  "source": "manual",
+  "totals": {
+    "answersIndexed": 84,
+    "gems": 7,
+    "tiersInPlay": 5,
+    "promptCount": 7
+  },
+  "dayBrief": {
+    "headline": "Tho-Radia, a Tube mosquito, and watermeal",
+    "paragraphs": [
+      "Dive #164 mixes makeup and haircare brands (Tho-Radia over Maybelline), electric vs non-electric objects (Clavichord), non-US Spotify acts (Peppa Pig), city wildlife (London Underground mosquito), mixed-legality items (My Friend Cayla), three-game video-game franchises (Boku no Natsuyasumi), and foods smaller than a grape (Watermeal).",
+      "CoverGirl, Guitar, The Beatles, Raccoon, Cannabis, Mario Kart, and Peanut are the first-reflex shelf. Spotify listener floors, franchise game counts, and “one whole piece” wording wipe out many clever near-misses.",
+      "Tho-Radia was a 1930s French beauty brand named for thorium and radium; watermeal is a tiny floating plant. Both sit far from drugstore makeup and a peanut."
+    ]
+  },
+  "prompts": [
+    {
+      "index": 1,
+      "id": "d164-p1",
+      "prompt": "Name a makeup or haircare brand",
+      "slug": "name-a-makeup-or-haircare-brand",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Maybelline", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Tho-Radia",
+        "note": "1930s French beauty brand whose name mashed thorium and radium into face cream and powder."
+      },
+      "deepCutBackup": { "label": "1 Saves 20" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Skip CoverGirl / Maybelline plankton. Featured 100-pt starts with “T”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "Hyphenated brand · 1930s cream named for two radioactive elements."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "T··-R··i·."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Tho-Radia",
+              "note": "1930s French beauty brand whose name mashed thorium and radium into face cream and powder."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "1 Saves 20" },
+            { "label": "1944 Paris" },
+            { "label": "A Little Lazy" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "100% Pure" },
+            { "label": "AmPro" },
+            { "label": "Batiste" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Avon" },
+            { "label": "Huda Beauty" },
+            { "label": "Suave" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "CoverGirl" },
+            { "label": "Maybelline" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "d164-p2",
+      "prompt": "Name something that has an electric version and a non-electric version",
+      "slug": "name-something-that-has-an-electric-version-and-a-non-electric-version",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Guitar", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Clavichord",
+        "note": "Acoustic keyboard instrument; later makers also built electric clavichords alongside the traditional unplugged form."
+      },
+      "deepCutBackup": { "label": "Ab machine" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Needs both an electric and a non-electric form. Skip Guitar / Scooter plankton. Featured 100-pt starts with “C”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · quiet keyboard that predates the piano."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "C···i···r·."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Clavichord",
+              "note": "Acoustic keyboard instrument; later makers also built electric clavichords alongside the traditional unplugged form."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "24-hour clock" },
+            { "label": "Ab machine" },
+            { "label": "Barcode" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Air compressor" },
+            { "label": "Ball pump" },
+            { "label": "Document" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Beard trimmer" },
+            { "label": "Grill" },
+            { "label": "Screwdriver" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Guitar" },
+            { "label": "Scooter" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "d164-p3",
+      "prompt": "Name an artist or music group from outside the US with at least 500k monthly listeners on Spotify",
+      "slug": "name-an-artist-or-music-group-from-outside-the-us-with-at-least-500k-monthly-listeners-on-spotify",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "The Beatles", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Peppa Pig",
+        "note": "British children’s character with official soundtrack releases and well over 500k Spotify monthly listeners."
+      },
+      "deepCutBackup": { "label": "9tokyo" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Outside the US, 500k+ Spotify monthly listeners. Skip Bad Bunny / The Beatles plankton. Featured 100-pt starts with “P”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "2 words · UK cartoon pig with official songs on Spotify."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "P···a P··."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Peppa Pig",
+              "note": "British children’s character with official soundtrack releases and well over 500k Spotify monthly listeners."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "1550 Collective" },
+            { "label": "9tokyo" },
+            { "label": "Adam Beyer" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "21 Savage" },
+            { "label": "Ana Gabriel" },
+            { "label": "Enter Shikari" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Amy Winehouse" },
+            { "label": "Duran Duran" },
+            { "label": "Jung Kook" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Bad Bunny" },
+            { "label": "The Beatles" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "d164-p4",
+      "prompt": "Name a wild animal that lives in cities",
+      "slug": "name-a-wild-animal-that-lives-in-cities",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Raccoon", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "London Underground mosquito",
+        "note": "Culex pipiens form molestus, a mosquito lineage famous for breeding in London Underground tunnels."
+      },
+      "deepCutBackup": { "label": "Acadian Flycatcher" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "Wild, not a pet. Skip Raccoon / Squirrel plankton. Featured 100-pt starts with “L”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · Tube-dwelling mosquito, not a fox."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "L···o· U···r··o··· m···u··o."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "London Underground mosquito",
+              "note": "Culex pipiens form molestus, a mosquito lineage famous for breeding in London Underground tunnels."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "9-Spotted Leaf Beetle" },
+            { "label": "Acadian Flycatcher" },
+            { "label": "Bad-wing" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "American goldfinch" },
+            { "label": "Beetle" },
+            { "label": "Centipede" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Brown rat" },
+            { "label": "Hawk" },
+            { "label": "Sparrow" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Raccoon" },
+            { "label": "Squirrel" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "d164-p5",
+      "prompt": "Name something that's legal in some countries and illegal in others (no violence or abuse)",
+      "slug": "name-something-thats-legal-in-some-countries-and-illegal-in-others-no-violence-or-abuse",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Cannabis", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "My Friend Cayla",
+        "note": "Internet-connected doll banned in Germany as an illegal surveillance device, while still sold elsewhere."
+      },
+      "deepCutBackup": { "label": "150 Poker" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "No violence or abuse. Skip Cannabis / Gambling plankton. Featured 100-pt starts with “M”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · talking doll Germany treated as a spy gadget."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "M· F···n· C···a."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "My Friend Cayla",
+              "note": "Internet-connected doll banned in Germany as an illegal surveillance device, while still sold elsewhere."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "150 Poker" },
+            { "label": "777 Originals" },
+            { "label": "American alligator" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "3D-printed guns" },
+            { "label": "Adderall" },
+            { "label": "Betting shops" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Chewing gum" },
+            { "label": "Euthanasia" },
+            { "label": "Social media" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Cannabis" },
+            { "label": "Gambling" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "d164-p6",
+      "prompt": "Name a video game franchise with at least three games",
+      "slug": "name-a-video-game-franchise-with-at-least-three-games",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Mario Kart", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Boku no Natsuyasumi",
+        "note": "Japanese “My Summer Vacation” adventure series with multiple sequels beyond the first PlayStation game."
+      },
+      "deepCutBackup": { "label": "10-pun Toroado" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "At least three games. Skip Grand Theft Auto / Mario Kart plankton. Featured 100-pt starts with “B”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "3 words · Japanese summer-vacation adventure series."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "B··· n· N···u··s··i."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Boku no Natsuyasumi",
+              "note": "Japanese “My Summer Vacation” adventure series with multiple sequels beyond the first PlayStation game."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "10-pun Toroado" },
+            { "label": "99 Roses" },
+            { "label": "Agent Pixel" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "A Plague Tale" },
+            { "label": "Castlevania" },
+            { "label": "Dead Rising" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Baldur's Gate" },
+            { "label": "Forza Horizon" },
+            { "label": "Metal Gear Solid" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Grand Theft Auto" },
+            { "label": "Mario Kart" }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "d164-p7",
+      "prompt": "Name a food that's smaller than a grape (one whole piece, not cut up)",
+      "slug": "name-a-food-thats-smaller-than-a-grape-one-whole-piece-not-cut-up",
+      "acceptedCount": 12,
+      "gemCount": 1,
+      "commonTrap": { "label": "Peanut", "points": 10, "tier": "plankton" },
+      "gem": {
+        "label": "Watermeal",
+        "note": "Wolffia, the world’s smallest flowering plant — a whole edible speck even tinier than duckweed."
+      },
+      "deepCutBackup": { "label": "Aaleth olive" },
+      "hints": [
+        {
+          "title": "Trap check & first letter",
+          "body": "One whole piece, smaller than a grape. Skip Peanut / Raisin plankton. Featured 100-pt starts with “W”."
+        },
+        {
+          "title": "Word & letter pattern",
+          "body": "1 word · tiniest flowering plant, eaten whole."
+        },
+        {
+          "title": "Edge-letter nudge",
+          "body": "W···r··a·."
+        }
+      ],
+      "tiers": [
+        {
+          "tier": "one_in_a_krillion",
+          "points": 100,
+          "count": 1,
+          "answers": [
+            {
+              "label": "Watermeal",
+              "note": "Wolffia, the world’s smallest flowering plant — a whole edible speck even tinier than duckweed."
+            }
+          ]
+        },
+        {
+          "tier": "deep_cut",
+          "points": 85,
+          "count": 3,
+          "answers": [
+            { "label": "418 Dwarf cowpea" },
+            { "label": "Aaleth olive" },
+            { "label": "Bakha satang" }
+          ]
+        },
+        {
+          "tier": "rare",
+          "points": 60,
+          "count": 3,
+          "answers": [
+            { "label": "Allspice berry" },
+            { "label": "Basmati rice" },
+            { "label": "Cheese Nips" }
+          ]
+        },
+        {
+          "tier": "schooler",
+          "points": 30,
+          "count": 3,
+          "answers": [
+            { "label": "Black bean" },
+            { "label": "Hazelnut" },
+            { "label": "Popcorn kernel" }
+          ]
+        },
+        {
+          "tier": "plankton",
+          "points": 10,
+          "count": 2,
+          "answers": [
+            { "label": "Peanut" },
+            { "label": "Raisin" }
+          ]
+        }
+      ]
+    }
+  ],
+  "seoFaqs": [
+    {
+      "question": "What are the Krillion One in a Krillion answers for December 26, 2026?",
+      "answer": "Dive #164 gems are Tho-Radia, Clavichord, Peppa Pig, London Underground mosquito, My Friend Cayla, Boku no Natsuyasumi, and Watermeal."
+    },
+    {
+      "question": "What are today’s Krillion prompts for December 26, 2026?",
+      "answer": "A makeup or haircare brand; something with electric and non-electric versions; a non-US artist with 500k+ Spotify monthly listeners; a wild city animal; something legal in some countries and illegal in others; a video game franchise with at least three games; and a whole food smaller than a grape."
+    },
+    {
+      "question": "What is the One in a Krillion makeup or haircare brand today?",
+      "answer": "Tho-Radia. CoverGirl and Maybelline are plankton traps."
+    },
+    {
+      "question": "What is the One in a Krillion electric and non-electric answer today?",
+      "answer": "Clavichord. Guitar and scooter are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion non-US Spotify artist today?",
+      "answer": "Peppa Pig. Bad Bunny and The Beatles are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion city wildlife answer for Dive #164?",
+      "answer": "London Underground mosquito. Raccoon and squirrel are plankton."
+    },
+    {
+      "question": "What is the One in a Krillion food smaller than a grape today?",
+      "answer": "Watermeal. Peanut and raisin are plankton."
+    }
+  ]
+}
